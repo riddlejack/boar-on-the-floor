@@ -1,0 +1,1629 @@
+{
+ "ep": "s01e04",
+ "title": "Sad Sack Wasp Trap",
+ "body": {
+  "start": 20,
+  "end": 812
+ },
+ "facts": [
+  {
+   "id": "s01e04-f01",
+   "scene": "Cold open: Logan's physiotherapy",
+   "cat": "line",
+   "niche": 5,
+   "plain": "As Joan walks Logan through his physiotherapy, what technical term does she give the side-to-side exercise?",
+   "oblique": "As the nurse walks the recovering patriarch through his exercises, what technical term does she give the side-to-side one?",
+   "cryptic": "In the episode after \"Lifeboats\", a stroke patient who calls walking 'fuckin' normal' is told a trickier side-to-side exercise trains what?",
+   "answers": [
+    {
+     "a": "Proprioception",
+     "alt": [
+      "the proprioception"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Now, this is a little trickier. This is the proprioception. That's side to side.\" Logan objects to the classical music: \"It's like being inside a fuckin' commercial.\"",
+   "ev": "This is the proprioception."
+  },
+  {
+   "id": "s01e04-f02",
+   "scene": "Kendall's morning with Jess",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Preparing his speech for the charity ball, whom does Kendall ask Jess to get onto?",
+   "oblique": "Preparing the traditional address at the family's charity ball, whom does the acting CEO ask his assistant to get onto about the speech?",
+   "cryptic": "On the morning of a family charity ball, the acting chief asks his assistant to chase one named person about his speech, and to get a late-night comedy writer to cook him up 'a bit'. Who is to be chased?",
+   "answers": [
+    {
+     "a": "Lance",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Can you get onto Lance about my speech? And can we get one of the late night guys to, you know, cook me up a bit?\" Jess: \"You're gonna do a joke?\"",
+   "ev": "Can you get onto Lance about my speech?"
+  },
+  {
+   "id": "s01e04-f03",
+   "scene": "Kendall's morning with Jess",
+   "cat": "org",
+   "niche": 4,
+   "plain": "When Jess doubts that he can do a joke, Kendall says he was once 'king' of which publication?",
+   "oblique": "When his assistant doubts he can do a joke, the acting CEO claims he was once king of which college humour magazine?",
+   "cryptic": "Doubted on his comic ability, the acting chief claims he once reigned over a famous college humour magazine, though what he did there was kick its distribution into shape. Which magazine?",
+   "answers": [
+    {
+     "a": "The Lampoon",
+     "alt": [
+      "Lampoon",
+      "Harvard Lampoon",
+      "The Harvard Lampoon"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I was fuckin' king of the Lampoon. Kicked their distribution into shape.\" Later, to Roman: \"Why does everyone keep saying that? I'm funny.\"",
+   "ev": "I was fuckin' king of the Lampoon."
+  },
+  {
+   "id": "s01e04-f04",
+   "scene": "Roman and Grace",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Complaining that Grace keeps walking in on him, Roman says there are how many bathrooms in the apartment?",
+   "oblique": "Complaining that his girlfriend keeps walking in on him, the youngest Roy son says there are how many bathrooms in his place?",
+   "cryptic": "The youngest son tells his girlfriend her staying over doesn't work: there are this many bathrooms in the place, and she is in his. How many?",
+   "answers": [
+    {
+     "a": "Five",
+     "alt": [
+      "5"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Like, right now I have to fart, and I'm not. I'm physically not farting because you're here.\"",
+   "ev": "There are five bathrooms in this place"
+  },
+  {
+   "id": "s01e04-f05",
+   "scene": "Shiv and Tom plan the ball",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Shiv says their table at the ball will be the same as last year, plus Joyce and whom?",
+   "oblique": "Shiv says their table at the family charity ball will be the same as last year, plus her candidate and whom?",
+   "cryptic": "Planning a table for the family's charity ball, a strategist says it will be the same as last year plus two guests: her candidate and one other. Name the other.",
+   "answers": [
+    {
+     "a": "Daniel",
+     "alt": [
+      "Dan"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"We're hosting basically the same as last year, plus Joyce and Daniel.\" Shortly afterwards, a photo posted by Joyce's husband turns up at ATN.",
+   "ev": "plus Joyce and Daniel"
+  },
+  {
+   "id": "s01e04-f06",
+   "scene": "Shiv and Tom plan the ball",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Trying to remind Tom of last year's ball, Shiv recalls a racist GS guy of which nationality?",
+   "oblique": "Insisting her fiancé came to last year's charity ball, Shiv recalls a racist investment banker of which nationality, whose wife wanted to kill herself?",
+   "cryptic": "A woman insists her fiancé was at last year's charity ball: surely he remembers the racist banker and the banker's suicidal wife? Of what nationality was the banker?",
+   "answers": [
+    {
+     "a": "Belgian",
+     "alt": [
+      "Belgium"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Remember we had that racist Belgian GS guy? And his wife who wanted to kill herself?\" Tom: he would remember \"our first Roy Endowment Creative New York ball together\".",
+   "ev": "Remember we had that racist Belgian GS guy?"
+  },
+  {
+   "id": "s01e04-f07",
+   "scene": "Shiv and Tom plan the ball",
+   "cat": "place",
+   "niche": 5,
+   "plain": "Where does Tom say he was 'trapped' during last year's ball?",
+   "oblique": "Where was Shiv's fiancé 'trapped' during last year's charity ball, and what was he doing there?",
+   "cryptic": "A newly engaged man missed last year's charity ball because he was stuck abroad scoping out theme parks. Where?",
+   "answers": [
+    {
+     "a": "Hong Kong",
+     "alt": [
+      "Honk Kong",
+      "HK"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I was trapped in Honk Kong, scoping out theme parks.\" (The captions' spelling.) This is the man who will run Parks.",
+   "ev": "trapped in Honk Kong, scoping out theme parks"
+  },
+  {
+   "id": "s01e04-f08",
+   "scene": "Shiv and Tom plan the ball",
+   "cat": "org",
+   "niche": 4,
+   "plain": "Tom says that growing up he used to look at pictures of the RECNY ball in his mom's copies of which magazine?",
+   "oblique": "Shiv's fiancé says that growing up he used to see photographs of the family's charity ball in his mother's copies of which magazine?",
+   "cryptic": "A Midwestern boy turned future son-in-law recalls seeing a society ball in his mother's copies of a glossy magazine. Which magazine?",
+   "answers": [
+    {
+     "a": "Vanity Fair",
+     "alt": [
+      "Vanity Fairs"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Growing up I used to look at the pictures of the RECNY in Mom's 'Vanity Fairs.' And now, a little boy from St. Paul's going, with the most beautiful gal in the world.\"",
+   "ev": "the RECNY in Mom's \"Vanity Fairs"
+  },
+  {
+   "id": "s01e04-f09",
+   "scene": "Shiv and Tom plan the ball",
+   "cat": "place",
+   "niche": 5,
+   "plain": "Tom describes himself as 'a little boy from' which city, now going to the RECNY ball?",
+   "oblique": "Shiv's fiancé describes himself as a little boy from which Midwestern city, now going to the ball he used to see in magazines?",
+   "cryptic": "A future son-in-law, finally invited to the society ball he once saw in his mother's magazines, calls himself a little boy from which state capital?",
+   "answers": [
+    {
+     "a": "St. Paul",
+     "alt": [
+      "St Paul",
+      "Saint Paul",
+      "St. Paul, Minnesota"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"And now, a little boy from St. Paul's going, with the most beautiful gal in the world.\" Shiv laughs; then Roman's photo arrives.",
+   "ev": "a little boy from St. Paul's going"
+  },
+  {
+   "id": "s01e04-f10",
+   "scene": "Shiv and Tom plan the ball",
+   "cat": "org",
+   "niche": 4,
+   "plain": "What does the 'RECNY' in the RECNY ball stand for?",
+   "oblique": "What is the full name of the charity whose annual ball the family hosts, known by a five-letter acronym?",
+   "cryptic": "The family's annual charity ball goes by a five-letter acronym. What does it stand for?",
+   "answers": [
+    {
+     "a": "Roy Endowment Creative New York",
+     "alt": [
+      "Roy Endowment for Creative New York",
+      "Roy Endowment Creative NY"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Spelled out once, by Tom: \"our first Roy Endowment Creative New York ball together\". Logan has his own name for it.",
+   "ev": "our first Roy Endowment Creative New York ball together"
+  },
+  {
+   "id": "s01e04-f11",
+   "scene": "Roman's photo",
+   "cat": "org",
+   "niche": 4,
+   "plain": "On which website did Joyce Miller's husband post the photo of himself that ends up at ATN?",
+   "oblique": "On which website did the husband of Shiv's Senate candidate post an intimate photo of himself, captioned 'Check out my asshole'?",
+   "cryptic": "A politician's husband posts a self-portrait of an unusual body part with the caption 'Check out my asshole'. On which website?",
+   "answers": [
+    {
+     "a": "Filthy Rich",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman, sending it to Shiv: \"It's quite a haunting image, isn't it? The eye almost seems to follow you around the room.\" It was \"Leaked to ATN. My buddy thought I'd be intrigued.\"",
+   "ev": "It was on a site called Filthy Rich."
+  },
+  {
+   "id": "s01e04-f12",
+   "scene": "The ATN newsroom",
+   "cat": "line",
+   "niche": 5,
+   "plain": "The ATN team debates how to describe the photo on air. Why is 'anus' ruled out at breakfast?",
+   "oblique": "Deciding how the morning show should describe the politician's husband's photo, the newsroom rules out 'anus' at breakfast as a what?",
+   "cryptic": "A cable newsroom debates the right euphemism for a body part. One word is rejected for the breakfast slot as a particular kind of liquid-spilling shock. What kind?",
+   "answers": [
+    {
+     "a": "A juice-dropper",
+     "alt": [
+      "juice-dropper",
+      "juice dropper",
+      "a juice dropper"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"'An intimate part of his body'? No! That sounds like his dick.\" They settle on \"A very private part of his body.\" \"It's boring.\" The speakers are not labelled.",
+   "ev": "That's a fucking juice-dropper."
+  },
+  {
+   "id": "s01e04-f13",
+   "scene": "Logan arrives at Waystar",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Turning up at Waystar unannounced, Logan shouts for whom to bring the wheelchair because he needs to take a leak?",
+   "oblique": "Turning up at headquarters unannounced and needing to take a leak, whom does the patriarch shout for to bring the wheelchair?",
+   "cryptic": "A stroke patient makes a surprise visit to his own company, needles his son about selling it 'from under me', then bellows for a wheelchair by someone's name. Whose?",
+   "answers": [
+    {
+     "a": "Joseph",
+     "alt": [
+      "Joe"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Joseph! Bring the wheelchair! I need to take a leak!\" Moments earlier: \"Just making sure you're not selling any more of the company from under me.\"",
+   "ev": "Joseph! Bring the wheelchair!"
+  },
+  {
+   "id": "s01e04-f14",
+   "scene": "Kendall calls Roman",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Mocking Kendall's plans over the phone, Roman lists 'Uber for news', 'open plan office' and Facebook for what?",
+   "oblique": "Mocking the acting CEO's tech ambitions, his brother lists 'Uber for news', an open-plan office and Facebook for what?",
+   "cryptic": "Told that their father is back, the youngest son mocks his brother's plans: Uber for news, an open-plan office, and a social network for which creatures?",
+   "answers": [
+    {
+     "a": "Cats",
+     "alt": [
+      "cat"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"You want a dance platform jerkin' off idea gloop into think boxes.\" Then Frank walks in.",
+   "ev": "Uber for news and Facebook for cats"
+  },
+  {
+   "id": "s01e04-f15",
+   "scene": "Roman and Frank",
+   "cat": "line",
+   "niche": 4,
+   "plain": "When Frank says Logan asked him to come back, Roman says what would be a good name for Frank's autobiography?",
+   "oblique": "When his father's rehired lieutenant arrives to 'show him the ropes', what does Roman suggest as the title of the man's autobiography?",
+   "cryptic": "A rehired lieutenant is told his return would make a good autobiography title, 'if they did books by jerks'. What title?",
+   "answers": [
+    {
+     "a": "The Weasel Prevails",
+     "alt": [
+      "weasel prevails"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Oh, the fuckin' the weasel prevails. That'd be a good name for your autobiography, if they did books by jerks.\" Frank: \"He apologized.\" Roman recalls the au pair Logan hit with his car.",
+   "ev": "Oh, the fuckin' the weasel prevails."
+  },
+  {
+   "id": "s01e04-f16",
+   "scene": "Shiv and Joyce",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Pressing Joyce for details of the photo, Shiv says first it's a finger, then a fist, then a dildo shaped like which president?",
+   "oblique": "Pressing her candidate about what else her husband posted, Shiv escalates from a finger to a fist to a sex toy shaped like which president?",
+   "cryptic": "A political strategist warns her candidate how these stories escalate, ending with a sex toy modelled on which disgraced president?",
+   "answers": [
+    {
+     "a": "Richard Nixon",
+     "alt": [
+      "Nixon"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Joyce: \"Fuck this! A man wouldn't be getting this.\" Shiv agrees, \"Hundred percent\", but still wants the details. Joyce tells her to talk to her father.",
+   "ev": "then it's a dildo shaped like Richard Nixon"
+  },
+  {
+   "id": "s01e04-f17",
+   "scene": "Connor's ball preparations",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Connor says that if his seating plan holds, which region should look out, because he can fix anything?",
+   "oblique": "The eldest son, in charge of the charity ball, says that if his seating plan holds, which troubled region should look out?",
+   "cryptic": "A first-time charity-ball organiser says that if his seating plan holds, a famously intractable region had better look out. Which region?",
+   "answers": [
+    {
+     "a": "The Middle East",
+     "alt": [
+      "Middle East"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I just hope the seating plan holds. If it does look out, Middle East, 'cause I can fix anything.\"",
+   "ev": "If it does look out, Middle East"
+  },
+  {
+   "id": "s01e04-f18",
+   "scene": "Bill's farewell",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "At Bill's leaving do, a colleague says Bill is what you'd get if which two figures had a child together?",
+   "oblique": "At the retiring cruise executive's leaving do, a colleague says he is what you'd get if which two figures had a child together?",
+   "cryptic": "At a retirement party for a cruise boss, a well-wisher calls him 'the best boss that ever lived' and the offspring of a statesman and a festive gift-giver. Name both parents.",
+   "answers": [
+    {
+     "a": "Nelson Mandela",
+     "alt": [
+      "Mandela"
+     ]
+    },
+    {
+     "a": "Santa Claus",
+     "alt": [
+      "Santa",
+      "Father Christmas"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"It's like Mandela fucked Santa and gave birth to Bill.\" Tom, waiting: \"I just hope one day I can eventually inspire similar affection.\"",
+   "ev": "It's like Mandela fucked Santa and gave birth to Bill."
+  },
+  {
+   "id": "s01e04-f19",
+   "scene": "Bill's handover",
+   "cat": "line",
+   "niche": 5,
+   "plain": "Before handing Tom the details, Bill turns off the Wi-Fi. What does he say the computer is?",
+   "oblique": "Before handing his successor the details of the cruise scandal, the retiring executive turns off the Wi-Fi. What does he say the machine is?",
+   "cryptic": "A retiring executive types up a secret rather than write it, having cut the Wi-Fi and made sure the computer is what?",
+   "answers": [
+    {
+     "a": "Air-gapped",
+     "alt": [
+      "air gapped",
+      "airgapped"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I'm gonna create a Word document for you, and then I'm gonna print it, because I don't want anything with my handwriting on it.\" Tom: \"too many spy movies since they retired, eh, Bill?\"",
+   "ev": "this is, uh this is air-gapped"
+  },
+  {
+   "id": "s01e04-f20",
+   "scene": "Bill's handover",
+   "cat": "object",
+   "niche": 4,
+   "plain": "Bill offers Tom two 'viable options' about what's in the files. Tom recaps: there's the death pit, and at the bottom of the death pit there's what?",
+   "oblique": "The retiring cruise executive offers two 'viable options' and advice about cooling. Tom recaps: there's the death pit, and at the bottom of it there's what?",
+   "cryptic": "A retiring executive offers his successor the choice of knowing or steering clear of 'the whole death pit'. What does the successor gather lies at the bottom of it?",
+   "answers": [
+    {
+     "a": "Nuclear rods",
+     "alt": [
+      "the nuclear rods",
+      "rods"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Bill: \"Just keep the nuclear rods cool, nothing's gonna blow.\" Tom: \"You want to give me the good news now, Bill?\"",
+   "ev": "at the bottom of the death pit there's nuclear rods"
+  },
+  {
+   "id": "s01e04-f21",
+   "scene": "Bill's handover",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Who knocks to tell Bill the photographer is ready for his final photo?",
+   "oblique": "Who interrupts the retiring executive's handover to say the photographer is ready?",
+   "cryptic": "A retiring cruise boss sends his secret to the printer just as someone knocks to say the photographer is ready. Whom does he thank?",
+   "answers": [
+    {
+     "a": "Kelly",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Photographer's ready.\" \"Terrific! Thanks, Kelly.\" Then Bill hits print.",
+   "ev": "Terrific! Thanks, Kelly."
+  },
+  {
+   "id": "s01e04-f22",
+   "scene": "Roman visits Kendall",
+   "cat": "org",
+   "niche": 5,
+   "plain": "When Roman storms in to complain about Frank, Kendall asks whether he shouldn't be at which nightclub by now?",
+   "oblique": "When his brother storms in to complain about his new babysitter, Kendall asks whether he shouldn't be at which Manhattan nightclub by now?",
+   "cryptic": "A younger brother storms in complaining that he has been given a babysitter 'I don't get to fuck'. His brother asks why he isn't at which nightclub already?",
+   "answers": [
+    {
+     "a": "1 OAK",
+     "alt": [
+      "1OAK",
+      "One Oak",
+      "1 Oak"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Hey, shouldn't you be at 1 OAK or something by now?\" Roman wants Logan told \"to go back to bed and eat some soup\".",
+   "ev": "shouldn't you be at 1 OAK or something"
+  },
+  {
+   "id": "s01e04-f23",
+   "scene": "Roman visits Kendall",
+   "cat": "name",
+   "niche": 3,
+   "plain": "Kendall tells Roman whom he would like to take to the ball. Name her.",
+   "oblique": "With his wife unavailable, whom does the acting CEO say he would like to take to the charity ball, much to his brother's delight?",
+   "cryptic": "A newly separated acting chief admits whom he'd like to take to the family ball; his brother identifies her as 'that blonde chick' from the news channel. Name her.",
+   "answers": [
+    {
+     "a": "Anna Newman",
+     "alt": [
+      "Anna",
+      "Newman"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman: \"That blonde chick from ATN? Oh, shit, yeah!\" Kendall: \"It's not cool. I'm her boss.\"",
+   "ev": "Anna Newman. That blonde chick from ATN?"
+  },
+  {
+   "id": "s01e04-f24",
+   "scene": "Roman visits Kendall",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "When Kendall says he can't ask Anna Newman out because he's her boss, what does Roman call him?",
+   "oblique": "When the acting CEO says he can't ask the anchor out because he's her boss, what two-part insult does his brother throw at him?",
+   "cryptic": "An acting chief says he can't invite a subordinate to the ball. His brother calls him a pathetic what, then mimes the request as a 'trigger warning'?",
+   "answers": [
+    {
+     "a": "Beta-cuck",
+     "alt": [
+      "beta cuck",
+      "betacuck",
+      "a beta-cuck",
+      "pathetic beta-cuck"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Oh, come on, what a pathetic beta-cuck.\" Kendall: \"Jesus, Roman, you're a walking fuckin' lawsuit.\"",
+   "ev": "what a pathetic beta-cuck"
+  },
+  {
+   "id": "s01e04-f25",
+   "scene": "Connor and Logan",
+   "cat": "culture",
+   "niche": 5,
+   "plain": "Connor recalls Logan whispering gossip about old New York at the ball. Which old-money surname begins the whispered example he quotes?",
+   "oblique": "The eldest son remembers his father whispering about 'all the names of old New York' at the ball when he was a boy. Which famous family name begins the example he quotes?",
+   "cryptic": "A first-born son recalls his father whispering at a society ball that one of a famous old-money dynasty 'ran this till he SNAFUed that'. Which dynasty?",
+   "answers": [
+    {
+     "a": "Astor",
+     "alt": [
+      "the Astors",
+      "Astors"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"That Astor used to be that, and he ran this till he SNAFUed that, and he's porking her, and she's a slut.\" Connor: \"And it was just a very lovely time.\"",
+   "ev": "That Astor used to be that"
+  },
+  {
+   "id": "s01e04-f26",
+   "scene": "Connor and Logan",
+   "cat": "deed",
+   "niche": 4,
+   "plain": "Connor asks to take over a little of the foundation. Away from sick kids and contemporary dance, toward what?",
+   "oblique": "The eldest son proposes pivoting the family foundation away from sick kids and contemporary dance, toward which cause?",
+   "cryptic": "A libertarian son proposes steering the family charity away from sick children and modern dance and toward which unglamorous cause?",
+   "answers": [
+    {
+     "a": "Tax reform",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"To be frank, everyone's dancing anyway, and there are a lot of charities that cater to sad sacks.\" Logan: \"let's see how tonight goes, huh?\"",
+   "ev": "and toward tax reform"
+  },
+  {
+   "id": "s01e04-f27",
+   "scene": "Shiv and Eva",
+   "cat": "line",
+   "niche": 5,
+   "plain": "Shiv attacks Eva for running a ten-minute segment on 'How to keep your man happy in bed'. What kind of expert presented it?",
+   "oblique": "Shiv attacks the head of the news channel for running a ten-minute segment on 'How to keep your man happy in bed'. What kind of expert presented it?",
+   "cryptic": "Defending her candidate against a cable channel, a strategist points out that the same channel once gave ten minutes to an expert of what kind?",
+   "answers": [
+    {
+     "a": "Sexpert",
+     "alt": [
+      "a sexpert",
+      "sex expert"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"You had a ten-minute 'sexpert' segment... on a news channel.\" Eva's parting shot: Shiv is only there \"because your name matches the one carved on the building.\"",
+   "ev": "You had a ten-minute \"sexpert\" segment"
+  },
+  {
+   "id": "s01e04-f28",
+   "scene": "Kendall's office",
+   "cat": "place",
+   "niche": 4,
+   "plain": "When Stewy arrives at Waystar, where does Jess put him in case Kendall wants to keep it on the DL?",
+   "oblique": "When the private-equity investor arrives at headquarters, where does Kendall's assistant stash him to keep it quiet?",
+   "cryptic": "In the episode after a rival mogul was hidden there, the acting chief's assistant puts a private-equity visitor in the same room 'in case you want to keep it on the DL'. Which room?",
+   "answers": [
+    {
+     "a": "South Tank",
+     "alt": [
+      "the South Tank"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Stewy's here. I just put him in the South Tank in case you want to keep it on the DL.\" Kendall had wanted Sandy put there in the previous episode.",
+   "ev": "I just put him in the South Tank"
+  },
+  {
+   "id": "s01e04-f29",
+   "scene": "Logan meets Stewy",
+   "cat": "line",
+   "niche": 5,
+   "plain": "How does Stewy greet Logan when he walks into Kendall's meeting?",
+   "oblique": "How does the private-equity investor greet the patriarch, before being called 'the little schmuck who owns such a big chunk of me'?",
+   "cryptic": "A private-equity investor greets a recovering media patriarch with a mock knighthood. What does he call him?",
+   "answers": [
+    {
+     "a": "Sir Roy",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Logan's reply: \"So, you're the little schmuck who owns such a big chunk of me.\" Kendall: \"Dad, it's Stewy. You guys have met like a million times.\"",
+   "ev": "Sir Roy. Logan. It's just great to see you."
+  },
+  {
+   "id": "s01e04-f30",
+   "scene": "Logan meets Stewy",
+   "cat": "org",
+   "niche": 3,
+   "plain": "Which data-mining company does Logan barge in to tell Kendall to buy?",
+   "oblique": "Which data-mining company does the recovering patriarch insist his son buy, telling him to make an offer 'they want to tell their wives about'?",
+   "cryptic": "A stroke patient interrupts his son's meeting to order the purchase of a data-mining firm in 'a gold rush'. Which firm?",
+   "answers": [
+    {
+     "a": "Opalite",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Gerri told me I have a meeting with Opalite later just to say, 'I like it. Buy it.'\" Kendall calls them \"snake oil salesmen\" whose algorithm sends you 30 ads for fridges after you buy one.",
+   "ev": "I have a meeting with Opalite later"
+  },
+  {
+   "id": "s01e04-f31",
+   "scene": "Logan meets Stewy",
+   "cat": "name",
+   "niche": 3,
+   "plain": "By what fuller first name does Logan address Stewy when asking his view on the deal?",
+   "oblique": "By what fuller first name does the patriarch insist on addressing his son's private-equity friend?",
+   "cryptic": "Having called him a schmuck, the patriarch asks the private-equity investor for his thoughts, using a fuller version of his first name. What is it?",
+   "answers": [
+    {
+     "a": "Stewart",
+     "alt": [
+      "Stuart"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I'd like to hear Stewart's thoughts.\" \"Good with you, Stewart?\" Stewy: \"You're the boss.\"",
+   "ev": "Good with you, Stewart?"
+  },
+  {
+   "id": "s01e04-f32",
+   "scene": "Tom tells Greg",
+   "cat": "name",
+   "niche": 4,
+   "plain": "According to the files Tom shows Greg, who was the head of cruises who went on 'entertainment tours' meeting the dancers?",
+   "oblique": "According to the files Tom shows the cousin, which cruise-division chief used to go on 'entertainment tours', extending certain dancers' contracts?",
+   "cryptic": "Spreading 'the virus' to his protégé, a new parks boss names the cruise chief who went on 'entertainment tours' and extended the contracts of compliant dancers. Name him.",
+   "answers": [
+    {
+     "a": "Lester",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"The head of cruises himself, Lester, would go on these entertainment tours, meeting the dancers.\" Tom: \"Everyone we could, we paid off, we hushed up.\"",
+   "ev": "the head of cruises himself, Lester"
+  },
+  {
+   "id": "s01e04-f33",
+   "scene": "Tom tells Greg",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Under the cruise lines' unofficial policy, after a serious criminal incident a ship would sail not home but to a port in which two regions?",
+   "oblique": "Under the cover-up policy in the files, ships with a serious incident on board would sail to ports with 'friendly' authorities in which two regions?",
+   "cryptic": "A company's unofficial policy after shipboard crimes was to sail for 'friendly' authorities rather than home. To ports in which two regions?",
+   "answers": [
+    {
+     "a": "The Caribbean",
+     "alt": [
+      "Caribbean"
+     ]
+    },
+    {
+     "a": "South America",
+     "alt": [
+      "South American"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"...sail, not home, but to a Caribbean or South American port where there were so-called 'friendly' authorities.\" Greg: \"So I have the virus, don't I?\"",
+   "ev": "to a Caribbean or South American port"
+  },
+  {
+   "id": "s01e04-f34",
+   "scene": "Kendall's office",
+   "cat": "object",
+   "niche": 4,
+   "plain": "Told someone may simply have spilled something on his office floor, what does Kendall sarcastically suggest might have melted?",
+   "oblique": "Told the puddle in his office might be a spill, what does the acting CEO sarcastically suggest has melted?",
+   "cryptic": "Finding his office floor wet after his father's visit, the acting chief sarcastically blames something he forgot about melting. What?",
+   "answers": [
+    {
+     "a": "An ice sculpture",
+     "alt": [
+      "ice sculpture",
+      "the massive ice sculpture",
+      "a massive ice sculpture"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Yeah, maybe the massive fucking ice sculpture I forgot about melted. It's urine.\" Roman: \"Did you piss on your own floor?\"",
+   "ev": "the massive fucking ice sculpture I forgot about melted"
+  },
+  {
+   "id": "s01e04-f35",
+   "scene": "Logan's injection",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Logan's doctor says this is his third injection in a month. How many is he meant to have in a year?",
+   "oblique": "Giving the patriarch his third shot in a month, the doctor warns he is only meant to have how many a year?",
+   "cryptic": "Before a charity ball, a stroke patient demands his third shot in a month. How many is the annual limit?",
+   "answers": [
+    {
+     "a": "Three",
+     "alt": [
+      "3"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"You're risking long-term nerve damage.\" Logan: \"Jab. Not jabber. Shut up and shoot up.\"",
+   "ev": "You're only meant to have three in a year."
+  },
+  {
+   "id": "s01e04-f36",
+   "scene": "Arrival at the ball",
+   "cat": "line",
+   "niche": 5,
+   "plain": "Steeling Logan to walk into the ball, Marcia tells him to do what, in French, 'and fuck them'?",
+   "oblique": "As the patriarch says he can't face the ball, what French command does his wife give him, followed by 'and fuck them'?",
+   "cryptic": "A stroke patient at the door of a society ball wheezes 'I don't think I can do this.' His wife answers in two languages. What is the French part?",
+   "answers": [
+    {
+     "a": "Vas-y",
+     "alt": [
+      "vas y",
+      "va-y",
+      "vazy"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I don't think I can do this.\" \"Yes, you can. Vas-y and fuck them.\"",
+   "ev": "Vas-y and fuck them."
+  },
+  {
+   "id": "s01e04-f37",
+   "scene": "Connor runs the ball",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Inspecting the place settings, Connor says the forks are laid the way they do it where?",
+   "oblique": "Inspecting the place settings at the charity ball, the eldest son says the forks are laid as at what kind of Western establishment?",
+   "cryptic": "A fussy first-time organiser complains that the forks at a society ball are laid as they would be at what kind of Western holiday spot?",
+   "answers": [
+    {
+     "a": "A Dakota dude ranch",
+     "alt": [
+      "Dakota dude ranch",
+      "a dude ranch",
+      "dude ranch"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"This is how they do it at a Dakota dude ranch. This is how we do it at the RECNY ball. Now, please go check every other fork.\"",
+   "ev": "This is how they do it at a Dakota dude ranch."
+  },
+  {
+   "id": "s01e04-f38",
+   "scene": "Connor runs the ball",
+   "cat": "name",
+   "niche": 4,
+   "plain": "Whom does Connor tell 'There's no flow' and later hail as 'my rock'?",
+   "oblique": "Which member of the ball's organising staff does the eldest son tell that the evening is congealing, then later hail as his rock?",
+   "cryptic": "A charity-ball organiser tells a staffer the evening is 'congealing', then after the event hugs the same person as 'my rock'. Name her.",
+   "answers": [
+    {
+     "a": "Stephanie",
+     "alt": [
+      "Steph"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"There's no flow, Stephanie. The evening is congealing there is no flow.\" Later: \"Stephanie, my rock! Come on, bring it.\"",
+   "ev": "There's no flow, Stephanie."
+  },
+  {
+   "id": "s01e04-f39",
+   "scene": "Kendall and Anna at the bar",
+   "cat": "food",
+   "niche": 4,
+   "plain": "At the ball bar his date asks for a white wine. What does Kendall order for himself?",
+   "oblique": "At the charity-ball bar, the sober acting CEO orders his date a white wine. What does he order for himself?",
+   "cryptic": "A recovering addict takes a news anchor to a charity ball. She drinks white wine; what does he drink?",
+   "answers": [
+    {
+     "a": "Bitters and soda",
+     "alt": [
+      "a bitters and soda",
+      "bitters & soda",
+      "soda and bitters"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Can I have a bitters and soda? I'm actually kind of nervous about the speech.\" He asks his date, \"the ATN pro\", for pointers.",
+   "ev": "Can I have a bitters and soda?"
+  },
+  {
+   "id": "s01e04-f40",
+   "scene": "Greg's seat",
+   "cat": "place",
+   "niche": 5,
+   "plain": "Mocking Greg's seat at the ball, someone imagines a wealthy widow keeping him as a pet where?",
+   "oblique": "Mocking the cousin's lowly seat at the ball, someone imagines a wealthy widow keeping him as a pet in which New York county?",
+   "cryptic": "At a charity ball, a lanky new hire is told he might meet a wealthy widow who will keep him as a pet in which county?",
+   "answers": [
+    {
+     "a": "Westchester",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Maybe you'll meet a wealthy widow and you can seduce her with your sad eyes. She can keep you as a pet in Westchester.\" The speaker is not labelled.",
+   "ev": "She can keep you as a pet in Westchester."
+  },
+  {
+   "id": "s01e04-f41",
+   "scene": "Gerri and Tom at the ball",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Warning Tom off his press conference, Gerri tells him about a well-paid figure who ate the little cakes laid on a corpse. What does she call him?",
+   "oblique": "Warning Shiv's fiancé off going public, the general counsel tells a parable about a man who ate the cakes laid on a corpse. What does she call him?",
+   "cryptic": "The company's chief lawyer persuades a would-be whistleblower to keep quiet with a folk tale about a well-paid funeral guest. What is the figure called?",
+   "answers": [
+    {
+     "a": "The Sin Cake Eater",
+     "alt": [
+      "Sin Cake Eater",
+      "sin-eater",
+      "sin eater",
+      "the sin eater"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"He ate up all the sins. And you know what? The Sin Cake Eater was very well paid... there are harder jobs, and you get a fuckload of cake.\"",
+   "ev": "Have you ever heard of the Sin Cake Eater?"
+  },
+  {
+   "id": "s01e04-f42",
+   "scene": "The ball begins",
+   "cat": "name",
+   "niche": 4,
+   "plain": "Who is the host of the RECNY ball?",
+   "oblique": "Which ATN anchor hosts the family charity ball?",
+   "cryptic": "A news anchor who once asked a colleague 'How do I look?' introduces himself as host of the family's charity ball. Name him.",
+   "answers": [
+    {
+     "a": "Mark Ravenhead",
+     "alt": [
+      "Ravenhead",
+      "Mark"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Good evening, ladies and gentlemen. I'm your host, Mark Ravenhead, and welcome to the RECNY ball.\" Earlier, in the newsroom, he was judged \"Fuckable in an emergency.\"",
+   "ev": "I'm your host, Mark Ravenhead"
+  },
+  {
+   "id": "s01e04-f43",
+   "scene": "The kitchens",
+   "cat": "food",
+   "niche": 3,
+   "plain": "What sends Connor into a rage in the kitchens, firing the whole staff?",
+   "oblique": "What sends the eldest son into a rage at the catering staff, ending with 'You're all fired!'?",
+   "cryptic": "A charity-ball organiser declares himself a laughingstock and fires the kitchen staff. What was the problem with the food?",
+   "answers": [
+    {
+     "a": "The butter was too cold",
+     "alt": [
+      "butter",
+      "the butter",
+      "cold butter",
+      "frozen butter",
+      "butter too cold"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"The butter's too cold! ... There's dinner rolls ripping out there as we speak!\" Later, to Logan, it was \"Frozen.\"",
+   "ev": "The butter's too cold! The butter is too cold!"
+  },
+  {
+   "id": "s01e04-f44",
+   "scene": "Tom confronts Greg",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Convinced Greg leaked the press conference to Gerri, Tom calls him a lump of fucking what?",
+   "oblique": "Convinced his protégé leaked his plan, Shiv's fiancé calls him a lump of which three-bird roast?",
+   "cryptic": "Accusing his protégé of squealing, a future son-in-law calls him a lump of a dish made of three birds. Which dish?",
+   "answers": [
+    {
+     "a": "Turducken",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"You lump of fucking turducken.\" Then \"pig man\", a threat to have the kitchens boil him, and outrage when Greg's spittle lands: \"My God, you just touch me, Greg?\"",
+   "ev": "You lump of fucking turducken."
+  },
+  {
+   "id": "s01e04-f45",
+   "scene": "The ball programme",
+   "cat": "name",
+   "niche": 5,
+   "plain": "The emcee introduces an honoree known for 'revolutionizing Internet radio' and work with local children. Who?",
+   "oblique": "At the family's charity ball, who is introduced for revolutionizing Internet radio and working with local children?",
+   "cryptic": "At a season-one charity ball, an honoree is introduced for revolutionizing Internet radio and working with local children. Name them.",
+   "answers": [
+    {
+     "a": "Juno Hernandez",
+     "alt": [
+      "Juno",
+      "Hernandez"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"...revolutionizing Internet radio to his work with local children. Ladies and gentlemen, please welcome Juno Hernandez!\"",
+   "ev": "please welcome Juno Hernandez!"
+  },
+  {
+   "id": "s01e04-f46",
+   "scene": "Roman and Logan at the table",
+   "cat": "deed",
+   "niche": 4,
+   "plain": "At the ball, Roman raises the question of what Frank is to him now. What title is Frank given in the answer?",
+   "oblique": "At the ball, the youngest son asks what his rehired minder is to him now. What title is the minder given?",
+   "cryptic": "At a charity ball, a rehired mentor's title is set against his charge's 'general advisor'. What is the mentor's title?",
+   "answers": [
+    {
+     "a": "Vice-chairman",
+     "alt": [
+      "vice chairman",
+      "vice-chair",
+      "vice chair"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Frank is what to me, now? He's vice-chairman, and you're general advisor.\" The captions run the lines together without labels. Roman then blames Tom for the park numbers: \"The guy is a flake.\" Logan: \"do what he fuckin' tells ya.\"",
+   "ev": "He's vice-chairman, and you're general advisor."
+  },
+  {
+   "id": "s01e04-f47",
+   "scene": "Connor backstage",
+   "cat": "place",
+   "niche": 5,
+   "plain": "Backstage, Connor asks a nervous performer where they're from. What is the answer?",
+   "oblique": "Backstage at the charity ball, the eldest son asks a nervous performer where they're from, then explains his idea of social equality. Where?",
+   "cryptic": "A libertarian heir tells a young performer that social equality could come from eradicating federal support, having first asked where they're from. Which neighbourhood?",
+   "answers": [
+    {
+     "a": "Bushwick",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Where you from?\" \"Bushwick.\" \"Indeed. Yes, indeed.\" Then the theory of \"a complete eradication of federal support\", and \"Break a leg, my friend.\"",
+   "ev": "Where you from? - Bushwick."
+  },
+  {
+   "id": "s01e04-f48",
+   "scene": "Logan's entrance",
+   "cat": "number",
+   "niche": 4,
+   "plain": "As Logan makes his slow walk to the podium, what market cap does Stewy say is waiting to see if he makes it?",
+   "oblique": "As the patriarch inches toward the podium, what market capitalisation does the private-equity investor say is riding on it?",
+   "cryptic": "As a stroke patient inches toward a podium, an investor notes how much market capitalisation is waiting to see if he makes it. How much?",
+   "answers": [
+    {
+     "a": "$40 billion",
+     "alt": [
+      "40 billion",
+      "40bn",
+      "$40bn",
+      "forty billion"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"If he falls, I'm gonna lose one of my several houses, and you're gonna pay for the next one.\" Someone: \"My God, he's really milking the walk.\"",
+   "ev": "a $40 billion market cap waiting to see if he makes it"
+  },
+  {
+   "id": "s01e04-f49",
+   "scene": "After the speech",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Telling Logan he can no longer obey, Connor quotes 'I have tasted command, and I cannot give it up', attributing it to an artillery cadet. Who?",
+   "oblique": "Praised by his father for running the ball, the eldest son announces he can no longer obey and quotes an artillery cadet. Which one?",
+   "cryptic": "Praised for running a charity ball, a first-born son announces he has 'tasted command' and quotes a certain artillery cadet. Who?",
+   "answers": [
+    {
+     "a": "Napoleon Bonaparte",
+     "alt": [
+      "Napoleon",
+      "Bonaparte",
+      "N. Bonaparte"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I can no longer obey, Dad. 'I have tasted command, and I cannot give it up.' A certain artillery cadet by the name of N. Bonaparte.\"",
+   "ev": "A certain artillery cadet by the name of N. Bonaparte."
+  },
+  {
+   "id": "s01e04-f50",
+   "scene": "Kendall and Anna",
+   "cat": "name",
+   "niche": 4,
+   "plain": "Kendall's date admits she only came because someone asked her to make sure he had a good time. Who?",
+   "oblique": "The anchor the acting CEO took to the ball admits she came because someone asked her to. Who?",
+   "cryptic": "At the end of a charity ball, a news anchor admits to the acting chief that she was asked to come and make sure he had a really good time. By whom?",
+   "answers": [
+    {
+     "a": "Eva",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Eva told me to come. Asked.\" Anna is \"just seeing someone\". Roman's verdict: \"How much a plate? You gotta get at least a blow job. That's the law.\"",
+   "ev": "Eva told me to come."
+  }
+ ],
+ "lists": [
+  {
+   "id": "s01e04-l01",
+   "title": "The incidents",
+   "prompt": "Greg asks what kind of 'incidents' the cruise lines covered up. Name the four Tom lists.",
+   "oblique": "Name the four crimes the protégé is told the cruise division used to hush up by sailing to 'friendly' ports.",
+   "items": [
+    {
+     "a": "Theft",
+     "alt": [],
+     "clue": ""
+    },
+    {
+     "a": "Sexual assault",
+     "alt": [
+      "assault"
+     ],
+     "clue": ""
+    },
+    {
+     "a": "Rape",
+     "alt": [],
+     "clue": ""
+    },
+    {
+     "a": "Murder",
+     "alt": [],
+     "clue": ""
+    }
+   ],
+   "ordered": false,
+   "note": "Mid-episode, when Tom shares 'the virus' with Greg. \"There's hundreds in there.\"",
+   "ev": "Theft. Sexual assault. Rape. Murder."
+  },
+  {
+   "id": "s01e04-l02",
+   "title": "Connor's complaints",
+   "prompt": "Name six things Connor finds wrong at the ball he is organising.",
+   "oblique": "Name six things the eldest son finds wrong at the charity ball he is running.",
+   "items": [
+    {
+     "a": "The forks",
+     "alt": [
+      "forks"
+     ],
+     "clue": "Laid as at a dude ranch"
+    },
+    {
+     "a": "The room is lopsided",
+     "alt": [
+      "lopsided",
+      "lopsided room",
+      "everyone on one side"
+     ],
+     "clue": "Lead them like sheep"
+    },
+    {
+     "a": "The signature cocktail",
+     "alt": [
+      "cocktail",
+      "signature cocktail"
+     ],
+     "clue": "Too avant-garde"
+    },
+    {
+     "a": "The servers",
+     "alt": [
+      "servers",
+      "bottlenecks"
+     ],
+     "clue": "Creating bottlenecks"
+    },
+    {
+     "a": "Pesto in the gin",
+     "alt": [
+      "pesto",
+      "the gin"
+     ],
+     "clue": "A disaster"
+    },
+    {
+     "a": "The butter",
+     "alt": [
+      "butter",
+      "cold butter",
+      "frozen butter"
+     ],
+     "clue": "Too cold"
+    }
+   ],
+   "ordered": false,
+   "note": "From the guests' arrival to the kitchens, before the main speech.",
+   "ev": "The signature cocktail? Too avant-garde."
+  },
+  {
+   "id": "s01e04-l03",
+   "title": "What could go wrong",
+   "prompt": "In two separate conversations, Kendall imagines what his father might do at the ball. Name the six possibilities.",
+   "oblique": "Across two conversations the acting CEO lists the ways his father could embarrass the company at the ball. Name all six.",
+   "items": [
+    {
+     "a": "Freak out",
+     "alt": [
+      "freaks out"
+     ],
+     "clue": "To Roman and Gerri"
+    },
+    {
+     "a": "Fall asleep in his soup",
+     "alt": [
+      "falls asleep in his soup",
+      "asleep in his soup"
+     ],
+     "clue": "To Roman and Gerri"
+    },
+    {
+     "a": "Shout racist comments",
+     "alt": [
+      "racist comments",
+      "starts shouting racist comments"
+     ],
+     "clue": "Roman: 'Just another Saturday night, baby.'"
+    },
+    {
+     "a": "Drool",
+     "alt": [],
+     "clue": "To Gerri, at the ball"
+    },
+    {
+     "a": "Anti-Semitism",
+     "alt": [
+      "antisemitism"
+     ],
+     "clue": "To Gerri, at the ball"
+    },
+    {
+     "a": "A string of silk handkerchiefs",
+     "alt": [
+      "silk handkerchiefs",
+      "handkerchiefs",
+      "string of silk handkerchiefs tied together"
+     ],
+     "clue": "Like a magician"
+    }
+   ],
+   "ordered": false,
+   "note": "Three after Logan's office visit, three at the ball when Connor says Logan will give the speech.",
+   "ev": "What if he falls asleep in his soup?"
+  },
+  {
+   "id": "s01e04-l04",
+   "title": "ATN people",
+   "prompt": "Name four people from ATN who are named in this episode.",
+   "oblique": "Name four people from the family's news channel who are named in the episode of the charity ball.",
+   "items": [
+    {
+     "a": "Eva",
+     "alt": [],
+     "clue": "Runs the channel; Shiv asks her to call off the dogs"
+    },
+    {
+     "a": "Mark Ravenhead",
+     "alt": [
+      "Mark",
+      "Ravenhead"
+     ],
+     "clue": "Anchor who hosts the ball"
+    },
+    {
+     "a": "Karen",
+     "alt": [],
+     "clue": "Asked whether she sleeps on her face"
+    },
+    {
+     "a": "Anna Newman",
+     "alt": [
+      "Anna",
+      "Newman"
+     ],
+     "clue": "Kendall's date"
+    }
+   ],
+   "ordered": false,
+   "note": "The newsroom scene early on, Shiv's visit to Eva, the ball itself.",
+   "ev": "That blonde chick from ATN?"
+  }
+ ],
+ "people": [
+  {
+   "name": "Joan",
+   "alt": [],
+   "kind": "seen",
+   "role": "Logan's nurse, taking him through physiotherapy.",
+   "clues": [
+    "I told a stroke patient 'That is good' and he told me not to patronise him.",
+    "I took him through the proprioception, side to side.",
+    "Logan's nurse, guiding him along the edge to classical music."
+   ],
+   "ev": "That is good, Mr. Roy."
+  },
+  {
+   "name": "Lance",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "Person Kendall wants Jess to chase about his ball speech, presumably a speechwriter.",
+   "clues": [
+    "I was to be chased on the morning of a charity ball.",
+    "My job concerned the traditional address at RECNY.",
+    "Kendall asked Jess to get onto me about his speech."
+   ],
+   "ev": "Can you get onto Lance"
+  },
+  {
+   "name": "Grace",
+   "alt": [],
+   "kind": "seen",
+   "role": "Roman's girlfriend; he later makes her give her number to a waiter.",
+   "clues": [
+    "I was told there are five bathrooms and I was in the wrong one.",
+    "At a charity ball my boyfriend made me give my number to a server.",
+    "Roman's girlfriend, accused of oppressing his farts."
+   ],
+   "ev": "Uh, Grace, um OK"
+  },
+  {
+   "name": "Daniel",
+   "alt": [
+    "Dan"
+   ],
+   "kind": "mentioned",
+   "role": "Guest added with Joyce to Shiv's table at the ball; context suggests Joyce's husband.",
+   "clues": [
+    "I was a late addition to a table at a society ball.",
+    "I come as a pair with a Senate hopeful.",
+    "Shiv's table: the same as last year, plus Joyce and me."
+   ],
+   "ev": "plus Joyce and Daniel"
+  },
+  {
+   "name": "Karen",
+   "alt": [],
+   "kind": "seen",
+   "role": "ATN on-air presenter in the newsroom scene.",
+   "clues": [
+    "Someone said I needed to get more sleep.",
+    "I was asked whether I was sleeping on my face.",
+    "ATN presenter teased in the newsroom before Mark asks how he looks."
+   ],
+   "ev": "Karen. Yeah?"
+  },
+  {
+   "name": "Mark Ravenhead",
+   "alt": [
+    "Mark",
+    "Ravenhead"
+   ],
+   "kind": "seen",
+   "role": "ATN anchor; hosts the RECNY ball.",
+   "clues": [
+    "I asked 'How do I look?' and was told 'Fuckable in an emergency.'",
+    "I hosted a charity ball and introduced the patriarch.",
+    "ATN anchor who says 'I'm your host' at the RECNY ball."
+   ],
+   "ev": "I'm your host, Mark Ravenhead"
+  },
+  {
+   "name": "Joseph",
+   "alt": [
+    "Joe"
+   ],
+   "kind": "mentioned",
+   "role": "Logan's helper, summoned to bring the wheelchair at Waystar.",
+   "clues": [
+    "I was yelled for across an office floor.",
+    "My job was to bring the chair because a man needed to take a leak.",
+    "Logan shouted for me to bring the wheelchair."
+   ],
+   "ev": "Joseph! Bring the wheelchair!"
+  },
+  {
+   "name": "Joyce Miller",
+   "alt": [
+    "Joyce",
+    "Miller"
+   ],
+   "kind": "seen",
+   "role": "Shiv's client, a Senate hopeful whose husband's explicit photo is being run by ATN.",
+   "clues": [
+    "I said a man wouldn't be getting this.",
+    "Shiv asked whether my husband's dirty pink asshole would go with the White House.",
+    "The candidate Shiv advises, attacked by ATN."
+   ],
+   "ev": "I gotta take this from Joyce."
+  },
+  {
+   "name": "Bill Lockhart",
+   "alt": [
+    "Bill",
+    "Lockhart"
+   ],
+   "kind": "seen",
+   "role": "Retiring Waystar executive who hands Tom the buried cruise-scandal documents.",
+   "clues": [
+    "I air-gapped my computer and printed rather than handwrite.",
+    "A colleague said I was what you'd get if Mandela and Santa had a child.",
+    "I gave Tom two viable options and a death pit."
+   ],
+   "ev": "The best boss that ever lived."
+  },
+  {
+   "name": "Kelly",
+   "alt": [],
+   "kind": "seen",
+   "role": "Staffer who tells Bill the photographer is ready.",
+   "clues": [
+    "I knocked at the worst or best possible moment.",
+    "I announced a photographer.",
+    "Bill thanked me just before hitting print."
+   ],
+   "ev": "Thanks, Kelly."
+  },
+  {
+   "name": "Anna Newman",
+   "alt": [
+    "Anna",
+    "Newman"
+   ],
+   "kind": "seen",
+   "role": "ATN anchor whom Kendall takes to the ball.",
+   "clues": [
+    "I said I'm just seeing someone, but you're the boss.",
+    "My date compared me to a date with an app, with invisible bubble wrap.",
+    "Kendall's date at the ball, sent by Eva."
+   ],
+   "ev": "Anna Newman."
+  },
+  {
+   "name": "Eva",
+   "alt": [],
+   "kind": "seen",
+   "role": "ATN executive who refuses Shiv's request to drop the Joyce story and sends Anna to the ball with Kendall.",
+   "clues": [
+    "I told a strategist she was only in the building because of the name carved on it.",
+    "I asked a presenter to make sure the boss had a really good time.",
+    "Head of ATN whom Shiv asks to call off the dogs."
+   ],
+   "ev": "Yeah, but you're leading it, Eva."
+  },
+  {
+   "name": "Lester",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "Former head of cruises named in the files Tom shows Greg.",
+   "clues": [
+    "I went on entertainment tours.",
+    "I extended the contracts of certain dancers.",
+    "The head of cruises in Bill's buried files."
+   ],
+   "ev": "the head of cruises himself, Lester"
+  },
+  {
+   "name": "Stephanie",
+   "alt": [
+    "Steph"
+   ],
+   "kind": "seen",
+   "role": "Event staffer working with Connor on the ball.",
+   "clues": [
+    "I was told the evening was congealing.",
+    "I was later called a rock.",
+    "Connor's right hand at the RECNY ball."
+   ],
+   "ev": "There's no flow, Stephanie."
+  },
+  {
+   "name": "Juno Hernandez",
+   "alt": [
+    "Juno",
+    "Hernandez"
+   ],
+   "kind": "mentioned",
+   "role": "Honoree introduced at the ball for revolutionizing Internet radio and working with local children.",
+   "clues": [
+    "I was introduced while a son was asking his father about his own job title.",
+    "I revolutionized Internet radio.",
+    "Honoree welcomed on stage at the RECNY ball."
+   ],
+   "ev": "please welcome Juno Hernandez!"
+  },
+  {
+   "name": "Stewy Hosseini",
+   "alt": [
+    "Stewart",
+    "Stewy",
+    "Stewart Hosseini"
+   ],
+   "kind": "seen",
+   "role": "Kendall's private-equity investor; Logan insists on calling him Stewart.",
+   "clues": [
+    "I greeted the patriarch as 'Sir Roy'.",
+    "I was called 'the little schmuck who owns such a big chunk of me'.",
+    "Kendall's investor, given his full first name by Logan."
+   ],
+   "ev": "Good with you, Stewart?"
+  }
+ ],
+ "beats": [
+  {
+   "t": "Logan relearns to walk with his nurse Joan, complaining that the music makes it like being inside a commercial.",
+   "w": 1
+  },
+  {
+   "t": "Roman sends Shiv an explicit photo posted by her candidate Joyce's husband, which ATN intends to run.",
+   "w": 2
+  },
+  {
+   "t": "Logan turns up unannounced at Waystar and rehires Frank to mentor Roman.",
+   "w": 2
+  },
+  {
+   "t": "Retiring executive Bill hands Tom documents about a buried cruise-line scandal before his farewell photo.",
+   "w": 3
+  },
+  {
+   "t": "Shiv asks ATN's Eva to call off the attacks on Joyce, and Eva refuses.",
+   "w": 2
+  },
+  {
+   "t": "Logan barges into Kendall's meeting with Stewy, orders the purchase of data firm Opalite, and urinates on Kendall's office floor.",
+   "w": 3
+  },
+  {
+   "t": "Tom shows Greg the cruise files, then tells Shiv he is thinking of calling a press conference.",
+   "w": 2
+  },
+  {
+   "t": "At the ball, Gerri talks Tom out of the press conference with the story of the Sin Cake Eater.",
+   "w": 2
+  },
+  {
+   "t": "Shiv tells Logan the teleprompter has Kendall announcing his retirement, and Logan decides to speak himself.",
+   "w": 2
+  },
+  {
+   "t": "Connor fires the kitchen staff over cold butter and Tom accuses Greg of leaking his plan.",
+   "w": 1
+  },
+  {
+   "t": "Logan makes it to the podium, announces he is back full-time, then rounds on Kendall backstage.",
+   "w": 3
+  },
+  {
+   "t": "Anna admits to Kendall that Eva asked her to come and make sure he had a good time.",
+   "w": 1
+  }
+ ],
+ "quotes": [
+  {
+   "q": "It's like being inside a fuckin' commercial.",
+   "by": "Logan",
+   "to": "Joan",
+   "ctx": "Physiotherapy to classical music."
+  },
+  {
+   "q": "makes our viewership angry enough to buy pharmaceuticals",
+   "by": "Roman",
+   "to": "Shiv",
+   "ctx": "On why ATN will run the photo of Joyce's husband."
+  },
+  {
+   "q": "Excuse me while I get myself a knife and a fork and some Hollandaise.",
+   "by": "Tom",
+   "to": "Kendall",
+   "ctx": "After Kendall says Logan loved the guys who ate the shit for him."
+  },
+  {
+   "q": "the dinosaur is having one last roar at the meteor before it wipes him out",
+   "by": "Kendall",
+   "to": "Roman",
+   "ctx": "Brushing off Logan's return."
+  },
+  {
+   "q": "Make them an offer they want to tell their wives about at night.",
+   "by": "Logan",
+   "to": "Kendall",
+   "ctx": "Insisting on buying Opalite, in front of Stewy."
+  },
+  {
+   "q": "Jab. Not jabber. Shut up and shoot up.",
+   "by": "Logan",
+   "to": "his doctor",
+   "ctx": "Demanding a third injection in a month before the ball."
+  },
+  {
+   "q": "Tom, it's tough to have to tell you like this, but I'm in a sexual relationship with your mother.",
+   "by": "Gerri",
+   "to": "Tom",
+   "ctx": "Asked how she heard about his press-conference plan."
+  },
+  {
+   "q": "The evening is congealing there is no flow.",
+   "by": "Connor",
+   "to": "Stephanie",
+   "ctx": "Running the ball."
+  },
+  {
+   "q": "Retire me, shoot me like a dog in the street.",
+   "by": "Logan",
+   "to": "Kendall",
+   "ctx": "Backstage after his comeback speech."
+  },
+  {
+   "q": "I feel like I'm on a date with an app.",
+   "by": "Kendall",
+   "to": "Anna Newman",
+   "ctx": "Late in the evening, sensing something is off."
+  }
+ ],
+ "oddities": [
+  {
+   "t": "The patriarch once hit the family au pair with his car and said it was her fault for being too short.",
+   "ev": "It was her fault for being too short"
+  },
+  {
+   "t": "A retiring executive air-gaps a computer and prints a Word file so nothing exists in his handwriting.",
+   "ev": "I don't want anything with my handwriting on it"
+  },
+  {
+   "t": "A media chairman urinates on the floor of his son's office after a meeting with an investor.",
+   "ev": "You think a lot of people come in here"
+  },
+  {
+   "t": "A news channel holds an editorial meeting over whether 'anus' is acceptable at breakfast.",
+   "ev": "\"Anus\"? At breakfast?"
+  },
+  {
+   "t": "The organiser of a children's charity ball fires the entire catering staff over the temperature of the butter.",
+   "ev": "The butter's too cold! The butter is too cold!"
+  },
+  {
+   "t": "Someone puts pesto in the gin at a society ball.",
+   "ev": "They put pesto in the gin"
+  },
+  {
+   "t": "A man proposes moving his family's charity away from sick children and contemporary dance toward tax reform.",
+   "ev": "pivot it away from sick kids and contemporary dance"
+  },
+  {
+   "t": "A future son-in-law threatens to have a hotel kitchen boil his protégé.",
+   "ev": "drag you into the kitchens and have them boil you"
+  },
+  {
+   "t": "A man makes his girlfriend give her phone number to a waiter he thinks she likes.",
+   "ev": "Grace, would you like to give this man your number?"
+  },
+  {
+   "t": "A media mogul tells a gala audience his recent stroke was a head cold.",
+   "ev": "my recent health nonsense. Head cold."
+  },
+  {
+   "t": "A news channel ran a ten-minute segment by a 'sexpert' on keeping your man happy in bed.",
+   "ev": "You had a ten-minute \"sexpert\" segment"
+  }
+ ],
+ "poorly": [
+  {
+   "text": "Charity organiser fires the kitchen staff over cold butter, then tells a young performer from Bushwick that federal support should be eradicated.",
+   "why": "Charity organiser = Connor, running the RECNY ball; fires the kitchen staff over cold butter = 'The butter's too cold! ... You're all fired!'; young performer from Bushwick = the nervous performer backstage; federal support eradicated = Connor's theory that social equality could come from 'a complete eradication of federal support'.",
+   "target": "episode"
+  },
+  {
+   "text": "Retiring manager prints a document so as to leave no handwriting; its recipient shows it to a junior colleague, then accuses him of squealing.",
+   "why": "Retiring manager = Bill Lockhart, who air-gaps and prints a Word document; recipient = Tom; junior colleague = Greg, shown 'the death pit'; accuses him of squealing = Tom at the ball, after Gerri finds out about the press conference: 'Did you squeal?'",
+   "target": "episode"
+  },
+  {
+   "text": "Man recovering from a stroke visits his son's office, endorses a data-mining acquisition and urinates on the floor.",
+   "why": "Man recovering from a stroke = Logan; son's office = Kendall's office at Waystar; data-mining acquisition = Opalite ('I like it. Buy it.'); urinates on the floor = the puddle Kendall shows Gerri and Roman ('It's urine').",
+   "target": "episode"
+  },
+  {
+   "text": "Man thanks gala guests for their support during his head cold, then announces he is returning to work full-time.",
+   "why": "Man = Logan at the RECNY ball; support during his head cold = 'thanks to those who have supported me during my recent health nonsense. Head cold.' (his stroke); returning to work full-time = 'I'm officially announcing I'm back... Full-time better than ever.', upending Kendall's speech.",
+   "target": "episode"
+  }
+ ]
+}

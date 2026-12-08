@@ -1,0 +1,337 @@
+[
+ {
+  "k": "wall",
+  "id": "f01",
+  "groups": [
+   {
+    "label": "Presents that went wrong",
+    "items": [
+     "SCORPION",
+     "BLOOD",
+     "HEARTS",
+     "GOO"
+    ],
+    "why": {
+     "SCORPION": "Tom to Shiv, on election eve.",
+     "BLOOD": "Matsson to Ebba, again and again.",
+     "HEARTS": "Roman to Logan, who supports Hibs.",
+     "GOO": "Connor to Logan, who didn't know what it was."
+    }
+   },
+   {
+    "label": "How a famous line ends",
+    "items": [
+     "BOY",
+     "FLOOR",
+     "KILLER",
+     "PEOPLE"
+    ],
+    "why": {
+     "BOY": "“I'm the eldest boy!”",
+     "FLOOR": "“Boar on the floor!”",
+     "KILLER": "“You have to be a killer.”",
+     "PEOPLE": "“You are not serious people.”"
+    }
+   },
+   {
+    "label": "What life is, at dinner in Tuscany",
+    "items": [
+     "NUMBER",
+     "PAPER",
+     "FIGHT",
+     "MUD"
+    ],
+    "why": {
+     "NUMBER": "“It's a number”",
+     "PAPER": "“on a piece of paper.”",
+     "FIGHT": "“It's a fight”",
+     "MUD": "“for a knife in the mud.”"
+    }
+   },
+   {
+    "label": "Mean the same as a name",
+    "items": [
+     "KNIFE",
+     "STAIN",
+     "GRAN",
+     "KID"
+    ],
+    "why": {
+     "KNIFE": "Shiv.",
+     "STAIN": "Mark, as in Ravenhead.",
+     "GRAN": "Nan.",
+     "KID": "Josh, as in to tease."
+    }
+   }
+  ],
+  "note": "It reads like a murder, and KNIFE is in Logan's line too. It is needed elsewhere: only four tiles share a meaning with a name."
+ },
+ {
+  "k": "wall",
+  "id": "f02",
+  "groups": [
+   {
+    "label": "Found for a meal fit for a king",
+    "items": [
+     "MILK",
+     "PICKLE",
+     "CHEESE",
+     "TABASCO"
+    ],
+    "why": {
+     "MILK": "Zero per cent.",
+     "PICKLE": "“Wartime pickle.”",
+     "CHEESE": "Peter's, and licked all over.",
+     "TABASCO": "“A lot of Tabasco.”"
+    }
+   },
+   {
+    "label": "Ludicrously capacious: room for a BAG",
+    "items": [
+     "BAGEL",
+     "RUTABAGA",
+     "CABBAGE",
+     "GARBAGE"
+    ],
+    "why": {
+     "BAGEL": "BAGel.",
+     "RUTABAGA": "rutaBAGa.",
+     "CABBAGE": "cabBAGe.",
+     "GARBAGE": "garBAGe."
+    }
+   },
+   {
+    "label": "Logan's cruelty, course by course",
+    "items": [
+     "LOBSTER",
+     "SAUSAGE",
+     "DOUGHNUT",
+     "MOZZARELLA"
+    ],
+    "why": {
+     "LOBSTER": "Roman ordered it and was beaten with a slipper till he cried.",
+     "SAUSAGE": "Tom, Greg and Karl had to oink for one on the floor in Hungary.",
+     "DOUGHNUT": "Sent to the house of his grandchildren, and one by one his children were out of Kendall's plot.",
+     "MOZZARELLA": "Iverson was called over to try it, and Kendall asked: “You think I want you dead?”"
+    }
+   },
+   {
+    "label": "Not cyanide, not dog food, not water, not a penis",
+    "items": [
+     "MINT",
+     "CAKE",
+     "LEMON",
+     "MACA"
+    ],
+    "why": {
+     "MINT": "Tom hands it to Greg as a cyanide pill.",
+     "CAKE": "What Connor remembers in the cage; Roman remembers dog food.",
+     "LEMON": "In the La Croix Greg uses to wash out Darwin's eyes.",
+     "MACA": "Taken for “another dried penis from one of the great men of history”."
+    }
+   }
+  ],
+  "note": "No group is a kind of food. Connor's loony CAKE and Ewan's mouthful of GARBAGE came from Logan too, but only four tiles hold a BAG and only one was ever dog food."
+ },
+ {
+  "k": "wall",
+  "id": "f03",
+  "groups": [
+   {
+    "label": "On the plane when Logan died",
+    "items": [
+     "LOGAN",
+     "TOM",
+     "KAROLINA",
+     "KERRY"
+    ],
+    "why": {
+     "LOGAN": "He died on it.",
+     "TOM": "He made the call to the children.",
+     "KAROLINA": "Drew up the contact list.",
+     "KERRY": "Asked to help, and was sent to the back."
+    }
+   },
+   {
+    "label": "On the wedding boat when Logan died",
+    "items": [
+     "CONNOR",
+     "WILLA",
+     "ROMAN",
+     "GERRI"
+    ],
+    "why": {
+     "CONNOR": "The groom.",
+     "WILLA": "The bride.",
+     "ROMAN": "Took the call.",
+     "GERRI": "Fetched to the children after the news. Roman had told her she was out."
+    }
+   },
+   {
+    "label": "On GoJo's kill list",
+    "items": [
+     "RAY",
+     "MARK",
+     "HUGO",
+     "FRANK"
+    ],
+    "why": {
+     "RAY": "First name read out.",
+     "MARK": "Second.",
+     "HUGO": "Third, though he was on the boat too.",
+     "FRANK": "Fourth, though he was on the plane too."
+    }
+   },
+   {
+    "label": "Sacked",
+    "items": [
+     "ASHA",
+     "ILONA",
+     "JOY",
+     "RHEA"
+    ],
+    "why": {
+     "ASHA": "By Logan, after the vote.",
+     "ILONA": "By Logan, by telegram.",
+     "JOY": "By Roman, from the studio.",
+     "RHEA": "By Nan Pierce, over her talks with Logan."
+    }
+   }
+  ],
+  "note": "Frank was on the plane, on the list and sacked, and Gerri was on the boat and sacked. Four people here were only ever sacked, so start with them."
+ },
+ {
+  "k": "wall",
+  "id": "f04",
+  "groups": [
+   {
+    "label": "Tom's career, by the plate",
+    "items": [
+     "ORTOLAN",
+     "BOAR",
+     "CHICKEN",
+     "COD"
+    ],
+    "why": {
+     "ORTOLAN": "On the rise, teaching Greg how the rich eat.",
+     "BOAR": "The dinner that ends with him on the floor.",
+     "CHICKEN": "Logan's, eaten off Logan's plate.",
+     "COD": "What he had on the night Matsson picked him."
+    }
+   },
+   {
+    "label": "No such animal",
+    "items": [
+     "CAT",
+     "PONY",
+     "TIGER",
+     "UNICORN"
+    ],
+    "why": {
+     "CAT": "The dead one Logan was sure was under his chair.",
+     "PONY": "Bought only in the Thanksgiving memory game.",
+     "TIGER": "Only in a would-you-rather between Greg and Willa.",
+     "UNICORN": "Runs the company in the fantasy world where the orchids dance."
+    }
+   },
+   {
+    "label": "What one of them was to another",
+    "items": [
+     "DOG",
+     "MULE",
+     "MOLE",
+     "SPONGE"
+    ],
+    "why": {
+     "DOG": "Roman to Kendall, as Roman remembers the cage.",
+     "MULE": "Greg to Kendall, at the bachelor party.",
+     "MOLE": "Gerri to Roman: the mole woman and the rockstar.",
+     "SPONGE": "Tom to Matsson, who wanted a pain sponge."
+    }
+   },
+   {
+    "label": "Hiding in a name",
+    "items": [
+     "RAVEN",
+     "WREN",
+     "SWAN",
+     "BAT"
+    ],
+    "why": {
+     "RAVEN": "Mark RAVENhead.",
+     "WREN": "LaWRENce Yee.",
+     "SWAN": "Dewi SWANn.",
+     "BAT": "Kerry CastellaBATe."
+    }
+   }
+  ],
+  "note": "Five birds and no bird group: two were eaten and three are only spelling. BOAR was also a part Tom had to play, but his plate needs it."
+ },
+ {
+  "k": "wall",
+  "id": "f05",
+  "groups": [
+   {
+    "label": "Dead before we could meet them",
+    "items": [
+     "ROSE",
+     "HELEN",
+     "BAIRD",
+     "LESTER"
+    ],
+    "why": {
+     "ROSE": "Logan's sister.",
+     "HELEN": "Logan's mother.",
+     "BAIRD": "Gerri's husband.",
+     "LESTER": "Uncle Mo. We only go to the funeral."
+    }
+   },
+   {
+    "label": "Held out against a Roy, then came round",
+    "items": [
+     "LAWRENCE",
+     "KIRA",
+     "DARWIN",
+     "WILLA"
+    ],
+    "why": {
+     "LAWRENCE": "Swore Waystar would never have Vaulter, and sold it that weekend.",
+     "KIRA": "Was going to testify, until Shiv sat with her.",
+     "DARWIN": "Would not call Wisconsin, and then did.",
+     "WILLA": "Kept Connor waiting, then: “How bad can it be?”"
+    }
+   },
+   {
+    "label": "Told a Roy no and meant it",
+    "items": [
+     "LISA",
+     "ANGELA",
+     "TABITHA",
+     "JESS"
+    ],
+    "why": {
+     "LISA": "To Shiv, who wanted a consigliere.",
+     "ANGELA": "Of Dust, to Kendall: “like I was marrying Hitler.”",
+     "TABITHA": "To Roman's proposal.",
+     "JESS": "To Kendall, who asked her to reconsider leaving."
+    }
+   },
+   {
+    "label": "Surname of someone else on this board",
+    "items": [
+     "ARTHUR",
+     "MASON",
+     "PERRY",
+     "ROY"
+    ],
+    "why": {
+     "ARTHUR": "LISA Arthur.",
+     "MASON": "KIRA Mason.",
+     "PERRY": "DARWIN Perry.",
+     "ROY": "HELEN Roy, and ROSE."
+    }
+   }
+  ],
+  "note": "Eight people here said no to a Roy. Four gave way, and the surnames sit beside their owners on purpose."
+ }
+]

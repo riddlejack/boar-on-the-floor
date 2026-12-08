@@ -1,0 +1,1891 @@
+{
+ "ep": "s04e10",
+ "title": "With Open Eyes",
+ "body": {
+  "start": 2,
+  "end": 2754
+ },
+ "facts": [
+  {
+   "id": "s04e10-f01",
+   "scene": "Cold open: Kendall's office",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Rallying his team on the eve of the board vote, what half-translated Latin motto does Kendall come out with?",
+   "oblique": "As news breaks that the sale could close tomorrow, the co-CEO who wants to kill it rallies his staff with a garbled Latin motto. What exactly does he say?",
+   "cryptic": "In the cold open of the series finale, a co-CEO rallies his staff with a motto that is half Latin and half English. What does he say?",
+   "answers": [
+    {
+     "a": "Carpe the diem",
+     "alt": [
+      "carpe the diem, people",
+      "carpe the diem people"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Okay, okay. Carpe the diem, people.\" The TV behind him says regulatory concerns have receded and the deal could be sealed \"as soon as tomorrow\".",
+   "ev": "Carpe the diem, people."
+  },
+  {
+   "id": "s04e10-f02",
+   "scene": "Cold open: Kendall's office",
+   "cat": "insult",
+   "niche": 5,
+   "plain": "Told he may not have the board numbers, Kendall insists he's got this. What pet name does he use for his adviser Tellis?",
+   "oblique": "Warned by his strategy adviser that the votes aren't there, Kendall snaps that he's got it handled, calling the adviser by what pet name?",
+   "cryptic": "On the eve of the final board vote, a co-CEO assures his doubting adviser that he's got this, using what teddy-ish pet name?",
+   "answers": [
+    {
+     "a": "Telly Bear",
+     "alt": [
+      "Telly"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Earlier in the scene it's plain \"Telly!\" Kendall's locked votes at this point: himself, Ewan, Paul and Dewi; maybes Stewy, Sonya and Frank.",
+   "ev": "I fucking got this, Telly Bear."
+  },
+  {
+   "id": "s04e10-f03",
+   "scene": "Shiv counts votes with Matsson",
+   "cat": "insult",
+   "niche": 5,
+   "plain": "Counting votes with Matsson, Shiv says Roman might not even show up from wherever he's being 'pity-spanked'. What does she call that place?",
+   "oblique": "Running the numbers with the Swedish buyer, the only daughter jokes that her younger brother may not show up from the place where he's being 'pity-spanked'. What does she call it?",
+   "cryptic": "Tallying board votes the night before the sale, the patriarch's daughter jokes that her youngest brother may not surface from where he's being 'pity-spanked'. Where?",
+   "answers": [
+    {
+     "a": "Jerk dungeon",
+     "alt": [
+      "a jerk dungeon",
+      "whatever jerk dungeon"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Same call: Kendall is \"in the trunk, all trussed up and ready to fucking bake!\" and Stewy will stay \"'Cause money, honey, right?\"",
+   "ev": "from whatever jerk dungeon"
+  },
+  {
+   "id": "s04e10-f04",
+   "scene": "Shiv counts votes with Matsson",
+   "cat": "number",
+   "niche": 5,
+   "plain": "Matsson admits to 'vibe meets' about who will run ATN. The delta between a guy and what, he says, is life and death?",
+   "oblique": "The Swedish buyer admits to 'vibe meets' about the news network's leadership, because the delta between a guy and what kind of guy is life and death?",
+   "cryptic": "A foreign buyer tells his supposed American chief executive that the gap between an ordinary hire and what kind of hire is life and death?",
+   "answers": [
+    {
+     "a": "A 10x guy",
+     "alt": [
+      "10x guy",
+      "10x",
+      "ten-x guy",
+      "a ten x guy",
+      "ten times guy"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"...is obviously life and death, and ATN is central.\" Shiv's reply about Tom leads to Matsson's \"Love is in the air.\"",
+   "ev": "between a guy and a 10x guy"
+  },
+  {
+   "id": "s04e10-f05",
+   "scene": "Shiv counts votes with Matsson",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Asked what she thinks of keeping Tom at ATN, Shiv calls him very plausible corporate matter, but also just a highly interchangeable what?",
+   "oblique": "Asked by the Swedish buyer about her estranged husband's future, the daughter calls him 'very plausible corporate matter' but also a highly interchangeable what?",
+   "cryptic": "Asked whether the news chief should stay on, his estranged wife calls him 'very plausible corporate matter' but also a highly interchangeable what?",
+   "answers": [
+    {
+     "a": "Modular part",
+     "alt": [
+      "a modular part",
+      "interchangeable modular part"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"And I would say that to his face.\" She ends with \"Tom will honestly suck the biggest dick in the room. That's just my assessment.\"",
+   "ev": "a highly interchangeable modular part"
+  },
+  {
+   "id": "s04e10-f06",
+   "scene": "Shiv calls Matsson about Roman",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Explaining to Matsson why she wants Roman's vote too, what does Shiv say it will look like if the siblings are on separate sides?",
+   "oblique": "Pushing for a unanimous vote, the daughter tells the Swedish buyer that a family split would look like a sequel. A sequel to what?",
+   "cryptic": "Wanting the family to vote as one, the patriarch's daughter warns the buyer that a split would look like the sequel to which Shakespearean villainess's story?",
+   "answers": [
+    {
+     "a": "Lady Macbeth Part Two",
+     "alt": [
+      "Lady Macbeth Part 2",
+      "Lady Macbeth 2",
+      "Lady Macbeth"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"'Cause, you know, corporate narrative.\" Matsson has already dismissed the profile cartoon of him: \"I think it's funny.\"",
+   "ev": "it looks like Lady Macbeth Part Two."
+  },
+  {
+   "id": "s04e10-f07",
+   "scene": "Tom and Shiv on the phone",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "On the phone, Tom says he wants their break-up to be really nice, all lovely velvet. Which former country does he turn into a verb?",
+   "oblique": "The estranged husband proposes a 'lovely velvet' parting of the ways, borrowing the name of which former country as a verb?",
+   "cryptic": "On the eve of the final vote, an estranged husband proposes a 'lovely velvet' parting of the ways, using which former country as a verb?",
+   "answers": [
+    {
+     "a": "Czechoslovakia",
+     "alt": [
+      "Czechoslovakia it"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "He's dreading his \"third hang\" with Matsson. Shiv's question: \"are you interested in a real relationship?\" Tom: \"Honest to God, I don't know Shiv.\"",
+   "ev": "uh, Czechoslovakia it."
+  },
+  {
+   "id": "s04e10-f08",
+   "scene": "Kendall finds Roman",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Kendall finally learns where Roman is hiding. Besides Greg, who is the tip said to come from?",
+   "oblique": "The information on the youngest brother's whereabouts comes from the Hirsch cousin and one other source with a crude nickname. Who?",
+   "cryptic": "On the eve of the final vote, a co-CEO learns where his brother is hiding thanks to a cousin and a source with a crude nickname. What is the source called?",
+   "answers": [
+    {
+     "a": "Ratfucker Sam",
+     "alt": [
+      "Sam"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Kendall: \"Okay, now we're talking.\" Shiv already knows: \"Rome's at my mom's.\"",
+   "ev": "From Greg and Ratfucker Sam."
+  },
+  {
+   "id": "s04e10-f09",
+   "scene": "Kendall finds Roman",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Setting off to fly to Roman, what does Kendall call his new assistant?",
+   "oblique": "Having lost his long-serving assistant at the funeral, Kendall calls out to her replacement by what name?",
+   "cryptic": "In the episode after his long-time assistant quit, a co-CEO races off to the Caribbean calling to her replacement by what name?",
+   "answers": [
+    {
+     "a": "New Jess",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"We have him. We have him. New Jess, New Jess.\" Then, to Hugo: \"Let's bag him and tag him.\"",
+   "ev": "New Jess, New Jess."
+  },
+  {
+   "id": "s04e10-f10",
+   "scene": "Kendall arrives at Caroline's",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Barging into Caroline's house, Kendall shouts that the hunt for what is over?",
+   "oblique": "Bursting into his mother's island house to claim his brother's vote, Kendall announces the end of which hunt?",
+   "cryptic": "Bursting into his mother's island home to find his brother, a son announces that the hunt for what is over?",
+   "answers": [
+    {
+     "a": "Red October",
+     "alt": [
+      "The Hunt for Red October",
+      "Red fucking October"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Hello, hello. The hunt for Red fucking October is over!\" Then: \"Look at this fucking family scene.\"",
+   "ev": "The hunt for Red fucking October is over"
+  },
+  {
+   "id": "s04e10-f11",
+   "scene": "Kendall arrives at Caroline's",
+   "cat": "name",
+   "niche": 5,
+   "plain": "As he barges into Caroline's house looking for Roman, who does Kendall greet by name?",
+   "oblique": "Charging into his mother's island house to find his brother, Kendall greets one person by name on the way in. Who?",
+   "cryptic": "Barging into his mother's island house to find his brother, a son pauses to greet one person by name. Who?",
+   "answers": [
+    {
+     "a": "Portia",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "The only person he greets before \"Romey! Where are you?\" turns into the confrontation in the living room.",
+   "ev": "is over! Hey, Portia."
+  },
+  {
+   "id": "s04e10-f12",
+   "scene": "Shiv arrives at Caroline's",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Asked what happened to his face, Roman says he had a discussion with some of Shiv's pals about the merits of what?",
+   "oblique": "The youngest son, his face cut up after walking into the protests, says he discussed what with some of his sister's political friends?",
+   "cryptic": "In the series finale, the youngest son explains his battered face as a discussion with protesters about the merits of what?",
+   "answers": [
+    {
+     "a": "Liberal democracy",
+     "alt": [
+      "democracy"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Later he tells Kendall: \"I was in a very violent fight, which I won, by the way.\" Peter has been doing his eye drops.",
+   "ev": "about the merits of liberal democracy."
+  },
+  {
+   "id": "s04e10-f13",
+   "scene": "Shiv arrives at Caroline's",
+   "cat": "line",
+   "niche": 4,
+   "plain": "At Caroline's, eyes are described as blobs of jelly rolling around in your head. What two-word name are they then given?",
+   "oblique": "Talking about her son's eye drops, the mother admits eyes revolt her: blobs of jelly in your head. What are they then called?",
+   "cryptic": "In the series finale, a conversation about eye drops ends with eyes being dismissed by what two-word name?",
+   "answers": [
+    {
+     "a": "Face eggs",
+     "alt": [
+      "just face eggs"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"There's something about eyes. They just kind of, ugh, revolt me.\" Shiv: \"Like human eyes we all have?\" Caroline then calls her house \"the only hellhole in paradise.\"",
+   "ev": "Just face eggs."
+  },
+  {
+   "id": "s04e10-f14",
+   "scene": "Tom and Greg at Matsson's",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Tom complains to Greg that Matsson's endless socialising involves more hanging than what?",
+   "oblique": "Dreading another session with the Swedish buyer, the news chief complains of more hanging than what?",
+   "cryptic": "Waiting to learn whether he'll keep his job, a network chief complains that the buyer's schmoozing involves more hanging than what?",
+   "answers": [
+    {
+     "a": "A dictator's birthday",
+     "alt": [
+      "dictator's birthday",
+      "a dictator's birthday party"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Greg's job is to be \"social putty\" and to check \"the assistant loop. Ebba.\" Greg's own contribution to the art talk: \"the colors go well.\"",
+   "ev": "than a dictator's birthday."
+  },
+  {
+   "id": "s04e10-f15",
+   "scene": "Tom and Greg at Matsson's",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Tom calls Greg 'the highest paid assistant in human history'. What salary does he put on him?",
+   "oblique": "The news chief warns his assistant that new management will slash his pay from what?",
+   "cryptic": "A network chief warns his assistant that new owners will bust him down to 20, 30, 40K from his current salary. What is it?",
+   "answers": [
+    {
+     "a": "$200K",
+     "alt": [
+      "200K",
+      "200,000",
+      "200000",
+      "$200,000",
+      "two hundred thousand",
+      "200"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"You're gonna get busted down to 20, 30, 40K.\" Tom calls the whole trip \"the family death march.\"",
+   "ev": "You? You, 200K?"
+  },
+  {
+   "id": "s04e10-f16",
+   "scene": "The terrace",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Even if Kendall really has Stewy back and gets Roman too, how does Shiv say the count still comes out?",
+   "oblique": "Told her brother has won back the activist investor, the daughter shrugs: even with the youngest brother too, how does the count come out?",
+   "cryptic": "The night before the final vote, the daughter shrugs off her brother's gains: even so, she says, how does the count come out?",
+   "answers": [
+    {
+     "a": "Seven to six",
+     "alt": [
+      "7-6",
+      "7 to 6",
+      "seven plays six",
+      "7 plays 6",
+      "seven six"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Seven still plays six, so I'm not sweating it.\" The next day it is indeed seven-six, though not the way anyone on the terrace expects.",
+   "ev": "seven still plays six"
+  },
+  {
+   "id": "s04e10-f17",
+   "scene": "The terrace",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Arriving on the terrace to find both siblings waiting to lobby him, what does Roman call the gathering?",
+   "oblique": "Finding his brother and sister both waiting for his vote at their mother's house, the youngest son calls it what kind of party?",
+   "cryptic": "In the series finale, the youngest son finds both siblings lobbying him on their mother's terrace and calls it what kind of party?",
+   "answers": [
+    {
+     "a": "A scorpion party",
+     "alt": [
+      "scorpion party"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Pay a buck, take a pop at the human fucking vote.\" Kendall offers him rum punch.",
+   "ev": "fucking scorpion party."
+  },
+  {
+   "id": "s04e10-f18",
+   "scene": "The terrace",
+   "cat": "org",
+   "niche": 4,
+   "plain": "Lobbying her brothers, Shiv offers to relinquish her part of the IP in which project they were once 'so hot for'?",
+   "oblique": "The daughter tries to buy her brothers' support by offering up her share of the rights to a project they had been keen on. Which?",
+   "cryptic": "Lobbying her brothers on their mother's terrace, the daughter offers to give up her share of the IP in a project they were once hot for. Name it.",
+   "answers": [
+    {
+     "a": "The Hundred",
+     "alt": [
+      "Hundred"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The reply: \"So you'll, like, get us a job at the mall? Like, teach us the value of real money?\"",
+   "ev": "remember how hot you were for The Hundred?"
+  },
+  {
+   "id": "s04e10-f19",
+   "scene": "The terrace",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "When Shiv asks why she's the cunt here and Roman fires back 'Cunt is as cunt does', which ancient orator does she compare him to, 'on the wheels of steel'?",
+   "oblique": "The youngest son's crude comeback on their mother's terrace earns a sarcastic comparison from his sister with which ancient orator, 'on the wheels of steel'?",
+   "cryptic": "On a Caribbean terrace in the series finale, a brother's crude comeback earns a sarcastic comparison with which ancient orator, 'on the wheels of steel'?",
+   "answers": [
+    {
+     "a": "Cicero",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman has just called her \"Joan of Waystar\". Shiv goes on: \"I won. And I'm sorry for winning... why don't you take it like a man and just eat it?\"",
+   "ev": "Cicero on the on the wheels of steel"
+  },
+  {
+   "id": "s04e10-f20",
+   "scene": "Tom and Matsson's dinner",
+   "cat": "food",
+   "niche": 5,
+   "plain": "At dinner with Matsson, which dish does Tom call 'a worthy opponent'?",
+   "oblique": "Over dinner with the man deciding his future, the news chief asks about the other man's seabass and praises his own dish as 'a worthy opponent'. What was it?",
+   "cryptic": "Over dinner with the buyer who will decide his future, a network chief calls which dish 'a worthy opponent'?",
+   "answers": [
+    {
+     "a": "Cod cheeks",
+     "alt": [
+      "the cod cheeks",
+      "cod cheek"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"How was your seabass? Those, uh, those cod cheeks were a worthy opponent.\" Tom blames the choice on Greg: \"I think Greg fucked it.\"",
+   "ev": "those cod cheeks were a worthy opponent."
+  },
+  {
+   "id": "s04e10-f21",
+   "scene": "Tom and Matsson's dinner",
+   "cat": "food",
+   "niche": 4,
+   "plain": "Matsson complains at dinner that every fish in the city is the same piece of Xeroxed what?",
+   "oblique": "The Swedish buyer complains that every fish served in New York is the same photocopied piece of which fish?",
+   "cryptic": "A foreign billionaire complains over dinner that every fish in the city is the same photocopied piece of which fish?",
+   "answers": [
+    {
+     "a": "Branzino",
+     "alt": [
+      "bronzino"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Tom: \"Totally, totally. Yeah, I think we may have been badly advised.\" The waiter clears with \"Fini, messieurs?\"",
+   "ev": "same piece of Xeroxed branzino"
+  },
+  {
+   "id": "s04e10-f22",
+   "scene": "Tom and Matsson's dinner",
+   "cat": "line",
+   "niche": 5,
+   "plain": "Pitching himself to Matsson, Tom says it isn't his place to offer dietary advice: if ATN viewers want red meat and what, then buon appetito?",
+   "oblique": "Pitching for the top job, the news chief says if his audience wants red meat and what, then buon appetito?",
+   "cryptic": "Pitching for the top job, a network chief says it's not his place to give dietary advice: if viewers want red meat and what, then buon appetito?",
+   "answers": [
+    {
+     "a": "Boiling tar",
+     "alt": [
+      "tar"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Earlier in the pitch: \"I squeeze the costs and juice the revenue\"; cruises are \"shit-gobbling and firefighting\"; at ATN he's \"cutting heads and harvesting eyeballs.\"",
+   "ev": "if they want red meat and boiling tar"
+  },
+  {
+   "id": "s04e10-f23",
+   "scene": "Tom and Matsson's dinner",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Matsson tells Tom that Shiv was kind of pushy on the tactics for which country?",
+   "oblique": "Explaining why he has gone off the late chairman's daughter, the Swedish buyer says she was pushy about tactics for which market?",
+   "cryptic": "Explaining why he soured on the daughter, a foreign buyer says she was pushy on tactics for which country?",
+   "answers": [
+    {
+     "a": "India",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "He adds that he needed the political connection, \"but it turns out it's fucking easy,\" and that he and Shiv are \"a bit clickety-clickety\".",
+   "ev": "pushy on the India tactics."
+  },
+  {
+   "id": "s04e10-f24",
+   "scene": "Tom and Matsson's dinner",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Matsson tells Tom he isn't looking for a partner but a front man. What does he say he needs while he's 'under the hood'?",
+   "oblique": "Offering the news chief the American top job, the Swedish founder says he needs someone to absorb the flak while he works. What does he call that person?",
+   "cryptic": "Offering a network chief the top American job, a foreign buyer says he wants a front man to soak up the flak. What does he call it?",
+   "answers": [
+    {
+     "a": "A pain sponge",
+     "alt": [
+      "pain sponge"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Tom had told him: \"I have a very, very high tolerance for pain and physical discomfort.\" Matsson's summary: \"Logan Mark II. Only this time he's fucking sexy!\"",
+   "ev": "So I need a pain sponge"
+  },
+  {
+   "id": "s04e10-f25",
+   "scene": "Dinner at Caroline's",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Promising brekkie tomorrow, Caroline names a horrible place where she believes someone from which band did a poo in the swimming pool?",
+   "oblique": "Serving 'hearty fare, but modest rations', the matriarch promises breakfast at a place where she thinks a member of which band once fouled the pool?",
+   "cryptic": "At a Caribbean dinner, a mother promises breakfast at a place where she believes a member of which band once defecated in the pool?",
+   "answers": [
+    {
+     "a": "Pink Floyd",
+     "alt": [
+      "Floyd"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"That horrible place where I think someone from Pink Floyd did a poo in the swimming pool.\" Kendall: \"we'll need to be getting back, Mom.\"",
+   "ev": "someone from Pink Floyd did a poo"
+  },
+  {
+   "id": "s04e10-f26",
+   "scene": "Dinner at Caroline's",
+   "cat": "place",
+   "niche": 3,
+   "plain": "When Caroline suggests the GoJo offer is a chance to open a new chapter, one of her children asks if they'll be getting an apology for what?",
+   "oblique": "When their mother backs selling, one of her children demands an apology for something that happened at the last family wedding. Where?",
+   "cryptic": "At their mother's dinner table in the series finale, one of her children demands an apology for which country, a callback to a wedding a season earlier?",
+   "answers": [
+    {
+     "a": "Italy",
+     "alt": [
+      "Tuscany"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "A callback to Caroline's wedding in Tuscany, where she sided with Logan. She is \"sorry if you've been determined to make something squalid out of it.\"",
+   "ev": "Are we gonna get an apology? For Italy?"
+  },
+  {
+   "id": "s04e10-f27",
+   "scene": "Dinner at Caroline's",
+   "cat": "line",
+   "niche": 5,
+   "plain": "Peter's care-home pitch promises not a fantasy care home but what he calls 'a really solid' what?",
+   "oblique": "Over dinner, the mother's husband and his friend from Monaco pitch homes for the elderly offering what he calls 'a really solid' what?",
+   "cryptic": "Over a fish dinner in the series finale, a stepfather pitches care homes that offer what he calls 'a really solid' what?",
+   "answers": [
+    {
+     "a": "Basic level of care",
+     "alt": [
+      "a really solid basic level of care",
+      "basic care",
+      "a basic level of care"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The margins are \"just so creamy\"; Jonathan says they'll be \"skating very close to the wind\" but no one can, \"in layman's terms, 'get us'\" on it.",
+   "ev": "a really solid basic level of care"
+  },
+  {
+   "id": "s04e10-f28",
+   "scene": "Kendall tells Shiv",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Kendall tells Shiv Matsson is interviewing alternative US CEOs. Besides Lawrence, which name does he give?",
+   "oblique": "Breaking the news that the buyer is auditioning other Americans for the top job, Kendall names the old Vaulter founder and one other. Who?",
+   "cryptic": "Breaking the news that the buyer is interviewing replacements for his sister, a brother names two candidates. One founded Vaulter; who is the other?",
+   "answers": [
+    {
+     "a": "Klein",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"A few faces. Lawrence. And Klein. I don't know who else.\" Kendall also says they have \"erased you from the new deal announcement draft.\"",
+   "ev": "Lawrence. And Klein."
+  },
+  {
+   "id": "s04e10-f29",
+   "scene": "The call to Tellis",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Tellis tells the siblings their credibility has suffered from being known as what?",
+   "oblique": "The family's strategy consultant tells the three siblings that their joint leadership has been mocked under what name?",
+   "cryptic": "A strategy consultant tells the siblings that their shared leadership has been mocked under what name?",
+   "answers": [
+    {
+     "a": "The Incredible Fuck Brother Bandwagon",
+     "alt": [
+      "Incredible Fuck Brother Bandwagon"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman: \"Who the hell calls us The Incredible Fuck Brother Bandwagon?\" Tellis: \"Everyone.\" They need a plan that's not \"a cop-out at the fudge factory\".",
+   "ev": "The Incredible Fuck Brother Bandwagon."
+  },
+  {
+   "id": "s04e10-f30",
+   "scene": "Who should be king",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "When Roman claims Dad told him late one night that he should be the successor, he's asked what else Logan said when no one was around. Name the two famous figures invoked.",
+   "oblique": "When the youngest son says their father privately named him heir, a sibling mocks the claim by asking what other secrets the old man confided. Which two figures come up?",
+   "cryptic": "When the youngest son claims their father privately named him heir, a sibling sarcastically asks what else the old man confessed when nobody was around. Which two famous figures come up?",
+   "answers": [
+    {
+     "a": "The Zodiac Killer",
+     "alt": [
+      "Zodiac Killer",
+      "the Zodiac",
+      "Zodiac"
+     ]
+    },
+    {
+     "a": "Tupac",
+     "alt": [
+      "Tupac Shakur",
+      "2Pac"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"That he was the Zodiac Killer? That he did Tupac?\" Kendall trumps it with a promise made when he was seven.",
+   "ev": "That he was the Zodiac Killer? That he did Tupac?"
+  },
+  {
+   "id": "s04e10-f31",
+   "scene": "Who should be king",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Kendall says Logan promised him the company when he was seven. Where did he sit him down to do it?",
+   "oblique": "The second son claims his father promised him the throne when he was seven, sitting him down at which Hamptons establishment?",
+   "cryptic": "A son recalls that his father promised him the company when he was seven, at which sweet shop in a Hamptons village?",
+   "answers": [
+    {
+     "a": "The Candy Kitchen",
+     "alt": [
+      "Candy Kitchen",
+      "the Candy Kitchen in Bridgehampton",
+      "Bridgehampton"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"He sat me down at the Candy Kitchen in Bridgehampton, and he fucking promised it to me. Seven years old.\" The response: \"Pics or it didn't happen.\"",
+   "ev": "at the Candy Kitchen in Bridgehampton,"
+  },
+  {
+   "id": "s04e10-f32",
+   "scene": "Kendall's swim",
+   "cat": "place",
+   "niche": 5,
+   "plain": "Coaxing Roman into the sea, someone insists there are no bad sharks where, using the island's local nickname?",
+   "oblique": "A reluctant swimmer at their mother's house is assured there are no bad sharks on the island, called by its local nickname. What is it?",
+   "cryptic": "In the series finale, a reluctant swimmer is assured there are no bad sharks on the island, named by its local nickname. What is it?",
+   "answers": [
+    {
+     "a": "Bim",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"There's no bad sharks in Bim, baby. They're North Atlantic.\" The reply: \"Well, they can commute\"; the seas are \"a huge water subway for things that wanna eat me.\" Bim is a nickname for Barbados.",
+   "ev": "There's no bad sharks in Bim"
+  },
+  {
+   "id": "s04e10-f33",
+   "scene": "Shiv and Roman decide",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Shiv protests that Matsson took her seriously. Roman says he played her like a big fiddle, or rather like a what?",
+   "oblique": "When the pregnant sister insists the Swedish buyer took her seriously, her brother says he played her like a big fiddle, then upgrades the instrument. To what?",
+   "cryptic": "Alone with his pregnant sister, a brother says the buyer played her like a big fiddle, then corrects himself to which instrument?",
+   "answers": [
+    {
+     "a": "A pregnant cello",
+     "alt": [
+      "pregnant cello",
+      "a cello",
+      "cello"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Like a pregnant cello. Sorry.\" Moments earlier he'd dismissed the alternatives: \"Lawrence or some other business school dry-cleaner sit in the throne.\"",
+   "ev": "Like a pregnant cello."
+  },
+  {
+   "id": "s04e10-f34",
+   "scene": "Shiv and Roman decide",
+   "cat": "object",
+   "niche": 4,
+   "plain": "Shiv and Roman joke about killing Kendall with horseplay gone wrong: a biff to the head and a bonk on the noggin with what?",
+   "oblique": "Weighing whether to anoint their brother, the two younger siblings joke about killing him instead, with a bonk on the noggin from what?",
+   "cryptic": "Two siblings on a Caribbean terrace jokingly plan their brother's death as horseplay gone wrong, ending with a bonk on the noggin from what?",
+   "answers": [
+    {
+     "a": "A coconut",
+     "alt": [
+      "coconut"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "They drop it: \"It's too much prep. Too much murder admin.\" Then: \"We anoint you. You get the bauble.\"",
+   "ev": "a bonk on the noggin with a coconut."
+  },
+  {
+   "id": "s04e10-f35",
+   "scene": "Anointing the king",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "It's proposed that Kendall, before being anointed, must tell Jonathan upstairs he'd like a word with him in his ass, with a spoonful of cinnamon in his mouth. Someone says it's been done: to which executive when he took over at Ford?",
+   "oblique": "As the younger siblings devise an initiation for their brother involving a spoonful of cinnamon, one claims it's what they made which car executive do when he took over at Ford?",
+   "cryptic": "As two siblings devise an initiation for their newly anointed brother, one claims the cinnamon-mouth ritual was once imposed on which car executive when he took over at Ford?",
+   "answers": [
+    {
+     "a": "Lee Iacocca",
+     "alt": [
+      "Iacocca"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Oh, that's been done. That's what they made Lee Iacocca do when he took over at Ford.\" The next idea is a \"meal fit for a king\".",
+   "ev": "That's what they made Lee Iacocca do"
+  },
+  {
+   "id": "s04e10-f36",
+   "scene": "Meal fit for a king",
+   "cat": "food",
+   "niche": 4,
+   "plain": "Caroline says Peter doesn't like the loaf ends, so she freezes them. What does she call them?",
+   "oblique": "Raiding their mother's kitchen, the siblings are offered the frozen bread ends that her husband won't eat. What does she call them?",
+   "cryptic": "Raiding their mother's kitchen late at night, the siblings are offered frozen bread ends that her husband won't eat. What are they called?",
+   "answers": [
+    {
+     "a": "Knobbies",
+     "alt": [
+      "the knobbies",
+      "knobby",
+      "knobbys"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Oh, it's a bag of frozen knobbies.\" Kendall then throws them at the others: \"You're a knobby.\" Also off-limits: \"That's Peter's cheese!\"",
+   "ev": "You know, the knobbies. The loaf ends."
+  },
+  {
+   "id": "s04e10-f37",
+   "scene": "Logan's apartment",
+   "cat": "line",
+   "niche": 4,
+   "plain": "What grand name is given to Connor's event dividing up Logan's possessions?",
+   "oblique": "Back in New York, the eldest son invites everyone to his father's apartment to share out the belongings. What is the event called?",
+   "cryptic": "In the series finale, the eldest son holds an event at his father's apartment to share out the belongings. What grand name does it get?",
+   "answers": [
+    {
+     "a": "The Great Reallocation",
+     "alt": [
+      "Great Reallocation"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman's toast on the way: \"To the fucking antique shit show!\"",
+   "ev": "the Great Reallocation?"
+  },
+  {
+   "id": "s04e10-f38",
+   "scene": "Logan's apartment",
+   "cat": "line",
+   "niche": 5,
+   "plain": "In Connor's sticker system, what do the initials SPC stand for?",
+   "oblique": "The eldest son's system for dividing his father's possessions involves stickers, a clockwise route and an acronym, SPC. What does it stand for?",
+   "cryptic": "The eldest son explains how to divide his late father's belongings with stickers and an acronym. What does SPC stand for?",
+   "answers": [
+    {
+     "a": "Stickering perambulating circuit",
+     "alt": [
+      "stickering perambulating circuits",
+      "stickering perambulation circuit",
+      "sticker perambulating circuit"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Ties go to a \"tie-break stickering perambulation circuit\" (TBSPC); unstickered items are \"distributed in reverse alphabetical order\". The medals went in an earlier round attended by \"myself, solely.\"",
+   "ev": "After two stickering perambulating circuits"
+  },
+  {
+   "id": "s04e10-f39",
+   "scene": "Logan's apartment",
+   "cat": "place",
+   "niche": 4,
+   "plain": "At the Great Reallocation, someone asks about the latest on a court 'thing' that Connor calls 'just a little hiccup for Jeryd'. In which state?",
+   "oblique": "At the sharing-out of their father's belongings, the would-be ambassador waves away a court 'hiccup' that could yet derail the president-elect. In which state?",
+   "cryptic": "In the series finale, a would-be ambassador to Slovenia learns of a court 'hiccup' for the president-elect in which state?",
+   "answers": [
+    {
+     "a": "Wisconsin",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Shiv: \"maybe you might get to keep him all to yourself, huh?\" to Willa, who has a play reading \"in six to eight months\" and plans a \"cow print couch\".",
+   "ev": "the, uh, Wisconsin court thing?"
+  },
+  {
+   "id": "s04e10-f40",
+   "scene": "The dinner video",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "On the old dinner video, Gerri recites a limerick in which an heiress prizes her leisure because she can then screw the whole of which crew?",
+   "oblique": "On the video of a dinner with their father, the general counsel recites a limerick in which an heiress prizes her leisure for which university's crew?",
+   "cryptic": "On a dinner video the siblings watch in the series finale, the company's top lawyer recites a limerick in which an heiress prizes her leisure for which university's rowing crew?",
+   "answers": [
+    {
+     "a": "Harvard",
+     "alt": [
+      "the Harvard crew"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Logan calls for it: \"Do the limerick. Gerri, do the limerick.\" Connor's explanation of the video: \"I don't know how many weeks ago.\"",
+   "ev": "the whole Harvard crew."
+  },
+  {
+   "id": "s04e10-f41",
+   "scene": "The dinner video",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "On the dinner video, Connor performs which nursery song in the manner of Logan?",
+   "oblique": "On the video of a dinner with their father, the eldest son performs a nursery song in the old man's voice, insulting two executives. Which song?",
+   "cryptic": "On a dinner video watched in the series finale, the eldest son performs a nursery song in his father's manner, insulting two executives. Which song?",
+   "answers": [
+    {
+     "a": "I'm a Little Teapot",
+     "alt": [
+      "I Am a Little Teapot",
+      "Little Teapot",
+      "Teapot"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Frank Vernon is a moron. Karl Muller is a kraut.\" Connor, watching it back: \"Pops did not like it.\"",
+   "ev": "\"I Am a Little Teapot.\""
+  },
+  {
+   "id": "s04e10-f42",
+   "scene": "The dinner video",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "On the dinner video, Karl sings a Burns song while Logan complains he's murdering it. Which song?",
+   "oblique": "On the video of a dinner with their father, the finance chief sings a Scottish song while the old man says he's murdering it. Which song?",
+   "cryptic": "On a dinner video in the series finale, the finance chief sings a Scots song as the patriarch complains he's murdering it. Name the song.",
+   "answers": [
+    {
+     "a": "Green Grow the Rashes, O",
+     "alt": [
+      "Green Grow the Rashes",
+      "Green Grow the Rashes O",
+      "Green Grow the Rashes-O"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Logan, to Kerry: \"He's murdering it. He's murdering it.\" The whole table joins the chorus.",
+   "ev": "Green grow the rashes, O"
+  },
+  {
+   "id": "s04e10-f43",
+   "scene": "The morning of the vote",
+   "cat": "deed",
+   "niche": 5,
+   "plain": "On the morning of the vote, someone tells one of the co-CEOs that part of changing the culture, the backstabbing, could be getting rid of whom?",
+   "oblique": "On the morning of the vote, someone quietly suggests to one of the Roy co-CEOs that the new era should begin by firing which colleague?",
+   "cryptic": "On the morning of the final vote, someone suggests to one of the co-CEOs that a new era should start by firing which executive?",
+   "answers": [
+    {
+     "a": "Hugo",
+     "alt": [
+      "Hugo Baker"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Just wanted to plant the seed. That's all.\" The captions do not label who says it, or to which brother.",
+   "ev": "is getting rid of Hugo?"
+  },
+  {
+   "id": "s04e10-f44",
+   "scene": "The morning of the vote",
+   "cat": "line",
+   "niche": 5,
+   "plain": "Asked whether they have his vote, Stewy says he has certain questions about riding what?",
+   "oblique": "Asked whether he's on board, the activist investor says he has questions about riding which train?",
+   "cryptic": "On the morning of the final vote, an activist investor says he has questions about riding which train?",
+   "answers": [
+    {
+     "a": "The vegetable train",
+     "alt": [
+      "vegetable train"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"But, like I am a selfish person.\" He's offered the non-exec chair: \"Chairman Stewpot. I can I'm into that.\"",
+   "ev": "riding the vegetable train."
+  },
+  {
+   "id": "s04e10-f45",
+   "scene": "The morning of the vote",
+   "cat": "food",
+   "niche": 5,
+   "plain": "When Stewy protests that he's a very complicated individual who likes weird sex and bad drugs, which two breakfast foods is he told he really likes?",
+   "oblique": "When the activist investor claims to be too dark and complicated to chair the company, he's told he really likes two breakfast foods. Which?",
+   "cryptic": "An investor claims he's too complicated to chair a company; he's told he really likes two breakfast foods and kissing guys on Molly. Which foods?",
+   "answers": [
+    {
+     "a": "Pancakes",
+     "alt": []
+    },
+    {
+     "a": "Waffles",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"You're not the heart of darkness. You're a grilled cheese with a sucked dick. Let us clean you up.\"",
+   "ev": "You like pancakes and waffles"
+  },
+  {
+   "id": "s04e10-f46",
+   "scene": "The board vote",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Casting his vote against the GoJo deal, which medical maxim does Dewi cite?",
+   "oblique": "Voting against the sale, one of the directors in Kendall's camp quotes which medical maxim?",
+   "cryptic": "At the final board vote, a director votes against the sale with a medical maxim. Which?",
+   "answers": [
+    {
+     "a": "First, do no harm",
+     "alt": [
+      "do no harm",
+      "first do no harm"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"No, I'm against. First, do no harm.\" Stewy follows: \"Team Ken, baby. I'm a no.\"",
+   "ev": "No, I'm against. First, do no harm."
+  },
+  {
+   "id": "s04e10-f47",
+   "scene": "The glass room",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Insisting he never killed the waiter at Shiv's wedding, what verb does Kendall coin for how he came to believe it?",
+   "oblique": "Insisting the death he once confessed to never happened, Kendall coins a verb for how he came to believe it. What?",
+   "cryptic": "In the series finale, a man insists the death he once confessed to never happened, and coins a verb for how he came to believe it. What?",
+   "answers": [
+    {
+     "a": "False-memoried",
+     "alt": [
+      "false memoried",
+      "false-memoried it",
+      "I false-memoried it"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I felt bad and, uh, I false-memoried it.\" He also claims \"I didn't even get in the car\" and \"I wasn't even there.\"",
+   "ev": "I false-memoried it."
+  },
+  {
+   "id": "s04e10-f48",
+   "scene": "The glass room",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Kendall's children are dismissed as 'a pair of randos': one is a buy-in, the other is half Rava and half what?",
+   "oblique": "When the second son claims the bloodline, his children are dismissed as randos: one adopted, the other half his ex-wife and half what?",
+   "cryptic": "Claiming the bloodline, a man hears his children dismissed as 'randos': one is 'a buy-in' and the other half his ex-wife and half what?",
+   "answers": [
+    {
+     "a": "Some filing-cabinet guy",
+     "alt": [
+      "filing-cabinet guy",
+      "filing cabinet guy",
+      "a filing-cabinet guy",
+      "a filing cabinet guy"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "It follows \"Dad's view was yours weren't real.\" Kendall goes for his brother; Roman's stitches have already popped once that morning.",
+   "ev": "half some filing-cabinet guy"
+  },
+  {
+   "id": "s04e10-f49",
+   "scene": "The signing",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Lining up the group photo after the signing, how does Hugo describe the new team?",
+   "oblique": "Lining up the new owners for a photo, the comms chief compares the group to which religious tableau?",
+   "cryptic": "After the sale is signed, the company's spin doctor poses the new team for a photo and compares it to which religious tableau?",
+   "answers": [
+    {
+     "a": "Jesus and his disciples",
+     "alt": [
+      "Jesus and the disciples",
+      "the Last Supper"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The follow-up: \"Even Judas is in the room.\" For the GoJo-only shot Oskar calls out \"Three musketeers.\"",
+   "ev": "Jesus and his disciples."
+  },
+  {
+   "id": "s04e10-f50",
+   "scene": "The morning of the vote",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Floating Stewy as non-exec chair, what nickname is used for him, which he then tries on with 'Chairman' in front?",
+   "oblique": "On the morning of the vote, the activist investor is offered the non-executive chair under what nickname?",
+   "cryptic": "On the morning of the final vote, an activist investor is offered the non-executive chair under what culinary nickname?",
+   "answers": [
+    {
+     "a": "Stewpot",
+     "alt": [
+      "the Stewpot",
+      "Chairman Stewpot"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Non-Exec Chair. Fucking activist backtivist.\" Stewy: \"Chairman Stewpot. I can I'm into that. Are you into that, Shiv?\"",
+   "ev": "Do we invite the Stewpot in?"
+  }
+ ],
+ "lists": [
+  {
+   "id": "s04e10-l01",
+   "title": "Shiv's count",
+   "prompt": "Counting votes with Matsson the night before, Shiv lists the board members she expects to back the sale. Name the seven besides herself.",
+   "oblique": "On the eve of the vote, the daughter runs through the directors she has for the GoJo sale. Name the seven besides her.",
+   "items": [
+    {
+     "a": "Simon",
+     "alt": [
+      "Simon Edgerton",
+      "Edgerton"
+     ],
+     "clue": "First named, after herself"
+    },
+    {
+     "a": "Frank",
+     "alt": [
+      "Frank Vernon",
+      "Vernon"
+     ],
+     "clue": "Logan's oldest lieutenant, now chair"
+    },
+    {
+     "a": "Sandy",
+     "alt": [
+      "Sandy Furness"
+     ],
+     "clue": "The father"
+    },
+    {
+     "a": "Sandi",
+     "alt": [
+      "Sandi Furness"
+     ],
+     "clue": "The daughter"
+    },
+    {
+     "a": "Stewy",
+     "alt": [
+      "Stewy Hosseini",
+      "Stewart"
+     ],
+     "clue": "'Money, honey'"
+    },
+    {
+     "a": "Diane Liu",
+     "alt": [
+      "Diane",
+      "Liu"
+     ],
+     "clue": "Named with her surname"
+    },
+    {
+     "a": "Sonya",
+     "alt": [
+      "Sonya Adeyemi",
+      "Adeyemi"
+     ],
+     "clue": "Last on the list"
+    }
+   ],
+   "ordered": false,
+   "note": "Just after the opening titles: \"me, Simon, Frank, Sandy and Sandi, locked. And then Stewy... So, then we got Diane Liu, Sonya.\"",
+   "ev": "me, Simon, Frank, Sandy and Sandi, locked."
+  },
+  {
+   "id": "s04e10-l02",
+   "title": "Kendall's locks",
+   "prompt": "In the cold open, Kendall tells Tellis which four board votes he has 'locked'. Name them, himself included.",
+   "oblique": "On the eve of the vote, the co-CEO tells his adviser the four votes he has locked. Name them.",
+   "items": [
+    {
+     "a": "Kendall",
+     "alt": [
+      "himself",
+      "Ken",
+      "Kendall Roy"
+     ],
+     "clue": "'Fucking me'"
+    },
+    {
+     "a": "Ewan",
+     "alt": [
+      "Ewan Roy"
+     ],
+     "clue": "His uncle"
+    },
+    {
+     "a": "Paul",
+     "alt": [
+      "Paul Chambers"
+     ],
+     "clue": "Doesn't trust tech"
+    },
+    {
+     "a": "Dewi",
+     "alt": [
+      "Dewi Swann"
+     ],
+     "clue": "Later quotes a medical maxim"
+    }
+   ],
+   "ordered": false,
+   "note": "Cold open. His maybes: Stewy, Sonya, \"Maybe Frank.\" Tellis: \"Right now, you have four.\"",
+   "ev": "I got Ewan, I got Paul, I got Dewi."
+  },
+  {
+   "id": "s04e10-l03",
+   "title": "The losers list",
+   "prompt": "On the old dinner video, Logan recites his list of losing presidential candidates. Name as many as you can, as he says them.",
+   "oblique": "On the dinner video the siblings find in their father's apartment, the old man recites failed White House candidates from Gore back to the founders. Name them.",
+   "items": [
+    {
+     "a": "Gore",
+     "alt": [
+      "Al Gore"
+     ],
+     "clue": "2000"
+    },
+    {
+     "a": "Dole",
+     "alt": [
+      "Bob Dole"
+     ],
+     "clue": "1996"
+    },
+    {
+     "a": "Bush",
+     "alt": [
+      "George H. W. Bush",
+      "George Bush"
+     ],
+     "clue": "1992"
+    },
+    {
+     "a": "Mike D",
+     "alt": [
+      "Dukakis",
+      "Michael Dukakis"
+     ],
+     "clue": "1988, nicknamed"
+    },
+    {
+     "a": "Mondale",
+     "alt": [
+      "Walter Mondale"
+     ],
+     "clue": "1984"
+    },
+    {
+     "a": "Carter",
+     "alt": [
+      "Jimmy Carter"
+     ],
+     "clue": "1980"
+    },
+    {
+     "a": "Ford",
+     "alt": [
+      "Gerald Ford"
+     ],
+     "clue": "'Not a Lincoln'"
+    },
+    {
+     "a": "Hippie George",
+     "alt": [
+      "McGovern",
+      "George McGovern"
+     ],
+     "clue": "1972, nicknamed"
+    },
+    {
+     "a": "Humphrey",
+     "alt": [
+      "Hubert Humphrey"
+     ],
+     "clue": "1968"
+    },
+    {
+     "a": "St. Barry",
+     "alt": [
+      "Goldwater",
+      "Barry Goldwater",
+      "Saint Barry"
+     ],
+     "clue": "1964, canonised"
+    },
+    {
+     "a": "Dick the Bad",
+     "alt": [
+      "Nixon",
+      "Richard Nixon"
+     ],
+     "clue": "1960, nicknamed"
+    },
+    {
+     "a": "Willkie",
+     "alt": [
+      "Wendell Willkie"
+     ],
+     "clue": "1940"
+    },
+    {
+     "a": "Landon",
+     "alt": [
+      "Alf Landon"
+     ],
+     "clue": "1936"
+    },
+    {
+     "a": "Hoover",
+     "alt": [
+      "Herbert Hoover"
+     ],
+     "clue": "1932"
+    },
+    {
+     "a": "Al Smith",
+     "alt": [
+      "Smith"
+     ],
+     "clue": "'Of the Vatican'"
+    },
+    {
+     "a": "Davis",
+     "alt": [
+      "John W. Davis"
+     ],
+     "clue": "1924"
+    },
+    {
+     "a": "Cox",
+     "alt": [
+      "James Cox"
+     ],
+     "clue": "1920"
+    },
+    {
+     "a": "Hughes",
+     "alt": [
+      "Charles Evans Hughes"
+     ],
+     "clue": "1916"
+    },
+    {
+     "a": "Taft",
+     "alt": [
+      "William Howard Taft"
+     ],
+     "clue": "1912"
+    },
+    {
+     "a": "Bryan",
+     "alt": [
+      "William Jennings Bryan"
+     ],
+     "clue": "Three-time loser"
+    },
+    {
+     "a": "Martin Van Buren",
+     "alt": [
+      "Van Buren"
+     ],
+     "clue": "Full name given"
+    },
+    {
+     "a": "White",
+     "alt": [
+      "Hugh Lawson White"
+     ],
+     "clue": "1836"
+    },
+    {
+     "a": "Ol' Tippecanoe",
+     "alt": [
+      "Tippecanoe",
+      "Harrison",
+      "William Henry Harrison"
+     ],
+     "clue": "Nicknamed after a battle"
+    },
+    {
+     "a": "Clay",
+     "alt": [
+      "Henry Clay"
+     ],
+     "clue": "The Great Compromiser"
+    },
+    {
+     "a": "JQA",
+     "alt": [
+      "John Quincy Adams"
+     ],
+     "clue": "Initials only"
+    },
+    {
+     "a": "Clinton the first",
+     "alt": [
+      "DeWitt Clinton",
+      "Clinton"
+     ],
+     "clue": "'But not the worst'"
+    },
+    {
+     "a": "Pinckney",
+     "alt": [
+      "Charles Cotesworth Pinckney"
+     ],
+     "clue": "'Twice'"
+    },
+    {
+     "a": "Jefferson",
+     "alt": [
+      "Thomas Jefferson"
+     ],
+     "clue": "Lost 1796"
+    },
+    {
+     "a": "Adams",
+     "alt": [
+      "John Adams"
+     ],
+     "clue": "Lost 1800"
+    }
+   ],
+   "ordered": false,
+   "note": "Played on a TV in Logan's apartment during the Great Reallocation. He closes with \"How many elections have you lost today?\"",
+   "ev": "Willkie, Landon, Hoover, Al Smith of the Vatican,"
+  },
+  {
+   "id": "s04e10-l04",
+   "title": "Meal fit for a king",
+   "prompt": "Raiding Caroline's kitchen to make Kendall a 'meal fit for a king', the siblings find or use a string of things. Name as many as you can.",
+   "oblique": "Late at night in their mother's island kitchen, the three siblings rummage for a meal to anoint their brother. Name what they turn up.",
+   "items": [
+    {
+     "a": "Sprouting potatoes",
+     "alt": [
+      "potatoes"
+     ],
+     "clue": "A pair of them"
+    },
+    {
+     "a": "Zero-percent milk",
+     "alt": [
+      "milk",
+      "skim milk"
+     ],
+     "clue": "'A great starter'"
+    },
+    {
+     "a": "Wartime pickle",
+     "alt": [
+      "pickle"
+     ],
+     "clue": "Of a certain vintage"
+    },
+    {
+     "a": "Peter's cheese",
+     "alt": [
+      "cheese",
+      "special cheese"
+     ],
+     "clue": "Brought over in a hankie"
+    },
+    {
+     "a": "Knobbies",
+     "alt": [
+      "loaf ends",
+      "frozen knobbies"
+     ],
+     "clue": "Frozen, unloved by Peter"
+    },
+    {
+     "a": "Hot sauce",
+     "alt": [],
+     "clue": "Possibly expired"
+    },
+    {
+     "a": "Tabasco",
+     "alt": [],
+     "clue": "A little, then a lot"
+    },
+    {
+     "a": "Branston pickle",
+     "alt": [
+      "Branston"
+     ],
+     "clue": "'You love that'"
+    }
+   ],
+   "ordered": false,
+   "note": "After the siblings agree to back Kendall: \"Mummy with this pair of sprouting potatoes, zero-percent milk, and wartime pickle, you do spoil us so!\"",
+   "ev": "pair of sprouting potatoes, zero-percent milk, and wartime pickle"
+  }
+ ],
+ "people": [
+  {
+   "name": "Cyrus Tellis",
+   "alt": [
+    "Tellis",
+    "Telly",
+    "Telly Bear",
+    "Cyrus"
+   ],
+   "kind": "seen",
+   "role": "Kendall's strategy adviser; in the cold open and later on speakerphone telling the siblings they need one strong CEO name.",
+   "clues": [
+    "I told three siblings their credibility had suffered from a nickname 'everyone' uses.",
+    "One sibling said they detest me, then told Kendall to call me anyway.",
+    "Kendall calls me 'Telly Bear'."
+   ],
+   "ev": "I detest Tellis."
+  },
+  {
+   "name": "Lawrence Yee",
+   "alt": [
+    "Lawrence",
+    "Yee",
+    "Vaulter Lawrence"
+   ],
+   "kind": "mentioned",
+   "role": "Vaulter founder, said to be in talks with Matsson as an alternative US CEO.",
+   "clues": [
+    "I was one of the names Matsson was 'talking to' instead of Shiv.",
+    "Roman lumped me with 'some other business school dry-cleaner'.",
+    "I founded Vaulter."
+   ],
+   "ev": "Matsson is talking to Lawrence Yee."
+  },
+  {
+   "name": "Klein",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "Named by Kendall as another candidate Matsson is interviewing for US CEO.",
+   "clues": [
+    "My name came up only once, after Lawrence's.",
+    "A brother told his sister I was being interviewed for her job.",
+    "Kendall's sources had me on Matsson's list."
+   ],
+   "ev": "Lawrence. And Klein."
+  },
+  {
+   "name": "Laird",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "Adviser Kendall suggests calling alongside Tellis; Shiv vetoes him.",
+   "clues": [
+    "I was suggested as a second opinion and rejected in three words.",
+    "Kendall wanted me or Tellis for a read on the deal.",
+    "'Not fucking' me, said one sibling."
+   ],
+   "ev": "We might get Laird or Tellis?"
+  },
+  {
+   "name": "Sam",
+   "alt": [
+    "Ratfucker Sam"
+   ],
+   "kind": "mentioned",
+   "role": "Source, with Greg, of the tip on Roman's whereabouts.",
+   "clues": [
+    "My nickname is unprintable.",
+    "I helped locate a missing brother on the eve of a board vote.",
+    "I share the credit with Greg for finding Roman."
+   ],
+   "ev": "From Greg and Ratfucker Sam."
+  },
+  {
+   "name": "Portia",
+   "alt": [],
+   "kind": "seen",
+   "role": "At Caroline's house in the Caribbean; Kendall greets her as he barges in.",
+   "clues": [
+    "A man shouting about Red October said hello to me on his way through.",
+    "I was at Caroline's house when Kendall came for Roman.",
+    "Kendall greeted me by name."
+   ],
+   "ev": "is over! Hey, Portia."
+  },
+  {
+   "name": "Jonathan",
+   "alt": [],
+   "kind": "seen",
+   "role": "Peter's friend from Monaco, co-pitching a care-home scheme at dinner.",
+   "clues": [
+    "I came all the way from Monaco and had to watch my days.",
+    "I promised a scheme that skated close to the wind but that no one could 'get us' on.",
+    "Peter's friend; Caroline calls me 'an absolute wiz'."
+   ],
+   "ev": "This is Jonathan."
+  },
+  {
+   "name": "Peter Munion",
+   "alt": [
+    "Peter",
+    "Munion"
+   ],
+   "kind": "seen",
+   "role": "Caroline's husband; does Roman's eye drops and pitches care homes at dinner.",
+   "clues": [
+    "My special cheese is off limits, and I don't eat the loaf ends.",
+    "I promised 'a really solid basic level of care'.",
+    "I did Roman's eye drops."
+   ],
+   "ev": "Peter did my eye drops."
+  },
+  {
+   "name": "Oskar Guðjohnsen",
+   "alt": [
+    "Oskar",
+    "Gudjohnsen",
+    "Gudjohnson",
+    "Oskar Gudjohnsen"
+   ],
+   "kind": "seen",
+   "role": "Matsson's lieutenant; pours vodka for Greg and calls out 'Three musketeers' at the signing.",
+   "clues": [
+    "I asked Greg whether he could handle some vodka.",
+    "I called the three of us the three musketeers at the photo op.",
+    "Matsson shouts my name when he wants shots."
+   ],
+   "ev": "Oskar!"
+  },
+  {
+   "name": "Ebba",
+   "alt": [],
+   "kind": "seen",
+   "role": "GoJo comms; Tom wants Greg working 'the assistant loop' through her.",
+   "clues": [
+    "Tom wanted Greg to work the assistant loop through me.",
+    "Matsson called for me when the vote turned into a problem.",
+    "I'm GoJo's communications chief."
+   ],
+   "ev": "Where's Ebba?"
+  },
+  {
+   "name": "Dewi Swann",
+   "alt": [
+    "Dewi",
+    "Swann"
+   ],
+   "kind": "seen",
+   "role": "Waystar director; one of Kendall's locked votes, votes no citing 'First, do no harm.'",
+   "clues": [
+    "I voted with a medical maxim.",
+    "As the board gathered, I told someone, 'It's great to see you.'",
+    "Kendall counted me as 'locked' in the cold open."
+   ],
+   "ev": "I got Dewi. Locked."
+  },
+  {
+   "name": "Paul Chambers",
+   "alt": [
+    "Paul",
+    "Chambers"
+   ],
+   "kind": "seen",
+   "role": "Waystar director in Kendall's camp; 'doesn't trust tech'. His vote makes it six to six.",
+   "clues": [
+    "I was described as 'rock' because I don't do tech.",
+    "My vote tied the board at six to six.",
+    "Kendall counted me as locked, along with Ewan and Dewi."
+   ],
+   "ev": "Paul's good. Paul's rock."
+  },
+  {
+   "name": "Simon Edgerton",
+   "alt": [
+    "Simon",
+    "Edgerton"
+   ],
+   "kind": "seen",
+   "role": "Waystar director in Shiv's GoJo count.",
+   "clues": [
+    "I was first on Shiv's list after herself.",
+    "Kendall asked me how I was as the board took their seats.",
+    "Shiv counted me as 'locked' for the sale."
+   ],
+   "ev": "Simon, how are you?"
+  },
+  {
+   "name": "Diane Liu",
+   "alt": [
+    "Diane",
+    "Liu"
+   ],
+   "kind": "seen",
+   "role": "Waystar director; votes yes to GoJo.",
+   "clues": [
+    "Shiv named me with my surname when counting votes.",
+    "I said one word when Frank called my name.",
+    "I voted yes, right after Sonya."
+   ],
+   "ev": "we got Diane Liu, Sonya."
+  },
+  {
+   "name": "Sonya Adeyemi",
+   "alt": [
+    "Sonya",
+    "Adeyemi"
+   ],
+   "kind": "seen",
+   "role": "Waystar director; a Kendall 'maybe' who votes yes to GoJo.",
+   "clues": [
+    "Both sides counted me.",
+    "Kendall thought 'maybe' I'd be with him.",
+    "I was the first director to vote yes after Frank."
+   ],
+   "ev": "I think maybe Sonya."
+  },
+  {
+   "name": "Sandi Furness",
+   "alt": [
+    "Sandi",
+    "Furness"
+   ],
+   "kind": "seen",
+   "role": "Waystar director, voting with her father for the sale; Stewy thinks she might be 'somewhat foldable'.",
+   "clues": [
+    "Stewy suggested a little tug might make me 'somewhat foldable'.",
+    "When the vote hit six to six, I said 'Oh my God.'",
+    "I sit on the board alongside my father."
+   ],
+   "ev": "Sandi, how's it going?"
+  },
+  {
+   "name": "Claire",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "Assistant at Waystar HQ, asked for messages on the morning of the vote.",
+   "clues": [
+    "I was asked for messages on the last morning before the sale.",
+    "My name is said once, at Waystar HQ.",
+    "Someone asked me if they had any messages."
+   ],
+   "ev": "Uh, Claire, do I have any messages?"
+  },
+  {
+   "name": "Stewy Hosseini",
+   "alt": [
+    "Stewy",
+    "Stewpot",
+    "Chairman Stewpot",
+    "Stew"
+   ],
+   "kind": "seen",
+   "role": "Activist investor and director; offered the non-exec chair as 'the Stewpot', votes 'Team Ken'.",
+   "clues": [
+    "I had 'certain questions about riding the vegetable train'.",
+    "I was told I'm not the heart of darkness but a grilled cheese.",
+    "Kendall's old friend; they call me Chairman Stewpot."
+   ],
+   "ev": "Chairman Stewpot."
+  }
+ ],
+ "beats": [
+  {
+   "t": "On the eve of the board vote, Kendall's adviser warns him he may not have the numbers to block the GoJo sale.",
+   "w": 2
+  },
+  {
+   "t": "Shiv counts votes with Matsson and gives him a lukewarm verdict on keeping Tom.",
+   "w": 1
+  },
+  {
+   "t": "Tom and Shiv talk on the phone about whether anything is left of their marriage.",
+   "w": 2
+  },
+  {
+   "t": "Kendall and Shiv both fly to their mother's house in the Caribbean to win Roman's vote.",
+   "w": 3
+  },
+  {
+   "t": "Over dinner, Matsson tells Tom he wants him, not Shiv, as US CEO: a front man and pain sponge.",
+   "w": 3
+  },
+  {
+   "t": "Peter and his friend Jonathan pitch the siblings a care-home investment over dinner.",
+   "w": 1
+  },
+  {
+   "t": "Greg tips off Kendall that Matsson is interviewing other CEOs, and Kendall tells Shiv.",
+   "w": 3
+  },
+  {
+   "t": "Shiv and Roman agree to back Kendall as CEO and make him a disgusting 'meal fit for a king'.",
+   "w": 3
+  },
+  {
+   "t": "Back in New York, Connor runs a sticker system to divide up Logan's belongings, and the siblings watch an old dinner video of their father.",
+   "w": 2
+  },
+  {
+   "t": "Tom tells Shiv he is Matsson's pick, then confronts Greg in a bathroom for leaking.",
+   "w": 1
+  },
+  {
+   "t": "Before the vote, Kendall hugs Roman so hard that his stitches pop.",
+   "w": 1
+  },
+  {
+   "t": "Shiv refuses to vote for Kendall, the siblings fight in the glass room, and the board approves the sale seven to six.",
+   "w": 3
+  }
+ ],
+ "quotes": [
+  {
+   "q": "We should make it all lovely velvet, parting of the ways.",
+   "by": "Tom",
+   "to": "Shiv",
+   "ctx": "On the phone the night before the vote."
+  },
+  {
+   "q": "Seem to have landed myself in the only hellhole in paradise.",
+   "by": "Caroline",
+   "to": "Shiv",
+   "ctx": "Welcoming her to the Caribbean house."
+  },
+  {
+   "q": "I'm a grinder. I grind 'cause I worry.",
+   "by": "Tom",
+   "to": "Matsson",
+   "ctx": "Asked who he is 'on a hang level'."
+  },
+  {
+   "q": "I'm not looking for a partner. You know? I'm looking for a front man.",
+   "by": "Matsson",
+   "to": "Tom",
+   "ctx": "Dinner, offering him US CEO."
+  },
+  {
+   "q": "Logan Mark II. Only this time he's fucking sexy!",
+   "by": "Matsson",
+   "to": "Tom",
+   "ctx": "Sealing the offer before calling for shots."
+  },
+  {
+   "q": "Side effects may include a fat fucking consultation fee.",
+   "by": "Kendall",
+   "to": "Tellis",
+   "ctx": "Framing the 'friend-level briefing' on speakerphone."
+  },
+  {
+   "q": "maybe you're well-adjusted, and I'm a business psycho.",
+   "by": "Kendall",
+   "to": "Roman",
+   "ctx": "Arguing that Roman isn't cut out to be CEO."
+  },
+  {
+   "q": "Frank Vernon is a moron. Karl Muller is a kraut.",
+   "by": "Connor",
+   "to": "the dinner guests",
+   "ctx": "Old video: performing a nursery song as Logan."
+  },
+  {
+   "q": "I am like a cog built to fit only one machine.",
+   "by": "Kendall",
+   "to": "Shiv",
+   "ctx": "Begging for her vote in the glass room."
+  },
+  {
+   "q": "It's bits of glue and broken shows, fucking phony news.",
+   "by": "Roman",
+   "to": "Kendall",
+   "ctx": "After the fight, telling him the company is nothing."
+  }
+ ],
+ "oddities": [
+  {
+   "t": "Caroline confesses that eyes revolt her, being blobs of jelly rolling around in your head.",
+   "ev": "blobs of jelly rolling around in your head"
+  },
+  {
+   "t": "Roman's eye drops, after the riot, are administered by his mother's husband.",
+   "ev": "Peter did my eye drops."
+  },
+  {
+   "t": "The day after a funeral, the bereaved children are pitched a care-home investment at their mother's dinner table.",
+   "ev": "a really solid basic level of care"
+  },
+  {
+   "t": "Caroline recommends a breakfast spot where she thinks someone from Pink Floyd pooed in the pool.",
+   "ev": "did a poo in the swimming pool"
+  },
+  {
+   "t": "Peter doesn't like the ends of the loaf, so Caroline freezes them.",
+   "ev": "Peter doesn't like the knobbies, so I freeze them."
+  },
+  {
+   "t": "Peter brought his special cheese over from England in a handkerchief, as Shiv mimics.",
+   "ev": "I brought that over in a hankie!"
+  },
+  {
+   "t": "Connor divides his father's belongings by sticker auction with acronyms, SPCs and TBSPCs.",
+   "ev": "We call them SPCs."
+  },
+  {
+   "t": "The medals went in an earlier round of the reallocation attended only by Connor.",
+   "ev": "That was myself, solely."
+  },
+  {
+   "t": "Willa wants to clear Logan's things to make room for a cow print couch.",
+   "ev": "like a cow print couch"
+  },
+  {
+   "t": "Matsson passes over Shiv for CEO partly because he wants to sleep with her, so he hires her husband instead.",
+   "ev": "the guy who put the baby inside her"
+  },
+  {
+   "t": "Greg is described as the highest-paid assistant in human history.",
+   "ev": "The highest paid assistant in human history?"
+  },
+  {
+   "t": "Kendall's hug pops the stitches in Roman's forehead before the board meeting.",
+   "ev": "Shit, it popped."
+  }
+ ],
+ "poorly": [
+  {
+   "text": "Englishwoman's husband and his friend from Monaco pitch care homes offering a basic level of care to three grieving adults over fish.",
+   "why": "Englishwoman = Caroline; her husband = Peter Munion; his friend from Monaco = Jonathan; care homes = 'our facilities' and the 'fantasy care home' they are not; basic level of care = 'a really solid basic level of care'; three grieving adults = Kendall, Shiv and Roman days after Logan's funeral; over fish = the dinner whose fish 'will just be gummy'.",
+   "target": "episode"
+  },
+  {
+   "text": "Eldest son introduces a sticker-based tie-break procedure for his late father's belongings, having already held a private first round for the medals.",
+   "why": "Eldest son = Connor at Logan's apartment; sticker-based tie-break = the 'tie-break stickering perambulation circuit' (TBSPC) after two SPCs; private first round = asked where the medals are, he admits an initial round attended by 'myself, solely'.",
+   "target": "episode"
+  },
+  {
+   "text": "Tech founder appoints a woman's husband to a job instead of her, explaining that he would like to sleep with her.",
+   "why": "Tech founder = Matsson; woman = Shiv; her husband = Tom, made US CEO; 'I wanna fuck her, a little bit... why don't I get the guy who put the baby inside her instead of the baby lady?'",
+   "target": "episode"
+  },
+  {
+   "text": "Man injured in a debate about liberal democracy has his eye drops administered by his mother's husband.",
+   "why": "Man = Roman, beaten up walking into the post-election protests at the end of the previous episode; debate about liberal democracy = 'a discussion with some of your pals about the merits of liberal democracy'; mother's husband = Peter ('Peter did my eye drops').",
+   "target": "episode"
+  }
+ ]
+}

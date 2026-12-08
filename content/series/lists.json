@@ -1,0 +1,1355 @@
+[
+ {
+  "k": "list",
+  "id": "x-titles-spoken-s1s2",
+  "ep": null,
+  "title": "Titles said aloud, seasons 1-2",
+  "prompt": "In seasons 1 and 2, which episode titles are actually spoken by a character during the episode that bears them?",
+  "oblique": "Fourteen early episodes announce their own names out loud. Which?",
+  "items": [
+   {
+    "a": "Shit Show at the Fuck Factory",
+    "alt": [
+     "Shit Show"
+    ],
+    "clue": "S1E2: the brain-bleed vigil; a crude verdict on the company."
+   },
+   {
+    "a": "Lifeboats",
+    "alt": [],
+    "clue": "S1E3: the debt-covenant crisis and Kendall's bank meetings."
+   },
+   {
+    "a": "Sad Sack Wasp Trap",
+    "alt": [],
+    "clue": "S1E4: the RECNY ball."
+   },
+   {
+    "a": "I Went to Market",
+    "alt": [],
+    "clue": "S1E5: Thanksgiving at Ewan's; also a children's memory game."
+   },
+   {
+    "a": "Austerlitz",
+    "alt": [],
+    "clue": "S1E7: family therapy at Connor's New Mexico ranch, which carries this name."
+   },
+   {
+    "a": "Prague",
+    "alt": [],
+    "clue": "S1E8: the bachelor party, and the city where it was supposed to happen."
+   },
+   {
+    "a": "The Summer Palace",
+    "alt": [
+     "Summer Palace"
+    ],
+    "clue": "S2E1: the Hamptons house, given an imperial name by Roman."
+   },
+   {
+    "a": "Vaulter",
+    "alt": [],
+    "clue": "S2E2: Kendall guts the digital-media company bought in the pilot."
+   },
+   {
+    "a": "Hunting",
+    "alt": [],
+    "clue": "S2E3: the Hungarian retreat, boar on the floor."
+   },
+   {
+    "a": "Safe Room",
+    "alt": [],
+    "clue": "S2E4: Tom and Greg sit out a lockdown at ATN."
+   },
+   {
+    "a": "Tern Haven",
+    "alt": [
+     "Ternhaven"
+    ],
+    "clue": "S2E5: the Pierces' Maine estate, welcomed as 'our city on the hill'."
+   },
+   {
+    "a": "Argestes",
+    "alt": [],
+    "clue": "S2E6: the billionaires' conference named after a Greek wind."
+   },
+   {
+    "a": "Dundee",
+    "alt": [],
+    "clue": "S2E8: the hometown tribute and Kendall's rap."
+   },
+   {
+    "a": "DC",
+    "alt": [
+     "D.C.",
+     "Washington DC"
+    ],
+    "clue": "S2E9: the Senate hearings, and the city that hosts them."
+   }
+  ],
+  "ordered": false,
+  "note": "A title counts when a character says it, or the place or phrase it names, inside its own episode. Near-miss: 'Which Side Are You On?' is only sung on the soundtrack over Logan's call to the President."
+ },
+ {
+  "k": "list",
+  "id": "x-titles-spoken-s3s4",
+  "ep": null,
+  "title": "Titles said aloud, seasons 3-4",
+  "prompt": "In seasons 3 and 4, which episode titles are spoken by a character during the episode that bears them?",
+  "items": [
+   {
+    "a": "Retired Janitors of Idaho",
+    "alt": [],
+    "clue": "S3E5: who the vote might as well be thrown open to, as the shareholder count stalls."
+   },
+   {
+    "a": "The Munsters",
+    "alt": [
+     "Munsters",
+     "Meet the Munsters"
+    ],
+    "clue": "S4E1: Logan sizing up his birthday guests."
+   },
+   {
+    "a": "Rehearsal",
+    "alt": [],
+    "clue": "S4E2: transport waits on the tarmac for Connor's pre-wedding event."
+   },
+   {
+    "a": "Honeymoon States",
+    "alt": [
+     "The honeymoon states"
+    ],
+    "clue": "S4E4: Connor and Willa's electoral-map trip."
+   },
+   {
+    "a": "Kill List",
+    "alt": [],
+    "clue": "S4E5: who at GoJo is keeping it, Ebba or Oskar?"
+   },
+   {
+    "a": "Living+",
+    "alt": [
+     "Living Plus"
+    ],
+    "clue": "S4E6: the real-estate brand Logan pitches from beyond the grave."
+   },
+   {
+    "a": "Tailgate Party",
+    "alt": [
+     "Tailgate"
+    ],
+    "clue": "S4E7: the election-eve party, 'our first without the big guy'."
+   }
+  ],
+  "ordered": false,
+  "note": "A title counts when a character says it inside its own episode. Near-misses: S4E3 has 'Con's wedding' but never 'Connor's wedding', and 'Munsters' comes without 'The'."
+ },
+ {
+  "k": "list",
+  "id": "x-greg-figures",
+  "ep": null,
+  "title": "Greg, likened",
+  "prompt": "Other characters keep comparing Greg to famous figures, real or fictional. Which named figures is he called or likened to?",
+  "items": [
+   {
+    "a": "Prince Charming",
+    "alt": [],
+    "clue": "S1E2, Tom: Greg has just retrieved Marcia's slippers."
+   },
+   {
+    "a": "R2 unit",
+    "alt": [
+     "R2",
+     "R2-D2"
+    ],
+    "clue": "S1E6, Tom: 'my little ...' droid."
+   },
+   {
+    "a": "Ichabod Crane",
+    "alt": [
+     "Ichabod"
+    ],
+    "clue": "S2E5: a toast to the lanky schoolmaster of Sleepy Hollow."
+   },
+   {
+    "a": "Sporus",
+    "alt": [],
+    "clue": "S3E4 and S3E9, Tom: Nero's unfortunate companion."
+   },
+   {
+    "a": "Castro",
+    "alt": [
+     "Fidel Castro"
+    ],
+    "clue": "S3E6, Roman at the summit: a Cuban revolutionary."
+   },
+   {
+    "a": "Bony Moronie",
+    "alt": [],
+    "clue": "S4E7, Shiv: a rock-and-roll song about a skinny girl."
+   },
+   {
+    "a": "Slim Reaper",
+    "alt": [],
+    "clue": "S4E7, Shiv, after the firing spree: a thin harvester of souls."
+   },
+   {
+    "a": "Big Bird",
+    "alt": [],
+    "clue": "S3E4, Kendall, after Greg vows he's 'a sturdy birdy': a tall yellow resident of Sesame Street."
+   }
+  ],
+  "ordered": false,
+  "note": "A named person or character, real or fictional, that someone else applies to Greg. Left out: Tom's 'my Sherpa' in S2E6 (a people, not a figure), 'haunted scarecrow' and 'nine-foot Cro-Magnon man', 'Greg-weiler', the 'Machiavellian' adjective, and Greg's own 'techno Gatsby'."
+ },
+ {
+  "k": "list",
+  "id": "x-roman-on-tom",
+  "ep": null,
+  "title": "Roman on Tom, beyond the wake",
+  "prompt": "Setting aside the run of 'Tommy' names at Logan's wake, what does Roman call Tom?",
+  "items": [
+   {
+    "a": "Normcore",
+    "alt": [],
+    "clue": "S2E2, en route to dinner: the fashion term for deliberately bland clothes."
+   },
+   {
+    "a": "Transformer",
+    "alt": [],
+    "clue": "S2E2: mocking Tom's body as a shape-shifting robot."
+   },
+   {
+    "a": "The old meat wardrobe",
+    "alt": [
+     "Old meat wardrobe",
+     "Meat wardrobe"
+    ],
+    "clue": "S3E7, to Shiv: bedroom furniture made of flesh."
+   },
+   {
+    "a": "Twin Cities Tessie",
+    "alt": [],
+    "clue": "S4E2, Roman, walking in to find Tom with Logan: an alliterative Minnesota girl's name ('I thought I smelled dairy')."
+   },
+   {
+    "a": "Inflatable dicky-dick",
+    "alt": [
+     "Inflatable dicky dick"
+    ],
+    "clue": "S4E3: a blow-up novelty."
+   }
+  ],
+  "ordered": false,
+  "note": "Names Roman uses for Tom anywhere except the S4E4 wake. Firecrotch, said alongside Normcore, is for Shiv; 'Corn-feeder', 'Braveheart' and 'trophy husband' are all aimed at Tom, but the captions cannot tell whether Roman or Shiv says them."
+ },
+ {
+  "k": "list",
+  "id": "x-matsson-names",
+  "ep": null,
+  "title": "What they call Matsson",
+  "prompt": "Lukas Matsson collects nicknames from the Roys and their circle. Which epithets is he given, including the one he gives himself?",
+  "items": [
+   {
+    "a": "Odin of codin'",
+    "alt": [
+     "Odin of coding",
+     "Odin"
+    ],
+    "clue": "S3E7: a Norse god who writes software."
+   },
+   {
+    "a": "Hans Christian Anderfuck",
+    "alt": [
+     "Anderfuck"
+    ],
+    "clue": "S3E9, Logan: a Danish storyteller, defiled."
+   },
+   {
+    "a": "Slab of gravlax",
+    "alt": [
+     "Gravlax"
+    ],
+    "clue": "S3E9, Matsson on himself: cured fish."
+   },
+   {
+    "a": "A 4chan Swede",
+    "alt": [
+     "4chan Swede"
+    ],
+    "clue": "S4E2: a nationality plus an anonymous message board."
+   },
+   {
+    "a": "The Swede",
+    "alt": [
+     "Swede"
+    ],
+    "clue": "S4E2: Sandi's side wants more juice squeezed from him."
+   },
+   {
+    "a": "Dogman",
+    "alt": [],
+    "clue": "S4E5, after the ridge walk: 'you inhuman fucking ...'"
+   },
+   {
+    "a": "Sweedey",
+    "alt": [
+     "Swedey"
+    ],
+    "clue": "S4E6: a cutesy spin on his nationality."
+   },
+   {
+    "a": "Human Chernobyl",
+    "alt": [
+     "Chernobyl",
+     "A human Chernobyl"
+    ],
+    "clue": "S4E6: how his outburst at the negotiation is described to the old guard: a meltdown, a Soviet one."
+   },
+   {
+    "a": "Striking Viking",
+    "alt": [
+     "The Striking Viking"
+    ],
+    "clue": "S4E6, Tom: guessing who has just texted Shiv."
+   }
+  ],
+  "ordered": false,
+  "note": "Names aimed at Matsson himself, plus the one he gives himself. 'The phony man' in S4E6 is Shiv's name for Tom, not for him. Slogans about him are left out: 'Bleed the Swede' and Operation 'Nuke the Luke'."
+ },
+ {
+  "k": "list",
+  "id": "x-connor-napoleon",
+  "ep": null,
+  "title": "Connor's Napoleon",
+  "prompt": "Connor's fixation on one French emperor surfaces again and again. Name the Napoleonic things in his life.",
+  "items": [
+   {
+    "a": "A Bonaparte quote",
+    "alt": [
+     "I have tasted command",
+     "Bonaparte quote"
+    ],
+    "clue": "S1E4: a line about not giving up power, credited to 'an artillery cadet'."
+   },
+   {
+    "a": "Austerlitz",
+    "alt": [],
+    "clue": "S1E7: the name of his New Mexico ranch."
+   },
+   {
+    "a": "A Napoleonic history podcast",
+    "alt": [
+     "Podcast",
+     "Napoleonic history podcast"
+    ],
+    "clue": "S1E9: the media venture he is 'on the verge of' launching."
+   },
+   {
+    "a": "Napoleon's penis",
+    "alt": [
+     "The penis"
+    ],
+    "clue": "S2E1: the item in the auction package of 'Napoleonica' that he admits to; Logan later tells him he paid $500,000 for a fake."
+   },
+   {
+    "a": "Napoleon and Josephine letters",
+    "alt": [
+     "Josephine letters",
+     "The letters"
+    ],
+    "clue": "S4E3: the wedding present from Logan and Roman."
+   }
+  ],
+  "ordered": false,
+  "note": "Objects, names and projects in Connor's life that come from Napoleon. Austerlitz, the name of his ranch, is Napoleon's great victory of 1805."
+ },
+ {
+  "k": "list",
+  "id": "x-name-verbs",
+  "ep": null,
+  "title": "Names as verbs",
+  "prompt": "Characters keep turning proper names into verbs. Name the coined verbs.",
+  "items": [
+   {
+    "a": "Wamsgansed",
+    "alt": [
+     "Wambsgansed"
+    ],
+    "clue": "S1E5: Tom turns his own surname into a past participle."
+   },
+   {
+    "a": "Hindenburged",
+    "alt": [],
+    "clue": "S2E5: a whole future going down in flames like a 1937 airship."
+   },
+   {
+    "a": "Judasing",
+    "alt": [],
+    "clue": "S3E2: Kendall wonders whether Greg is betraying him, biblically."
+   },
+   {
+    "a": "Rickles",
+    "alt": [
+     "Rickles the fuck out of"
+    ],
+    "clue": "S3E3: roast someone like a famous insult comic."
+   },
+   {
+    "a": "Berlusconied",
+    "alt": [],
+    "clue": "S3E6: Shiv's fear for American democracy, Italian-style."
+   },
+   {
+    "a": "Romanov",
+    "alt": [],
+    "clue": "S3E9: 'take you to the cellar' like a Russian royal family."
+   },
+   {
+    "a": "Gregging",
+    "alt": [],
+    "clue": "S4E3 and S4E8, Tom: assistants doing what his assistant does."
+   },
+   {
+    "a": "Scooby-Dooing",
+    "alt": [
+     "Scooby-Doo",
+     "Scooby Doo it"
+    ],
+    "clue": "S4E5, Matsson: meddling kids unmasking the villain."
+   },
+   {
+    "a": "Czechoslovakia",
+    "alt": [
+     "Czechoslovakia'd"
+    ],
+    "clue": "S4E10: a vanished Central European country used as a verb."
+   },
+   {
+    "a": "Roy'd",
+    "alt": [
+     "Royed"
+    ],
+    "clue": "S4E3, Roman asks Willa for a quiet area at the wedding, so the family don't get '... to fuck' by the guests."
+   },
+   {
+    "a": "Chicken Littling",
+    "alt": [
+     "Chicken Little"
+    ],
+    "clue": "S3E6, Roman to Shiv, as she warns of fascism at the summit: the sky is falling."
+   }
+  ],
+  "ordered": false,
+  "note": "A proper name (person, character, place or thing) used as a verb. Left out as everyday usage: Skyped, Facetimed, Googling and 'shanghaied'; 'Mommed' is not a proper name."
+ },
+ {
+  "k": "list",
+  "id": "x-operations",
+  "ep": null,
+  "title": "Operation ___",
+  "prompt": "Every so often a scheme gets a military-style codename. Name every 'Operation' the characters announce.",
+  "items": [
+   {
+    "a": "Black Sheep",
+    "alt": [],
+    "clue": "S1E7: Plan B at Connor's ranch, named for the family outcast."
+   },
+   {
+    "a": "Thumb-Twiddle",
+    "alt": [
+     "Thumb Twiddle"
+    ],
+    "clue": "S3E2, Connor: holding the fort."
+   },
+   {
+    "a": "Embalm Lenin",
+    "alt": [],
+    "clue": "S4E4: preserve the dead leader's image, Soviet-style."
+   },
+   {
+    "a": "Shit-On-Dad",
+    "alt": [
+     "Shit on Dad"
+    ],
+    "clue": "S4E4: the opposite approach to the legacy."
+   },
+   {
+    "a": "Fruit Loop",
+    "alt": [],
+    "clue": "S4E6: a cereal-named plan that might not fly."
+   },
+   {
+    "a": "Nuke the Luke",
+    "alt": [],
+    "clue": "S4E7: a rhyming plan against Matsson."
+   }
+  ],
+  "ordered": false,
+  "note": "Only schemes that are actually called 'Operation'. 'Deny, shit on, and bury' in S4E7 is a plan without the codename."
+ },
+ {
+  "k": "list",
+  "id": "x-euro-dictators",
+  "ep": null,
+  "title": "Europe's dictators",
+  "prompt": "Which twentieth-century European dictators are named in the dialogue?",
+  "items": [
+   {
+    "a": "Hitler",
+    "alt": [],
+    "clue": "S1E8 onward: marrying him would make you 'Mrs. ...'; S2E4: Ravenhead's reading."
+   },
+   {
+    "a": "Mussolini",
+    "alt": [],
+    "clue": "S2E4: a 'Walmart' version of him puts Nan off her drink."
+   },
+   {
+    "a": "Franco",
+    "alt": [
+     "General Franco"
+    ],
+    "clue": "S3E6: Mencken lists him among those he'd borrow from."
+   },
+   {
+    "a": "Stalin",
+    "alt": [],
+    "clue": "S1E7: Gil, 'in a plaid shirt'."
+   },
+   {
+    "a": "Lenin",
+    "alt": [],
+    "clue": "S4E4: an operation to embalm him."
+   },
+   {
+    "a": "Brezhnev",
+    "alt": [],
+    "clue": "S4E5: Logan also wanted to poison him."
+   }
+  ],
+  "ordered": false,
+  "note": "Twentieth-century European dictators named in dialogue. Putin and Orban belong to this century, 'Kim Jong-Pop' is Asian, and the 'H' in Mencken's 'Franco or H' (S3E6) is never finished."
+ },
+ {
+  "k": "list",
+  "id": "x-logan-beasts",
+  "ep": null,
+  "title": "Logan the animal",
+  "prompt": "Friends, family and rivals keep reaching into the animal kingdom to describe Logan. Which creatures is he likened to?",
+  "items": [
+   {
+    "a": "Rhino",
+    "alt": [
+     "Bull in rhino hide"
+    ],
+    "clue": "S1E3: 'a bull in ... hide'; Rhea and Roman return to the image in season 2."
+   },
+   {
+    "a": "Dinosaur",
+    "alt": [],
+    "clue": "S1E4: having one last roar."
+   },
+   {
+    "a": "Stag",
+    "alt": [
+     "Noble stag",
+     "Noble stags"
+    ],
+    "clue": "S1E5, Marcia: he and Ewan, antlers locked."
+   },
+   {
+    "a": "King Kong",
+    "alt": [],
+    "clue": "S1E8: of local TV, if he buys Sandy's stations; Josh revives it in S3E4."
+   },
+   {
+    "a": "Brontosaurus",
+    "alt": [],
+    "clue": "S1E10, Stewy: a giant that can't get it up."
+   },
+   {
+    "a": "Moby Dick",
+    "alt": [
+     "White whale"
+    ],
+    "clue": "S3E2: harpoons in his back, still able to drag them down."
+   },
+   {
+    "a": "Silverback",
+    "alt": [],
+    "clue": "S3E4, Kendall: conceding his rank before claiming he buried him."
+   },
+   {
+    "a": "Lion",
+    "alt": [
+     "Great lion of freedom"
+    ],
+    "clue": "S4E4: 'a great ... of freedom', from Petkus's eulogy, to the siblings' disbelief."
+   },
+   {
+    "a": "Great white",
+    "alt": [
+     "Great white shark",
+     "Egocentric great white"
+    ],
+    "clue": "S2E1, on honeymoon, hearing Logan means to sell: an 'egocentric' ocean predator."
+   },
+   {
+    "a": "Bear",
+    "alt": [
+     "Piss-mad bear"
+    ],
+    "clue": "S3E5, Roman, as Logan's UTI keeps him off stage: a 'piss-mad' one they won't make dance with cattle prods (S3E4: 'He's fine. He's a ...')."
+   },
+   {
+    "a": "Hog",
+    "alt": [
+     "Angry hog",
+     "Angry hog at the state fair"
+    ],
+    "clue": "S3E3, Kendall to Shiv: is Dad 'all, like, angry ... at the state fair? Rolling in shit, snapping at kids?'"
+   }
+  ],
+  "ordered": false,
+  "note": "An animal, real or legendary, used for Logan himself. Left out: Kendall's 'one bastard great white' plan for the company (S1E8), the 'bloated dinosaurs' of the pilot, Mencken as Roman's 'T-rex', and the 'majestic stags' of S4E5 (Kendall and Roman)."
+ },
+ {
+  "k": "list",
+  "id": "x-wrong-names",
+  "ep": null,
+  "title": "Wrong name",
+  "prompt": "Several characters get called by a name that isn't theirs. Give each mistaken or invented name actually spoken.",
+  "items": [
+   {
+    "a": "Craig",
+    "alt": [],
+    "clue": "S1E1: 'Cousin ...', introducing Greg at the birthday party."
+   },
+   {
+    "a": "Marcia",
+    "alt": [],
+    "clue": "S3E5: a delirious Logan, to his daughter."
+   },
+   {
+    "a": "Bertie Woofter",
+    "alt": [],
+    "clue": "S3E6: Logan's dismissive guess at Caroline's groom."
+   },
+   {
+    "a": "Kevin",
+    "alt": [],
+    "clue": "S3E7: Kendall's slip for the man in Rava's life."
+   },
+   {
+    "a": "Gary",
+    "alt": [],
+    "clue": "S4E7: what Matsson calls Greg at the election-eve party."
+   },
+   {
+    "a": "Kelly",
+    "alt": [],
+    "clue": "S4E9: Caroline, unsure of Logan's former assistant."
+   }
+  ],
+  "ordered": false,
+  "note": "A wrong or invented first name used for a real character. Near-miss: in the S1E1 helicopter, as his stroke starts, Logan says 'So so Kelly, uh Who's Kelly?' and nobody knows who he means."
+ },
+ {
+  "k": "list",
+  "id": "x-surname-puns",
+  "ep": null,
+  "title": "Surnames, mangled",
+  "prompt": "Real surnames get twisted into jokes: twice the cruise whistleblower's, and once each a senator's, Caroline's groom's, Tom and Shiv's unborn child's and Kendall's. Name the twisted forms.",
+  "items": [
+   {
+    "a": "Mr. Weaselman",
+    "alt": [
+     "Weaselman"
+    ],
+    "clue": "S2E8: the threat/offer goes to him."
+   },
+   {
+    "a": "Jim Weasel",
+    "alt": [
+     "Weasel"
+    ],
+    "clue": "S2E9: thrown overboard as a 'bad apple'."
+   },
+   {
+    "a": "Senator Beavis",
+    "alt": [
+     "Beavis"
+    ],
+    "clue": "S1E9, Roman: Gil's surname with one extra letter."
+   },
+   {
+    "a": "Peter Onion",
+    "alt": [
+     "Peter Onions"
+    ],
+    "clue": "S3E6 and S3E8: a vegetable in place of a Munion."
+   },
+   {
+    "a": "A Wambsgland",
+    "alt": [
+     "Wambsgland"
+    ],
+    "clue": "S4E9, a brother on Shiv's pregnancy news: what she is 'having'."
+   },
+   {
+    "a": "Oedipus Roy",
+    "alt": [],
+    "clue": "S2E4, Rhea on first meeting Kendall: Sophocles' king, renamed."
+   }
+  ],
+  "ordered": false,
+  "note": "Jokes built on a real character's surname. 'Weissel, the weasel' is an epithet rather than a new name, and 'Beavis and Crackhead' (S2E2, Tom and Greg) twists a cartoon, not a surname."
+ },
+ {
+  "k": "list",
+  "id": "x-medics",
+  "ep": null,
+  "title": "Named medics",
+  "prompt": "Which doctors and therapists are named as treating, or being recommended to treat, members of the Roy family?",
+  "items": [
+   {
+    "a": "Aziz Kahn",
+    "alt": [
+     "Kahn"
+    ],
+    "clue": "S1E2: PJ's choice, from the Mayo Clinic."
+   },
+   {
+    "a": "Ann Wieman",
+    "alt": [
+     "Wieman"
+    ],
+    "clue": "S1E2: Sarah's choice, from NYU."
+   },
+   {
+    "a": "Dr. Judith",
+    "alt": [
+     "Judith"
+    ],
+    "clue": "S1E2: addressed at the hospital as the family demands more; in S4E3 Kendall wants 'that lazy fucking bastard' on the line."
+   },
+   {
+    "a": "Alon Parfit",
+    "alt": [
+     "Parfit"
+    ],
+    "clue": "S1E7: runs the family session at Connor's ranch."
+   },
+   {
+    "a": "Sharon Hasford",
+    "alt": [
+     "Dr. Hasford",
+     "Hasford",
+     "Sharon"
+    ],
+    "clue": "S4E4: calls Shiv about her next scan."
+   }
+  ],
+  "ordered": false,
+  "note": "Doctors or therapists named as treating, or proposed for, a Roy. Unnamed: the S3E5 doctor, Kendall's therapist, and Davina, who books Shiv's scan."
+ },
+ {
+  "k": "list",
+  "id": "x-full-names",
+  "ep": null,
+  "title": "Full names",
+  "prompt": "Six characters known by short forms are, at least once, addressed by their full first names: Shiv, Greg, Stewy, Nate, Nan Pierce and Mo. What are the full forms?",
+  "items": [
+   {
+    "a": "Siobhan",
+    "alt": [],
+    "clue": "Shiv; Caroline and Logan use it."
+   },
+   {
+    "a": "Gregory",
+    "alt": [],
+    "clue": "Greg; Tom's 'my chief of staff' greeting in S3E3, among others."
+   },
+   {
+    "a": "Stewart",
+    "alt": [],
+    "clue": "Stewy; Logan uses it in S1E4."
+   },
+   {
+    "a": "Nathaniel",
+    "alt": [],
+    "clue": "Nate; Shiv in S1E3, Tom in S4E7."
+   },
+   {
+    "a": "Nancy",
+    "alt": [],
+    "clue": "Nan Pierce; at Argestes in S2E6."
+   },
+   {
+    "a": "Lester",
+    "alt": [],
+    "clue": "Mo; 'His name's not Mo' in S2E4."
+   }
+  ],
+  "ordered": true,
+  "note": "The six full first names. Nice detail: in S2E6 'You wear it, Nancy' is Rhea teasing Logan; the real Nancy is Logan's greeting to Nan Pierce later that episode."
+ },
+ {
+  "k": "list",
+  "id": "x-childhood-settings",
+  "ep": null,
+  "title": "Childhood settings",
+  "prompt": "Stories from the Roy children's childhoods keep surfacing. Where were they set?",
+  "items": [
+   {
+    "a": "Cheltenham",
+    "alt": [
+     "Laundry room in Cheltenham"
+    ],
+    "clue": "S1E8: the laundry room where Roman says he was caged."
+   },
+   {
+    "a": "St. Andrews",
+    "alt": [
+     "St Andrews"
+    ],
+    "clue": "S1E8: where Roman says Logan sent him away (Connor corrects: military school)."
+   },
+   {
+    "a": "Gustav",
+    "alt": [
+     "Gstaad"
+    ],
+    "clue": "S2E1: where Roman was beaten with a slipper for ordering lobster (caption spelling)."
+   },
+   {
+    "a": "Montana",
+    "alt": [],
+    "clue": "S3E3: Roman's fly-fishing memory."
+   },
+   {
+    "a": "Bali",
+    "alt": [],
+    "clue": "S3E9: the water-pistol incident."
+   },
+   {
+    "a": "Bridgehampton",
+    "alt": [
+     "Candy Kitchen"
+    ],
+    "clue": "S4E10: the sweet shop where Kendall says he was promised the company at seven."
+   }
+  ],
+  "ordered": false,
+  "note": "Named places where a specific Roy childhood incident happened. Near-miss: the English house in S1E9 that Caroline 'wouldn't even let us look at' as kids is never named."
+ },
+ {
+  "k": "list",
+  "id": "x-candidates-s3s4",
+  "ep": null,
+  "title": "Who wants the White House",
+  "prompt": "In seasons 3 and 4, who is floated, courted or runs as a candidate for president?",
+  "items": [
+   {
+    "a": "Dave Boyer",
+    "alt": [
+     "Boyer"
+    ],
+    "clue": "The sitting vice president, first in line at the summit."
+   },
+   {
+    "a": "Rick Salgado",
+    "alt": [
+     "Salgado"
+    ],
+    "clue": "Promises Shiv a CEO job in return for the nod."
+   },
+   {
+    "a": "Jeryd Mencken",
+    "alt": [
+     "Mencken"
+    ],
+    "clue": "The congressman Logan anoints at the summit."
+   },
+   {
+    "a": "Daniel Jimenez",
+    "alt": [
+     "Jimenez"
+    ],
+    "clue": "His opponent on election night."
+   },
+   {
+    "a": "Connor Roy",
+    "alt": [
+     "Connor"
+    ],
+    "clue": "Holding at one percent and paying for it."
+   }
+  ],
+  "ordered": false,
+  "note": "Presidential hopefuls in seasons 3 and 4. Gil Eavis appears in season 4 only on the Jimenez side, never as a candidate himself."
+ },
+ {
+  "k": "list",
+  "id": "x-shiv-by-siblings",
+  "ep": null,
+  "title": "Shiv, by her siblings",
+  "prompt": "What do Shiv's brothers call her? Give every nickname or mock title a sibling uses for her.",
+  "items": [
+   {
+    "a": "Firecrotch",
+    "alt": [],
+    "clue": "S2E2, Roman: a hair-colour insult."
+   },
+   {
+    "a": "Malala Roy",
+    "alt": [],
+    "clue": "S2E7, Roman: a teenage activist, with the family surname."
+   },
+   {
+    "a": "Shivan",
+    "alt": [],
+    "clue": "S3E2: a cross between her two names."
+   },
+   {
+    "a": "El Presidente",
+    "alt": [],
+    "clue": "S3E3, Roman: a Latin-American head of state."
+   },
+   {
+    "a": "Madam Secretary",
+    "alt": [],
+    "clue": "S3E5, Connor: a cabinet title."
+   },
+   {
+    "a": "Carrot top",
+    "alt": [],
+    "clue": "S3E7, Roman: another hair-colour jab."
+   },
+   {
+    "a": "Yummy dummy Demmy",
+    "alt": [
+     "The yummy, dummy Demmy"
+    ],
+    "clue": "S4E1, Kendall: a rhyming jab at her politics."
+   },
+   {
+    "a": "Shiv the Shiv",
+    "alt": [],
+    "clue": "S4E9, Kendall: 'the Roy Boys versus ...'"
+   },
+   {
+    "a": "Pinky",
+    "alt": [],
+    "clue": "S4E5, a brother, weighing whether to bring her in on tanking the deal: their father's pet name for her."
+   },
+   {
+    "a": "Shivy",
+    "alt": [
+     "Shivvy"
+    ],
+    "clue": "S3E1, Kendall, three times over on the phone: a pet form of her name."
+   }
+  ],
+  "ordered": false,
+  "note": "Nicknames and mock titles her brothers use. Logan's 'Pinky' counts because the brothers borrow it after his death."
+ },
+ {
+  "k": "list",
+  "id": "x-pre-words",
+  "ep": null,
+  "title": "Pre-everything",
+  "prompt": "Characters keep bolting a three-letter prefix onto words that don't normally take it. Name the coinages.",
+  "items": [
+   {
+    "a": "Preekend",
+    "alt": [],
+    "clue": "S1E1: the day before the weekend, when an office wants poll numbers."
+   },
+   {
+    "a": "Pre-met",
+    "alt": [
+     "Pre-meet"
+    ],
+    "clue": "S2E3: an introductory encounter before the real meeting."
+   },
+   {
+    "a": "Pre-fuck party",
+    "alt": [],
+    "clue": "S4E1: what Kerry insists Logan's birthday is not."
+   },
+   {
+    "a": "Pre-grieved",
+    "alt": [],
+    "clue": "S4E4 and S4E9: mourning done in advance."
+   },
+   {
+    "a": "Pre-tired",
+    "alt": [],
+    "clue": "S4E7: exhaustion in advance, on election eve."
+   },
+   {
+    "a": "Pre-poop",
+    "alt": [
+     "Pre-pooped"
+    ],
+    "clue": "S1E3, Greg defends eating food out of a dog-waste bag: it's not as if they ... them."
+   },
+   {
+    "a": "Pre-rationalize",
+    "alt": [
+     "Prerationalize"
+    ],
+    "clue": "S1E8, at the bachelor party, to Tom weighing whether to ask for 'a handy': don't justify it in advance."
+   }
+  ],
+  "ordered": false,
+  "note": "'Pre-' bolted on where English doesn't normally put it. Left out as ordinary formations: pre-election, pre-ball, pre-board, pre-shareholder meet, prenup."
+ },
+ {
+  "k": "list",
+  "id": "x-has-been-brands",
+  "ep": null,
+  "title": "Faded brands",
+  "prompt": "Which real-world tech and media has-beens are name-checked as shorthand for obsolescence or failure?",
+  "items": [
+   {
+    "a": "Kodak",
+    "alt": [],
+    "clue": "S2E1: once trading at about a hundred dollars."
+   },
+   {
+    "a": "MySpace",
+    "alt": [],
+    "clue": "S2E6: what syphilis is 'very much' of STDs."
+   },
+   {
+    "a": "Napster",
+    "alt": [],
+    "clue": "S2E6: a joking guess at Kendall's big secret."
+   },
+   {
+    "a": "Blockbuster",
+    "alt": [],
+    "clue": "S3E8: Shiv's nightmare dial-up corporation."
+   },
+   {
+    "a": "Betamax",
+    "alt": [],
+    "clue": "S1E8 ('Mr. ...', Roman to Greg) and S3E6 (ATN conceding to Mencken: 'You're fucking 6G, and we're ...')."
+   },
+   {
+    "a": "AOL",
+    "alt": [],
+    "clue": "S4E7: Matsson's '-era' put-down of legacy media."
+   },
+   {
+    "a": "Xerox",
+    "alt": [
+     "Xerox machines"
+    ],
+    "clue": "S2E2, Roman on how behind the times Logan is: he still has a plant in the Philippines making these machines."
+   }
+  ],
+  "ordered": false,
+  "note": "Defunct or faded tech and media brands used as put-downs or warnings. Near-misses: Pan-American in Shiv's 'Waystar-Blockbuster Video dial-up' nightmare is an airline, and Toys 'R' Us only feeds a 'Cover Up R Us' pun."
+ },
+ {
+  "k": "list",
+  "id": "x-greg-money",
+  "ep": null,
+  "title": "Greg's money",
+  "prompt": "Follow the money in Greg's life. Give the sums tied to his cash, his budget, a debt, his inheritance and his salary.",
+  "items": [
+   {
+    "a": "$14",
+    "alt": [
+     "14",
+     "Fourteen dollars"
+    ],
+    "clue": "S1E2: the cab fare he can't cover at Logan's building."
+   },
+   {
+    "a": "$20",
+    "alt": [
+     "20",
+     "Twenty bucks"
+    ],
+    "clue": "S1E2: about what he has left, he tells his mother."
+   },
+   {
+    "a": "$80 a day",
+    "alt": [
+     "80",
+     "$80"
+    ],
+    "clue": "S1E3: his youth-hostel budget."
+   },
+   {
+    "a": "$250 million",
+    "alt": [
+     "A quarter of a billion",
+     "250 million"
+    ],
+    "clue": "S2E8/S2E9: the inheritance he stands to lose, then turns down."
+   },
+   {
+    "a": "$40,000",
+    "alt": [
+     "40k",
+     "40,000"
+    ],
+    "clue": "S3E3: what he's asked to transfer for the watch."
+   },
+   {
+    "a": "$200,000",
+    "alt": [
+     "200K",
+     "200,000"
+    ],
+    "clue": "S4E10: the salary Tom mocks."
+   },
+   {
+    "a": "$5 million",
+    "alt": [
+     "5 million",
+     "Five million"
+    ],
+    "clue": "S2E9: what his mother says Ewan will leave him 'anyway' after he turns down the big one; Connor calls it a nightmare amount."
+   }
+  ],
+  "ordered": false,
+  "note": "Sums of Greg's own money, held, spent, owed, inherited or earned. Left out: deal figures he only hears, and the 'buck' prize of S4E1."
+ },
+ {
+  "k": "list",
+  "id": "x-cheeses",
+  "ep": null,
+  "title": "Cheese board",
+  "prompt": "Which cheeses are named in the series?",
+  "items": [
+   {
+    "a": "American cheese",
+    "alt": [],
+    "clue": "S1E9: Gil's image for what he's holding in a knife fight."
+   },
+   {
+    "a": "Brie",
+    "alt": [],
+    "clue": "S2E1: where the dead cheesemonger left something, by Logan's account."
+   },
+   {
+    "a": "Feta",
+    "alt": [
+     "Domestic feta"
+    ],
+    "clue": "S2E9: 'a smirking block of domestic ...', of Tom."
+   },
+   {
+    "a": "Ricotta",
+    "alt": [],
+    "clue": "S3E8: Shiv on Roman's anatomy."
+   },
+   {
+    "a": "Mozzarella",
+    "alt": [],
+    "clue": "S3E8: Logan makes Iverson try it."
+   },
+   {
+    "a": "String cheese",
+    "alt": [],
+    "clue": "S4E2: how someone threatens to take apart whoever is hiding a fake focus group."
+   }
+  ],
+  "ordered": false,
+  "note": "Named cheese varieties. Plain 'cheese', Peter's 'special cheese' and 'heavily refrigerated cheeses' don't count."
+ },
+ {
+  "k": "list",
+  "id": "x-wines",
+  "ep": null,
+  "title": "Wine list",
+  "prompt": "Leaving champagne aside, which wines are named by grape, region or style?",
+  "items": [
+   {
+    "a": "Burgundy",
+    "alt": [],
+    "clue": "S2E3: in Connor's 'smoothie'; S2E10: a full bottle at breakfast."
+   },
+   {
+    "a": "Port",
+    "alt": [],
+    "clue": "S2E5: what Connor and Maxim cracked open."
+   },
+   {
+    "a": "Pinot",
+    "alt": [
+     "Pinot noir"
+    ],
+    "clue": "S2E7: someone is going to supply the name of a good one."
+   },
+   {
+    "a": "Merlot",
+    "alt": [],
+    "clue": "S2E10: the 'waterboard' Roman endured at lunch."
+   },
+   {
+    "a": "Rioja",
+    "alt": [],
+    "clue": "S3E4: Connor won't spit it out on camera."
+   },
+   {
+    "a": "Spätburgunder",
+    "alt": [
+     "Spatburgunder"
+    ],
+    "clue": "S3E6: Tom's 'our vineyard' bottle."
+   },
+   {
+    "a": "Chablis",
+    "alt": [],
+    "clue": "S3E7: three glasses 'if you're feeling naughty'."
+   },
+   {
+    "a": "Prosecco",
+    "alt": [],
+    "clue": "S3E8: fizzing away like a cheap bottle of it."
+   },
+   {
+    "a": "Malbec",
+    "alt": [],
+    "clue": "S4E7: what the weekend morons drink."
+   }
+  ],
+  "ordered": false,
+  "note": "Wines named by grape, region or style, champagne aside. Left out: vin ordinaire, plain red and white wine, and 'port out, starboard home'."
+ },
+ {
+  "k": "list",
+  "id": "x-magazines",
+  "ep": null,
+  "title": "On the newsstand",
+  "prompt": "Which real magazines are named?",
+  "items": [
+   {
+    "a": "Vanity Fair",
+    "alt": [],
+    "clue": "S1E4: Tom's mom's copies; S3E5: save it for them."
+   },
+   {
+    "a": "The Lampoon",
+    "alt": [
+     "Harvard Lampoon",
+     "Lampoon"
+    ],
+    "clue": "S1E4: Kendall was once its 'king'."
+   },
+   {
+    "a": "New York Magazine",
+    "alt": [],
+    "clue": "S2E6: working on the big cruise piece."
+   },
+   {
+    "a": "The Atlantic",
+    "alt": [
+     "Atlantic"
+    ],
+    "clue": "S2E9: the 'domestic feta' line comes from it."
+   },
+   {
+    "a": "Forbes",
+    "alt": [],
+    "clue": "S3E9: Tom leaves Monopoly for its profile piece."
+   },
+   {
+    "a": "The Economist",
+    "alt": [
+     "Economist"
+    ],
+    "clue": "S4E1: part of The Hundred's pitch; S4E5: Greg read a great article in it."
+   },
+   {
+    "a": "The New Yorker",
+    "alt": [
+     "New Yorker"
+    ],
+    "clue": "S4E1: also part of The Hundred's pitch."
+   },
+   {
+    "a": "National Review",
+    "alt": [
+     "The National Review"
+    ],
+    "clue": "S3E6, at the summit: the 2012 issue Salgado supposedly memorizes and recites back as policy."
+   }
+  ],
+  "ordered": false,
+  "note": "Real magazines named in dialogue. Left out: 'Fortune 500' (a ranking, not the magazine), Politico, Bloomberg, Vice and the fictional 'Toxic Male Monthly'."
+ },
+ {
+  "k": "list",
+  "id": "x-tom-on-tom-elsewhere",
+  "ep": null,
+  "title": "Tom on Tom, elsewhere",
+  "prompt": "Away from his season 3 prison-fear spiral, how does Tom describe himself?",
+  "items": [
+   {
+    "a": "A little boy from St. Paul",
+    "alt": [
+     "Little boy from St. Paul"
+    ],
+    "clue": "S1E4: going to the RECNY ball 'with the most beautiful gal'."
+   },
+   {
+    "a": "Tom Roy",
+    "alt": [],
+    "clue": "S1E9: his offered married name."
+   },
+   {
+    "a": "The patsy",
+    "alt": [
+     "Patsy"
+    ],
+    "clue": "S2E9: after his first day in front of the senators."
+   },
+   {
+    "a": "The meat in the sandwich",
+    "alt": [
+     "Meat in the sandwich"
+    ],
+    "clue": "S2E9: Gerri is 'the bulletproof monk'; he is this."
+   },
+   {
+    "a": "Father Sexmas",
+    "alt": [],
+    "clue": "S4E7: bringing Shiv hot, fresh polling."
+   },
+   {
+    "a": "A piece of dirt",
+    "alt": [
+     "Piece of dirt"
+    ],
+    "clue": "S2E5, at the Pierces' dinner, told he finds other people's integrity an affront: his sarcastic thank-you."
+   },
+   {
+    "a": "A casket wheelman",
+    "alt": [
+     "Casket wheelman",
+     "Wheelman"
+    ],
+    "clue": "S4E9, to Greg before the funeral: his job, 'front right'."
+   },
+   {
+    "a": "A grinder",
+    "alt": [
+     "Grinder"
+    ],
+    "clue": "S4E10, asked by Matsson who he is 'on a hang level': he does it because he worries."
+   }
+  ],
+  "ordered": false,
+  "note": "Tom's own descriptions of himself outside S3E4. Not his: Logan's 'Cunt of Monte Cristo' (S2E3) and Matsson's 'pain sponge' (S4E10)."
+ }
+]

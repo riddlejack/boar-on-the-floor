@@ -1,0 +1,396 @@
+[
+ {
+  "k": "poorly",
+  "id": "c-tom",
+  "who": {
+   "a": "Tom Wambsgans",
+   "alt": [
+    "Tom",
+    "Wambsgans",
+    "Tommy"
+   ]
+  },
+  "text": "An infielder's namesake eventually takes out three at once.",
+  "why": "Bill Wambsganss turned the only unassisted triple play in World Series history, in 1920. Tom Wambsgans finishes the series having beaten all three siblings to the chair.",
+  "level": 1,
+  "hint": "Shares his surname with the only man to turn an unassisted triple play in a World Series."
+ },
+ {
+  "k": "poorly",
+  "id": "c-kendall",
+  "who": {
+   "a": "Kendall Roy",
+   "alt": [
+    "Kendall",
+    "Ken",
+    "Kenny",
+    "Roy"
+   ]
+  },
+  "text": "Has a complicated relationship with water.",
+  "why": "The car in the water at Shiv's wedding; face down on a pool float in Tuscany; floating in the sea in the last season; the final shot, staring at the water in Battery Park.",
+  "level": 1,
+  "hint": "A car in a lake, a pool float in Tuscany, the sea off California, and a bench by the river."
+ },
+ {
+  "k": "poorly",
+  "id": "c-logan",
+  "who": {
+   "a": "Logan Roy",
+   "alt": [
+    "Logan",
+    "Roy",
+    "Dad",
+    "Logan Roy"
+   ]
+  },
+  "text": "Holds medals from wars he never attended.",
+  "why": "Never served / out of respect = at Thanksgiving Logan shows off his medal collection; Ewan: 'He never served', Logan: 'I collect 'em out of respect.' Au pair = before the charity ball Roman tells Frank that Logan 'didn't apologize when he hit our au pair with his car. \"It was her fault for being too short,\" he said.'",
+  "level": 1,
+  "hint": "Man who never served collects war medals out of respect, and once hit the au pair with his car, saying she was too short."
+ },
+ {
+  "k": "poorly",
+  "id": "c-greg",
+  "who": {
+   "a": "Greg Hirsch",
+   "alt": [
+    "Greg",
+    "Gregory",
+    "Hirsch",
+    "Cousin Greg",
+    "Greg the Egg"
+   ]
+  },
+  "text": "A career built on duplicate paperwork.",
+  "why": "Sent to shred the cruises files in season one, Greg keeps copies. They buy him Kendall's ear, a Senate seat at the witness table and his standing with Tom.",
+  "level": 1,
+  "hint": "Told to destroy the cruises documents, he keeps copies, and trades on them for years."
+ },
+ {
+  "k": "poorly",
+  "id": "c-gerri",
+  "who": {
+   "a": "Gerri Kellman",
+   "alt": [
+    "Gerri",
+    "Kellman",
+    "Gerri Bear"
+   ]
+  },
+  "text": "Godmother to one heir, correspondent of another.",
+  "why": "Gerri is Shiv's godmother, and the person Roman keeps sending pictures of himself.",
+  "level": 1,
+  "hint": "Shiv's godmother, and the unwilling recipient of Roman's photographs."
+ },
+ {
+  "k": "poorly",
+  "id": "c-karl",
+  "who": {
+   "a": "Karl Muller",
+   "alt": [
+    "Karl",
+    "Muller"
+   ]
+  },
+  "text": "No man is an island, but this one is buying half of one.",
+  "why": "Sandwich = fleeing Kendall's press conference: 'Where's Karl?' 'He really feels he needs a sandwich.' Island = at Logan's wake Karl wants his package: 'I am halfway in on a Greek island with my brother-in-law.'",
+  "level": 2,
+  "hint": "Finance chief holds up an escape because he feels he needs a sandwich; his exit plan is a half-stake in an island with his brother-in-law."
+ },
+ {
+  "k": "poorly",
+  "id": "c-hugo",
+  "who": {
+   "a": "Hugo Baker",
+   "alt": [
+    "Hugo",
+    "Baker"
+   ]
+  },
+  "text": "The only Boss in the building who isn't one.",
+  "why": "Hugo, as in Hugo Boss. Waystar's communications man is at everyone's disposal, most abjectly Kendall's after the funeral.",
+  "level": 2,
+  "hint": "Shares a first name with a fashion house; takes orders from everybody."
+ },
+ {
+  "k": "poorly",
+  "id": "c-frank",
+  "who": {
+   "a": "Frank Vernon",
+   "alt": [
+    "Frank",
+    "Vernon",
+    "Franky"
+   ]
+  },
+  "text": "Turns down the chair by casting himself as an extra in a poem.",
+  "why": "With Logan in hospital, Frank is offered the chair and declines with Prufrock: 'an attendant lord'.",
+  "level": 2,
+  "hint": "Offered the chairmanship the day after being fired, he declines by quoting T. S. Eliot."
+ },
+ {
+  "k": "poorly",
+  "id": "c-stewy",
+  "who": {
+   "a": "Stewy Hosseini",
+   "alt": [
+    "Stewy",
+    "Hosseini",
+    "Stewart"
+   ]
+  },
+  "text": "Touts for fares among billionaires.",
+  "why": "Burger = lunch with Kendall in the first season: 'if you eat it fast enough it actually burns off the calories. It's like a loophole.' Cab = the night before the GoJo vote he pulls up on the siblings: 'Oh, you guys want a taxicab ride?... Flat rate. I'll give you good price.'",
+  "level": 2,
+  "hint": "Investor believes eating a burger fast enough burns off the calories, and greets old friends posing as a cab driver offering a flat rate."
+ },
+ {
+  "k": "poorly",
+  "id": "c-kerry",
+  "who": {
+   "a": "Kerry Castellabate",
+   "alt": [
+    "Kerry",
+    "Castellabate"
+   ]
+  },
+  "text": "Held back, a focus group finds, by the arms.",
+  "why": "Arms = after her ATN anchor audition Greg passes on the focus group: 'the arms aren't right, you know, or they're a little un-TV.' Funeral = arriving at Logan's funeral: 'my friend, who's a lawyer 'cause I thought that there might be an issue in terms of entry.'",
+  "level": 2,
+  "hint": "Assistant told a focus group found her arms a little un-TV brings a lawyer friend to a funeral in case entry is an issue."
+ },
+ {
+  "k": "poorly",
+  "id": "c-matsson",
+  "who": {
+   "a": "Lukas Matsson",
+   "alt": [
+    "Matsson",
+    "Lukas",
+    "Lukas Matsson"
+   ]
+  },
+  "text": "Sleeps on the floor pending further research.",
+  "why": "Camping mat = at his lakeside house during Caroline's wedding: 'I'm sleeping on a camping mat on the floor until I get a deep dive on the best mattress in the world.' Blood = at the Norway retreat he tells Shiv that after a break-up 'I sent her some of my blood. A half-a-liter frozen blood brick... I just kept doing it.' (The ex is Ebba.)",
+  "level": 2,
+  "hint": "Man sleeps on a camping mat until he has researched the world's best mattress, and sent an ex-girlfriend bricks of his own frozen blood."
+ },
+ {
+  "k": "poorly",
+  "id": "c-ewan",
+  "who": {
+   "a": "Ewan Roy",
+   "alt": [
+    "Ewan",
+    "Roy"
+   ]
+  },
+  "text": "Once audited a sibling's birdwatching.",
+  "why": "Noodles = at Thanksgiving: 'I see them at the place I go for noodles... And I'm embarrassed.' Bird log = in Dundee Logan says 'I used to keep a log of the birds I'd see. Your grandpa would go through it and scrub out the ones he didn't believe I'd seen.'",
+  "level": 2,
+  "hint": "Man who sees his brother's channels only where he goes for noodles once crossed out the bird sightings he doubted in his brother's boyhood log."
+ },
+ {
+  "k": "poorly",
+  "id": "c-rhea",
+  "who": {
+   "a": "Rhea Jarrell",
+   "alt": [
+    "Rhea",
+    "Jarrell"
+   ]
+  },
+  "text": "Named for a flightless bird; the tenure never gets off the ground.",
+  "why": "Resignation = at the Argestes conference Nan Pierce: 'I would like your resignation.' Funeral = at Logan's 50-years dinner in Dundee a toast, probably Connor's: 'Shout out to Rhea for planning a wonderful funeral. I mean, memorial.' Named = Logan appoints her CEO before the Senate hearing; on the yacht 'Rhea's out' and 'Rhea isn't coming in.'",
+  "level": 2,
+  "hint": "Chief executive asked for her resignation by one media family is named to run its rival, thanked for planning a wonderful funeral, and never starts."
+ },
+ {
+  "k": "poorly",
+  "id": "c-caroline",
+  "who": {
+   "a": "Caroline Collingwood",
+   "alt": [
+    "Caroline",
+    "Collingwood",
+    "Lady Caroline",
+    "Mother"
+   ]
+  },
+  "text": "Is revolted by one part of the human face.",
+  "why": "Egg = greeting Greg at Shiv's wedding: 'You're Greg the Egg! When you were born you looked like a little misshapen egg.' Pigeon = the Dodds-visit trip to England: 'There's quite a lot of shot in the pigeon, so mind how you go.' Eyes = the day after the funeral: 'There's something about eyes... blobs of jelly rolling around in your head.'",
+  "level": 2,
+  "hint": "Mother recalls a young relative looked like a misshapen egg at birth, serves pigeon full of lead shot, and finds eyes revolting."
+ },
+ {
+  "k": "poorly",
+  "id": "c-mencken",
+  "who": {
+   "a": "Jeryd Mencken",
+   "alt": [
+    "Mencken",
+    "Jeryd",
+    "Jeryd Mencken"
+   ]
+  },
+  "text": "A victory message that could be mistaken for sexting.",
+  "why": "Borrow = in Logan's bathroom at the Virginia conference Roman asks about fascism: 'St. Augustine, Thomas Aquinas, Schumacher. I'll borrow from anyone... if Franco or H or Travis Bickle had a good pitch.' Text = election night, Roman: 'I have got eggplant, eggplant, flag from Mencken.'",
+  "level": 2,
+  "hint": "Politician willing to borrow from a saint, a dictator or a fictional taxi driver sends an election-night text reading eggplant, eggplant, flag."
+ },
+ {
+  "k": "poorly",
+  "id": "c-karolina",
+  "who": {
+   "a": "Karolina Novotney",
+   "alt": [
+    "Karolina",
+    "Novotney"
+   ]
+  },
+  "text": "Starts the announcement before the event has finished.",
+  "why": "On the plane in the wedding-day episode, while 'They're still pumping on him', Karolina says 'it might be smart for us to start putting together a timeline. And also, I've been drawing up, just in case... a contact list.'",
+  "level": 2,
+  "hint": "Head of communications proposes a timeline and drafts a contact list, just in case, while a man is still receiving CPR a few feet away."
+ },
+ {
+  "k": "poorly",
+  "id": "c-jess",
+  "who": {
+   "a": "Jess Jordan",
+   "alt": [
+    "Jess",
+    "Jordan"
+   ]
+  },
+  "text": "Duties include a rabbit's hydration.",
+  "why": "Bones = after the press conference, Logan negotiates through her: 'He's going to grind up your bones to make his bread.' Rabbit = Kendall has bought Iverson a giant rabbit: 'Rabbit-cam, for the kids', then at the airport 'Just make sure the rabbit has water.' 'Yeah.'",
+  "level": 2,
+  "hint": "Assistant relays a threat to grind her employer's bones to make bread, and is later asked to make sure a rabbit has water."
+ },
+ {
+  "k": "poorly",
+  "id": "c-lawrence",
+  "who": {
+   "a": "Lawrence Yee",
+   "alt": [
+    "Lawrence",
+    "Yee"
+   ]
+  },
+  "text": "Calls his buyers bloated dinosaurs, then is eaten by one.",
+  "why": "Dinosaurs = in the pilot he throws Kendall out as 'a bunch of bloated dinosaurs', then accepts the 140 offer. Beehive = 'they have their own beehive upstairs.' Dismissal = Kendall guts Vaulter on Logan's orders while Lawrence protests: 'Because your dad told you to?'",
+  "level": 2,
+  "hint": "Founder whose company keeps a beehive upstairs sells it to people he called bloated dinosaurs, then watches them dismiss the staff."
+ },
+ {
+  "k": "poorly",
+  "id": "c-mondale",
+  "who": {
+   "a": "Mondale",
+   "alt": [
+    "Mondale",
+    "the dog"
+   ]
+  },
+  "text": "Named for a vice president; loyal to half the ticket.",
+  "why": "Good luck = on Tom's first day at corporate Tom supplies the dog's replies: 'Good luck, Tom!' 'Hope it goes well!' Hips = Tom and Shiv leave the Pierce dinner over the dog: 'We think it's arthritis. His hips.' Scent = at the start of season four Tom tells Shiv he no longer recognises her scent.",
+  "level": 3,
+  "hint": "Pet whose good-luck wishes are voiced by its owner, whose hips excuse a couple from dinner, and who stops recognising the wife's scent."
+ },
+ {
+  "k": "poorly",
+  "id": "c-andrew-dodds",
+  "who": {
+   "a": "Andrew Dodds",
+   "alt": [
+    "Andrew",
+    "Dodds",
+    "the waiter",
+    "Andrew Dodds"
+   ]
+  },
+  "text": "The severance outlasts the employee.",
+  "why": "At Shiv's wedding Logan has him thrown out for spilling a drink; he tells Kendall he was paid for the whole shift 'And a sweetener.' Driving, he jokes about kidnapping Kendall: a cow shed that's 'only got a corrugated iron roof, so it's gonna be fuckin' cold.' Moments later the car goes into the water.",
+  "level": 3,
+  "hint": "Waiter sent home with a full shift's pay and a sweetener jokes about keeping a guest in a cow shed with a corrugated iron roof."
+ },
+ {
+  "k": "poorly",
+  "id": "c-jonah",
+  "who": {
+   "a": "Jonah",
+   "alt": [
+    "Jonah"
+   ]
+  },
+  "text": "Loses a bet and becomes an ottoman.",
+  "why": "During the Ravenhead vetting episode Jonah lies under Tom's feet: 'We had a bet, Jonah lost.' At the Senate hearing Tom is asked whether he has ever 'used another human being as a footstool'.",
+  "level": 3,
+  "hint": "Junior news employee serves as his boss's footstool after losing a bet; a senator later asks the boss about the practice under oath."
+ },
+ {
+  "k": "poorly",
+  "id": "c-ravenhead",
+  "who": {
+   "a": "Mark Ravenhead",
+   "alt": [
+    "Ravenhead",
+    "Mark",
+    "Mark Ravenhead"
+   ]
+  },
+  "text": "His reading of a notorious book is revised from 'a couple of times' to 'skimmed'.",
+  "why": "In the protest episode it emerges he married in a chapel below the Eagle's Nest; 'His agent assures me that it was a coincidence, they were on vacation.' Vetted by Tom, he says he has read Mein Kampf 'a couple of times', then 'I skimmed it.'",
+  "level": 3,
+  "hint": "Broadcaster married, by coincidence, in a chapel below a dictator's mountain retreat, has read a certain book a couple of times, or skimmed it."
+ },
+ {
+  "k": "poorly",
+  "id": "c-sandi",
+  "who": {
+   "a": "Sandi Furness",
+   "alt": [
+    "Sandi",
+    "Furness"
+   ]
+  },
+  "text": "Speaks for her father, literally.",
+  "why": "At the shareholder-meeting negotiation Sandi demands the veto ('And veto right'), which the Roys refuse. When a call is announced as Sandi, Connor asks 'Which one?' 'The one who can talk.'",
+  "level": 3,
+  "hint": "Daughter negotiating for her father wants a veto over any family member becoming chief executive, and is told apart as the one who can talk."
+ },
+ {
+  "k": "poorly",
+  "id": "c-peter",
+  "who": {
+   "a": "Peter Munion",
+   "alt": [
+    "Peter",
+    "Munion",
+    "Peter Munion"
+   ]
+  },
+  "text": "His cheese is off-limits; his rejected crusts are what's for dinner.",
+  "why": "At Caroline's in the finale, Peter's cheese is not to be touched, and the frozen ends of the loaf he will not eat are served to her children: 'Peter doesn't like the knobbies, so I freeze them.'",
+  "level": 3,
+  "hint": "Groom who lost his flat over a salmon-smoking business; his wife freezes the ends of the loaf, which he does not like."
+ },
+ {
+  "k": "poorly",
+  "id": "c-comfry",
+  "who": {
+   "a": "Comfry Pellits",
+   "alt": [
+    "Comfry",
+    "Comfrey",
+    "Pellits"
+   ]
+  },
+  "text": "Asked to arrange a departure by jetpack.",
+  "why": "At Kendall's fortieth she tells Greg she has 'all these He-Man lunchboxes in my apartment, and I have to resell them on eBay', and she is 'working on a jetpack for him to leave through the retractable ceiling that takes 48 hours to move.'",
+  "level": 3,
+  "hint": "Publicist with cartoon-hero lunchboxes to resell from her apartment is asked for a jetpack exit through a ceiling that takes 48 hours to retract."
+ }
+]

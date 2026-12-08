@@ -1,0 +1,1579 @@
+{
+ "ep": "s04e04",
+ "title": "Honeymoon States",
+ "body": {
+  "start": 1,
+  "end": 1842
+ },
+ "facts": [
+  {
+   "id": "s04e04-f01",
+   "scene": "Cold open: the doctor's call",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Shiv's doctor phones with her test results and says someone from the practice will reach out to book her next scan. Who?",
+   "oblique": "On the morning after her father's death, Shiv's obstetrician says a colleague will be in touch to book the next scan. Name the colleague.",
+   "cryptic": "The day after the patriarch dies, his daughter gets a call about her pregnancy and is told a woman from the practice will reach out to make her next appointment. What is that woman's name?",
+   "answers": [
+    {
+     "a": "Davina"
+    }
+   ],
+   "grade": "exact",
+   "note": "The doctor signs off \"But I'm thinking of you at this time.\" Shiv's reply, \"Thanks, Sharon,\" is followed by the captions' shaky breath.",
+   "ev": "So, Davina will reach out"
+  },
+  {
+   "id": "s04e04-f02",
+   "scene": "Cold open: the doctor's call",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Shiv's doctor says an appointment will be made for her next scan. How many weeks?",
+   "oblique": "In the cold open, Shiv learns the pregnancy looks healthy and that her next scan is being booked. At how many weeks?",
+   "cryptic": "In the episode after the patriarch's death, his daughter learns her pregnancy looks healthy and that her next scan is being scheduled. At how many weeks?",
+   "answers": [
+    {
+     "a": "20 weeks",
+     "alt": [
+      "20",
+      "twenty",
+      "twenty weeks",
+      "20-week",
+      "20-week scan"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"So, Davina will reach out to make an appointment for your 20-week scan.\"",
+   "ev": "for your 20-week scan"
+  },
+  {
+   "id": "s04e04-f03",
+   "scene": "Cold open: the doctor's call",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Shiv's doctor talks about 'the journey we went on' after what the blood test showed. Which procedure was that journey?",
+   "oblique": "The obstetrician's good news concerns 'the journey we went on' after a worrying blood test. Which procedure does she name?",
+   "cryptic": "A pregnant daughter is told by phone that after a worrying blood test, 'the journey we went on' with one procedure has a good result. Which procedure?",
+   "answers": [
+    {
+     "a": "Amniocentesis",
+     "alt": [
+      "amnio",
+      "an amniocentesis"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Everything looks healthy.\" The doctor also checks: \"No spotting, no bleeding?\"",
+   "ev": "with the amniocentesis"
+  },
+  {
+   "id": "s04e04-f04",
+   "scene": "Hugo and Kendall",
+   "cat": "name",
+   "niche": 4,
+   "plain": "What is the name of Hugo's estranged daughter, who sold a block of Waystar stock just before the news of Logan's death went public?",
+   "oblique": "The PR man confides that his estranged daughter happened to sell company stock just before the death was announced. What is her name?",
+   "cryptic": "At the wake, a PR man admits his daughter sold company stock just before the death went public, and insists they barely talk. What is her name?",
+   "answers": [
+    {
+     "a": "Juliet"
+    }
+   ],
+   "grade": "exact",
+   "note": "She is the target of his opening voicemail (\"What you've done, Juliet, is you've taken a strap-on...\"). Asked about phone records, he says, \"I can't recollect.\"",
+   "ev": "relationship with Juliet, that's the sad fact"
+  },
+  {
+   "id": "s04e04-f05",
+   "scene": "Marcia receives mourners",
+   "cat": "line",
+   "niche": 4,
+   "plain": "In which language does Marcia first offer Kendall her condolences?",
+   "oblique": "Greeting Kendall at the door of the apartment, Logan's widow first offers condolences in which language?",
+   "cryptic": "Greeting her stepson at the door of the late patriarch's apartment, the widow first offers condolences in which language?",
+   "answers": [
+    {
+     "a": "French"
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Mes condoléances. Sorry for your loss.\" Kendall: \"Thank you. Uh, likewise.\"",
+   "ev": "Mes condoléances. Sorry for your loss."
+  },
+  {
+   "id": "s04e04-f06",
+   "scene": "Kendall and Shiv at the door",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Marcia claims she and Logan spoke intimately every evening. According to his calendar, how long is it since she had actually seen him?",
+   "oblique": "Logan's widow claims they spoke intimately every evening. Shiv says his calendar shows she hadn't seen him in how long?",
+   "cryptic": "A widow claims she and the patriarch spoke intimately every night; his daughter has checked his calendar. How long since the widow had seen him?",
+   "answers": [
+    {
+     "a": "Seven weeks",
+     "alt": [
+      "7 weeks",
+      "seven",
+      "7"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Says on his calendar. Intimate calls every night.\" The response: \"I think I might sue her for making me think of Dad doing phone sex.\"",
+   "ev": "in, like, seven weeks"
+  },
+  {
+   "id": "s04e04-f07",
+   "scene": "Kendall and Shiv at the door",
+   "cat": "line",
+   "niche": 5,
+   "plain": "Asked where Kerry is, one of the siblings nests her inside three things: Marcia's trunk, a sarcophagus, and what?",
+   "oblique": "Asked where Logan's girlfriend is, one of the siblings places her inside the widow's trunk, inside a sarcophagus, and inside what?",
+   "cryptic": "Asked where the dead man's girlfriend is, a sibling jokes she has been put in the widow's trunk, in a sarcophagus, and in what animal?",
+   "answers": [
+    {
+     "a": "An anaconda",
+     "alt": [
+      "anaconda",
+      "a snake",
+      "snake"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "In order: \"In Marcia's trunk. Inside an anaconda. Inside a sarcophagus.\" Marcia herself is \"the belle of the ball\". \"Death becomes her.\"",
+   "ev": "Inside an anaconda. Inside a sarcophagus."
+  },
+  {
+   "id": "s04e04-f08",
+   "scene": "Kendall and Shiv at the door",
+   "cat": "line",
+   "niche": 4,
+   "plain": "For some of them it's a sad day, says one of the siblings. What is it for others?",
+   "oblique": "At the wake, one of the siblings says that for some it's a sad day, but for others it's what?",
+   "cryptic": "As the family gathers the day after the patriarch's death, a sibling says that for some it's a sad day, but for others it's a three-word spectacle. What?",
+   "answers": [
+    {
+     "a": "Coronation Demolition Derby",
+     "alt": [
+      "coronation demolition derby",
+      "a Coronation Demolition Derby"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Followed by the practical question: the work call is at 11:00.",
+   "ev": "it's Coronation Demolition Derby"
+  },
+  {
+   "id": "s04e04-f09",
+   "scene": "Kendall and Shiv at the door",
+   "cat": "line",
+   "niche": 3,
+   "plain": "Roman wonders whether he's thought about his father's death so much that he has already done the grieving. What word does he coin?",
+   "oblique": "Roman explains his calm the day after the death by saying he may already have done the grieving in advance. What word does he coin?",
+   "cryptic": "The youngest son explains his calm the morning after his father's death with a coinage suggesting he did the mourning in advance. What word?",
+   "answers": [
+    {
+     "a": "Pre-grieved",
+     "alt": [
+      "pregrieved",
+      "pre-grieve",
+      "pre-grieving"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Shiv: \"Well, good for you... I don't believe you.\" Connor later: \"Roman has pre-grieved. Already gave at the office.\"",
+   "ev": "I've maybe pre-grieved"
+  },
+  {
+   "id": "s04e04-f10",
+   "scene": "Greg's condolences",
+   "cat": "name",
+   "niche": 4,
+   "plain": "Greg tells the siblings he has spoken to someone who will have a say at the board. Who?",
+   "oblique": "Greg tells his cousins he has spoken to a relative who will have a say in the board meeting. Which relative?",
+   "cryptic": "Offering condolences, the gangly cousin mentions he has spoken to a relative who will have a say at the board. Who?",
+   "answers": [
+    {
+     "a": "Ewan",
+     "alt": [
+      "Ewan Roy",
+      "his grandfather",
+      "grandpa"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Greg's opening, \"My guys. My lovely guys,\" gets Roman's reply: \"You need to get a new mommy. Okay? We're not your mommy.\"",
+   "ev": "Ewan and he'll have a say"
+  },
+  {
+   "id": "s04e04-f11",
+   "scene": "Not taking Matsson's call",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Letting Matsson's call ring out, one of the siblings worries that if they blurt something, he'll post it and they'll have sold Manhattan for what?",
+   "oblique": "Letting the Swedish founder's call ring out, a sibling worries that a careless word would end up on his socials and they'd have sold Manhattan for what?",
+   "cryptic": "Letting the Swedish buyer's call ring out, a sibling fears that one careless word would leave them having sold Manhattan for what?",
+   "answers": [
+    {
+     "a": "Glass beads",
+     "alt": [
+      "beads"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"We fucking blurt and he puts it on his socials, and suddenly we sold Manhattan for glass beads.\" The captions don't label who says it.",
+   "ev": "Manhattan for glass beads"
+  },
+  {
+   "id": "s04e04-f12",
+   "scene": "The old guard's huddle",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Pitching himself for interim CEO, Tom addresses Frank, Karl and Gerri as a senior group of very respected what?",
+   "oblique": "Pitching himself to the old guard, the son-in-law calls them a senior group of very respected what?",
+   "cryptic": "Putting his hat in the ring, the son-in-law flatters the company's old guard as a senior group of very respected what?",
+   "answers": [
+    {
+     "a": "Greybeards",
+     "alt": [
+      "graybeards",
+      "grey beards",
+      "gray beards"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"All I have ever personally asked is the chance to serve... if there's a ring, my hat's in, respectfully.\"",
+   "ev": "very respected greybeards"
+  },
+  {
+   "id": "s04e04-f13",
+   "scene": "The old guard's huddle",
+   "cat": "food",
+   "niche": 4,
+   "plain": "When Tom says he is sick with grief, what is he told to put down?",
+   "oblique": "When the son-in-law claims to be sick with grief, what is he told to put down because he's getting his melancholy everywhere?",
+   "cryptic": "When a man at the wake says he is sick with grief, he's told to put down what he's eating because he's getting his melancholy everywhere. What is it?",
+   "answers": [
+    {
+     "a": "A fish taco",
+     "alt": [
+      "fish taco",
+      "taco",
+      "that fish taco"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Well, you might wanna put down that fish taco. You're getting your melancholy everywhere.\" Tom: \"Very funny.\"",
+   "ev": "put down that fish taco"
+  },
+  {
+   "id": "s04e04-f14",
+   "scene": "The old guard's huddle",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Karl frames the board's negative case against Tom, 'as a friend'. Tom is a clumsy what whom no one trusts?",
+   "oblique": "The CFO offers, 'as a friend', the case against the son-in-law: he's a clumsy what whom no one trusts?",
+   "cryptic": "The finance chief frames the case against the son-in-law 'as a friend': the only man pulling for him is dead, and he's a clumsy what?",
+   "answers": [
+    {
+     "a": "Interloper",
+     "alt": [
+      "clumsy interloper"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "It continues: \"The only guy pulling for you is dead. And now, you're just married to the ex-boss' daughter. And she doesn't even like you.\"",
+   "ev": "clumsy interloper and no one trusts you"
+  },
+  {
+   "id": "s04e04-f15",
+   "scene": "The call to Matsson's phone",
+   "cat": "line",
+   "niche": 5,
+   "plain": "Roman explains to Oskar that they missed Lukas's call because he was rounding up which friends?",
+   "oblique": "Calling the Swedish founder back, Roman tells the deputy who picks up that he was busy rounding up which friends?",
+   "cryptic": "Phoning the buyer back, the youngest son tells the deputy who answers that he was rounding up which friends of his, who also wanted to say hi?",
+   "answers": [
+    {
+     "a": "His chimpanzee friends",
+     "alt": [
+      "chimpanzee friends",
+      "chimpanzees",
+      "my chimpanzee friends",
+      "chimps"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Oskar picks up \"on Lukas's phone\" and explains Lukas \"won't now\": it was \"last chance\" before the company strategy sesh.",
+   "ev": "rounding up my chimpanzee friends"
+  },
+  {
+   "id": "s04e04-f16",
+   "scene": "Greg and Marcia",
+   "cat": "insult",
+   "niche": 5,
+   "plain": "Marcia watches the mourners and says, 'See how they run.' Greg agrees they're scurrying like what?",
+   "oblique": "Logan's widow watches the mourners and remarks, 'See how they run.' Greg agrees they're scurrying like what?",
+   "cryptic": "The widow surveys the mourners and says 'See how they run'; the cousin chimes in that they're scurrying like what?",
+   "answers": [
+    {
+     "a": "Little rats",
+     "alt": [
+      "rats",
+      "like little rats"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Greg opens with \"I am so sorry for your loss\"; Marcia answers \"Thank you\" before the nursery-rhyme line.",
+   "ev": "Scurrying like little rats"
+  },
+  {
+   "id": "s04e04-f17",
+   "scene": "Connor buys the apartment",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Marcia says she'll be looking for between 60 and 70 million for the apartment. What figure does Connor offer that she accepts on the spot?",
+   "oblique": "The widow says she'd want between 60 and 70 million for the apartment. What price does the eldest son offer that she instantly accepts?",
+   "cryptic": "At a wake held in the dead man's apartment, his eldest son offers the widow a price for it and she says 'Done.' How much?",
+   "answers": [
+    {
+     "a": "$63 million",
+     "alt": [
+      "63 million",
+      "63",
+      "sixty-three",
+      "sixty-three million",
+      "63 million dollars"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The captions record both parties spitting before the handshake. Marcia later explains: \"it's pretty smart not to pay realtors fees.\"",
+   "ev": "between 60 and 70 million"
+  },
+  {
+   "id": "s04e04-f18",
+   "scene": "Frank and Karl and the paper",
+   "cat": "place",
+   "niche": 5,
+   "plain": "Karl says that if Gerri blocks him he wants his package, because he's halfway in on what with his brother-in-law?",
+   "oblique": "The CFO says if the general counsel blocks him he wants his package: he's halfway in on what with his brother-in-law?",
+   "cryptic": "The finance chief says that if the general counsel blocks him he wants out with his package, since he's halfway in on what with his brother-in-law?",
+   "answers": [
+    {
+     "a": "A Greek island",
+     "alt": [
+      "Greek island",
+      "an island",
+      "a Greek island"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "He also wonders aloud whether the paper might be \"flushed down a toilet by mistake\". Frank calls it \"speculating in a comic mode\".",
+   "ev": "I am halfway in on a Greek island"
+  },
+  {
+   "id": "s04e04-f19",
+   "scene": "Frank and Karl and the paper",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Shown Logan's paper of wishes, Gerri says it's up to the board who's next, so the paper is not what?",
+   "oblique": "Shown the patriarch's paper from the safe, the general counsel says the board decides, so the paper is not what?",
+   "cryptic": "Shown the dead man's handwritten wishes, a senior lawyer rules that since the board decides succession, the document is not what?",
+   "answers": [
+    {
+     "a": "Germane",
+     "alt": [
+      "not germane"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Karl points her to \"Paragraph three.\" Told they had joked it could fall in the toilet: \"Yes. Well, that is a very funny joke.\"",
+   "ev": "this is not germane"
+  },
+  {
+   "id": "s04e04-f20",
+   "scene": "The obituaries",
+   "cat": "org",
+   "niche": 5,
+   "plain": "Which paper's obituary photo shows Logan laughing in a way none of his children ever saw?",
+   "oblique": "Reviewing the obituaries, the eldest son asks if anyone ever saw their father laugh like he does in which paper's photo?",
+   "cryptic": "Going through the obituaries, the siblings are asked whether they ever saw their father laugh the way he does in one paper's photo. Which paper?",
+   "answers": [
+    {
+     "a": "The Globe",
+     "alt": [
+      "Globe"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The answer: \"Only if a hobo was on fire.\" Connor: \"Dad sounds amazing. I'd like to have met Dad.\"",
+   "ev": "You like the Globe photo?"
+  },
+  {
+   "id": "s04e04-f21",
+   "scene": "The obituaries",
+   "cat": "deed",
+   "niche": 4,
+   "plain": "The siblings decode the Courier's obituary. 'A complicated man' is translated as meaning Logan did what?",
+   "oblique": "Decoding one obituary, the siblings translate 'A complicated man' into a specific habit of their father's. What?",
+   "cryptic": "Decoding a newspaper obituary of their father, the siblings say 'a complicated man' means he did what to his staff?",
+   "answers": [
+    {
+     "a": "Threw phones at staff",
+     "alt": [
+      "threw phones",
+      "threw phones at people",
+      "threw phones at his staff"
+     ]
+    }
+   ],
+   "grade": "open",
+   "note": "\"You need a code book for this one.\" The rest of the key: national mood and 'man of his era' mean racist, 'business genius' means \"Never paid a penny in U.S. tax\".",
+   "ev": "Threw phones at staff"
+  },
+  {
+   "id": "s04e04-f22",
+   "scene": "Frank shows the siblings the paper",
+   "cat": "org",
+   "niche": 5,
+   "plain": "The paper naming Kendall was in the safe, filed between pieces on the first U.S. Virgin Islands reorganizations and which acquisition?",
+   "oblique": "The document naming the eldest of the second family was found in the safe between papers on a Virgin Islands reorganization and which acquisition?",
+   "cryptic": "A note naming the patriarch's chosen successor was found in his safe between papers on Caribbean reorganizations and which acquisition?",
+   "answers": [
+    {
+     "a": "Raymada",
+     "alt": [
+      "the Raymada acquisition",
+      "Raymada acquisition"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The executors date it to \"four years ago or so\", with pencil addendums \"maybe in the last 18 months\". Kendall's name is underlined, or crossed out.",
+   "ev": "Between pieces on the Raymada acquisition"
+  },
+  {
+   "id": "s04e04-f23",
+   "scene": "Frank shows the siblings the paper",
+   "cat": "object",
+   "niche": 4,
+   "plain": "Among the mix of business and personal wishes in Logan's paper, what is left to Colin?",
+   "oblique": "Among the patriarch's handwritten wishes is a bequest to his bodyguard. What is it?",
+   "cryptic": "The patriarch's handwritten wishes, found in his safe, leave one personal item to his longtime security man. What?",
+   "answers": [
+    {
+     "a": "A watch",
+     "alt": [
+      "watch",
+      "his watch"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Also listed: \"Music, burial in the city, Catholic.\" It reads as if \"he drafted it himself, never sent it to his lawyer\".",
+   "ev": "A watch for Colin"
+  },
+  {
+   "id": "s04e04-f24",
+   "scene": "Frank shows the siblings the paper",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Logan's paper mentions art in storage. Which paintings has no one seen 'for tax reasons', and how many?",
+   "oblique": "The dead man's notes mention artworks in storage that no one has seen for tax reasons. How many, and by whom?",
+   "cryptic": "A dead mogul's notes mention paintings in storage that no one has seen for tax reasons. Name the number and the painter.",
+   "answers": [
+    {
+     "a": "Three Gauguins",
+     "alt": [
+      "3 Gauguins",
+      "Gauguins",
+      "Gauguin",
+      "three Gauguin paintings"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Frank's advice: leave them in the Geneva vault. Then: \"Why not just burn them for the insurance, no?\" \"Yeah, that would be the dream. Financially speaking.\"",
+   "ev": "three Gauguins no one's seen for tax reasons"
+  },
+  {
+   "id": "s04e04-f25",
+   "scene": "Greg is told about the paper",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Greg is in Logan's addendum, in pencil, with a question mark. One of the siblings says the question mark was probably 50/50 between which two options?",
+   "oblique": "The cousin appears in the dead man's addendum in pencil with a question mark. A sibling reckons it was 50/50 between what two options?",
+   "cryptic": "A cousin's name appears in pencil, with a question mark, in the patriarch's private wishes. A sibling reckons the question mark was 50/50 between which two options?",
+   "answers": [
+    {
+     "a": "Fire Greg",
+     "alt": [
+      "fire",
+      "fire him"
+     ]
+    },
+    {
+     "a": "Kill Greg",
+     "alt": [
+      "kill",
+      "kill him"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Greg had suggested he'd be Kendall's \"number two\" (\"Nice try, kid\"), and that he and Logan \"had a good rapport.\" The comforting reading: \"It's a doodle.\"",
+   "ev": "fire Greg or kill Greg"
+  },
+  {
+   "id": "s04e04-f26",
+   "scene": "Frank and Kendall",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Asked whether he'll back Kendall, Frank admits part of him thinks, 'Let's just give the poor what what he wants'?",
+   "oblique": "Asked by Kendall to swing the old guard behind him, the patriarch's oldest lieutenant admits part of him wants to give 'the poor what' what he wants?",
+   "cryptic": "Asked to back the newly bereaved son for the top job, an old company man admits part of him wants to give 'the poor' what what he wants?",
+   "answers": [
+    {
+     "a": "Orphan",
+     "alt": [
+      "poor orphan",
+      "the poor orphan"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "He apologises at once: \"Sorry, I don't know what's wrong with me. That's not good.\" Then: \"I mean, it is interim.\"",
+   "ev": "give the poor orphan what he wants"
+  },
+  {
+   "id": "s04e04-f27",
+   "scene": "Frank and Kendall",
+   "cat": "line",
+   "niche": 5,
+   "plain": "Comforting Kendall, Frank says that at times like these we imagine 'grand horror things' coming at us in the night to take our heads off. What things?",
+   "oblique": "The patriarch's oldest lieutenant tells Kendall that at times like these we imagine what coming at us in the night to take our heads off?",
+   "cryptic": "Comforting a son who thinks his father didn't like him, an old company man says we imagine what coming at us in the night to take our heads off?",
+   "answers": [
+    {
+     "a": "Ice shelves",
+     "alt": [
+      "ice shelf",
+      "these ice shelves"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"It's not true. He was an old bastard. And he loved you.\"",
+   "ev": "these ice shelves are gonna come at us"
+  },
+  {
+   "id": "s04e04-f28",
+   "scene": "Tom and Shiv",
+   "cat": "line",
+   "niche": 3,
+   "plain": "In Tom and Shiv's conversation at the wake, picking 'the wrong horse' is upgraded to picking what?",
+   "oblique": "When the son-in-law and his wife talk at the wake, 'the wrong horse' is upgraded to what?",
+   "cryptic": "A day after the patriarch's death, a husband and wife agree he picked the wrong horse, then upgrade it to what?",
+   "answers": [
+    {
+     "a": "The dead horse",
+     "alt": [
+      "dead horse",
+      "a dead horse"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Shiv goes on: \"we killed him... If we had said yes to GoJo, then he might've been around for 20 more years.\"",
+   "ev": "you might've picked the dead horse"
+  },
+  {
+   "id": "s04e04-f29",
+   "scene": "Tom and Shiv",
+   "cat": "object",
+   "niche": 5,
+   "plain": "Tom reminds Shiv of the first time he put his arm round her, in France. What was she wearing?",
+   "oblique": "The son-in-law reminisces about flying to his future wife in France and putting his arm around her the first time. What was she wearing?",
+   "cryptic": "A husband reminds his wife of the first time he put his arm round her in France, after sending her handwritten notes. What was she wearing?",
+   "answers": [
+    {
+     "a": "A silk shirt",
+     "alt": [
+      "silk shirt",
+      "a very fine silk shirt",
+      "silk"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "He kept asking \"Do you like this?\" and she said, eventually, \"I like it all.\" Her answer now: \"That was a while ago, wasn't it?\"",
+   "ev": "very fine silk shirt"
+  },
+  {
+   "id": "s04e04-f30",
+   "scene": "Colin in jeans",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Noticing that Colin wears jeans now, one of the siblings says he doesn't know what to do with himself. What does he look like?",
+   "oblique": "Spotting Logan's bodyguard in jeans, one of the siblings says he doesn't know what to do with himself and looks like what?",
+   "cryptic": "Spotting the dead patriarch's security man in jeans, one of the siblings compares him to an animal. What, exactly?",
+   "answers": [
+    {
+     "a": "A dog without its person",
+     "alt": [
+      "dog without its person",
+      "a dog without its owner",
+      "a dog"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Colin does jeans?\" Then: \"Colin has a kid?\" \"Oh, shit. Didn't even notice.\"",
+   "ev": "He looks like a dog without its person"
+  },
+  {
+   "id": "s04e04-f31",
+   "scene": "Mencken arrives",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Objecting to Mencken coming to the wake, Shiv says what Logan called him. What?",
+   "oblique": "Objecting to the far-right candidate coming to the wake, Shiv recalls her father's nickname for him. What?",
+   "cryptic": "As a presidential hopeful heads to the wake, the only daughter recalls her late father's two-word nickname for him. What?",
+   "answers": [
+    {
+     "a": "The spooky embryo",
+     "alt": [
+      "spooky embryo"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman adds Logan's other names for him: \"What's-his-face\" and \"Get-that-fucker-away-from-me.\" Shiv's view: \"his smirky, little autocratic face.\"",
+   "ev": "He called him the spooky embryo"
+  },
+  {
+   "id": "s04e04-f32",
+   "scene": "The eulogy",
+   "cat": "name",
+   "niche": 3,
+   "plain": "Who taps a glass and gives an impromptu eulogy at the wake, calling Logan a giant of the conservative movement?",
+   "oblique": "Which conservative figure taps a glass and delivers an unscheduled eulogy, to Roman's disgust?",
+   "cryptic": "A man taps his glass at the wake and delivers an unrequested eulogy calling the dead mogul a giant of the conservative movement. Name him.",
+   "answers": [
+    {
+     "a": "Ron Petkus",
+     "alt": [
+      "Petkus",
+      "Ron"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"When a great man passes, the angels of heaven weep.\" Roman: \"Now, we're having a kids' entertainer? Who the fuck made him the king of the day?\"",
+   "ev": "Logan Roy was such a giant"
+  },
+  {
+   "id": "s04e04-f33",
+   "scene": "The eulogy",
+   "cat": "object",
+   "niche": 4,
+   "plain": "As the eulogist praises Logan's humility, someone whispers that he died fishing what from a clogged toilet?",
+   "oblique": "As the dead man's humility is praised, someone whispers that he died fishing what from a clogged toilet?",
+   "cryptic": "During a eulogy praising a dead mogul's humility, someone whispers the rumoured circumstances: he died fishing what from a clogged toilet?",
+   "answers": [
+    {
+     "a": "His iPhone",
+     "alt": [
+      "iPhone",
+      "his phone",
+      "phone"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The reply: \"So they say. Karl blocked it.\" The captions don't label who whispers.",
+   "ev": "fishing his iPhone from a clogged toilet"
+  },
+  {
+   "id": "s04e04-f34",
+   "scene": "The eulogy",
+   "cat": "food",
+   "niche": 4,
+   "plain": "Whispering during the eulogy, Tom says Logan lived on which two foods?",
+   "oblique": "Whispering through the eulogy, the son-in-law says the dead man lived on which two foods?",
+   "cryptic": "During an unwanted eulogy, the son-in-law whispers that the patriarch lived on two foods and hadn't had a shit for 20 years. Name the foods.",
+   "answers": [
+    {
+     "a": "Wonder bread",
+     "alt": [
+      "Wonderbread"
+     ]
+    },
+    {
+     "a": "Steak frites",
+     "alt": [
+      "steak and frites",
+      "steak-frites"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"The man lives on Wonder bread and steak frites. He hadn't had a shit for 20 years.\"",
+   "ev": "on Wonder bread and steak frites"
+  },
+  {
+   "id": "s04e04-f35",
+   "scene": "The eulogy",
+   "cat": "object",
+   "niche": 5,
+   "plain": "Someone whispers that Logan wasn't wearing what, so that he could look hot for Kerry?",
+   "oblique": "Someone whispers that the patriarch had skipped a medical item so he could look hot for his girlfriend. What?",
+   "cryptic": "During a eulogy, someone whispers that the dead mogul had skipped one item of clothing so he could look hot for his girlfriend. What?",
+   "answers": [
+    {
+     "a": "Compression socks",
+     "alt": [
+      "his compression socks",
+      "compression stockings"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The whisper runs into the eulogist's \"to make the world a better place.\" Unlabelled in the captions.",
+   "ev": "wearing his compression socks"
+  },
+  {
+   "id": "s04e04-f36",
+   "scene": "The eulogy",
+   "cat": "culture",
+   "niche": 5,
+   "plain": "As the eulogist recasts Logan as a neoconservative, someone asks whether liking which two entertainers makes you one of those things?",
+   "oblique": "Mocking the argument over whether the dead man was a neocon or a paleo-libertarian, someone asks whether liking which two entertainers makes you one?",
+   "cryptic": "Mourners argue over whether the dead mogul was a neocon, a paleo-libertarian or an anarcho-capitalist; someone asks whether liking which two entertainers makes you one?",
+   "answers": [
+    {
+     "a": "Benny Hill",
+     "alt": [
+      "Benny"
+     ]
+    },
+    {
+     "a": "Sinatra",
+     "alt": [
+      "Frank Sinatra"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"They're trying to body snatch him.\" The eulogy ends with \"Logan Roy will be running rolling news in heaven.\"",
+   "ev": "like Benny Hill and Sinatra"
+  },
+  {
+   "id": "s04e04-f37",
+   "scene": "Kerry is turned away",
+   "cat": "line",
+   "niche": 4,
+   "plain": "As Kerry is ushered out of the apartment, which name completes the instruction, 'Out the back, ...'?",
+   "oblique": "As Logan's girlfriend is ushered out, which name is attached to the instruction 'Out the back'?",
+   "cryptic": "As the dead man's girlfriend is ushered out of the wake, an order is given to take her out the back. To whom is it addressed?",
+   "answers": [
+    {
+     "a": "Billy"
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman repeats it: \"'Take her out the back, Billy.' That's always nice to hear, huh? Marcia, that was unnecessary, right?\"",
+   "ev": "Out the back, Billy"
+  },
+  {
+   "id": "s04e04-f38",
+   "scene": "Kerry is turned away",
+   "cat": "place",
+   "niche": 4,
+   "plain": "After Kerry is refused entry upstairs, Marcia says they are calling her a taxi to where?",
+   "oblique": "After Logan's girlfriend is refused entry upstairs, the widow says they're calling her a taxi to where?",
+   "cryptic": "Refused access to her bag upstairs, the dead man's girlfriend is sent off in a taxi. To where, so she can go home to her little apartment?",
+   "answers": [
+    {
+     "a": "The subway",
+     "alt": [
+      "subway",
+      "the subway station"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"...so that she can go home to her little apartment.\" Kerry had asked Roman to check: \"We were talking about getting married.\"",
+   "ev": "a taxi to the subway"
+  },
+  {
+   "id": "s04e04-f39",
+   "scene": "Roman and Tom",
+   "cat": "place",
+   "niche": 5,
+   "plain": "Roman mocks Tom as 'Tightrope Tommy', riding his little subtle cycle across what?",
+   "oblique": "The youngest son pictures his brother-in-law as a tightrope walker riding his little subtle cycle across what?",
+   "cryptic": "Sucked up to at the wake, the youngest son pictures his brother-in-law riding a little subtle cycle on a tightrope across what?",
+   "answers": [
+    {
+     "a": "Niagara Falls",
+     "alt": [
+      "Niagara",
+      "the Niagara Falls"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Tom had just said \"Logan only wanted one person to take over, and he just asked you back in.\" Roman's sign-off: \"Lip balm, Tom-wom.\"",
+   "ev": "across Niagara Falls"
+  },
+  {
+   "id": "s04e04-f40",
+   "scene": "Connor's new apartment",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Hearing that Connor is buying Marcia's apartment, one of the siblings suggests they all move in and share a bed like whom?",
+   "oblique": "Told the eldest brother is moving into their father's apartment, a sibling proposes they all grow old together and share a bed like which story's characters?",
+   "cryptic": "Told the eldest brother is buying their dead father's apartment, a sibling suggests they all move in and share one bed, like the grandparents in which story?",
+   "answers": [
+    {
+     "a": "Charlie and the Chocolate Factory",
+     "alt": [
+      "Willy Wonka",
+      "Willy Wonka and the Chocolate Factory",
+      "the Chocolate Factory"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Let's all move in. Grow old together.\" Shiv's summary of the sale: \"Marcia gets it but she kinda... sorta sold it to me.\" Willa's mother, meanwhile, \"dropped the grapes.\"",
+   "ev": "like Charlie and the Chocolate Factory"
+  },
+  {
+   "id": "s04e04-f41",
+   "scene": "Connor's new apartment",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Which acquaintance tried to reroute his flight to Spain to be with the family, then sent a message calling it 'a rum situation'?",
+   "oblique": "Connor reports a message from a man who tried to divert his flight to Spain and called the death 'one in the eye for all of us'. Who?",
+   "cryptic": "A man flying to Spain tried to reroute to the wake and settled for a message calling it 'a rum situation'. Name him.",
+   "answers": [
+    {
+     "a": "Peter Munion",
+     "alt": [
+      "Munion",
+      "Peter"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The message also says \"one in the eye for all of us.\" The captions label the first half of this speech Roman and the second half Connor; Connor is the one reporting it.",
+   "ev": "Peter Munion was flying to Spain"
+  },
+  {
+   "id": "s04e04-f42",
+   "scene": "Connor's new apartment",
+   "cat": "line",
+   "niche": 4,
+   "plain": "When the siblings commandeer the room in Connor's newly bought apartment to talk, what does Roman say to him in Spanish?",
+   "oblique": "Kicking the eldest brother out of a room in the apartment he has just bought, Roman says what in Spanish?",
+   "cryptic": "Turning the eldest brother out of a room in the apartment he has just bought, the youngest son offers a Spanish phrase. What?",
+   "answers": [
+    {
+     "a": "Mi casa es su casa",
+     "alt": [
+      "mi casa su casa",
+      "my house is your house"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Preceded by \"Sorry, man.\" Connor had been telling them about Peter Munion's message.",
+   "ev": "Mi casa es su casa"
+  },
+  {
+   "id": "s04e04-f43",
+   "scene": "The three siblings decide",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Shiv cites the strategic review as her experience. How is it dismissed?",
+   "oblique": "When Shiv cites the review she ran for her father as experience, her brothers dismiss it as what?",
+   "cryptic": "As the brothers cut her out of the top job, the only daughter cites a review she ran for the company; it is dismissed with a three-word phrase. What?",
+   "answers": [
+    {
+     "a": "Daddy make work",
+     "alt": [
+      "Daddy make-work",
+      "make work",
+      "make-work"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I did the strategic review.\" \"That was 'Daddy make work.'\" Next comes the case against three: \"three is like some weird orgy for hippies.\"",
+   "ev": "That was \"Daddy make work.\""
+  },
+  {
+   "id": "s04e04-f44",
+   "scene": "The three siblings decide",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Told the board won't go for three co-CEOs, Shiv borrows a mobster's idiom for still wanting her cut. What does she say she needs to do?",
+   "oblique": "Cut out of the top job by her brothers, Shiv reaches for a Mafia idiom for wanting her share. What does she say she needs to do?",
+   "cryptic": "Cut out of a three-way leadership by her brothers, the only daughter uses a mobster's idiom for still wanting her cut. What does she need to do?",
+   "answers": [
+    {
+     "a": "Wet my beak",
+     "alt": [
+      "wet her beak",
+      "wet beak"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "She settles for being \"across everything\". The brothers: \"Equal as fuck, to the gram.\" \"This is a Dad promise. On yesterday.\"",
+   "ev": "I need to wet my beak"
+  },
+  {
+   "id": "s04e04-f45",
+   "scene": "The pre-board meeting",
+   "cat": "insult",
+   "niche": 3,
+   "plain": "With the DOJ wrapped up, Gerri tells Kendall that everything he said about Logan amounted to nothing, and he is what?",
+   "oblique": "In the pre-board meeting, the general counsel tells Kendall the DOJ is wrapped up, so he is what?",
+   "cryptic": "In the room before the board vote, a senior lawyer tells the eldest of the second family that his testimony amounted to nothing and he is what?",
+   "answers": [
+    {
+     "a": "Damaged goods"
+    }
+   ],
+   "grade": "exact",
+   "note": "She pitches herself: \"I shepherded in, um, a lot of cultural change.\" Roman counters that \"Dad had soured on Gerri.\"",
+   "ev": "You're damaged goods"
+  },
+  {
+   "id": "s04e04-f46",
+   "scene": "The vote",
+   "cat": "line",
+   "niche": 4,
+   "plain": "As the board votes in the two brothers, Greg shouts 'Long live the king!' three times. What does he add?",
+   "oblique": "When the board makes the brothers co-CEOs, the cousin hails 'the king' three times. What does he add?",
+   "cryptic": "As two brothers are voted in to run the company, a cousin hails the king three times, then remembers there are two. What does he add?",
+   "answers": [
+    {
+     "a": "And the other king",
+     "alt": [
+      "the other king",
+      "other king"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Ken and Rome step up from COO.\" Just before: \"History is happening. Can you smell it?\" \"Roses and the rotting corpses.\"",
+   "ev": "And the other king"
+  },
+  {
+   "id": "s04e04-f47",
+   "scene": "The new co-CEOs alone",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Alone after the vote, one of the new co-CEOs asks the other whether he knew Logan did which kind of puzzle?",
+   "oblique": "Alone after being made co-CEOs, one brother asks the other whether he knew their father did which kind of puzzle?",
+   "cryptic": "Minutes after being voted in to run the company, one brother asks the other if he knew their late father did which puzzle?",
+   "answers": [
+    {
+     "a": "Sudoku",
+     "alt": [
+      "sudokus"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Yeah, I guess he did them. I think I knew that.\" Moments earlier Shiv hurt herself and told Tom, \"Don't fucking touch me.\"",
+   "ev": "Did you know he did Sudoku?"
+  },
+  {
+   "id": "s04e04-f48",
+   "scene": "The PR pitch",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "The PR team offers two ways to position the new co-CEOs. The safe option is 'Operation Embalm' whom?",
+   "oblique": "Pitching the continuity option to the new co-CEOs, the PR team names it after embalming which revolutionary?",
+   "cryptic": "Pitching image strategies to two new co-CEOs, the PR team names the safe-pair-of-hands option after embalming which historical leader?",
+   "answers": [
+    {
+     "a": "Lenin",
+     "alt": [
+      "Vladimir Lenin"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The other option (\"he was losing his focus towards the end\") is christened \"Operation Shit-On-Dad\" by Roman. Its ugliest version: \"we could go to Connor's mom.\"",
+   "ev": "Operation Embalm Lenin"
+  },
+  {
+   "id": "s04e04-f49",
+   "scene": "The PR pitch",
+   "cat": "place",
+   "niche": 4,
+   "plain": "One of the brothers has 'certain feelings of queasiness' about shitting on their dad while he's still where?",
+   "oblique": "Rejecting the smear-Dad option, one of the brothers says he's queasy about it while their father is still at which funeral home?",
+   "cryptic": "Rejecting a plan to blame their father's decline, a new co-CEO is queasy about doing it while the body is still at which Manhattan funeral home?",
+   "answers": [
+    {
+     "a": "Frank E. Campbell's",
+     "alt": [
+      "Frank E. Campbell",
+      "Frank E Campbell",
+      "Frank Campbell's",
+      "Campbell's"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman: \"maybe don't bring us this disgusting shit ever again.\"",
+   "ev": "still up at Frank E. Campbell's"
+  },
+  {
+   "id": "s04e04-f50",
+   "scene": "Kendall and Hugo",
+   "cat": "object",
+   "niche": 4,
+   "plain": "Kendall privately tells Hugo to leak 'the bad Dad stuff', soft, no prints, no sign-off. What does he threaten to pull out if Hugo hesitates?",
+   "oblique": "After publicly rejecting the smear, Kendall tells the PR man to leak it anyway, down-low, or else he'll pull out what?",
+   "cryptic": "Closing the episode, a new co-CEO orders a quiet leak against his late father and threatens the hesitant PR man with an object from the PR man's own voicemail that morning. What?",
+   "answers": [
+    {
+     "a": "The strap-on",
+     "alt": [
+      "strap-on",
+      "a strap-on",
+      "strap on"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Hugo asked for sign-off from Karolina and Roman. Kendall: \"No, pal. No. Down-low. Just get on it.\"",
+   "ev": "pull out the strap-on"
+  }
+ ],
+ "lists": [
+  {
+   "id": "s04e04-l01",
+   "title": "The trip",
+   "prompt": "Connor and Willa have a little trip planned for after the funeral. Name the four states.",
+   "oblique": "The eldest brother and his new wife plan a post-wedding trip through four states. Name them.",
+   "items": [
+    {
+     "a": "Wisconsin"
+    },
+    {
+     "a": "Minnesota"
+    },
+    {
+     "a": "Michigan"
+    },
+    {
+     "a": "Pennsylvania"
+    }
+   ],
+   "ordered": false,
+   "note": "Connor lists them to Marcia; Willa names them the honeymoon states.",
+   "ev": "Wisconsin, Minnesota, Michigan, Pennsylvania"
+  },
+  {
+   "id": "s04e04-l02",
+   "title": "The code book",
+   "prompt": "The siblings decode the Courier's obituary phrase by phrase. Name the five phrases they translate.",
+   "oblique": "One newspaper's obituary needs 'a code book'. Name the five phrases the siblings decode.",
+   "items": [
+    {
+     "a": "A complicated man",
+     "alt": [
+      "complicated man",
+      "complicated"
+     ],
+     "clue": "threw phones at staff"
+    },
+    {
+     "a": "Sharp reader of the national mood",
+     "alt": [
+      "sharp reader",
+      "national mood"
+     ],
+     "clue": "a bit racist"
+    },
+    {
+     "a": "A man of his era",
+     "alt": [
+      "man of his era",
+      "very much a man of his era",
+      "his era"
+     ],
+     "clue": "again, racist"
+    },
+    {
+     "a": "Business genius",
+     "alt": [
+      "genius"
+     ],
+     "clue": "never paid a penny in U.S. tax"
+    },
+    {
+     "a": "Well connected",
+     "alt": [
+      "well-connected"
+     ],
+     "clue": "a euphemism nobody wants applied"
+    }
+   ],
+   "ordered": false,
+   "note": "The obituaries scene, after Hugo confides about Juliet.",
+   "ev": "You need a code book for this one"
+  },
+  {
+   "id": "s04e04-l03",
+   "title": "Roman's names for Tom",
+   "prompt": "Roman mocks Tom's offer to serve with four nicknames. Name them.",
+   "oblique": "The youngest son mocks his brother-in-law's sucking-up with four nicknames. Name them.",
+   "items": [
+    {
+     "a": "Tommy-wommy",
+     "alt": [
+      "Tommy wommy"
+     ]
+    },
+    {
+     "a": "Tightrope Tommy"
+    },
+    {
+     "a": "Tip-toe Tommy",
+     "alt": [
+      "Tiptoe Tommy",
+      "Tip toe Tommy"
+     ]
+    },
+    {
+     "a": "Tom-wom",
+     "alt": [
+      "Tom wom"
+     ]
+    }
+   ],
+   "ordered": false,
+   "note": "At the wake, after Tom says Logan only ever wanted one person to take over.",
+   "ev": "Tommy-wommy. Tightrope Tommy."
+  },
+  {
+   "id": "s04e04-l04",
+   "title": "At the door",
+   "prompt": "Name the five mourners addressed by name as they arrive at the wake, after Marcia.",
+   "oblique": "Name the five arrivals greeted by first name as they file into the dead patriarch's apartment.",
+   "items": [
+    {
+     "a": "Graham",
+     "clue": "off the elevator, thanked for flowers"
+    },
+    {
+     "a": "Janet",
+     "clue": "off the elevator with him"
+    },
+    {
+     "a": "Cyd",
+     "alt": [
+      "Cyd Peach"
+     ],
+     "clue": "the head of the news network"
+    },
+    {
+     "a": "Penny",
+     "alt": [
+      "Penelope"
+     ],
+     "clue": "thanked just before Mark"
+    },
+    {
+     "a": "Mark",
+     "alt": [
+      "Mark Ravenhead"
+     ],
+     "clue": "an ATN anchor"
+    }
+   ],
+   "ordered": false,
+   "note": "The arrivals at Logan's apartment, just after Marcia's French condolences.",
+   "ev": "Graham, Janet. - We're so sorry"
+  }
+ ],
+ "people": [
+  {
+   "name": "Dr. Sharon Hasford",
+   "alt": [
+    "Sharon",
+    "Dr. Hasford",
+    "Hasford"
+   ],
+   "kind": "seen",
+   "role": "Shiv's obstetrician, who phones with good amniocentesis results.",
+   "clues": [
+    "She asks about spotting and bleeding.",
+    "She says she's thinking of her patient 'at this time'.",
+    "She calls the patriarch's daughter the morning after his death with pregnancy results."
+   ],
+   "ev": "Thanks, Sharon"
+  },
+  {
+   "name": "Davina",
+   "kind": "mentioned",
+   "role": "Someone at Dr. Hasford's practice who will book Shiv's 20-week scan.",
+   "clues": [
+    "Mentioned once, in the cold open.",
+    "She will reach out to make an appointment.",
+    "She is booking the daughter's 20-week scan."
+   ],
+   "ev": "Davina will reach out"
+  },
+  {
+   "name": "Juliet",
+   "kind": "mentioned",
+   "role": "Hugo's estranged daughter, who sold Waystar stock just before Logan's death was public; the target of his voicemail.",
+   "clues": [
+    "Her father says they hardly talk.",
+    "Accused by voicemail of using a strap-on on her father.",
+    "The PR man's daughter, whose stock sale was suspiciously well timed."
+   ],
+   "ev": "relationship with Juliet"
+  },
+  {
+   "name": "Graham",
+   "kind": "seen",
+   "role": "Mourner arriving off the elevator with Janet; Marcia thanks them for their flowers.",
+   "clues": [
+    "He comes up in the elevator.",
+    "He arrives with a woman named in the same breath.",
+    "The widow thanks him and his companion for sending flowers."
+   ],
+   "ev": "Graham, Janet"
+  },
+  {
+   "name": "Janet",
+   "kind": "seen",
+   "role": "Mourner arriving off the elevator with Graham.",
+   "clues": [
+    "She comes up in the elevator.",
+    "'We're so sorry.'",
+    "She and her companion are thanked by the widow for their flowers."
+   ],
+   "ev": "Graham, Janet"
+  },
+  {
+   "name": "Penelope",
+   "alt": [
+    "Penny"
+   ],
+   "kind": "seen",
+   "role": "Mourner who offers Kendall condolences at the door.",
+   "clues": [
+    "Thanked by a nickname.",
+    "'So sorry, Kendall.'",
+    "She arrives at the wake alongside an ATN anchor."
+   ],
+   "ev": "Thank you, Penny"
+  },
+  {
+   "name": "Mark Ravenhead",
+   "alt": [
+    "Mark",
+    "Ravenhead"
+   ],
+   "kind": "seen",
+   "role": "ATN anchor offering condolences at the wake.",
+   "clues": [
+    "He offers his condolences quietly.",
+    "He is thanked by first name at the door.",
+    "The network's star anchor, paying respects at the patriarch's apartment."
+   ],
+   "ev": "Thanks, Mark"
+  },
+  {
+   "name": "Cyd Peach",
+   "alt": [
+    "Cyd",
+    "Peach"
+   ],
+   "kind": "seen",
+   "role": "Head of ATN, offering Kendall condolences at the wake.",
+   "clues": [
+    "'Sorry, Ken.'",
+    "The day before, the patriarch planned to have her pushed out.",
+    "The head of the news network arrives at the wake."
+   ],
+   "ev": "Thanks, Cyd"
+  },
+  {
+   "name": "Oskar Guðjohnsen",
+   "alt": [
+    "Oskar",
+    "Oskar Gudjohnsen",
+    "Gudjohnsen"
+   ],
+   "kind": "seen",
+   "role": "Matsson's deputy, who answers Lukas's phone and says he won't leave the GoJo retreat.",
+   "clues": [
+    "He says the call was 'last chance'.",
+    "He suggests 'one of the old guys you have' could fly out within 24 hours.",
+    "He answers the Swedish founder's phone when the siblings call back."
+   ],
+   "ev": "Oskar on Lukas's phone"
+  },
+  {
+   "name": "Ron Petkus",
+   "alt": [
+    "Petkus",
+    "Ron"
+   ],
+   "kind": "seen",
+   "role": "Conservative figure who gives an impromptu eulogy at the wake.",
+   "clues": [
+    "He predicts the dead man will run rolling news in heaven.",
+    "Roman calls him a kids' entertainer.",
+    "He taps a glass and calls the patriarch a giant of the conservative movement."
+   ],
+   "ev": "Logan Roy was such a giant"
+  },
+  {
+   "name": "Peter Munion",
+   "alt": [
+    "Munion",
+    "Peter"
+   ],
+   "kind": "mentioned",
+   "role": "Acquaintance who tried to reroute his flight to Spain and sent a message of condolence.",
+   "clues": [
+    "He called the death 'one in the eye for all of us'.",
+    "He called it 'a rum situation'.",
+    "He tried to reroute a flight to Spain to be with the family."
+   ],
+   "ev": "Peter Munion was flying to Spain"
+  },
+  {
+   "name": "Kevin",
+   "kind": "mentioned",
+   "role": "Named by Kerry, with Melanie, as she tries to get upstairs for her bag; presumably household staff.",
+   "clues": [
+    "Named once, alongside a woman.",
+    "Appealed to by name by someone who wants to go upstairs.",
+    "The dead man's girlfriend calls on him while trying to retrieve her bag."
+   ],
+   "ev": "Kevin. Melanie."
+  },
+  {
+   "name": "Melanie",
+   "kind": "mentioned",
+   "role": "Named by Kerry, with Kevin, as she tries to get upstairs for her bag; presumably household staff.",
+   "clues": [
+    "Named once, alongside a man.",
+    "Appealed to by name by someone who wants to go upstairs.",
+    "The dead man's girlfriend calls on her while trying to retrieve her bag."
+   ],
+   "ev": "Kevin. Melanie."
+  }
+ ],
+ "beats": [
+  {
+   "t": "Shiv's doctor phones to say the amniocentesis results look healthy.",
+   "w": 2
+  },
+  {
+   "t": "Hugo leaves a furious voicemail about a strap-on as mourners arrive at Logan's apartment.",
+   "w": 1
+  },
+  {
+   "t": "Frank, Karl, Gerri and Tom jockey over who should be interim CEO, and Karl dismantles Tom's case.",
+   "w": 2
+  },
+  {
+   "t": "Matsson's deputy Oskar says Matsson won't leave his company retreat and wants someone flown out within 24 hours.",
+   "w": 2
+  },
+  {
+   "t": "Connor agrees to buy Marcia's apartment for 63 million at the wake.",
+   "w": 1
+  },
+  {
+   "t": "Frank and Karl show the siblings a paper from Logan's safe naming Kendall, with his name underlined or crossed out.",
+   "w": 3
+  },
+  {
+   "t": "Ron Petkus gives an impromptu eulogy as Mencken arrives behind a Secret Service sweep.",
+   "w": 2
+  },
+  {
+   "t": "Kerry is refused access upstairs and sent off in a taxi to the subway.",
+   "w": 1
+  },
+  {
+   "t": "Kendall and Roman cut Shiv out of a three-way leadership and swear a 'Dad promise' that it's all equal.",
+   "w": 3
+  },
+  {
+   "t": "The board votes Kendall and Roman in as co-CEOs.",
+   "w": 3
+  },
+  {
+   "t": "The brothers reject a PR plan to blame Logan's decline, then Kendall quietly tells Hugo to leak it anyway.",
+   "w": 3
+  }
+ ],
+ "quotes": [
+  {
+   "q": "The only guy pulling for you is dead.",
+   "by": "Karl",
+   "to": "Tom",
+   "ctx": "Framing the board's case against Tom, 'as a friend'."
+  },
+  {
+   "q": "to this senior group of very respected greybeards that all I have ever personally asked is the chance to serve.",
+   "by": "Tom",
+   "to": "Frank, Karl and Gerri",
+   "ctx": "Pitching himself for interim CEO."
+  },
+  {
+   "q": "He was an old bastard. And he loved you.",
+   "by": "Frank",
+   "to": "Kendall",
+   "ctx": "After showing the siblings the paper."
+  },
+  {
+   "q": "He called him the spooky embryo.",
+   "by": "Shiv",
+   "to": "Marcia and her brothers",
+   "ctx": "On Mencken's arrival at the wake."
+  },
+  {
+   "q": "Oh, I think I have a counter veto 'cause, weirdly, my dad just died too.",
+   "by": "Roman",
+   "to": "Shiv",
+   "ctx": "Arguing over letting Mencken in."
+  },
+  {
+   "q": "The man lives on Wonder bread and steak frites. He hadn't had a shit for 20 years.",
+   "by": "Tom",
+   "to": "Greg",
+   "ctx": "Whispered during the eulogy."
+  },
+  {
+   "q": "Lip balm, Tom-wom. Lubing up his lips to kiss my butt.",
+   "by": "Roman",
+   "to": "Tom",
+   "ctx": "After Tom says Logan only wanted one person to take over."
+  },
+  {
+   "q": "I thought he'd be like my dad. Ninety-five and just started suing the neighbor.",
+   "by": "Stewy",
+   "to": "Kendall",
+   "ctx": "Arriving at the wake."
+  },
+  {
+   "q": "We can't live in a haunted house.",
+   "by": "Kendall",
+   "to": "Stewy",
+   "ctx": "Explaining why the GoJo deal has to happen."
+  },
+  {
+   "q": "You're walking around the wake with a fucking hard-on.",
+   "by": "Shiv",
+   "to": "Kendall",
+   "ctx": "In the room in Connor's new apartment."
+  }
+ ],
+ "oddities": [
+  {
+   "t": "A PR man's furious voicemail about being violated with a strap-on, left at a wake, turns out to be for his own daughter.",
+   "ev": "you've taken a strap-on"
+  },
+  {
+   "t": "A man buys his stepmother's apartment during the wake being held in it; the captions record spitting before the handshake.",
+   "ev": "Sixty-three or - Done."
+  },
+  {
+   "t": "The CFO muses that the dead man's succession note might be flushed down a toilet by mistake, and is said to be speculating in a comic mode.",
+   "ev": "flushed down a toilet by mistake"
+  },
+  {
+   "t": "The dead man kept three Gauguins nobody had seen for tax reasons, and someone suggests burning them for the insurance.",
+   "ev": "burn them for the insurance"
+  },
+  {
+   "t": "A great-nephew appears in a billionaire's private wishes in pencil with a question mark, reckoned 50/50 between firing and killing him.",
+   "ev": "fire Greg or kill Greg"
+  },
+  {
+   "t": "A sniffer dog sweeps the wake for the Secret Service ahead of a presidential candidate.",
+   "ev": "The Secret Service are conducting a sweep"
+  },
+  {
+   "t": "A eulogist promises the dead media mogul will be running rolling news in heaven.",
+   "ev": "running rolling news in heaven"
+  },
+  {
+   "t": "Mourners whisper that the deceased died fishing his iPhone out of a clogged toilet.",
+   "ev": "fishing his iPhone from a clogged toilet"
+  },
+  {
+   "t": "The dead man's girlfriend is called a taxi to the subway.",
+   "ev": "a taxi to the subway"
+  },
+  {
+   "t": "A son imagines an incapacitated mogul at the wake wondering why this sex party is so sad.",
+   "ev": "Why is this sex party so sad"
+  },
+  {
+   "t": "The PR team's continuity strategy is called Operation Embalm Lenin.",
+   "ev": "Operation Embalm Lenin"
+  },
+  {
+   "t": "An old friend's 95-year-old father has just started suing the neighbour.",
+   "ev": "Ninety-five and just started suing the neighbor"
+  }
+ ],
+ "poorly": [
+  {
+   "text": "Man buys his stepmother's apartment during the wake being held in it; deal sealed with saliva.",
+   "why": "Man = Connor; stepmother = Marcia; apartment = Logan's, where the wake is held; price 'Sixty-three' and 'Done'; the captions record both spitting before the handshake.",
+   "target": "episode"
+  },
+  {
+   "text": "Guest gives unscheduled tribute calling the deceased a lion of freedom; mourners whisper about his toilet and his hosiery.",
+   "why": "Guest = Ron Petkus, who taps a glass uninvited; 'a great lion of freedom'; whispers that Logan died 'fishing his iPhone from a clogged toilet' and skipped his compression socks to look hot for Kerry.",
+   "target": "episode"
+  },
+  {
+   "text": "Woman who came to collect a bag is refused access upstairs and sent home by taxi to the subway.",
+   "why": "Woman = Kerry, whose things are upstairs 'in a bag'; Marcia: 'I don't want her up'; 'We're calling Kerry a taxi to the subway so that she can go home to her little apartment.'",
+   "target": "episode"
+  },
+  {
+   "text": "Woman's main work experience dismissed as make-work invented by her father; the job goes to her two brothers.",
+   "why": "Woman = Shiv: 'I did the strategic review.' 'That was \"Daddy make work.\"' Kendall and Roman are then voted in as co-CEOs.",
+   "target": "episode"
+  }
+ ]
+}

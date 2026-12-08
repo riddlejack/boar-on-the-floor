@@ -1,0 +1,1567 @@
+{
+ "ep": "s04e02",
+ "title": "Rehearsal",
+ "body": {
+  "start": 1,
+  "end": 1986
+ },
+ "facts": [
+  {
+   "id": "s04e02-f01",
+   "scene": "Cold open: Logan in the car",
+   "cat": "deed",
+   "niche": 3,
+   "plain": "In the cold open, what does Logan order cancelled, adding 'They can fucking walk'?",
+   "oblique": "On the eve of the board vote, the patriarch tells his people to cancel his children's transport to their brother's pre-wedding dinner, adding that they can walk. What does he cancel?",
+   "cryptic": "In the episode after 'The Munsters', a father opens proceedings by cancelling his children's transport with the words 'They can fucking walk'. What does he axe?",
+   "answers": [
+    {
+     "a": "The helicopter",
+     "alt": [
+      "helicopter",
+      "the chopper",
+      "chopper",
+      "the heli"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Axe that chopper.\" He then redirects his car: \"Office? Uh, ATN.\" At the end of the night it is the first thing he apologises for.",
+   "ev": "Axe that chopper. They can fucking walk."
+  },
+  {
+   "id": "s04e02-f02",
+   "scene": "The siblings watch PGN",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Watching PGN, Kendall marvels at a show about politics with a sporting name. What is it called?",
+   "oblique": "Watching the liberal network they're about to buy, the eldest brother mocks a politics programme named after a baseball idiom. What is it called?",
+   "cryptic": "Three siblings watching the network they are buying find a politics show named, confusingly, after a sports idiom. What is it called?",
+   "answers": [
+    {
+     "a": "Inside Baseball",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"How fuckin' confusing is that?\" Roman's verdict on the channel: \"So many olds. Where are the hotties?\"",
+   "ev": "A show about politics called Inside Baseball."
+  },
+  {
+   "id": "s04e02-f03",
+   "scene": "The siblings watch PGN",
+   "cat": "object",
+   "niche": 5,
+   "plain": "Connor texts Shiv 'Have we left yet?' followed by three emojis. Name them.",
+   "oblique": "The groom-to-be texts his sister to check the siblings are on their way to his pre-wedding dinner, adding three emojis. Name them.",
+   "cryptic": "An eldest brother texts asking 'Have we left yet?' and signs off with three emojis, one of them grimly apt given what happens next. Name all three.",
+   "answers": [
+    {
+     "a": "Eyeballs",
+     "alt": [
+      "eyes",
+      "eyeball"
+     ]
+    },
+    {
+     "a": "Fingers crossed",
+     "alt": [
+      "crossed fingers"
+     ]
+    },
+    {
+     "a": "Helicopter",
+     "alt": [
+      "chopper"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Shiv reads it aloud with a chuckle. Logan has already axed the helicopter.",
+   "ev": "Fingers crossed emoji and helicopter emoji."
+  },
+  {
+   "id": "s04e02-f04",
+   "scene": "The siblings watch PGN",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Kendall reviews PGN's schedule day by day. Sunday-Monday and Tuesday-Wednesday are 'Dookie'. What is Friday-Saturday programming?",
+   "oblique": "Reviewing the liberal network's weekly schedule, the eldest brother escalates his verdict for the weekend. What does he call Friday and Saturday?",
+   "cryptic": "Reviewing a news network's schedule, a brother calls the early-week shows 'Dookie' and escalates for Friday and Saturday. To what?",
+   "answers": [
+    {
+     "a": "Massive stinky dog dookie",
+     "alt": [
+      "massive stinky dog dookie",
+      "stinky dog dookie",
+      "dog dookie"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "His diagnosis: PGN should \"stop over-indexing to college professors\".",
+   "ev": "Massive stinky dog dookie."
+  },
+  {
+   "id": "s04e02-f05",
+   "scene": "The siblings watch PGN",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Kendall's 'floaty semi-pitch' for PGN includes a daily focus on which continent?",
+   "oblique": "Pitching 'hardcore international news from global-global to hyperlocal', the eldest brother proposes a daily focus on what, down to the Maghreb?",
+   "cryptic": "Pitching a news network's future, a brother proposes covering the Maghreb, Sub-Saharan East and Sub-Saharan West every single day. Which continent?",
+   "answers": [
+    {
+     "a": "Africa",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Jess, asked if she'd watch: \"if it was on, totally.\" Roman: \"You would not watch that shit.\"",
+   "ev": "just what is happening in Africa?"
+  },
+  {
+   "id": "s04e02-f06",
+   "scene": "The siblings watch PGN",
+   "cat": "line",
+   "niche": 4,
+   "plain": "What mock show title does Shiv give Kendall's idea of daily African news coverage?",
+   "oblique": "The sister dismisses the eldest brother's plan for daily continent-by-continent news by naming it as a TV show. What does she call it?",
+   "cryptic": "A sister mocks her brother's plan for wall-to-wall international news by giving it a two-part show title. What?",
+   "answers": [
+    {
+     "a": "Homework: The Show",
+     "alt": [
+      "Homework The Show",
+      "Homework"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Kendall's defence: \"It's a network that teaches you how to watch it.\"",
+   "ev": "Homework: The Show."
+  },
+  {
+   "id": "s04e02-f07",
+   "scene": "The siblings watch PGN",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Roman proposes daytime 'melatonin' info dumps, then says that in primetime PGN should go full what?",
+   "oblique": "The youngest brother's plan for the liberal network: foreign news to sleep through by day, and in primetime, which Kubrick film?",
+   "cryptic": "A brother proposes 'melatonin news' in the daytime and, in primetime, going full which Kubrick film?",
+   "answers": [
+    {
+     "a": "Clockwork Orange",
+     "alt": [
+      "A Clockwork Orange"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Or, shove all your foreign report melatonin news hour info dumps in the daytime.\"",
+   "ev": "Primetime, we go full Clockwork Orange"
+  },
+  {
+   "id": "s04e02-f08",
+   "scene": "Shiv and her assistant",
+   "cat": "name",
+   "niche": 4,
+   "plain": "Shiv learns her first-choice divorce lawyer is conflicted out because Tom has gone with her. Who is she?",
+   "oblique": "Shiv's assistant reports that the top divorce lawyer she wanted is conflicted out, because the other side retained her. Name her.",
+   "cryptic": "A wife learns her first-choice divorce lawyer is conflicted out because her husband got there first. Name the lawyer.",
+   "answers": [
+    {
+     "a": "Gretchen Yung",
+     "alt": [
+      "Gretchen",
+      "Yung",
+      "Gretchen Young"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Really? With Tom? He went with Gretchen?\" The second choice, Crowley, is conflicted out too.",
+   "ev": "Gretchen Yung is conflicted out"
+  },
+  {
+   "id": "s04e02-f09",
+   "scene": "Tom in the car",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Told by Greg that Logan is on the ATN floor, Tom orders his driver to halt the car. What is the driver's name?",
+   "oblique": "Hearing the boss is 'terrifyingly moseying' around the newsroom, the head of ATN orders his driver to stop. What is the driver called?",
+   "cryptic": "A news chief, told his boss is prowling the newsroom, cancels the rest of his afternoon and orders his driver to halt the car. Name the driver.",
+   "answers": [
+    {
+     "a": "Sergio",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Okay, Sergio, halt the car. Halt the car. Okay, cancel the rest of my afternoon.\"",
+   "ev": "Okay, Sergio, halt the car."
+  },
+  {
+   "id": "s04e02-f10",
+   "scene": "Greg on the phone to Tom",
+   "cat": "culture",
+   "niche": 3,
+   "plain": "Greg says Logan, wearing sunglasses inside, looks as if which festive figure were a hitman?",
+   "oblique": "Describing his great-uncle moseying around the newsroom in sunglasses, Greg compares him to which seasonal figure turned contract killer?",
+   "cryptic": "A cousin describes his great-uncle wearing sunglasses indoors as looking like which festive figure, if he were a hitman?",
+   "answers": [
+    {
+     "a": "Santa Claus",
+     "alt": [
+      "Santa",
+      "Father Christmas"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Greg's other description: \"Terrifyingly moseying.\"",
+   "ev": "Santa Claus was a hitman"
+  },
+  {
+   "id": "s04e02-f11",
+   "scene": "ATN newsroom",
+   "cat": "culture",
+   "niche": 3,
+   "plain": "Greg whispers to Tom that Logan prowling the newsroom is like which film, 'if everyone in it worked for' its title character?",
+   "oblique": "Watching his great-uncle walk the newsroom 'with a slight sense that he might kill someone', Greg compares it to which Spielberg film?",
+   "cryptic": "A cousin says the boss prowling the newsroom is like a famous shark film, if everyone in it worked for the shark. Which film?",
+   "answers": [
+    {
+     "a": "Jaws",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "He also reports that Logan hates the new font (\"it's too small\") and the countdown-to-election chyrons.",
+   "ev": "everyone in Jaws worked for Jaws"
+  },
+  {
+   "id": "s04e02-f12",
+   "scene": "Shiv calls Tom",
+   "cat": "insult",
+   "niche": 3,
+   "plain": "Having found every divorce lawyer conflicted out, Shiv tells Tom to deliver her dad a message. What does she call Tom?",
+   "oblique": "Realising her husband has used her father's playbook to tie up New York's divorce lawyers, Shiv gives him a two-word name and a message for her father. What name?",
+   "cryptic": "A wife whose husband has retained every usable divorce lawyer in New York calls him her father's little what?",
+   "answers": [
+    {
+     "a": "Bitch boy",
+     "alt": [
+      "little bitch boy",
+      "dad's little bitch boy"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The message: \"Tell him to fuck off and stay out of my life.\" Tom blames his assistant: \"maybe Sara made a mistake.\"",
+   "ev": "Why don't you deliver him a message, bitch boy?"
+  },
+  {
+   "id": "s04e02-f13",
+   "scene": "ATN newsroom",
+   "cat": "culture",
+   "niche": 5,
+   "plain": "Seeing someone send one email, which Soviet term of mock praise does Logan use for the ATN staff?",
+   "oblique": "Touring his news channel, the patriarch sneers at the staff's work ethic with a term for Soviet super-workers. What is it?",
+   "cryptic": "A media owner touring his newsroom watches someone send one email and calls the staff, sarcastically, after a Soviet coal-mining hero. What word?",
+   "answers": [
+    {
+     "a": "Stakhanovites",
+     "alt": [
+      "Stakhanovite",
+      "Stakhanovites in here"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"One email. Fucking Stakhanovites in here. Please, don't exhaust yourself.\"",
+   "ev": "Fucking Stakhanovites in here."
+  },
+  {
+   "id": "s04e02-f14",
+   "scene": "ATN newsroom",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "When Cyd finds Tom showing Logan around, what does she call Tom?",
+   "oblique": "The network chief arrives to find the patriarch being shown round by her nominal boss. What job title does she give him?",
+   "cryptic": "A network chief finds the owner being shown round by her nominal superior and calls that superior her what?",
+   "answers": [
+    {
+     "a": "Social secretary",
+     "alt": [
+      "my social secretary",
+      "her social secretary"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Logan's immediate question: \"Have you watched the tape?\" He means Kerry's anchor audition.",
+   "ev": "my social secretary's been looking after you"
+  },
+  {
+   "id": "s04e02-f15",
+   "scene": "Kerry's audition tape",
+   "cat": "place",
+   "niche": 5,
+   "plain": "Kerry's audition tape opens with an AMBER Alert issued by which state's police?",
+   "oblique": "The assistant's anchor audition, played to the siblings for laughs, leads with a child-abduction alert from which state?",
+   "cryptic": "An assistant's audition tape for a news anchor job leads with an AMBER Alert from which state's police, after a stumble?",
+   "answers": [
+    {
+     "a": "Missouri",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "She stumbles first (\"Missouri State poli police\"). Roman: \"Doing great so far. You look stupid.\"",
+   "ev": "Missouri State Police have issued an AMBER Alert"
+  },
+  {
+   "id": "s04e02-f16",
+   "scene": "Kerry's audition tape",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Watching Kerry's tape, Roman says their dad was a god, but tomorrow he's selling the empire to whom?",
+   "oblique": "As the siblings laugh at the assistant's anchor audition, the youngest brother describes the buyer of the family company in three words. What?",
+   "cryptic": "A brother watching his father's girlfriend's audition tape says the old man is selling the empire to a Swede described by which internet forum?",
+   "answers": [
+    {
+     "a": "A 4chan Swede",
+     "alt": [
+      "4chan Swede",
+      "4chan"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"...and dishing out jobs for blowies.\" Kendall's take: if it airs, it reads as \"total loss of judgement and control\".",
+   "ev": "selling the empire to a 4chan Swede"
+  },
+  {
+   "id": "s04e02-f17",
+   "scene": "Shiv calls Sandi",
+   "cat": "deed",
+   "niche": 5,
+   "plain": "When Shiv rings Sandi, Sandi first assumes the call is about something she sent 'such a regretful no' to. What?",
+   "oblique": "When Shiv calls the activist investor, the investor first assumes it's about an invitation she turned down. Which event?",
+   "cryptic": "An activist investor, rung urgently by a board ally, assumes it is about an event she sent 'such a regretful no' to. What event?",
+   "answers": [
+    {
+     "a": "Connor's wedding",
+     "alt": [
+      "the wedding",
+      "wedding"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Shiv is actually reopening Sandi's pitch to vote against the deal: \"Maybe it pisses off my dad, but maybe that's okay.\"",
+   "ev": "Because that was such a regretful no."
+  },
+  {
+   "id": "s04e02-f18",
+   "scene": "Logan addresses ATN",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Tom tells the ATN staff they're up 15 percent year over year. By how much does Logan say costs are up?",
+   "oblique": "After his news chief boasts of 15 percent annual growth, the patriarch asks a staffer whether 15 equals what?",
+   "cryptic": "A media owner punctures his network chief's boast about 15 percent growth by asking whether 15 is equal to the rise in costs. What figure?",
+   "answers": [
+    {
+     "a": "40 percent",
+     "alt": [
+      "40",
+      "forty",
+      "40%",
+      "forty percent"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Is 15 equal to 40, pal?\" \"No.\" \"No! Good! Good head for numbers!\" Tom had also cited three percent week over week in the demo.",
+   "ev": "it's a shame we're up 40 on costs"
+  },
+  {
+   "id": "s04e02-f19",
+   "scene": "Logan addresses ATN",
+   "cat": "object",
+   "niche": 4,
+   "plain": "In his newsroom speech, Logan tells anyone who thinks he's getting out to shove what up their ass?",
+   "oblique": "Rallying his news channel the night before the sale, the patriarch tells anyone who thinks he's leaving to shove which decoration where the sun doesn't shine?",
+   "cryptic": "A tycoon tells staff that anyone who believes he is retiring can shove a party decoration up their backside. Which?",
+   "answers": [
+    {
+     "a": "The bunting",
+     "alt": [
+      "bunting"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"This is not the end. I'm gonna build something better.\"",
+   "ev": "please shove the bunting up your ass"
+  },
+  {
+   "id": "s04e02-f20",
+   "scene": "Logan addresses ATN",
+   "cat": "insult",
+   "niche": 3,
+   "plain": "What is the last thing Logan calls the ATN staff at the climax of his newsroom speech?",
+   "oblique": "The patriarch ends his surprise speech to the news channel's staff by calling them what kind of seafaring outlaws?",
+   "cryptic": "A tycoon ends a surprise newsroom speech by telling the staff they are seafaring outlaws. What word?",
+   "answers": [
+    {
+     "a": "Pirates",
+     "alt": [
+      "fucking pirates"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"And I'm gonna do it from in here with you lot! You're fucking pirates!\" The room cheers.",
+   "ev": "You're fucking pirates!"
+  },
+  {
+   "id": "s04e02-f21",
+   "scene": "The heliport",
+   "cat": "name",
+   "niche": 4,
+   "plain": "Kendall asks who Roman is most excited about never having to see again once GoJo closes. Which three names does Roman give?",
+   "oblique": "Heading for the helicopter, the youngest brother lists the three company men he'll be happiest never to see again after the sale. Name them.",
+   "cryptic": "Waiting to board a helicopter, a brother names the three executives he is most looking forward to never seeing again. Name all three.",
+   "answers": [
+    {
+     "a": "Hugo",
+     "alt": [
+      "Hugo Baker"
+     ]
+    },
+    {
+     "a": "Frank",
+     "alt": [
+      "Frank Vernon"
+     ]
+    },
+    {
+     "a": "Karl",
+     "alt": [
+      "Karl Muller"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Moments later they're told they can't board: \"There's a new policy, apparently.\"",
+   "ev": "Uh, Hugo, Frank, Karl."
+  },
+  {
+   "id": "s04e02-f22",
+   "scene": "The heliport",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Refused boarding, Roman tells the helicopter staffer how much he'll set aside to destroy her life?",
+   "oblique": "When a heliport employee won't let the siblings take off, the youngest brother promises to dedicate a sum to ruining her. How much?",
+   "cryptic": "A brother denied a helicopter promises the employee who stopped him that he'll dedicate a sum to destroying her life. How much?",
+   "answers": [
+    {
+     "a": "Several hundred thousand dollars",
+     "alt": [
+      "several hundred thousand",
+      "hundreds of thousands",
+      "a few hundred thousand dollars"
+     ]
+    }
+   ],
+   "grade": "open",
+   "note": "\"Is that great? How does that sound?\" Her reply: \"I can't speak to that.\" Kendall waves the departing chopper off: \"There goes Daddy.\"",
+   "ev": "set aside several hundred thousand dollars"
+  },
+  {
+   "id": "s04e02-f23",
+   "scene": "The heliport",
+   "cat": "org",
+   "niche": 4,
+   "plain": "After Kendall's line about Buddhism and tormentors, a sibling calls him 'Buddha' and compliments which brand he's wearing?",
+   "oblique": "When the eldest brother says your greatest tormentor can be your most perceptive teacher, a sibling mocks him and compliments his sunglasses by brand. Which?",
+   "cryptic": "A brother who has just quoted Buddhism about tormentors is nicknamed 'Buddha' and complimented on his designer eyewear. Which brand?",
+   "answers": [
+    {
+     "a": "Tom Ford",
+     "alt": [
+      "Tom Fords"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Um, hey, Buddha. Nice Tom Fords.\" The captions don't label the speaker; someone had just called the Buddhism line \"really wise\".",
+   "ev": "Nice Tom Fords."
+  },
+  {
+   "id": "s04e02-f24",
+   "scene": "Waystar: the photo op",
+   "cat": "object",
+   "niche": 4,
+   "plain": "When Gerri suggests Logan might want his moment in the sun with Matsson, Logan asks if she's putting on what kind of hat early?",
+   "oblique": "When the general counsel suggests the patriarch take a photo op with the Swedish buyer, he asks whether she's already working for him and wearing which hat?",
+   "cryptic": "A tycoon, urged to pose for photos with his Scandinavian buyer, accuses his general counsel of putting on what kind of hat early?",
+   "answers": [
+    {
+     "a": "A Viking hat",
+     "alt": [
+      "Viking hat",
+      "Viking",
+      "Viking helmet"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Oh, you working for Matsson already? I'm still here, you know?\" Earlier he demanded to know what she and Hugo had been laughing at.",
+   "ev": "You getting your Viking hat on early?"
+  },
+  {
+   "id": "s04e02-f25",
+   "scene": "Waystar: the photo op",
+   "cat": "object",
+   "niche": 4,
+   "plain": "Worried about the board, Logan tells Hugo someone needs to go and 'suck off an independent director', and to put what on?",
+   "oblique": "Concerned about the vote, the patriarch tells his PR man to go and service an independent director, and to put on which item of make-up?",
+   "cryptic": "A tycoon worried about his board tells his PR chief to go and seduce an independent director, and to apply which cosmetic?",
+   "answers": [
+    {
+     "a": "Lipstick",
+     "alt": [
+      "your lipstick",
+      "fucking lipstick"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "He also refuses to be \"seen like some piece of fucking set dressing\" at a signing photo op.",
+   "ev": "Put your fucking lipstick on."
+  },
+  {
+   "id": "s04e02-f26",
+   "scene": "Stewy and Sandi's ambush",
+   "cat": "food",
+   "niche": 5,
+   "plain": "Arriving late to Connor's pre-wedding dinner, Shiv says they'll have to drink at least a couple of which made-up cocktail to make up?",
+   "oblique": "Running hours late for her brother's pre-wedding dinner, the sister jokes about having to drink a couple of a punning cocktail. What does she call it?",
+   "cryptic": "A sister late for a pre-wedding dinner jokes they must drink a couple of a cocktail named after a mood. What does she call it?",
+   "answers": [
+    {
+     "a": "Martini Passive Agressos",
+     "alt": [
+      "Martini Passive Aggressos",
+      "Passive Agressos",
+      "Passive Aggressos",
+      "Martini Passive Aggresso"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Before they can go up, Stewy pulls up offering \"a taxicab ride\".",
+   "ev": "a couple of Martini Passive Agressos"
+  },
+  {
+   "id": "s04e02-f27",
+   "scene": "Stewy and Sandi's ambush",
+   "cat": "deed",
+   "niche": 4,
+   "plain": "How does Stewy greet the siblings when he and Sandi ambush them outside Connor's pre-wedding dinner?",
+   "oblique": "The activist investors waylay the three siblings outside their brother's pre-wedding dinner. What service does Stewy pretend to offer?",
+   "cryptic": "An old friend of the eldest brother ambushes three siblings by pretending to be what, quoting a flat rate and 'good price'?",
+   "answers": [
+    {
+     "a": "A taxicab ride",
+     "alt": [
+      "taxi",
+      "a taxi",
+      "taxicab",
+      "cab",
+      "a cab ride",
+      "taxi driver"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Flat rate. I'll give you good price.\" Sandi has \"a suite booked across the way\".",
+   "ev": "Oh, you guys want a taxicab ride?"
+  },
+  {
+   "id": "s04e02-f28",
+   "scene": "Connor at the rehearsal",
+   "cat": "number",
+   "niche": 4,
+   "plain": "After saying 'I can't do this' at her pre-wedding dinner speech, how long does Willa spend in the bathroom with her 'so-called friends'?",
+   "oblique": "The bride stands up for her pre-wedding dinner speech, says 'I can't do this' and disappears to the bathroom. For how long?",
+   "cryptic": "A bride stands to give her pre-wedding dinner speech, says 'I can't do this' and retreats to the bathroom with friends. For how long?",
+   "answers": [
+    {
+     "a": "40 minutes",
+     "alt": [
+      "40",
+      "forty",
+      "forty minutes"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The siblings had passed her on the way in: \"I'm just going for a little drink.\" Roman: \"There goes the bride.\"",
+   "ev": "to the bathroom for 40 minutes"
+  },
+  {
+   "id": "s04e02-f29",
+   "scene": "Connor at the rehearsal",
+   "cat": "name",
+   "niche": 5,
+   "plain": "What is the name of Willa's mother, whom Connor asks for news?",
+   "oblique": "With the bride missing from her own pre-wedding dinner, the groom asks her mother if she has had any luck reaching her. What is the mother's name?",
+   "cryptic": "A groom at a pre-wedding dinner introduces his missing bride's mother in two words. What is her first name?",
+   "answers": [
+    {
+     "a": "Sylvia",
+     "alt": [
+      "Silvia"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Any luck, Sylvia? Willa's mom.\" Connor later reports Willa \"still incommunicado\".",
+   "ev": "Any luck, Sylvia? Willa's mom."
+  },
+  {
+   "id": "s04e02-f30",
+   "scene": "Connor at the rehearsal",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "How does Connor greet his three siblings when they finally arrive at his pre-wedding dinner?",
+   "oblique": "The groom greets his late-arriving siblings with a Star Wars name for their revolt against their father. What?",
+   "cryptic": "An eldest brother greets his late-arriving siblings with a Star Wars label and asks if their supply lines are okay out in those hills. What label?",
+   "answers": [
+    {
+     "a": "The Rebel Alliance",
+     "alt": [
+      "Rebel Alliance",
+      "the rebels"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"How is it out in those hills? Supply lines okay? Got enough to eat?\" He frames it as \"the battle royale\".",
+   "ev": "Oh, look at you. The Rebel Alliance."
+  },
+  {
+   "id": "s04e02-f31",
+   "scene": "Connor at the rehearsal",
+   "cat": "object",
+   "niche": 4,
+   "plain": "Shiv says Waystar's board is a hand-picked bunch of what, just waving the deal through?",
+   "oblique": "Arguing their father has underplayed his hand, the sister compares his hand-picked board to which lucky-charm ornaments?",
+   "cryptic": "A sister dismisses her father's board as a hand-picked set of waving lucky-charm figurines from which country?",
+   "answers": [
+    {
+     "a": "Japanese plastic cats",
+     "alt": [
+      "plastic cats",
+      "lucky cats",
+      "maneki-neko",
+      "Japanese cats"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman's view of the ambush: \"Sandi's a greedy little bitch\" with her hand up \"the carcass of her dad\".",
+   "ev": "bunch of Japanese plastic cats just waving it through"
+  },
+  {
+   "id": "s04e02-f32",
+   "scene": "ATN: Logan and the pizza",
+   "cat": "line",
+   "niche": 5,
+   "plain": "Logan complains staff order fresh pizza when the old pies could be microwaved. What does Greg cite in pizza's defence?",
+   "oblique": "When the patriarch rages that the newsroom wastes perfectly good pizza, his grand-nephew raises a textural objection to the microwave. What does he call it?",
+   "cryptic": "A billionaire insists leftover pizza should be microwaved; a junior colleague mentions a 'factor' and is told to fuck off. What factor?",
+   "answers": [
+    {
+     "a": "The sog factor",
+     "alt": [
+      "sog factor",
+      "sog",
+      "soggy",
+      "sogginess"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Greg, fuck off.\" Then Logan: \"it's not the pizza. I've been thinking about Kerry.\"",
+   "ev": "There's a sog factor"
+  },
+  {
+   "id": "s04e02-f33",
+   "scene": "The bar",
+   "cat": "org",
+   "niche": 5,
+   "plain": "Ordering 'whatever a regular Joe would have', Connor asks for a Belgian Weissbier, but ideally not which brand?",
+   "oblique": "At a dive bar on the night before his wedding, the groom orders a regular Joe's drink, specifying a Belgian wheat beer but not which brand?",
+   "cryptic": "A self-styled regular Joe orders a Belgian Weissbier at a dive bar, adding which brand he would ideally avoid?",
+   "answers": [
+    {
+     "a": "Hoegaarden",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Someone else orders \"a club soda with a sealed lid\": \"nothing from that tainted nozzle.\"",
+   "ev": "Not Hoegaarden, ideally."
+  },
+  {
+   "id": "s04e02-f34",
+   "scene": "The bar",
+   "cat": "place",
+   "niche": 5,
+   "plain": "Tracking Willa's location dot, Connor is puzzled to find it at what kind of shop?",
+   "oblique": "Watching his missing fiancée's shared location, the groom finds her phone at a shop that makes no sense. What sort of shop?",
+   "cryptic": "A groom tracking his missing fiancée's phone finds it at a retailer that someone decides must be 'a drug thing'. What does the retailer sell?",
+   "answers": [
+    {
+     "a": "Aquarium supplies",
+     "alt": [
+      "aquarium supply retailer",
+      "aquarium supply store",
+      "aquarium shop",
+      "aquarium"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Next stop is a dry cleaner's, prompting Roman's remarks about panties. Connor had been relieved she was \"definitely not on her way to Cuba\".",
+   "ev": "Her dot is at a aquarium supply retailer."
+  },
+  {
+   "id": "s04e02-f35",
+   "scene": "Matsson calls Kendall",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Kendall admits to Matsson he isn't sleeping well. What does Matsson say he has never met?",
+   "oblique": "On a late-night FaceTime, the Swedish buyer and the eldest son compare insomnia. What does the Swede say he has never encountered?",
+   "cryptic": "A tech billionaire who can't sleep tells the man he's calling that he has never met anyone he respects who does what?",
+   "answers": [
+    {
+     "a": "Anyone he respects who sleeps good",
+     "alt": [
+      "someone he respects who sleeps well",
+      "anyone who sleeps good",
+      "anyone he respects who sleeps well"
+     ]
+    }
+   ],
+   "grade": "open",
+   "note": "Kendall: \"One eye open, bro.\" Matsson then warns him off the activists: \"either back off, or I'm gonna walk.\"",
+   "ev": "I've never met anyone I respect who sleeps good."
+  },
+  {
+   "id": "s04e02-f36",
+   "scene": "Matsson calls Kendall",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Matsson asks if the activists are trying to get Kendall to join their little what party, using a German word?",
+   "oblique": "The Swedish buyer asks whether the eldest son is joining the activist investors' revolt, which he calls a little party of which German swear word?",
+   "cryptic": "A Scandinavian buyer describes the activist shareholders' campaign as their little party, using which German word?",
+   "answers": [
+    {
+     "a": "Scheisse",
+     "alt": [
+      "scheiße",
+      "scheisse party",
+      "shit"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "He has also heard Kendall has been \"offering old ladies suitcases full of money\", a dig at the Pierce bid.",
+   "ev": "scheisse party. Is that true?"
+  },
+  {
+   "id": "s04e02-f37",
+   "scene": "Tom briefs Greg",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Tom says telling Kerry she can't be on TV is a delicate piece of diplomacy like which conflict, 'except harder and much more important'?",
+   "oblique": "Deputising his protégé to tell the boss's girlfriend her anchor slot is off, the head of ATN compares the task to which Middle East conflict?",
+   "cryptic": "A news chief tells his deputy that letting down the owner's girlfriend is like a famous Middle East conflict, except harder and much more important. Which?",
+   "answers": [
+    {
+     "a": "Israel-Palestine",
+     "alt": [
+      "Israel Palestine",
+      "the Israeli-Palestinian conflict",
+      "Israel and Palestine"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "His solution: \"You tell her.\" Greg is to blame a focus group and keep Logan and Tom out of it.",
+   "ev": "It's like Israel-Palestine, except harder and much more important."
+  },
+  {
+   "id": "s04e02-f38",
+   "scene": "Greg and Kerry",
+   "cat": "object",
+   "niche": 4,
+   "plain": "Among the focus group's 'minor' criticisms, Greg tells Kerry which part of her isn't right for TV?",
+   "oblique": "The cousin tells the boss's girlfriend her audition tested well in headlines but that one part of her body is 'a little un-TV'. Which?",
+   "cryptic": "A junior executive tells his boss's girlfriend that a focus group found one part of her a little un-TV, fixable 'with a few years'. Which part?",
+   "answers": [
+    {
+     "a": "Her arms",
+     "alt": [
+      "arms",
+      "the arms"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Greg says the focus group was \"a bunch of grandpas and little twerps and such\". Kerry: if it isn't real, she'll take him apart \"like a human string cheese\".",
+   "ev": "The arms aren't right?"
+  },
+  {
+   "id": "s04e02-f39",
+   "scene": "The bar: Roman's phone",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Roman's birthday text to Logan is judged 'a bit warm'. Which two words in it are the problem?",
+   "oblique": "The youngest brother is caught texting his father on his birthday. Which two-word sign-off do his siblings call a betrayal?",
+   "cryptic": "Three siblings vowed no contact with their father until he apologised; one sent birthday wishes with a two-word sign-off deemed 'a bit warm'. What two words?",
+   "answers": [
+    {
+     "a": "Take care",
+     "alt": [
+      "take care."
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Happy Birthday, Dad. Take care. Roman.\" His alternative: \"Hope you fall down a flight of stairs, shithead.\"",
+   "ev": "Happy Birthday, Dad. Take care. Roman."
+  },
+  {
+   "id": "s04e02-f40",
+   "scene": "The bar: Roman's phone",
+   "cat": "line",
+   "niche": 4,
+   "plain": "After describing how Logan helped Tom tie up every pit bull in Manhattan, Shiv says she got what?",
+   "oblique": "Learning her father advised her husband to retain every top divorce lawyer, the sister coins a verb from what had once been done to their mother. What does she say happened to her?",
+   "cryptic": "A daughter whose husband tied up every divorce lawyer in Manhattan on her father's advice says she got a verb made from a parent. What?",
+   "answers": [
+    {
+     "a": "Mommed",
+     "alt": [
+      "I got Mommed",
+      "Mom-ed",
+      "mummed"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Went and spoke to every pit bull in Manhattan, tied 'em up. I got Mommed.\"",
+   "ev": "I got Mommed."
+  },
+  {
+   "id": "s04e02-f41",
+   "scene": "The bar: Roman's phone",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Roman tells his siblings to stop ganging up on him like they're Lennon and McCartney and he's George. Which Beatle does he then insist he is?",
+   "oblique": "Accused of having 'Dad feelings', the youngest brother casts the band: his siblings are Lennon and McCartney, he is George. Then which Beatle does he claim to be?",
+   "cryptic": "A youngest brother complains his siblings treat him like George Harrison, then corrects himself and claims to be which Beatle?",
+   "answers": [
+    {
+     "a": "John",
+     "alt": [
+      "John Lennon",
+      "Lennon"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I'm John, motherfuckers. Ringo, Yoko.\" Connor, he adds, \"won having drinks with us at an auction.\"",
+   "ev": "I'm John, motherfuckers."
+  },
+  {
+   "id": "s04e02-f42",
+   "scene": "Karaoke",
+   "cat": "culture",
+   "niche": 3,
+   "plain": "At the karaoke bar, which Eagles song is floated as a possibility, and later shouted for in the middle of Connor's performance?",
+   "oblique": "On the night his bride goes dark, the groom's karaoke outing begins with someone wondering whether the bar has which Eagles song?",
+   "cryptic": "At a karaoke bar on the eve of a wedding, someone asks whether they have which Eagles song, and it is later requested mid-performance as a heckle?",
+   "answers": [
+    {
+     "a": "Desperado",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I would imagine they do.\" Later, during the groom's actual choice: \"I think I'd like to hear 'Desperado.' Please?\" The captions don't label either speaker. On arrival a stranger is singing Oasis; the bar is called \"the shame palace\".",
+   "ev": "Think they have \"Desperado\" by The Eagles?"
+  },
+  {
+   "id": "s04e02-f43",
+   "scene": "Karaoke",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Which Leonard Cohen song does Connor actually perform at karaoke, prompting the verdict 'Guantanamo-level shit'?",
+   "oblique": "The groom's karaoke turn, a Leonard Cohen song that starts at four in the morning at the end of December, is called 'Guantanamo-level'. Which song?",
+   "cryptic": "A groom's karaoke choice, a Leonard Cohen letter-song mentioning Clinton Street, is judged 'Guantanamo-level' by a sibling. Name the song.",
+   "answers": [
+    {
+     "a": "Famous Blue Raincoat",
+     "alt": [
+      "The Famous Blue Raincoat"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Someone asks \"What is this, Con?\" and heckles for 'Desperado'. Mid-song, Roman's phone rings: it's Dad.",
+   "ev": "It's four in the morning"
+  },
+  {
+   "id": "s04e02-f44",
+   "scene": "Karaoke: Logan arrives",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "When Logan arrives at the karaoke bar, one of his children invites him to give them a quick blast of which song and then leave?",
+   "oblique": "When their father turns up at the karaoke bar, one of the siblings suggests he sing a Sinatra standard and then fuck off. Which?",
+   "cryptic": "A father arrives at a karaoke bar to talk business and is invited to sing a quick blast of a Sinatra song about the city and leave. Which?",
+   "answers": [
+    {
+     "a": "New York, New York",
+     "alt": [
+      "New York New York",
+      "Theme from New York, New York"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Or, he adds, the reasons to vote the sale through, sung \"to the tune of 'The Girl From Ipanema.'\"",
+   "ev": "quick blast of \"New York, New York\" and fuck off"
+  },
+  {
+   "id": "s04e02-f45",
+   "scene": "Karaoke: Logan's apology",
+   "cat": "place",
+   "niche": 5,
+   "plain": "Shiv mocks Logan's 'fresh start' by asking if they'll drive down which road in an RV singing show tunes?",
+   "oblique": "When the patriarch promises a family reset, his daughter asks if they'll go on summer vacay down which highway in an RV?",
+   "cryptic": "A daughter mocks her father's offer of a family reset by imagining an RV trip singing show tunes down which highway?",
+   "answers": [
+    {
+     "a": "Route One",
+     "alt": [
+      "Route 1",
+      "US Route 1",
+      "Route One"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I do ATN, you do Pierce. It'll be a fresh start for all of us,\" Logan had said.",
+   "ev": "drive down Route One in an RV singing show tunes"
+  },
+  {
+   "id": "s04e02-f46",
+   "scene": "Logan outside the bar",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Leaving the karaoke bar, Logan says the city's rats are as fat as what?",
+   "oblique": "Stepping out after the failed peace talks, the patriarch complains that the city's rats are as fat as which animal?",
+   "cryptic": "A tycoon stepping out of a karaoke bar complains that the city's vermin are as fat as which other animal?",
+   "answers": [
+    {
+     "a": "Skunks",
+     "alt": [
+      "skunk"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"They hardly care to run anymore.\" Then: \"The meeting's off. I need to see Matsson.\"",
+   "ev": "The rats are as fat as skunks."
+  },
+  {
+   "id": "s04e02-f47",
+   "scene": "Logan outside the bar",
+   "cat": "name",
+   "niche": 4,
+   "plain": "Logan names who will come with him to see Matsson: 'you, me, Tom, Karl, Frank'. Whom does he pointedly exclude?",
+   "oblique": "After postponing the board meeting, the patriarch lists his delegation to the Swedish buyer and excludes one senior executive. Who?",
+   "cryptic": "A tycoon picks a five-person delegation to see his buyer and pointedly excludes the executive he earlier accused of putting on a Viking hat. Who?",
+   "answers": [
+    {
+     "a": "Gerri",
+     "alt": [
+      "Gerri Kellman"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"But no Gerri.\" \"Fine.\" Earlier he suspected she was already working for Matsson.",
+   "ev": "Tom, Karl, Frank. But no Gerri."
+  },
+  {
+   "id": "s04e02-f48",
+   "scene": "After Logan leaves",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Connor tells his siblings they're chasing Dad for love. What does he call them?",
+   "oblique": "Abandoned by his bride and shrugged off by his family, the groom accuses his siblings of being what kind of sponges?",
+   "cryptic": "A groom whose bride has vanished says his siblings are needy sponges of what?",
+   "answers": [
+    {
+     "a": "Needy love sponges",
+     "alt": [
+      "love sponges"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "He, by contrast, is \"a plant that grows on rocks and lives off insects that die inside of me\". Not needing love is \"like a superpower\".",
+   "ev": "You're needy love sponges."
+  },
+  {
+   "id": "s04e02-f49",
+   "scene": "Roman at Logan's",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Arriving at Logan's apartment late at night, Roman greets Tom with which alliterative nickname?",
+   "oblique": "The youngest brother finds his sister's estranged husband at their father's place and greets him with a nickname based on his Minnesota roots. What?",
+   "cryptic": "A brother arriving at his father's apartment greets his brother-in-law with a Minnesota nickname and says he thought he smelled dairy. What nickname?",
+   "answers": [
+    {
+     "a": "Twin Cities Tessie",
+     "alt": [
+      "Twin City Tessie",
+      "Tessie"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I thought I smelled dairy.\" On the TV, a promo for a must-watch event with Mark Ravenhead and Jeryd Mencken.",
+   "ev": "Twin Cities Tessie. I thought I smelled dairy."
+  },
+  {
+   "id": "s04e02-f50",
+   "scene": "Roman at Logan's",
+   "cat": "culture",
+   "niche": 3,
+   "plain": "Recruiting Roman, Logan says a purge is coming at ATN, named after which 1934 Nazi purge?",
+   "oblique": "Asking his youngest to help reinvent the news channel, the patriarch warns of a coming purge with which historical name, and says its network chief is toast?",
+   "cryptic": "A father recruiting his youngest to remake a news channel says its chief is toast and warns of a coming purge named after which historical night?",
+   "answers": [
+    {
+     "a": "Night of the Long Knives",
+     "alt": [
+      "the Night of the Long Knives",
+      "Long Knives"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Cyd's toast. I'm reinventing ATN. I need a fire-breather.\" The episode ends: \"More, Romulus. More. I need you.\"",
+   "ev": "Night of the Long Knives coming. Cyd's toast."
+  }
+ ],
+ "lists": [
+  {
+   "id": "s04e02-l01",
+   "title": "Conflicted out",
+   "prompt": "Shiv's assistant runs through five top divorce lawyers, all conflicted out. Name them.",
+   "oblique": "A wife learns every top divorce lawyer in New York has been tied up by her husband. Name the five on her list.",
+   "items": [
+    {
+     "a": "Gretchen Yung",
+     "alt": [
+      "Gretchen",
+      "Yung"
+     ],
+     "clue": "First choice; Tom went with her"
+    },
+    {
+     "a": "Crowley",
+     "alt": [],
+     "clue": "Second position"
+    },
+    {
+     "a": "Kohlmayer",
+     "alt": [
+      "Kohlmeyer"
+     ],
+     "clue": "Third"
+    },
+    {
+     "a": "Bulloch",
+     "alt": [
+      "Bullock"
+     ],
+     "clue": "Fourth"
+    },
+    {
+     "a": "Camden",
+     "alt": [],
+     "clue": "Last on the list"
+    }
+   ],
+   "ordered": false,
+   "note": "Just before the titles. After them, Tom's side confirms: \"have we tied up all five now?\" and \"they're all the ones that Mr. Roy's office gave us?\"",
+   "ev": "Uh, and Kohlmayer, uh and Bulloch and, uh, and Camden?"
+  },
+  {
+   "id": "s04e02-l02",
+   "title": "Kerry's forecast",
+   "prompt": "Kerry's audition tape warns of severe thunderstorms in which states? Name all four places.",
+   "oblique": "An assistant's anchor audition ends with a storm warning for four places on the East Coast. Name them.",
+   "items": [
+    {
+     "a": "Pennsylvania",
+     "alt": [],
+     "clue": "First named"
+    },
+    {
+     "a": "West Virginia",
+     "alt": [],
+     "clue": "A split-off state"
+    },
+    {
+     "a": "Virginia",
+     "alt": [],
+     "clue": "Its neighbour"
+    },
+    {
+     "a": "The Carolinas",
+     "alt": [
+      "Carolinas",
+      "North Carolina",
+      "South Carolina"
+     ],
+     "clue": "Later flubbed as 'the Cali Carolinas'"
+    }
+   ],
+   "ordered": false,
+   "note": "Logan watches the forecast at Waystar while Hugo chuckles; a second airing has her say \"the Cali Carolinas\".",
+   "ev": "are expected to hit Pennsylvania, West Virginia, Virginia"
+  },
+  {
+   "id": "s04e02-l03",
+   "title": "What are you sorry for?",
+   "prompt": "In the karaoke bar, the children list what Logan could be sorry for. Name the five things raised.",
+   "oblique": "A father offers his children a sorry; they list what he might be apologising for. Name the five.",
+   "items": [
+    {
+     "a": "The helicopter",
+     "alt": [
+      "helicopter",
+      "the chopper"
+     ],
+     "clue": "His own first offer"
+    },
+    {
+     "a": "Ignoring Connor",
+     "alt": [
+      "ignoring Connor his whole life"
+     ],
+     "clue": "\"Bit strong\""
+    },
+    {
+     "a": "Hitting Roman",
+     "alt": [
+      "hitting Rome",
+      "hitting Rome when he was a kid"
+     ],
+     "clue": "\"Everyone hit me\""
+    },
+    {
+     "a": "Having Connor's mother locked up",
+     "alt": [
+      "Connor's mother",
+      "locking up Connor's mother"
+     ],
+     "clue": "Prompts 'show trial'"
+    },
+    {
+     "a": "Advising Tom on the divorce",
+     "alt": [
+      "advising Tom",
+      "the divorce"
+     ],
+     "clue": "\"That took effort\""
+    }
+   ],
+   "ordered": false,
+   "note": "The confrontation near the end: \"Look, I don't do apologies but if it means so much to you then sorry.\"",
+   "ev": "I'm sorry for the helicopter for a start."
+  },
+  {
+   "id": "s04e02-l04",
+   "title": "Something better",
+   "prompt": "Logan tells the ATN newsroom he's going to build something better. Give the four comparative adjectives, in order.",
+   "oblique": "In his rallying speech to the news channel, the patriarch describes what he'll build next with four comparatives. Give them in order.",
+   "items": [
+    {
+     "a": "Faster",
+     "alt": [],
+     "clue": "Speed"
+    },
+    {
+     "a": "Lighter",
+     "alt": [],
+     "clue": "Weight"
+    },
+    {
+     "a": "Leaner",
+     "alt": [],
+     "clue": "Fat"
+    },
+    {
+     "a": "Wilder",
+     "alt": [],
+     "clue": "Untamed"
+    }
+   ],
+   "ordered": true,
+   "note": "\"This is not the end. I'm gonna build something better. Something faster, lighter, leaner, wilder.\"",
+   "ev": "Something faster, lighter, leaner, wilder."
+  }
+ ],
+ "people": [
+  {
+   "name": "Kerry Castellabate",
+   "alt": [
+    "Kerry",
+    "Castellabate"
+   ],
+   "kind": "seen",
+   "role": "Logan's assistant, whose anchor audition tape is watched by Logan, Tom, Cyd and, for laughs, the siblings. Her surname is spoken on the tape.",
+   "clues": [
+    "A focus group, I am told, thinks my arms aren't right.",
+    "My audition opens with a Missouri AMBER Alert and ends with a storm in the Carolinas.",
+    "I'm Logan's 'friend, assistant, and advisor' and I want to read the news."
+   ],
+   "ev": "Good evening, I'm Kerry Castellabate"
+  },
+  {
+   "name": "Gretchen Yung",
+   "alt": [
+    "Gretchen",
+    "Yung"
+   ],
+   "kind": "mentioned",
+   "role": "Top divorce lawyer retained by Tom, leaving Shiv's first choice conflicted out.",
+   "clues": [
+    "I'm first on a list of five, and none of us is available.",
+    "The husband went with me.",
+    "Shiv wanted me for her divorce."
+   ],
+   "ev": "Gretchen Yung is conflicted out"
+  },
+  {
+   "name": "Crowley",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "Divorce lawyer, Shiv's second choice, also conflicted out.",
+   "clues": [
+    "My office was contacted next.",
+    "I'm in second position.",
+    "Shiv couldn't hire me either."
+   ],
+   "ev": "Who's in second position? Crowley."
+  },
+  {
+   "name": "Kohlmayer",
+   "alt": [
+    "Kohlmeyer"
+   ],
+   "kind": "mentioned",
+   "role": "One of the five divorce lawyers conflicted out.",
+   "clues": [
+    "I'm named in one breath with two others.",
+    "Tom's side tied me up.",
+    "Shiv lists me with Bulloch and Camden."
+   ],
+   "ev": "Uh, and Kohlmayer, uh and Bulloch"
+  },
+  {
+   "name": "Bulloch",
+   "alt": [
+    "Bullock"
+   ],
+   "kind": "mentioned",
+   "role": "One of the five divorce lawyers conflicted out.",
+   "clues": [
+    "I'm one of five.",
+    "I'm 'conflicted out. It's weird.'",
+    "Shiv lists me between Kohlmayer and Camden."
+   ],
+   "ev": "and Bulloch and, uh, and Camden"
+  },
+  {
+   "name": "Camden",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "The last of the five divorce lawyers conflicted out.",
+   "clues": [
+    "I'm the last name read out.",
+    "Tom's people got to me first.",
+    "Shiv's list ends with me."
+   ],
+   "ev": "and Bulloch and, uh, and Camden"
+  },
+  {
+   "name": "Sara",
+   "alt": [],
+   "kind": "seen",
+   "role": "Assistant on Tom's side who confirms all five lawyers are tied up; Tom blames 'a mistake' by Sara when Shiv confronts him. Credits list a separate Sarah, Shiv's assistant, whose name is never spoken.",
+   "clues": [
+    "I confirm all five are tied up.",
+    "I'm blamed for an overreach when the wife calls.",
+    "Tom says I 'made a mistake'."
+   ],
+   "ev": "maybe Sara made a mistake"
+  },
+  {
+   "name": "Sergio",
+   "alt": [],
+   "kind": "seen",
+   "role": "Tom's driver, ordered to halt the car when Greg reports Logan is on the ATN floor.",
+   "clues": [
+    "My passenger cancels the rest of his afternoon.",
+    "I'm told to halt twice.",
+    "I drive the head of ATN."
+   ],
+   "ev": "Okay, Sergio, halt the car."
+  },
+  {
+   "name": "Sylvia",
+   "alt": [],
+   "kind": "seen",
+   "role": "Willa's mother, at the wedding rehearsal while Willa is missing.",
+   "clues": [
+    "My daughter spent 40 minutes in a bathroom.",
+    "The groom asks if I've had any luck.",
+    "I'm Willa's mom."
+   ],
+   "ev": "Any luck, Sylvia? Willa's mom."
+  },
+  {
+   "name": "Tellis",
+   "alt": [
+    "Telly"
+   ],
+   "kind": "seen",
+   "role": "The siblings' banker, addressed during the PGN viewing.",
+   "clues": [
+    "Roman calls this a business retreat for my benefit.",
+    "I'm told it's a PGN brainstorm.",
+    "The siblings' banker, 'Telly'."
+   ],
+   "ev": "Business retreat, Telly. PGN brainstorm."
+  },
+  {
+   "name": "Mark Ravenhead",
+   "alt": [
+    "Ravenhead"
+   ],
+   "kind": "mentioned",
+   "role": "Named on a TV promo at Logan's apartment alongside Jeryd Mencken, for a 'must watch' the next night.",
+   "clues": [
+    "I'm a voice on a television in the patriarch's apartment.",
+    "My event is 'a must watch'.",
+    "I'm billed with Jeryd Mencken for tomorrow night."
+   ],
+   "ev": "Mark Ravenhead and Jeryd Mencken is coming up"
+  }
+ ],
+ "beats": [
+  {
+   "t": "Logan axes the helicopter booked for his children and makes a surprise visit to ATN.",
+   "w": 2
+  },
+  {
+   "t": "Shiv learns that every top divorce lawyer in New York has been conflicted out by Tom.",
+   "w": 2
+  },
+  {
+   "t": "Logan tells the ATN newsroom he is not getting out and will build something better from there.",
+   "w": 3
+  },
+  {
+   "t": "The siblings are refused boarding on the helicopter to Connor's pre-wedding dinner.",
+   "w": 2
+  },
+  {
+   "t": "Sandi and Stewy ask the siblings to vote against the GoJo deal to squeeze more money from Matsson.",
+   "w": 3
+  },
+  {
+   "t": "Willa leaves her own pre-wedding dinner after saying she can't do her speech.",
+   "w": 2
+  },
+  {
+   "t": "Logan complains to Tom and Greg about pizza waste before raising Kerry's audition.",
+   "w": 1
+  },
+  {
+   "t": "Matsson phones Kendall and threatens to walk if the price is pushed.",
+   "w": 2
+  },
+  {
+   "t": "Greg tells Kerry a focus group had doubts, including about her arms.",
+   "w": 1
+  },
+  {
+   "t": "Connor sings Leonard Cohen at karaoke while tracking Willa's phone.",
+   "w": 1
+  },
+  {
+   "t": "Logan comes to the karaoke bar to apologise, the talk collapses, and he tells his children they are not serious people.",
+   "w": 3
+  },
+  {
+   "t": "Logan postpones the board meeting and asks Roman to help him reinvent ATN.",
+   "w": 3
+  }
+ ],
+ "quotes": [
+  {
+   "q": "Happy Christmas, you clock-watching fucks.",
+   "by": "Logan",
+   "to": "ATN staff",
+   "ctx": "Arriving unannounced at the newsroom."
+  },
+  {
+   "q": "It looks like if if Santa Claus was a hitman.",
+   "by": "Greg",
+   "to": "Tom",
+   "ctx": "Describing Logan wearing sunglasses on the ATN floor."
+  },
+  {
+   "q": "They're fucking jam smears on the highway!",
+   "by": "Logan",
+   "to": "ATN staff",
+   "ctx": "His rallying speech, on the rivals."
+  },
+  {
+   "q": "I've never met anyone I respect who sleeps good.",
+   "by": "Lukas Matsson",
+   "to": "Kendall",
+   "ctx": "Late-night FaceTime before his ultimatum."
+  },
+  {
+   "q": "It's like Israel-Palestine, except harder and much more important.",
+   "by": "Tom",
+   "to": "Greg",
+   "ctx": "On telling Kerry she won't be on TV."
+  },
+  {
+   "q": "I'm gonna take you apart like a human string cheese.",
+   "by": "Kerry",
+   "to": "Greg",
+   "ctx": "If the focus group turns out not to be real."
+  },
+  {
+   "q": "And I'm a plant that grows on rocks and lives off insects that die inside of me.",
+   "by": "Connor",
+   "to": "Kendall, Shiv and Roman",
+   "ctx": "After Logan leaves the karaoke bar."
+  },
+  {
+   "q": "Twin Cities Tessie. I thought I smelled dairy.",
+   "by": "Roman",
+   "to": "Tom",
+   "ctx": "Arriving at Logan's apartment late at night."
+  },
+  {
+   "q": "Is 15 equal to 40, pal?",
+   "by": "Logan",
+   "to": "An ATN staffer",
+   "ctx": "Puncturing Tom's boast about year-over-year growth during the newsroom speech."
+  },
+  {
+   "q": "More, Romulus. More. I need you.",
+   "by": "Logan",
+   "to": "Roman",
+   "ctx": "Asking him to help reinvent ATN, the last line of the episode."
+  }
+ ],
+ "oddities": [
+  {
+   "t": "On the night before a forty-billion-dollar sale, the CEO complains that fresh pizza is ordered when leftovers could be microwaved.",
+   "ev": "put them in the fucking microwave"
+  },
+  {
+   "t": "A junior executive tells his boss's girlfriend that a focus group found her arms un-TV.",
+   "ev": "or they're a little un-TV"
+  },
+  {
+   "t": "A groom tracking his runaway fiancée's phone finds it at an aquarium supply retailer, then a dry cleaner's.",
+   "ev": "Now, she's at a dry cleaner's."
+  },
+  {
+   "t": "A man refused a helicopter seat pledges several hundred thousand dollars to destroying the staffer's life.",
+   "ev": "dedicate it to destroying your life"
+  },
+  {
+   "t": "A hedge-fund billionaire ambushes old friends by pretending to be a cab driver offering a flat rate.",
+   "ev": "Flat rate. I'll give you good price."
+  },
+  {
+   "t": "A father's apology to his estranged children begins with the helicopter he cancelled that morning.",
+   "ev": "I'm sorry for the helicopter for a start."
+  },
+  {
+   "t": "A presidential candidate orders 'whatever a regular Joe would have', specifying a Belgian Weissbier.",
+   "ev": "whatever a regular Joe would have"
+  },
+  {
+   "t": "Three siblings replay their father's girlfriend's anchor audition tape on a loop for fun.",
+   "ev": "Roll it through again"
+  },
+  {
+   "t": "A billionaire asks a newsroom employee whether 15 is equal to 40, then praises his head for numbers.",
+   "ev": "Good head for numbers!"
+  },
+  {
+   "t": "A man refuses to hand over his phone because it is dick pics anyway.",
+   "ev": "It's dick pics anyway."
+  },
+  {
+   "t": "A Leonard Cohen karaoke performance is likened to Guantanamo.",
+   "ev": "This is Guantanamo-level shit."
+  }
+ ],
+ "poorly": [
+  {
+   "text": "Groom-to-be spends the eve of his wedding watching his fiancée's phone visit an aquarium supply store.",
+   "why": "Groom-to-be = Connor; eve of his wedding = the rehearsal night; watching her phone = the shared location dot on the bar screen; aquarium supply store = 'Her dot is at a aquarium supply retailer.'",
+   "target": "episode"
+  },
+  {
+   "text": "Junior employee informs his boss's girlfriend that a focus group of grandpas found her arms unsuitable for television.",
+   "why": "Junior employee = Greg, sent by Tom; boss's girlfriend = Kerry; focus group of grandpas = 'a bunch of grandpas and little twerps'; arms = 'the arms aren't right... a little un-TV'.",
+   "target": "episode"
+  },
+  {
+   "text": "Father cancels his children's helicopter, then visits a karaoke bar to apologise, chiefly for the helicopter.",
+   "why": "Father = Logan, who says 'Axe that chopper' in the cold open; karaoke bar = where the siblings are drinking with Connor; 'I'm sorry for the helicopter for a start.'",
+   "target": "episode"
+  },
+  {
+   "text": "Executive visits newsroom on eve of a sale and complains staff order fresh pizza instead of microwaving leftovers.",
+   "why": "Executive = Logan at ATN the night before the board vote on the GoJo sale; the pizza rant to Tom and Greg ('put them in the fucking microwave') is the prelude to his decision on Kerry.",
+   "target": "episode"
+  }
+ ]
+}

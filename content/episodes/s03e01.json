@@ -1,0 +1,1656 @@
+{
+  "ep": "s03e01",
+  "title": "Secession",
+  "body": {
+    "start": 1,
+    "end": 1938
+  },
+  "facts": [
+    {
+      "id": "s03e01-f01",
+      "scene": "Cold open: Kendall in the bathroom",
+      "cat": "line",
+      "niche": 4,
+      "plain": "Kendall finally unlocks the bathroom door with a two-word rallying cry that Logan later uses word for word to his own team. What is it?",
+      "oblique": "Hours after denouncing his father, the second son emerges from a locked bathroom with a naval two-word rallying cry. His father uses the same words later. What are they?",
+      "cryptic": "In the season-three premiere, a son emerges from a locked bathroom and his father later rallies his own team with the identical two-word naval order. What is it?",
+      "answers": [
+        {
+          "a": "Action stations",
+          "alt": [
+            "Okay, action stations",
+            "action stations!"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Kendall: \"Okay. Action stations. Let's fucking go, let's get into this.\" Later, after Jess relays his reply, Logan: \"Okay. Action stations. I gave him a chance.\"",
+      "ev": "Okay. Action stations. Let's fucking go,"
+    },
+    {
+      "id": "s03e01-f02",
+      "scene": "Cold open: the airfield",
+      "cat": "line",
+      "niche": 4,
+      "plain": "Asked 'Want me to ride with you?', Logan replies 'You wanna suck my dick?', and Roman narrates it like a news report. What does Roman say was pouring in at the time?",
+      "oblique": "Waiting for the planes, the patriarch snaps a crude reply at one of his children, and the youngest son narrates it in a newsreader's voice. What does he say was pouring in?",
+      "cryptic": "On the morning after a son's denunciation, a father's crude retort is narrated by another son as if for a documentary. According to the narration, what was 'pouring in' as he said it?",
+      "answers": [
+        {
+          "a": "Sexual assault allegations",
+          "alt": [
+            "the sexual assault allegations",
+            "allegations",
+            "sexual assault claims"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Is what he said to his son as the sexual assault allegations poured in.\" Roman's pre-emptive documentary voice sets the tone for the whole day.",
+      "ev": "as the sexual assault allegations poured in"
+    },
+    {
+      "id": "s03e01-f03",
+      "scene": "Kendall's car",
+      "cat": "insult",
+      "niche": 4,
+      "plain": "Throwing Karolina out of his car, Kendall says he can't have what in the flour sack?",
+      "oblique": "Ejecting the head of communications from his car for hedging, the second son says he can't have which pests in the flour sack?",
+      "cryptic": "In the season-three premiere, a son demands 'a clean jar' and ejects a hesitant PR chief from his car, comparing her to pantry pests. Which pests?",
+      "answers": [
+        {
+          "a": "Weevils",
+          "alt": [
+            "weevil"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "He had asked for \"a sealed unit\" and \"a clean jar\" and called his car \"the righteous vehicle\". Parting shot: \"Everything you've heard today is privileged.\"",
+      "ev": "I can't have weevils in the fucking flour sack"
+    },
+    {
+      "id": "s03e01-f04",
+      "scene": "TV news",
+      "cat": "org",
+      "niche": 4,
+      "plain": "According to the TV news anchor, Logan was personally aware of crimes committed aboard which cruise line?",
+      "oblique": "The news bulletin after the press conference names the parent company's cruise operation. What is it called?",
+      "cryptic": "The day after a son's denunciation, a TV anchor names the cruise line aboard which the crimes took place. Which line?",
+      "answers": [
+        {
+          "a": "Brightstar Cruises",
+          "alt": [
+            "Brightstar",
+            "Brightstar Cruise Line",
+            "Bright Star Cruises"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Logan Roy was personally and fully aware of the crimes committed aboard Brightstar Cruises.\" Roman, watching: \"Nice.\"",
+      "ev": "aboard Brightstar Cruises."
+    },
+    {
+      "id": "s03e01-f05",
+      "scene": "Kendall's car",
+      "cat": "name",
+      "niche": 5,
+      "plain": "Kendall wants Lisa Arthur as his personal lawyer, but asks someone to call whom to suggest other names?",
+      "oblique": "Choosing a personal lawyer, the second son wants the famous one but asks for a contact to suggest alternatives. Who is that contact?",
+      "cryptic": "In the season-three premiere, a son picks his first-choice lawyer but asks for another contact to 'hit me up with other names'. The same contact later warns that his building access may be cancelled. Name the contact.",
+      "answers": [
+        {
+          "a": "Remi",
+          "alt": [
+            "Remy"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Can you call Remi to hit me up with other names?\" Later Jess relays: \"Remi's saying that maybe they're trying to cancel your access?\"",
+      "ev": "can you call Remi to hit me up with other names"
+    },
+    {
+      "id": "s03e01-f06",
+      "scene": "Kendall's car",
+      "cat": "line",
+      "niche": 4,
+      "plain": "Kendall asks Greg to 'take my cultural temperature'. Explaining, he says Greg must slide what up the nation's ass?",
+      "oblique": "Appointing his cousin as his one-man media monitoring department, the second son says he must slide what up the nation's ass and take a reading?",
+      "cryptic": "In the season-three premiere, a cousin is appointed a one-man 'media monitoring department' and told to take a reading with an instrument inserted into the nation. Which instrument?",
+      "answers": [
+        {
+          "a": "The sociopolitical thermometer",
+          "alt": [
+            "sociopolitical thermometer",
+            "a thermometer",
+            "thermometer"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Just feed me the metadata, anything that's gonna move the market on me reputationally.\" Greg: \"Uh, media monitoring department over here.\"",
+      "ev": "slide the sociopolitical thermometer up the nation's ass"
+    },
+    {
+      "id": "s03e01-f07",
+      "scene": "Logan calls Kendall's phone",
+      "cat": "food",
+      "niche": 3,
+      "plain": "Relayed through Jess, Logan says he'll grind Kendall's bones to make what?",
+      "oblique": "Speaking to his son only through the son's assistant, the patriarch borrows a fairy-tale giant's threat. What will he make from the bones?",
+      "cryptic": "In the season-three premiere, a father and son trade threats via the son's assistant, the father as the giant and the son as the boy on the beanstalk. What does the giant say he'll make from the bones?",
+      "answers": [
+        {
+          "a": "His bread",
+          "alt": [
+            "bread",
+            "my bread"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Jess: \"He's going to grind up your bones to make his bread.\" Kendall: \"Tell him that I'm gonna run up off the fucking beanstalk.\"",
+      "ev": "grind his fucking bones to make my bread."
+    },
+    {
+      "id": "s03e01-f08",
+      "scene": "Logan calls Kendall's phone",
+      "cat": "deed",
+      "niche": 4,
+      "plain": "Logan offers Kendall a deal if he retracts. What two things must Kendall say about himself?",
+      "oblique": "Calling his son's phone, the patriarch says 'maybe there's a deal here' if the son retracts. What two things must the son claim?",
+      "cryptic": "The morning after a son's denunciation, his father offers a deal through the son's assistant if he will claim two things about himself. Name both.",
+      "answers": [
+        {
+          "a": "That he was unwell",
+          "alt": [
+            "unwell",
+            "he was unwell",
+            "ill",
+            "sick"
+          ]
+        },
+        {
+          "a": "That he misspoke",
+          "alt": [
+            "misspoke",
+            "he misspoke",
+            "misspoken"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"You played a decent move. If you were to retract and say that you were unwell and that you misspoke, then maybe there's a deal here.\" Kendall's reply: this would be \"a good moment for him to step down\".",
+      "ev": "say that you were unwell and that you misspoke"
+    },
+    {
+      "id": "s03e01-f09",
+      "scene": "The airfield war room",
+      "cat": "line",
+      "niche": 4,
+      "plain": "When Logan says he doesn't want to pull his panties down so fast, Roman says he should pull up what instead?",
+      "oblique": "When the patriarch balks at rushing into cooperation with the government, the youngest son suggests a castle-siege option. Pull up what?",
+      "cryptic": "In the season-three premiere, a son advises his father against cooperating with the Justice Department with a medieval metaphor and the line 'Come get us, motherfuckers.' What should he pull up?",
+      "answers": [
+        {
+          "a": "The drawbridge",
+          "alt": [
+            "drawbridge",
+            "draw-bridge",
+            "the draw-bridge"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Then you pull up the draw-bridge. It's politically motivated. 'Come get us, motherfuckers.'\" Gerri's line is that cooperation is \"the only one real play\".",
+      "ev": "Then you pull up the draw-bridge."
+    },
+    {
+      "id": "s03e01-f10",
+      "scene": "The airfield war room",
+      "cat": "insult",
+      "niche": 3,
+      "plain": "Roman's long game is for ATN to 'anointy-nointy' the President for a second term. What do the Roys call the President?",
+      "oblique": "Arguing that the network can bless the incumbent into a second term and get a new Attorney General, the youngest son uses the family's nickname for the President. What is it?",
+      "cryptic": "In the season-three premiere, a son proposes that the family network back the incumbent for a second term; his father then says 'Let's go to the top'. By what dried-fruit nickname do they call the President?",
+      "answers": [
+        {
+          "a": "The Raisin",
+          "alt": [
+            "Raisin"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Roman: \"ATN anointy-nointy the Raisin for a second term? New Attorney General.\" Logan: \"Get the Raisin. Let's go to the top. Let's get the President. But gentle.\"",
+      "ev": "ATN anointy-nointy the Raisin"
+    },
+    {
+      "id": "s03e01-f11",
+      "scene": "The airfield war room",
+      "cat": "food",
+      "niche": 4,
+      "plain": "Asked if they want to order some food at the airfield, what two things is the team said to be running on until they get on a plane?",
+      "oblique": "Food is vetoed while the patriarch's team waits for a jet: no local food in case of the shits. What are they told they're running on?",
+      "cryptic": "In the season-three premiere, a team waiting for a jet are told there'll be no food until they're airborne, and no local food at all. What two things are they running on?",
+      "answers": [
+        {
+          "a": "Saliva",
+          "alt": [
+            "spit"
+          ]
+        },
+        {
+          "a": "Adrenaline",
+          "alt": [
+            "adrenalin"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Food? Swallow. We're on saliva and adrenaline here, until we get on a plane. No local foods. I get the shits, we're fucked.\" Unlabelled, but in Logan's voice and register.",
+      "ev": "We're on saliva and adrenaline here"
+    },
+    {
+      "id": "s03e01-f12",
+      "scene": "Kendall's car",
+      "cat": "food",
+      "niche": 4,
+      "plain": "Greg reports that Kendall is the number one trending topic, ahead of what?",
+      "oblique": "The cousin monitoring social media reports that the denunciation is trending first, beating a potato snack. Which?",
+      "cryptic": "In the season-three premiere, a newly appointed media monitor reports his cousin is trending first, ahead of a frozen potato product. Which?",
+      "answers": [
+        {
+          "a": "Tater Tots",
+          "alt": [
+            "tater tots",
+            "tots",
+            "Tater Tot"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"And the Pope followed you.\" \"No, I don't think this is the Pope.\" Greg: \"No, it's a pope. It's not the Pope.\"",
+      "ev": "the number one trending topic, ahead of Tater Tots."
+    },
+    {
+      "id": "s03e01-f13",
+      "scene": "The press chase",
+      "cat": "culture",
+      "niche": 3,
+      "plain": "As the press chase Kendall's car, Greg says it's like which famous case, 'except if he never killed anyone'?",
+      "oblique": "With reporters swarming the car, the cousin compares the scene to a famous 1990s slow-speed chase, 'except if he never killed anyone'. Whose?",
+      "cryptic": "In the season-three premiere, a cousin compares a media scrum to a celebrity car chase; the man in the car answers 'Who said I never killed anyone?' and then 'The juice is loose'. Who is the comparison?",
+      "answers": [
+        {
+          "a": "O.J. Simpson",
+          "alt": [
+            "OJ",
+            "O.J.",
+            "OJ Simpson",
+            "Simpson"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"This is like O.J. I mean, except if O.J. never killed anyone.\" Kendall: \"Who said I never killed anyone?\" A dark nod to the waiter.",
+      "ev": "This is like--this is like O.J."
+    },
+    {
+      "id": "s03e01-f14",
+      "scene": "Hugo and the White House",
+      "cat": "insult",
+      "niche": 4,
+      "plain": "Hugo says the White House has offered Michelle-Anne instead of the President. What does Logan call her?",
+      "oblique": "Fobbed off with a presidential aide instead of the President, the patriarch dismisses her with a two-word insult about clothes and clinging. What is it?",
+      "cryptic": "In the season-three premiere, the patriarch is offered a call with a presidential aide instead of the President and dismisses her as 'the babysitter' and with a two-word insult. What is the insult?",
+      "answers": [
+        {
+          "a": "The pantsuit barnacle",
+          "alt": [
+            "pantsuit barnacle"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Oh, the pantsuit barnacle? ... I don't talk to the babysitter. You fuckin' sound her out.\" The White House doesn't want the call on its log today.",
+      "ev": "Oh, the pantsuit barnacle?"
+    },
+    {
+      "id": "s03e01-f15",
+      "scene": "Gerri calls the White House",
+      "cat": "name",
+      "niche": 5,
+      "plain": "On the call with Michelle-Anne, Gerri says 'we all love' the Attorney General. What is his name?",
+      "oblique": "The general counsel sounds out the White House aide about Main Justice and gushes about the Attorney General. What's his name?",
+      "cryptic": "In the season-three premiere, a company lawyer sounding out a presidential aide professes love for the Attorney General by name. What name?",
+      "answers": [
+        {
+          "a": "Bhavick",
+          "alt": [
+            "Bhavik"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Michelle-Anne: \"The Attorney General is very smart.\" Gerri: \"Oh, we all love Bhavick. He'll see through this, right?\"",
+      "ev": "Oh, we all love Bhavick."
+    },
+    {
+      "id": "s03e01-f16",
+      "scene": "Gerri calls the White House",
+      "cat": "name",
+      "niche": 5,
+      "plain": "Michelle-Anne says the Deputy Attorney General likes to think she's a straight-shooter. What is her name?",
+      "oblique": "The presidential aide identifies the 'prickly' number two at the Justice Department as the only issue. What's her name?",
+      "cryptic": "In the season-three premiere, a presidential aide names the 'prickly' Deputy Attorney General as the one obstacle, prompting a shout of 'Maybe you should just fire her!' Name her.",
+      "answers": [
+        {
+          "a": "Marilyn",
+          "alt": [
+            "Marylin",
+            "Marilynn"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"The DAG likes to think she's something of a straight-shooter. Marilyn's prickly.\" Gerri had asked whether Main Justice or Southern District might go \"Batman on this\".",
+      "ev": "Marilyn's prickly. So that's your only issue"
+    },
+    {
+      "id": "s03e01-f17",
+      "scene": "On the plane: choosing a lawyer",
+      "cat": "name",
+      "niche": 4,
+      "plain": "Logan wants a tough bastard as his lawyer. Who is suggested as the scorched-earth option, rather than Lisa Arthur?",
+      "oblique": "Gerri warns that choosing one lawyer would signal the patriarch is going scorched earth, while the other would make people think it's bullshit. Name the scorched-earth lawyer.",
+      "cryptic": "In the season-three premiere, the patriarch weighs a famous woman lawyer against a 'tough bastard' whose hiring would signal scorched earth. He ends the episode choosing the tough bastard. Name him.",
+      "answers": [
+        {
+          "a": "Layo Upton",
+          "alt": [
+            "Layo",
+            "Upton"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Like a kind of Layo Upton type motherfucker?\" Gerri: \"You go with Layo, people will be like, 'Oh, he's going scorched earth.'\" Last line: \"Let's get Layo. We'll go full fucking beast!\"",
+      "ev": "Layo Upton type motherfucker?"
+    },
+    {
+      "id": "s03e01-f18",
+      "scene": "On the plane: choosing a lawyer",
+      "cat": "deed",
+      "niche": 4,
+      "plain": "Logan asks whether Lisa Arthur 'did the hookers'. Whom is he told she represented?",
+      "oblique": "The patriarch crudely recalls the famous lawyer's best-known case. Whom, he is corrected, did she represent?",
+      "cryptic": "In the season-three premiere, the patriarch crudely sums up a famous woman lawyer's best-known case and is corrected. Whom had she represented?",
+      "answers": [
+        {
+          "a": "Trafficked sex workers",
+          "alt": [
+            "the trafficked sex workers",
+            "sex workers",
+            "trafficked women"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"She did the hookers, right?\" \"She repped the trafficked sex workers, yes. It'd be great to have her credibility.\" Frank: \"Lisa has an excellent brain. She is a winner.\"",
+      "ev": "She repped the trafficked sex workers, yes."
+    },
+    {
+      "id": "s03e01-f19",
+      "scene": "On the plane: council of war",
+      "cat": "insult",
+      "niche": 5,
+      "plain": "Calling a council of war on the plane, Logan sends someone to the back with which historical nickname?",
+      "oblique": "As the jet is rerouted, the patriarch tells someone to 'fuck off back there', using the nickname given to Oliver Cromwell's ineffectual son. What is it?",
+      "cryptic": "In the season-three premiere, as a jet is rerouted away from home, the patriarch dismisses someone to the back of the plane with the nickname of a short-lived Lord Protector. What is it?",
+      "answers": [
+        {
+          "a": "Tumbledown Dick",
+          "alt": [
+            "Tumbledown"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Council of war on the plane! Go on, fuck off back there, Tumbledown Dick.\" Richard Cromwell, Oliver's son and successor, was mocked as Tumbledown Dick. The captions don't make the target clear.",
+      "ev": "fuck off back there, Tumbledown Dick."
+    },
+    {
+      "id": "s03e01-f20",
+      "scene": "Connor holds the fort",
+      "cat": "place",
+      "niche": 4,
+      "plain": "Asked by Logan to hold the fort, Connor asks if he means hold down which region with just two divisions?",
+      "oblique": "Left behind to 'keep this all secure', the eldest son treats it as a military command. Which region is he to hold with two divisions?",
+      "cryptic": "In the season-three premiere, the eldest son is asked to hold the fort and imagines himself holding a whole region with two divisions. Which region?",
+      "answers": [
+        {
+          "a": "The Balkans",
+          "alt": [
+            "Balkans"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"You mean hold down the Balkans with just two divisions? I can try.\" Logan had greeted him as \"This guy? Yeah. Con, yes, yes, yes. Very important.\"",
+      "ev": "hold down the Balkans with just two divisions?"
+    },
+    {
+      "id": "s03e01-f21",
+      "scene": "Connor and Willa",
+      "cat": "line",
+      "niche": 5,
+      "plain": "Connor proposes a 'hate watch' marketing push for Willa's play using the worst reviews: 'Kill yourself if you got a ticket' and the one about what?",
+      "oblique": "The eldest son wants to market his girlfriend's play by quoting its worst notices, including one involving a kind of poison. What kind?",
+      "cryptic": "In the season-three premiere, a theatre backer plans an ironic campaign quoting his partner's worst reviews, one of which mentions a toxin. Which?",
+      "answers": [
+        {
+          "a": "Brain poison",
+          "alt": [
+            "brain-poison",
+            "the one about brain poison"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Jump on the irono-cycle and make it into a thing for the hipsters and the dipshits.\" Willa: \"Yeah, okay, I know all of them, Con.\" It echoes his 'Kill for a ticket' request to Logan in the season-two finale.",
+      "ev": "or the one about brain poison."
+    },
+    {
+      "id": "s03e01-f22",
+      "scene": "Rava's apartment",
+      "cat": "place",
+      "niche": 4,
+      "plain": "Rava reminds Kendall that he always said it was either this or becoming a monk where?",
+      "oblique": "Arriving at his ex-wife's apartment, the second son is reminded of his old alternative to a corporate showdown: a monastery. Where?",
+      "cryptic": "In the season-three premiere, an ex-wife reminds a man that he always said it was this or a monastery on a Greek holy mountain. Which mountain?",
+      "answers": [
+        {
+          "a": "Mount Athos",
+          "alt": [
+            "Athos",
+            "Mt Athos",
+            "Mt. Athos"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"It was either this or, you know, go to Mount Athos and become a monk.\" \"That could have been a more logical choice.\"",
+      "ev": "go to Mount Athos and become a monk."
+    },
+    {
+      "id": "s03e01-f23",
+      "scene": "Outside Rava's apartment",
+      "cat": "org",
+      "niche": 4,
+      "plain": "Arriving at Rava's apartment, Greg is told not to tweet from which account?",
+      "oblique": "The cousin is warned not to post from his boss's own handle as they arrive at the ex-wife's building. What's the handle?",
+      "cryptic": "In the season-three premiere, a cousin handling social media is warned off his employer's personal account. What is its handle?",
+      "answers": [
+        {
+          "a": "RealKendallRoy",
+          "alt": [
+            "@RealKendallRoy",
+            "Real Kendall Roy"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"I'm not tweeting from your account. I'm tweeting from my account.\" Moments later he vouches for the PR people: \"Yeah.\"",
+      "ev": "Don't tweet from RealKendallRoy."
+    },
+    {
+      "id": "s03e01-f24",
+      "scene": "Frank and Karl on the plane",
+      "cat": "food",
+      "niche": 5,
+      "plain": "Karl says this crisis is a 12-foot sub of what?",
+      "oblique": "Comparing the current crisis to past ones, the CFO calls it a 12-foot sandwich of what?",
+      "cryptic": "In the season-three premiere, two old lieutenants rank past crises; one calls the new one a 12-foot sub filled with venomous amphibians. Which ones?",
+      "answers": [
+        {
+          "a": "Poisonous tree frogs",
+          "alt": [
+            "tree frogs",
+            "poison tree frogs",
+            "poison dart frogs",
+            "frogs"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"But, Senate, FBI. SEC, Class Actions. Plus Sandy and Stewy? I mean, this is a 12-foot sub of poisonous tree frogs.\"",
+      "ev": "this is a 12-foot sub of poisonous tree frogs."
+    },
+    {
+      "id": "s03e01-f25",
+      "scene": "Frank and Karl on the plane",
+      "cat": "org",
+      "niche": 4,
+      "plain": "Karl calls the crisis the full 31 flavors of fucker from which ice-cream chain?",
+      "oblique": "The CFO caps his tree-frog sandwich with an ice-cream metaphor: '31 flavors of fucker' from which chain?",
+      "cryptic": "In the season-three premiere, a finance chief says the patriarch's predicament comes in 31 flavours. From which ice-cream chain?",
+      "answers": [
+        {
+          "a": "Baskin-Robbins",
+          "alt": [
+            "Baskin Robbins",
+            "Baskin"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"This is the full Baskin-Robbins 31 flavors of fucker right there.\" Frank had just called Logan \"the comeback kid\".",
+      "ev": "This is the full Baskin-Robbins 31 flavors of fucker"
+    },
+    {
+      "id": "s03e01-f26",
+      "scene": "On the plane: Logan's plan",
+      "cat": "number",
+      "niche": 5,
+      "plain": "Logan's plan puts a number of white-shoe law firms on retainer and then wants to 'play footsie' with the next best few to tie them up with conflicts. How many of each?",
+      "oblique": "The patriarch's legal strategy: some top firms on retainer, the next tier courted just to conflict them out. How many in each tier?",
+      "cryptic": "In the season-three premiere, the patriarch's war plan hires some elite law firms and flirts with the next tier purely to conflict them out. How many firms in each group?",
+      "answers": [
+        {
+          "a": "3",
+          "alt": [
+            "three"
+          ]
+        },
+        {
+          "a": "5",
+          "alt": [
+            "five"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"For Waystar, three white shoe firms on retainers. Then the next best five, let's play footsie. See if we can tie them up with conflicts.\" Then Karl must call the top 12 shareholders in 30 minutes.",
+      "ev": "three white shoe firms on retainers. Then the next best five"
+    },
+    {
+      "id": "s03e01-f27",
+      "scene": "On the plane: choosing an interim CEO",
+      "cat": "culture",
+      "niche": 4,
+      "plain": "Inviting suggestions for an interim CEO, Logan quotes 'Let a hundred flowers bloom!'. Whose campaign slogan is that?",
+      "oblique": "Calling for a free-for-all on who replaces him, the patriarch borrows a slogan from a 1950s Chinese campaign. Whose?",
+      "cryptic": "In the season-three premiere, a man stepping back 'temporarily' invites open suggestions for his successor with a slogan from Communist China; the phrase is later repeated down the phone to his daughter. Whose slogan?",
+      "answers": [
+        {
+          "a": "Mao",
+          "alt": [
+            "Mao Zedong",
+            "Mao Tse-tung",
+            "Chairman Mao"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Come on. Brain dump. Speak. Let a hundred flowers bloom! No come-backs.\" Tom passes it to Shiv: \"It's free form.\" Mao's Hundred Flowers campaign ended with critics purged.",
+      "ev": "Let a hundred flowers bloom!"
+    },
+    {
+      "id": "s03e01-f28",
+      "scene": "On the plane: choosing an interim CEO",
+      "cat": "insult",
+      "niche": 4,
+      "plain": "Logan tells Karl that if his hands are clean, it's only because his whorehouse also does what?",
+      "oblique": "When the CFO objects to Frank's self-nomination, the patriarch explains why the CFO's hands look clean. What extra service does his brothel offer?",
+      "cryptic": "In the season-three premiere, the patriarch explains that his finance chief's apparently clean hands come courtesy of an extra service at his brothel. Which service?",
+      "answers": [
+        {
+          "a": "Manicures",
+          "alt": [
+            "manicure",
+            "does manicures",
+            "nails"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Frank had nominated himself (\"I look good\"), Karl said \"Oh, fuck off, Frank\", and Logan turned on Karl: \"Karl, if your hands are clean it's only because your whorehouse also does manicures.\"",
+      "ev": "your whorehouse also does manicures."
+    },
+    {
+      "id": "s03e01-f29",
+      "scene": "On the plane: choosing an interim CEO",
+      "cat": "insult",
+      "niche": 4,
+      "plain": "When Frank offers himself as a short-term CEO who knows the place inside out, what food does Logan call him?",
+      "oblique": "The vice-chairman pitches himself as a safe interim pair of hands. The patriarch rejects him as untrusted and compares him to what side dish?",
+      "cryptic": "In the season-three premiere, a veteran lieutenant pitches himself as interim chief and is told he is untrusted and likened to a side dish. Which one?",
+      "answers": [
+        {
+          "a": "Mashed potatoes",
+          "alt": [
+            "mashed potato",
+            "mash"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"You're not trusted. You're mashed potatoes.\" Frank: \"Okay, mm-hmm. I get it. Yep.\" Logan then wants a kid, a woman and experience, and the names shuffle between Shiv, Roman and Gerri.",
+      "ev": "You're not trusted. You're mashed potatoes."
+    },
+    {
+      "id": "s03e01-f30",
+      "scene": "Tom calls Shiv",
+      "cat": "culture",
+      "niche": 4,
+      "plain": "Telling Tom she does want the CEO job, Shiv says she doesn't want to be buried like which Dickens character, with a bonnet full of clever stratagems?",
+      "oblique": "The daughter, told her father is picking a CEO in real time, says she doesn't want to end up like a jilted Dickens spinster, buried with a bonnet full of stratagems. Which character?",
+      "cryptic": "In the season-three premiere, a daughter is tipped off by phone that her father is choosing a successor and says yes, she doesn't want to be buried like a jilted Dickens heroine. Which one?",
+      "answers": [
+        {
+          "a": "Miss Havisham",
+          "alt": [
+            "Havisham",
+            "Miss Haversham",
+            "Haversham"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Tom, from the plane toilet: \"They're playing fucking dice with God next door.\" Shiv: \"I don't wanna be buried like Miss Haversham with a fucking bonnet full of clever stratagems.\" The captions spell it Haversham.",
+      "ev": "buried like Miss Haversham with a fucking bonnet"
+    },
+    {
+      "id": "s03e01-f31",
+      "scene": "Tom calls Shiv",
+      "cat": "line",
+      "niche": 4,
+      "plain": "Hugo bangs on the plane toilet door while Tom is secretly on the phone to Shiv. What does he ask whether Tom can't find?",
+      "oblique": "Hiding in the jet's toilet to tip off his wife, the head of ATN is interrupted by the comms man, who asks if he can't find what?",
+      "cryptic": "In the season-three premiere, a husband calls his wife from a jet's toilet and a colleague bangs on the door, suggesting a drug habit. What does the colleague ask if he can't find?",
+      "answers": [
+        {
+          "a": "A vein",
+          "alt": [
+            "vein",
+            "his vein"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Have a problem in there, buddy? Can't find a vein?\" Tom: \"Hold on. Watch it, fuckhead!\"",
+      "ev": "Have a problem in there, buddy? Can't find a vein?"
+    },
+    {
+      "id": "s03e01-f32",
+      "scene": "Greg at Rava's",
+      "cat": "object",
+      "niche": 5,
+      "plain": "Greg is cancelling his mom's credit card because, after the press conference, she's been panic buying which kitchen appliance?",
+      "oblique": "The cousin guaranteed his mother's gold card; after the denunciation she started panic buying a blender brand. Which?",
+      "cryptic": "In the season-three premiere, a young man cancels his mother's gold card because news of his cousin's denunciation sent her panic buying a brand of blender. Which brand?",
+      "answers": [
+        {
+          "a": "NutriBullets",
+          "alt": [
+            "NutriBullet",
+            "Nutri Bullet",
+            "Nutribullets"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"She's over here panic buying NutriBullets and buying a lot of Krugerrands... And she never even drinks the smoothies.\" His grandpa had cut her off.",
+      "ev": "panic buying NutriBullets"
+    },
+    {
+      "id": "s03e01-f33",
+      "scene": "Greg at Rava's",
+      "cat": "object",
+      "niche": 5,
+      "plain": "Besides blenders, what 'very particular currency' has Greg's mom been buying a lot of?",
+      "oblique": "Convinced the company is going down, the cousin's mother has been panic buying a South African gold coin. Which?",
+      "cryptic": "In the season-three premiere, a panicking mother buys smoothie makers and a South African gold coin, 'a very particular currency'. Which coin?",
+      "answers": [
+        {
+          "a": "Krugerrands",
+          "alt": [
+            "Krugerrand",
+            "Kruger rands"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Greg guaranteed her gold card \"'cause I thought that'd be, like, a good son thing to do.\" He tells all this to a member of Kendall's new PR team.",
+      "ev": "buying a lot of Krugerrands."
+    },
+    {
+      "id": "s03e01-f34",
+      "scene": "Greg hands over media monitoring",
+      "cat": "name",
+      "niche": 4,
+      "plain": "Greg tries to hand his handwritten list of relevant tweets to which member of Kendall's new PR team?",
+      "oblique": "The cousin's media monitoring job is taken over by the new PR firm. To whom does he offer his notes of tweets, only to be told they're all on Twitter?",
+      "cryptic": "In the season-three premiere, a cousin offers his hand-copied tweets to an incoming PR operative, who points out they are on Twitter. Name the operative.",
+      "answers": [
+        {
+          "a": "Comfry",
+          "alt": [
+            "Comfry Pellits",
+            "Pellits",
+            "Comfrey"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"I was doing his media monitoring for a while, but I guess you'll be taking that over?\" \"Yeah, that would be us.\" Berry introduces her on arrival: \"Thanks for having us. Comfry.\"",
+      "ev": "Thanks for having us. Comfry."
+    },
+    {
+      "id": "s03e01-f35",
+      "scene": "The PR pitch",
+      "cat": "name",
+      "niche": 3,
+      "plain": "Who leads the PR firm that pitches to Kendall in Rava's living room?",
+      "oblique": "Name the publicist Kendall welcomes 'in the house' to his ex-wife's living room, who tells him some jobs are money jobs and some are heart jobs.",
+      "cryptic": "In the season-three premiere, a would-be revolutionary welcomes a star publicist to his ex-wife's living room. She says some jobs are money jobs and some are heart jobs. Name her.",
+      "answers": [
+        {
+          "a": "Berry Schneider",
+          "alt": [
+            "Berry",
+            "Schneider",
+            "Barry Schneider"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Berry fucking Schneider in the house!\" She has \"five points\"; he talks over them with \"Fuck the weather, we're changing the cultural climate.\"",
+      "ev": "Berry fucking Schneider in the house!"
+    },
+    {
+      "id": "s03e01-f36",
+      "scene": "The PR pitch",
+      "cat": "culture",
+      "niche": 5,
+      "plain": "To make his Twitter feed 'a little powder keg', Kendall wants to hit up writers from which animated show, plus some Lampoon kids?",
+      "oblique": "The second son wants comedy writers to punch up his feed: some Lampoon kids and some guys from an animated show about a has-been horse. Which show?",
+      "cryptic": "In the season-three premiere, a man fighting his father wants his tweets written by comedy writers from Harvard's humour magazine and from a cartoon about a washed-up sitcom horse. Name the cartoon.",
+      "answers": [
+        {
+          "a": "BoJack Horseman",
+          "alt": [
+            "BoJack",
+            "Bojack Horseman",
+            "Bojack"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"This could all get super earnest, so I was thinking of hitting up some BoJack guys.\" Berry: \"Like cool tweets that position you?\" Kendall: \"That would be the straight-leg chino way of putting it.\"",
+      "ev": "of hitting up some BoJack guys."
+    },
+    {
+      "id": "s03e01-f37",
+      "scene": "Logan and Tom on the plane",
+      "cat": "line",
+      "niche": 5,
+      "plain": "When Tom says he likes Gerri for CEO, Logan asks whether he's trying to black spot her by playing what?",
+      "oblique": "Suspecting that his son-in-law's praise of the general counsel is a trick, the patriarch asks if he's playing a backwards instrument. Which?",
+      "cryptic": "In the season-three premiere, a son-in-law praises the general counsel and the patriarch suspects a double bluff, asking if he's playing a reversed instrument. What?",
+      "answers": [
+        {
+          "a": "The reverse banjo",
+          "alt": [
+            "reverse banjo",
+            "banjo"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Are you playing the reverse banjo, son? Trying to black spot her?\" Tom: \"Nope. No. I do. She's very stolid.\" Then he says he likes Roman too.",
+      "ev": "Are you playing the reverse banjo, son?"
+    },
+    {
+      "id": "s03e01-f38",
+      "scene": "Roman's call to Logan",
+      "cat": "name",
+      "niche": 3,
+      "plain": "What does Logan call Roman when he answers his call on the plane?",
+      "oblique": "Answering his youngest son's call about the top job, the patriarch greets him by the name of a founder of Rome. Which?",
+      "cryptic": "In the season-three premiere, the patriarch answers a call from his youngest son with the name of a mythical founder of Rome. Which name?",
+      "answers": [
+        {
+          "a": "Romulus",
+          "alt": []
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Oh, Romulus.\" \"Hey, Dad. Um can I just speak to you for a moment?\" Logan had just told Tom that Roman would \"fire you on day one\".",
+      "ev": "Oh, Romulus. Hey, Dad."
+    },
+    {
+      "id": "s03e01-f39",
+      "scene": "Roman's call to Logan",
+      "cat": "line",
+      "niche": 5,
+      "plain": "Roman tells Logan he wants to throw a couple of things into the old what?",
+      "oblique": "Calling to make his case for CEO, the youngest son says he wants to throw a couple of things into an old fishing trap. Which?",
+      "cryptic": "In the season-three premiere, a son calls his father to pitch for the top job, saying he wants to throw some things into an old crustacean trap. Which?",
+      "answers": [
+        {
+          "a": "Lobster pot",
+          "alt": [
+            "the old lobster pot",
+            "the lobster pot",
+            "lobster trap"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"I just wanted to throw a couple of things in the old, uh, lobster pot.\" The farmyard imagery follows: under the wing of \"an older hen\" he might \"crack out of the old egg\".",
+      "ev": "in the old, uh, lobster pot."
+    },
+    {
+      "id": "s03e01-f40",
+      "scene": "Roman's call to Logan",
+      "cat": "line",
+      "niche": 4,
+      "plain": "Recommending Gerri, Roman says that if it isn't 'Romey time', maybe it's what time?",
+      "oblique": "Talking himself out of the job and the general counsel into it, the youngest son coins a rhyme for her turn. What time does he call it?",
+      "cryptic": "In the season-three premiere, a son pitches for the top job, then recommends 'the stone-cold bitch' instead with a rhyme on his own nickname. If it isn't his time, whose time is it?",
+      "answers": [
+        {
+          "a": "Crony time",
+          "alt": [
+            "crony",
+            "it's crony time"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Let the stone-cold bitch do it. She's tough, she's got the good chromosomes. For whatever reason, it ain't Romey time, then maybe it's crony time.\" Logan, after hanging up: \"Roman's out.\"",
+      "ev": "it ain't Romey time, then, uh maybe it's crony time."
+    },
+    {
+      "id": "s03e01-f41",
+      "scene": "Shiv's instructions",
+      "cat": "place",
+      "niche": 5,
+      "plain": "Shiv tells Roman that Dad wants him to wait 'airport adjacent' because he might need to fly to which city to meet Arenson?",
+      "oblique": "Sent to fetch the famous lawyer, the daughter gloatingly passes her father's orders on to her brother: stay near an airport for an investor meeting in which city?",
+      "cryptic": "In the season-three premiere, a daughter gloats that she's been sent for the lawyer while her brother must wait 'airport adjacent' for a possible investor meeting. In which city?",
+      "answers": [
+        {
+          "a": "Boston",
+          "alt": []
+        }
+      ],
+      "grade": "exact",
+      "note": "\"You might need to fly to Boston to meet Arenson. Or, you know, hijack a plane and fly him to Cuba.\" Roman: \"You're a fucking bitch.\"",
+      "ev": "fly to Boston to meet Arenson."
+    },
+    {
+      "id": "s03e01-f42",
+      "scene": "Shiv and Lisa Arthur",
+      "cat": "line",
+      "niche": 4,
+      "plain": "Asking Lisa Arthur for help with her own position, what Italian term does Shiv use for the discreet friend with legal training she wants?",
+      "oblique": "Having failed to recruit the lawyer for her father, the daughter asks her instead to be a discreet adviser, using a Mafia word. Which?",
+      "cryptic": "In the season-three premiere, a daughter asks a famous lawyer to be her discreet adviser, using a word from Mafia films. Which word?",
+      "answers": [
+        {
+          "a": "Consigliere",
+          "alt": [
+            "consigliore",
+            "consiglieri"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"A discreet friend with legal training. You know, a consigliere. A smart, savvy woman.\" She describes herself as \"in a fucking fuck pie here, Lisa\".",
+      "ev": "You know, a consigliere."
+    },
+    {
+      "id": "s03e01-f43",
+      "scene": "Shiv and Lisa Arthur",
+      "cat": "line",
+      "niche": 4,
+      "plain": "Lisa Arthur warns Shiv to be careful who she hitches her wagon to, because a lot of wagons are going where?",
+      "oblique": "Turning down the daughter, the famous lawyer warns her about hitching her wagon. Where does she say a lot of wagons are headed?",
+      "cryptic": "In the season-three premiere, a lawyer turns down a friend with a warning about whom to hitch her wagon to. Where are a lot of wagons going?",
+      "answers": [
+        {
+          "a": "In the ditch",
+          "alt": [
+            "the ditch",
+            "ditch",
+            "into the ditch"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Careful who you hitch your wagon to, honey, 'cause a lot of wagons are going in the ditch.\" Shiv: \"Right. Thanks, 'honey.'\"",
+      "ev": "a lot of wagons are going in the ditch."
+    },
+    {
+      "id": "s03e01-f44",
+      "scene": "Shiv and Lisa Arthur",
+      "cat": "insult",
+      "niche": 4,
+      "plain": "Realising Lisa may work with Kendall, what does Shiv call her brother?",
+      "oblique": "Guessing the lawyer will sign with her brother, the daughter calls him a 'disingenuous little' what?",
+      "cryptic": "In the season-three premiere, a daughter suspects her lawyer friend will act for her brother and insults him as a 'disingenuous little' something. What?",
+      "answers": [
+        {
+          "a": "Fuck doll",
+          "alt": [
+            "disingenuous little fuck doll",
+            "fuckdoll"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"You'd actually consider working with that disingenuous little fuck doll? He's not on the level, Lis.\" Lisa: \"I am unavailable to help you.\"",
+      "ev": "disingenuous little fuck doll?"
+    },
+    {
+      "id": "s03e01-f45",
+      "scene": "Roman and Gerri waiting",
+      "cat": "line",
+      "niche": 4,
+      "plain": "Told by Gerri that she's the new interim CEO, what is Roman's three-word response?",
+      "oblique": "Waiting in a side room with the general counsel when she gets the call, the youngest son greets her promotion with a three-word equine expletive. What is it?",
+      "cryptic": "In the season-three premiere, a man learns the woman he has just propositioned will be his boss and replies with a three-word expletive involving a small horse. What?",
+      "answers": [
+        {
+          "a": "Shit a pony",
+          "alt": []
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Shit a pony. So, what, you're like the boss of me now?\" Gerri: \"It's just an administrative position, largely.\" Roman: \"I might have swung this for you.\"",
+      "ev": "Shit a pony."
+    },
+    {
+      "id": "s03e01-f46",
+      "scene": "Kendall and Rava",
+      "cat": "object",
+      "niche": 4,
+      "plain": "What does Kendall find in Rava's bathroom and ask about?",
+      "oblique": "Using his ex-wife's bathroom rather than the staff's, the second son spots something that makes him ask whether she's seeing someone. What?",
+      "cryptic": "In the season-three premiere, a man refuses to 'drop a deuce where the staff go' and finds something in his ex-wife's bathroom. She says they're just cheaper. What?",
+      "answers": [
+        {
+          "a": "Men's razors",
+          "alt": [
+            "razors",
+            "male razors",
+            "men's razor"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"I saw the razors... Male razors?\" Rava: \"They're less expensive.\" Kendall: \"So I'm not giving you enough money for gender-appropriate razors now?\"",
+      "ev": "Oh, no? Male razors?"
+    },
+    {
+      "id": "s03e01-f47",
+      "scene": "Naomi arrives",
+      "cat": "place",
+      "niche": 4,
+      "plain": "Kendall greets Naomi's arrival at Rava's with 'Look what the' which sea 'dragged in'?",
+      "oblique": "Greeting his girlfriend fresh from the Greek islands, the second son swaps the cat for a sea. Which?",
+      "cryptic": "In the season-three premiere, a man introduces his girlfriend to his ex-wife after greeting her with a twist on 'look what the cat dragged in', swapping the cat for a body of water. Which?",
+      "answers": [
+        {
+          "a": "The Aegean",
+          "alt": [
+            "Aegean",
+            "the Aegean Sea",
+            "Aegean Sea"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Look what the Aegean dragged in.\" Then: \"This is Rava. Rava, Naomi.\" Rava: \"So good to meet you. And thank you for this.\"",
+      "ev": "Look what the Aegean dragged in."
+    },
+    {
+      "id": "s03e01-f48",
+      "scene": "Kendall hires Lisa Arthur",
+      "cat": "place",
+      "niche": 5,
+      "plain": "Lisa Arthur says Kendall's first priority is to be in the clear with his 'friends' at which address?",
+      "oblique": "The famous lawyer tells her new 'puppet' that he must first be in the clear with the federal prosecutors, naming their address. What is it?",
+      "cryptic": "In the season-three premiere, a lawyer tells her new client, who has offered to be her 'puppet', that the first step is staying clear of his 'friends' at a downtown address. Which?",
+      "answers": [
+        {
+          "a": "One Saint Andrew's",
+          "alt": [
+            "One St. Andrew's",
+            "One Saint Andrew's Plaza",
+            "1 Saint Andrew's",
+            "St Andrew's Plaza",
+            "Saint Andrew's"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"We need to make sure you're in the clear with your friends at one, Saint Andrew's.\" One St. Andrew's Plaza is the Southern District of New York. Kendall: \"I am your puppet.\"",
+      "ev": "at one, Saint Andrew's."
+    },
+    {
+      "id": "s03e01-f49",
+      "scene": "The broken bottle",
+      "cat": "name",
+      "niche": 4,
+      "plain": "Greg breaks a dusty bottle at Rava's. Who does Rava say gave it to her?",
+      "oblique": "The cousin smashes a bottle in the ex-wife's apartment, having been told to open it. Who had given it to her?",
+      "cryptic": "In the season-three premiere, a lanky guest opens a dusty bottle on someone else's say-so and breaks it. The owner says it was a gift from whom?",
+      "answers": [
+        {
+          "a": "Her godfather",
+          "alt": [
+            "godfather",
+            "my godfather"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"That was one my godfather gave me.\" Greg: \"Naomi told me to open it, Ken.\" Someone then calls it like when something beautiful breaks and \"reminds you that nothing lasts\".",
+      "ev": "That was one my godfather gave me."
+    },
+    {
+      "id": "s03e01-f50",
+      "scene": "Kendall's car",
+      "cat": "line",
+      "niche": 4,
+      "plain": "Trying to win Karolina over in the car, Kendall says it's a fork in her life and calls his car what?",
+      "oblique": "Pressing the head of comms to join his 'revolution', the second son gives his car a high-minded title. What?",
+      "cryptic": "In the season-three premiere, a son demands loyalty from a PR chief by calling his car something lofty before ordering it to stop. What does he call it?",
+      "answers": [
+        {
+          "a": "The righteous vehicle",
+          "alt": [
+            "righteous vehicle"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"This is a fork in your life, Karolina. This is the righteous vehicle.\" Earlier: \"I need a sealed unit here, Karolina. I need a clean jar.\"",
+      "ev": "This is the righteous vehicle."
+    }
+  ],
+  "lists": [
+    {
+      "id": "s03e01-l01",
+      "title": "Where the jet might go",
+      "prompt": "Waiting for the planes, Hugo lists five possible destinations. Name them.",
+      "oblique": "Name the five cities the comms man says the patriarch's party might be flying to.",
+      "items": [
+        {
+          "a": "New York",
+          "alt": [
+            "NYC",
+            "New York City"
+          ],
+          "clue": "Home"
+        },
+        {
+          "a": "Geneva",
+          "alt": [],
+          "clue": "Swiss"
+        },
+        {
+          "a": "London",
+          "alt": [],
+          "clue": "British"
+        },
+        {
+          "a": "Singapore",
+          "alt": [],
+          "clue": "Asian city-state"
+        },
+        {
+          "a": "L.A.",
+          "alt": [
+            "LA",
+            "Los Angeles"
+          ],
+          "clue": "West Coast"
+        }
+      ],
+      "ordered": false,
+      "note": "The cold open. Hugo has sourced a room to wait in: \"not that nice, actually, but it was the nicest I could source.\" They end up going to Sarajevo instead.",
+      "ev": "New York or Geneva or London or Singapore"
+    },
+    {
+      "id": "s03e01-l02",
+      "title": "Jess's call sheet",
+      "prompt": "Jess reads Kendall a list of people who have called. Besides the independent directors and opinion shapers, name the six named callers.",
+      "oblique": "Name the six named people on the assistant's call sheet as the second son arrives in Manhattan.",
+      "items": [
+        {
+          "a": "Ewan",
+          "alt": [
+            "Ewan Roy",
+            "Uncle Ewan"
+          ],
+          "clue": "Great-uncle"
+        },
+        {
+          "a": "Laird",
+          "alt": [
+            "Jamie Laird",
+            "Jaime Laird"
+          ],
+          "clue": "Banker"
+        },
+        {
+          "a": "Kendall's mom",
+          "alt": [
+            "Caroline",
+            "his mom",
+            "mom",
+            "your mom"
+          ],
+          "clue": "'Your mom'"
+        },
+        {
+          "a": "Greg's mom",
+          "alt": [
+            "Marianne"
+          ],
+          "clue": "Cousin's mother"
+        },
+        {
+          "a": "Josh Arenson",
+          "alt": [
+            "Arenson",
+            "Josh"
+          ],
+          "clue": "Investor"
+        },
+        {
+          "a": "Marcia",
+          "alt": [
+            "Marcia Roy"
+          ],
+          "clue": "Stepmother"
+        }
+      ],
+      "ordered": false,
+      "note": "Early, as Kendall's car heads uptown. Jess hesitates before \"Marcia?\"",
+      "ev": "And then we've got Ewan, Laird."
+    },
+    {
+      "id": "s03e01-l03",
+      "title": "No extradition",
+      "prompt": "After Sarajevo, Logan's team floats nine other places to consider. They have no extradition treaty with the U.S. Name them.",
+      "oblique": "Name the nine destinations on the list read out when the patriarch's jet is diverted, all lacking an extradition treaty with the United States.",
+      "items": [
+        {
+          "a": "Bahrain",
+          "alt": [],
+          "clue": "Gulf island kingdom"
+        },
+        {
+          "a": "Bosnia",
+          "alt": [
+            "Bosnia and Herzegovina"
+          ],
+          "clue": "Sarajevo's country"
+        },
+        {
+          "a": "Kuwait",
+          "alt": [],
+          "clue": "Gulf"
+        },
+        {
+          "a": "Lebanon",
+          "alt": [],
+          "clue": "Levant"
+        },
+        {
+          "a": "Maldives",
+          "alt": [
+            "the Maldives"
+          ],
+          "clue": "Indian Ocean"
+        },
+        {
+          "a": "Morocco",
+          "alt": [],
+          "clue": "North Africa"
+        },
+        {
+          "a": "Qatar",
+          "alt": [],
+          "clue": "Gulf"
+        },
+        {
+          "a": "Saudi Arabia",
+          "alt": [
+            "Saudi"
+          ],
+          "clue": "Gulf"
+        },
+        {
+          "a": "The Vatican",
+          "alt": [
+            "Vatican",
+            "Vatican City"
+          ],
+          "clue": "Smallest"
+        }
+      ],
+      "ordered": false,
+      "note": "About a third of the way in, after Michelle-Anne's call. Someone asks if they're all made up; another: \"They're lands with dragons!\"",
+      "ev": "Bahrain, Bosnia, Kuwait, Lebanon, Maldives, Morocco, Qatar,"
+    },
+    {
+      "id": "s03e01-l04",
+      "title": "Crises survived",
+      "prompt": "On the plane, Frank asks whether this is the worst and lists four earlier crises. Name them.",
+      "oblique": "Name the four past crises the patriarch's oldest lieutenant lists before calling him 'the comeback kid'.",
+      "items": [
+        {
+          "a": "The tabloid suicides",
+          "alt": [
+            "tabloid suicides"
+          ],
+          "clue": "Newspaper deaths"
+        },
+        {
+          "a": "Argentina",
+          "alt": [],
+          "clue": "Nearly went kablooey"
+        },
+        {
+          "a": "The Tiananmen Accommodations",
+          "alt": [
+            "Tiananmen Accommodations",
+            "Tiananmen"
+          ],
+          "clue": "China"
+        },
+        {
+          "a": "The Black Cloud after Sally Ann",
+          "alt": [
+            "Black Cloud",
+            "Sally Ann",
+            "the Black Cloud"
+          ],
+          "clue": "Named after a woman"
+        }
+      ],
+      "ordered": false,
+      "note": "Mid-episode, Frank to Karl. Karl's verdict: \"This is the full Baskin-Robbins 31 flavors of fucker.\"",
+      "ev": "The Black Cloud after Sally Ann?"
+    }
+  ],
+  "people": [
+    {
+      "name": "Lisa Arthur",
+      "alt": [
+        "Lisa",
+        "Arthur",
+        "Lis"
+      ],
+      "kind": "seen",
+      "role": "Celebrated lawyer everyone wants; she turns down Shiv and signs with Kendall.",
+      "clues": [
+        "I told an old friend to be careful who she hitched her wagon to.",
+        "I represented the trafficked sex workers, and both sides of a family wanted me.",
+        "I called Kendall Roy 'puppet' and agreed to represent him."
+      ],
+      "ev": "I think I want Lisa Arthur"
+    },
+    {
+      "name": "Keith Zigler",
+      "alt": [
+        "Keith",
+        "Zigler"
+      ],
+      "kind": "seen",
+      "role": "Lisa Arthur's colleague, present at her office and at Rava's apartment.",
+      "clues": [
+        "My one word on screen was 'Eminently.'",
+        "Kendall greeted me and my colleague as 'Team Genius'.",
+        "I came with Lisa Arthur to Rava's apartment."
+      ],
+      "ev": "Lisa and Keith are here."
+    },
+    {
+      "name": "Berry Schneider",
+      "alt": [
+        "Berry",
+        "Schneider"
+      ],
+      "kind": "seen",
+      "role": "High-profile publicist who pitches to Kendall in Rava's living room.",
+      "clues": [
+        "I said some jobs are money jobs and some are heart jobs.",
+        "I came with five points and barely got to make them.",
+        "Kendall greeted me as being 'in the house'."
+      ],
+      "ev": "Berry fucking Schneider in the house!"
+    },
+    {
+      "name": "Comfry Pellits",
+      "alt": [
+        "Comfry",
+        "Pellits"
+      ],
+      "kind": "seen",
+      "role": "Member of Berry Schneider's PR team who takes over Kendall's media monitoring from Greg.",
+      "clues": [
+        "I heard about a mother's NutriBullets and Krugerrands.",
+        "I told a tall young man that the tweets he'd written down were all on Twitter.",
+        "Berry introduced me when we arrived at Rava's."
+      ],
+      "ev": "Thanks for having us. Comfry."
+    },
+    {
+      "name": "Michelle-Anne Vanderhoven",
+      "alt": [
+        "Michelle-Anne",
+        "Michelle Anne",
+        "Vanderhoven"
+      ],
+      "kind": "seen",
+      "role": "White House aide offered to the Roys in place of the President; Gerri sounds her out by speakerphone.",
+      "clues": [
+        "I said the Deputy Attorney General was prickly.",
+        "Logan called me 'the babysitter' and wouldn't take my call.",
+        "Logan Roy called me the pantsuit barnacle."
+      ],
+      "ev": "We got offered Michelle-Anne."
+    },
+    {
+      "name": "Remi",
+      "alt": [
+        "Remy"
+      ],
+      "kind": "mentioned",
+      "role": "Kendall's contact who is to suggest lawyers and who warns that his Waystar access may be cancelled.",
+      "clues": [
+        "I warned that someone might be cancelling an access pass.",
+        "Kendall wanted me to hit him up with names of lawyers.",
+        "Jess relayed my message to Kendall in the car."
+      ],
+      "ev": "can you call Remi"
+    },
+    {
+      "name": "Layo Upton",
+      "alt": [
+        "Layo",
+        "Upton"
+      ],
+      "kind": "mentioned",
+      "role": "Aggressive lawyer floated as the 'scorched earth' choice; Logan settles on him at the end.",
+      "clues": [
+        "Hiring me would tell people the client was going scorched earth.",
+        "I was the 'tough bastard' alternative to a famous woman lawyer.",
+        "Logan Roy's last words in the episode: 'Let's get' me."
+      ],
+      "ev": "Layo Upton type motherfucker?"
+    },
+    {
+      "name": "Bhavick",
+      "alt": [
+        "Bhavik"
+      ],
+      "kind": "mentioned",
+      "role": "The U.S. Attorney General.",
+      "clues": [
+        "A presidential aide said I was very smart.",
+        "Gerri Kellman said 'we all love' me.",
+        "I'm the Attorney General."
+      ],
+      "ev": "we all love Bhavick"
+    },
+    {
+      "name": "Marilyn",
+      "alt": [],
+      "kind": "mentioned",
+      "role": "The Deputy Attorney General, described as 'prickly' and a straight-shooter.",
+      "clues": [
+        "Someone shouted that the White House should just fire me.",
+        "I like to think I'm something of a straight-shooter.",
+        "I'm the prickly Deputy Attorney General."
+      ],
+      "ev": "Marilyn's prickly."
+    },
+    {
+      "name": "Josh Arenson",
+      "alt": [
+        "Arenson",
+        "Josh"
+      ],
+      "kind": "mentioned",
+      "role": "Investor on Jess's call sheet whom Roman might have to fly to Boston to meet.",
+      "clues": [
+        "I called the second son on the day of the denunciation.",
+        "Roman was told to wait airport adjacent in case he had to come and see me.",
+        "Roman might have to fly to Boston to meet me."
+      ],
+      "ev": "Greg's mom, Josh Arenson,"
+    },
+    {
+      "name": "Raisin",
+      "alt": [
+        "The Raisin",
+        "the President"
+      ],
+      "kind": "mentioned",
+      "role": "The family's nickname for the U.S. President, who is 'basically supportive' but won't take Logan's call.",
+      "clues": [
+        "My people offered an aide rather than a call on the White House log.",
+        "Roman suggested ATN anoint me for a second term.",
+        "I'm the President, named after a dried grape."
+      ],
+      "ev": "Get the Raisin."
+    },
+    {
+      "name": "Simon",
+      "alt": [],
+      "kind": "mentioned",
+      "role": "Board member lined up for Logan as the Gerri news leaks.",
+      "clues": [
+        "I was lined up as the board started to hear about the new CEO.",
+        "My name came up as Logan demanded a fucking room.",
+        "I'm the board member someone 'got lined up'."
+      ],
+      "ev": "And I got Simon on the board lined up."
+    }
+  ],
+  "beats": [
+    {
+      "t": "Kendall locks himself in a bathroom after his press conference while Logan waits for planes and talks about his mother.",
+      "w": 2
+    },
+    {
+      "t": "Kendall throws Karolina out of his car when she won't commit to his revolution; Greg stays.",
+      "w": 2
+    },
+    {
+      "t": "Logan, speaking through Jess on Kendall's phone, offers a deal if Kendall retracts, and Kendall tells him to step down.",
+      "w": 2
+    },
+    {
+      "t": "The White House declines to put a call with Logan on its log and offers an aide instead.",
+      "w": 1
+    },
+    {
+      "t": "Fearing extradition, Logan diverts his jet to Sarajevo and sends Shiv, Roman and Gerri back to New York.",
+      "w": 3
+    },
+    {
+      "t": "Connor pitches Willa a hate-watch marketing campaign for her play.",
+      "w": 1
+    },
+    {
+      "t": "Kendall sets up his headquarters in Rava's apartment and hires Berry Schneider's PR firm.",
+      "w": 2
+    },
+    {
+      "t": "On the plane, Logan announces he will step back as CEO and canvasses names for an interim replacement.",
+      "w": 3
+    },
+    {
+      "t": "Greg cancels his mother's credit card after she panic-buys NutriBullets and Krugerrands.",
+      "w": 1
+    },
+    {
+      "t": "Roman calls Logan to bid for CEO and ends up recommending Gerri.",
+      "w": 2
+    },
+    {
+      "t": "Shiv fails to recruit Lisa Arthur for Logan and Gerri is named interim CEO.",
+      "w": 3
+    },
+    {
+      "t": "Lisa Arthur agrees to represent Kendall, and Logan turns to Layo Upton.",
+      "w": 3
+    }
+  ],
+  "quotes": [
+    {
+      "q": "I need a sealed unit here, Karolina. I need a clean jar.",
+      "by": "Kendall",
+      "to": "Karolina",
+      "ctx": "In his car, demanding she commit to his 'revolution'."
+    },
+    {
+      "q": "Oh, the pantsuit barnacle?",
+      "by": "Logan",
+      "to": "Hugo",
+      "ctx": "On being offered a presidential aide instead of the President."
+    },
+    {
+      "q": "Who said I never killed anyone?",
+      "by": "Kendall",
+      "to": "Greg",
+      "ctx": "In the car after Greg compares the press chase to O.J."
+    },
+    {
+      "q": "Nice memes, good memeage, and and, uh, so on.",
+      "by": "Greg",
+      "to": "Kendall",
+      "ctx": "Reporting back from 'Media Monitoring' on the reaction to the press conference."
+    },
+    {
+      "q": "This is the full Baskin-Robbins 31 flavors of fucker right there.",
+      "by": "Karl",
+      "to": "Frank",
+      "ctx": "On the plane, ranking the crisis against past ones."
+    },
+    {
+      "q": "Karl, if your hands are clean it's only because your whorehouse also does manicures.",
+      "by": "Logan",
+      "to": "Karl",
+      "ctx": "Canvassing names for interim CEO on the plane."
+    },
+    {
+      "q": "You're not trusted. You're mashed potatoes.",
+      "by": "Logan",
+      "to": "Frank",
+      "ctx": "After Frank pitches himself as a short-term CEO."
+    },
+    {
+      "q": "I'd lay you badly, but I'd lay you gladly.",
+      "by": "Roman",
+      "to": "Gerri",
+      "ctx": "Waiting in a side room for news of the CEO decision."
+    },
+    {
+      "q": "Careful who you hitch your wagon to, honey, 'cause a lot of wagons are going in the ditch.",
+      "by": "Lisa Arthur",
+      "to": "Shiv",
+      "ctx": "Turning down Shiv's request to be her adviser."
+    },
+    {
+      "q": "Look what the Aegean dragged in.",
+      "by": "Kendall",
+      "to": "Naomi",
+      "ctx": "Greeting her at Rava's apartment."
+    }
+  ],
+  "oddities": [
+    {
+      "t": "The family's private nickname for the President of the United States is 'the Raisin'.",
+      "ev": "ATN anointy-nointy the Raisin"
+    },
+    {
+      "t": "A fleeing billionaire's team rules out food until they're airborne, and any local food at all, in case he gets the shits.",
+      "ev": "No local foods. I get the shits, we're fucked."
+    },
+    {
+      "t": "A finance chief holds up an escape from a media storm because he really feels he needs a sandwich.",
+      "ev": "He really feels he needs a sandwich."
+    },
+    {
+      "t": "Greg thinks the Pope has followed Kendall on Twitter; it turns out to be 'a pope'.",
+      "ev": "No, it's, it's a pope. It's not the Pope."
+    },
+    {
+      "t": "A list of countries without U.S. extradition treaties, read aloud on a media mogul's jet, ends with the Vatican.",
+      "ev": "Saudi Arabia, the Vatican?"
+    },
+    {
+      "t": "A woman reacts to her nephew's press conference by panic-buying NutriBullets and Krugerrands, and her son cancels the gold card he guaranteed.",
+      "ev": "Cancelling my mom's credit card."
+    },
+    {
+      "t": "A young man writes down relevant tweets by hand to hand over to a PR firm, which points out they're on Twitter.",
+      "ev": "They're all on Twitter."
+    },
+    {
+      "t": "A son plans to hire comedy writers from an animated horse show to write his tweets during a criminal scandal.",
+      "ev": "of hitting up some BoJack guys."
+    },
+    {
+      "t": "A grown man sings his sister a song: 'Your friend doesn't like you, boo-hoo'.",
+      "ev": "Your friend doesn't like you Boo-hoo, boo-hoo"
+    },
+    {
+      "t": "A man uses his ex-wife's bathroom because he doesn't like to 'drop a deuce where the staff go', then interrogates her about razors.",
+      "ev": "I don't like to drop a deuce where the staff go."
+    },
+    {
+      "t": "A man on a jet is asked through the toilet door whether he can't find a vein.",
+      "ev": "Can't find a vein?"
+    },
+    {
+      "t": "A man offers himself to a celebrated lawyer as 'your puppet', and she takes him up on the name.",
+      "ev": "I am your puppet."
+    }
+  ],
+  "poorly": [
+    {
+      "text": "Man cancels his mother's gold card after news of his cousin's press conference sends her panic-buying blenders and South African gold coins.",
+      "why": "Man = Greg; his mother's gold card = 'I guaranteed her gold card'; his cousin's press conference = Kendall's denunciation, which convinced her 'Ken's taking the company down'; blenders = NutriBullets; South African gold coins = Krugerrands.",
+      "target": "episode"
+    },
+    {
+      "text": "Elderly executive's team read out countries without U.S. extradition treaties, ending with the Vatican; he flies to Bosnia.",
+      "why": "Elderly executive = Logan; the list of 'other places to consider' (Bahrain, Bosnia, Kuwait... the Vatican), all without an extradition treaty with the U.S.; he flies to Bosnia = the jet is rerouted to Sarajevo.",
+      "target": "episode"
+    },
+    {
+      "text": "Woman lets her ex-husband hold meetings in her living room; a lanky guest breaks the bottle her godfather gave her.",
+      "why": "Woman = Rava; ex-husband = Kendall, who needs 'a hiding hole for meetings' and welcomes Berry Schneider to 'my ex-wife's living room'; lanky guest = Greg, who breaks a dusty bottle Naomi told him to open; 'That was one my godfather gave me.'",
+      "target": "episode"
+    },
+    {
+      "text": "Lawyer is promoted to a largely administrative position shortly after a younger colleague propositions her in a waiting room.",
+      "why": "Lawyer = Gerri, the general counsel; largely administrative position = interim CEO ('It's just an administrative position, largely'); younger colleague propositions her = Roman's 'I'd lay you badly, but I'd lay you gladly' while they wait for news.",
+      "target": "episode"
+    }
+  ]
+}

@@ -1,0 +1,1532 @@
+{
+  "ep": "s04e06",
+  "title": "Living+",
+  "body": {
+    "start": 1,
+    "end": 1846
+  },
+  "facts": [
+    {
+      "id": "s04e06-f01",
+      "scene": "Cold open: Logan's promo outtakes",
+      "cat": "name",
+      "niche": 5,
+      "plain": "In the raw promo footage Kendall watches, Logan is looking \"a little shiny\". Who is called over to give him \"just a little shine\"?",
+      "oblique": "In outtakes from the patriarch's last product promo, someone is summoned to deal with his shiny face. Who?",
+      "cryptic": "In the episode after \"Kill List\", outtakes show the late patriarch looking shiny on camera. Who is called over to fix it?",
+      "answers": [
+        {
+          "a": "Angela",
+          "alt": []
+        }
+      ],
+      "grade": "exact",
+      "note": "Logan's response to the fuss: \"Oh, can you please stop buzzing around me? God, you're fucking useless, the lot of you.\"",
+      "ev": "Angela, are you nearby?"
+    },
+    {
+      "id": "s04e06-f02",
+      "scene": "Cold open: Logan's promo outtakes",
+      "cat": "line",
+      "niche": 4,
+      "plain": "In the outtakes Logan tells the crew they're as bad as his \"fucking idiot kids\". When someone apologises to Kendall, how does he describe the remark?",
+      "oblique": "Watching his late father call the crew as bad as his idiot children, the elder co-CEO brushes off an apology by calling the line what?",
+      "cryptic": "Watching outtakes in which his late father calls his children idiots, a son waves away an apology by describing the insult as what?",
+      "answers": [
+        {
+          "a": "A Valentine's card",
+          "alt": [
+            "Valentine's card",
+            "a valentine",
+            "Valentine card",
+            "valentine"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "He then asks to watch it again. The director had wanted Logan \"a touch more upbeat\" and asked him to sound more excited saying \"excited\".",
+      "ev": "That's a Valentine's card."
+    },
+    {
+      "id": "s04e06-f03",
+      "scene": "Shiv boards Matsson's jet",
+      "cat": "number",
+      "niche": 4,
+      "plain": "When Matsson's jet stops to refuel near Shiv, he's told he came how many kilometres but can't come another 20 metres?",
+      "oblique": "The Swedish buyer lands to refuel and won't get off the plane. He has come how many kilometres, but won't walk another 20 metres?",
+      "cryptic": "In the episode after \"Kill List\", a Swedish billionaire's jet stops to refuel and he refuses to walk 20 metres. How many kilometres has he come?",
+      "answers": [
+        {
+          "a": "3,000",
+          "alt": [
+            "3000",
+            "three thousand",
+            "3,000 km",
+            "3000 kilometres",
+            "3000 kilometers"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "His excuse: he's \"just stopping at a convenient location to refuel\" and there's no reason to get off. Shiv boards and sneers \"Tired interior.\" Matsson: \"Don't criticize my jet interior. It hurts.\"",
+      "ev": "you came 3000 kilometers"
+    },
+    {
+      "id": "s04e06-f04",
+      "scene": "Shiv boards Matsson's jet",
+      "cat": "line",
+      "niche": 3,
+      "plain": "On his jet, what does Matsson dismissively call the real-estate product the brothers are launching?",
+      "oblique": "The Swedish buyer tells the only Roy daughter he doesn't need the brothers' new housing product. What two-word name does he give it?",
+      "cryptic": "The buyer sneers that her brothers' new housing product is really a familiar company business moved ashore. What two-word name does he give it?",
+      "answers": [
+        {
+          "a": "Land Cruises",
+          "alt": [
+            "Land Cruise",
+            "land cruises"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "His pitch for it: \"You know how shitty and heartbreaking it is being locked up on a cruise? How about that, but you also get to stay in the same fucking place the whole time?\"",
+      "ev": "It's fucking Land Cruises."
+    },
+    {
+      "id": "s04e06-f05",
+      "scene": "Shiv boards Matsson's jet",
+      "cat": "place",
+      "niche": 5,
+      "plain": "Matsson tells Shiv her brothers went \"totally fucking mental\" on him up above which Norwegian town?",
+      "oblique": "Complaining about the scene on the ridge, the buyer tells the brothers' sister they lost it on him above which Norwegian town?",
+      "cryptic": "On his jet, the Swedish buyer complains that two brothers went \"totally fucking mental\" on him on a ridge above which Norwegian town?",
+      "answers": [
+        {
+          "a": "Åndalsnes",
+          "alt": [
+            "Andalsnes",
+            "Aandalsnes"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Totally unprofessional, totally dumb.\" Shiv had not been told; it is how she learns her brothers have been working against the deal.",
+      "ev": "fucking mental on me up above Åndalsnes?"
+    },
+    {
+      "id": "s04e06-f06",
+      "scene": "Shiv boards Matsson's jet",
+      "cat": "line",
+      "niche": 4,
+      "plain": "As she leaves his jet, Matsson calls Shiv \"my girl on the inside\". What does she call him back?",
+      "oblique": "Recruited by the buyer as \"my girl on the inside\", the only Roy daughter answers with what mirror-image pet name?",
+      "cryptic": "Recruited as an inside source on a refuelling jet, the only daughter answers the buyer's pet name for her with what retort?",
+      "answers": [
+        {
+          "a": "My boy on the outside",
+          "alt": [
+            "boy on the outside"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "She threatens to tell her brothers everything; he says \"Cool. Do that. Nothing to hide.\" His parting words: \"Enjoy L.A.\"",
+      "ev": "Oh, fuck you, my boy on the outside."
+    },
+    {
+      "id": "s04e06-f07",
+      "scene": "Briefing the senior group",
+      "cat": "insult",
+      "niche": 4,
+      "plain": "Briefing the senior group on Norway, the brothers are asked how they'd describe Matsson's erratic behaviour. What is the answer?",
+      "oblique": "Telling their father's veterans about the buyer's conduct on the ridge, the new co-CEOs liken him to which disaster in human form?",
+      "cryptic": "Two new joint chiefs tell their father's veterans the buyer behaved erratically in Norway, likening him to which disaster in human form?",
+      "answers": [
+        {
+          "a": "Human Chernobyl",
+          "alt": [
+            "a human Chernobyl",
+            "Chernobyl"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "The old guard shrug: \"Nobody minds a genius acting weird\" and \"His reputation is priced in.\" Frank thanks them for keeping everyone informed.",
+      "ev": "as a meltdown, human Chernobyl."
+    },
+    {
+      "id": "s04e06-f08",
+      "scene": "Shiv confronts her brothers",
+      "cat": "object",
+      "niche": 4,
+      "plain": "Shiv mocks her brothers' guilty faces as if they're about to tell Dad she spilled something in the car. What did she spill, and in which car?",
+      "oblique": "Seeing through her brothers, the only Roy daughter mimics children about to tell on her. What was spilled, and in which car?",
+      "cryptic": "Catching her brothers hiding something, the only daughter mimics two children about to tell on her for a spill. What was spilled, and in which car?",
+      "answers": [
+        {
+          "a": "Chocolate milk",
+          "alt": [
+            "choc milk",
+            "chocolate"
+          ]
+        },
+        {
+          "a": "Range Rover",
+          "alt": [
+            "a Range Rover",
+            "the Range Rover"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Boys, you're not good at this.\" When they say they were protecting her, she adds: \"don't get mud on my confirmation dress.\"",
+      "ev": "Shiv spilled chocolate milk in the Range Rover."
+    },
+    {
+      "id": "s04e06-f09",
+      "scene": "Shiv's crying room",
+      "cat": "name",
+      "niche": 4,
+      "plain": "Who has been finding Shiv rooms where she can have \"a moment to cry\"?",
+      "oblique": "The only Roy daughter explains that someone books her rooms so she can grieve on schedule. Who?",
+      "cryptic": "In the episode after \"Kill List\", the only daughter is found weeping in a room booked for that purpose. Who books the rooms?",
+      "answers": [
+        {
+          "a": "Sarah",
+          "alt": [
+            "Sara"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"You're scheduling your grief?\" gets \"Just just fuck off,\" and then a hug: \"It's okay. It's okay.\"",
+      "ev": "And so, uh, Sarah has"
+    },
+    {
+      "id": "s04e06-f10",
+      "scene": "Rehearsing for Investor Day",
+      "cat": "line",
+      "niche": 4,
+      "plain": "What do the brothers call their effort to make the Matsson deal fall apart?",
+      "oblique": "Rehearsing for Investor Day, the two new co-CEOs wonder what to do if their scheme to sink the sale doesn't fly. What do they call the scheme?",
+      "cryptic": "Rehearsing for an investor day, two brothers wonder what to do if their scheme to sink the sale doesn't fly. What codename do they use?",
+      "answers": [
+        {
+          "a": "Operation Fruit Loop",
+          "alt": [
+            "Fruit Loop",
+            "Operation Froot Loop",
+            "Froot Loop"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "The fallbacks floated: \"Muster a share bloc?\", convince the board \"he's a value destroyer\", regulatory shit, \"Hope the price runs away?\"",
+      "ev": "If, you know, Operation Fruit Loop doesn't fly."
+    },
+    {
+      "id": "s04e06-f11",
+      "scene": "Rehearsing for Investor Day",
+      "cat": "name",
+      "niche": 5,
+      "plain": "According to whom does Matsson not have the juice to go past 192?",
+      "oblique": "While the brothers plot to price the buyer out, someone is reported as saying the Swede can't go higher than 192. Who?",
+      "answers": [
+        {
+          "a": "Tellis",
+          "alt": []
+        }
+      ],
+      "grade": "exact",
+      "note": "Hence the plan: drive the share price above 192 so \"no one thinks Matsson has the juice.\"",
+      "ev": "Tellis says he doesn't have juice past 192."
+    },
+    {
+      "id": "s04e06-f12",
+      "scene": "Rehearsing for Investor Day",
+      "cat": "line",
+      "niche": 4,
+      "plain": "Pumping himself up to go and sort out the studio in Los Angeles, Roman asks who's ready for what?",
+      "oblique": "Heading west to deal with the film studio, the youngest co-CEO asks who is ready for which portmanteau?",
+      "cryptic": "Sent west to sort out the film studio, the youngest son asks who's ready for which portmanteau destination?",
+      "answers": [
+        {
+          "a": "Fuckywood",
+          "alt": [
+            "Fucky-wood"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Just before, he promised to \"love-bomb that stuck-up bitch\", and Kendall told him: \"Shoot it to the moon, Rome.\" \"New space cowboys in town.\"",
+      "ev": "Who ready for Fuckywood?"
+    },
+    {
+      "id": "s04e06-f13",
+      "scene": "Roman at the studio",
+      "cat": "name",
+      "niche": 3,
+      "plain": "Which studio chief does Roman fire in their first meeting?",
+      "oblique": "Which head of the company's film studio, who raised ATN's rightward lean with him, does the youngest co-CEO fire on the spot?",
+      "cryptic": "In the episode before \"Tailgate Party\", the youngest son fires the head of the film studio at their first meeting. Name her.",
+      "answers": [
+        {
+          "a": "Joy Palmer",
+          "alt": [
+            "Joy",
+            "Palmer"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"I could just fire you... Although maybe I should.\" Then the formal version: \"HR will be in touch to start the termination process.\" Her reply: \"This is a mistake.\"",
+      "ev": "I can, uh, ask Joy Palmer"
+    },
+    {
+      "id": "s04e06-f14",
+      "scene": "Roman at the studio",
+      "cat": "culture",
+      "niche": 4,
+      "plain": "In Roman's meeting with the studio chief, \"Well, of course. Everybody does\" is explained as \"a little\" what \"for ya\"?",
+      "oblique": "At the doomed studio meeting, a throwaway quip is passed off as a little bit of which comedian?",
+      "cryptic": "At a doomed Hollywood meeting, a throwaway quip about everybody having thoughts is identified as a little bit of which comedian?",
+      "answers": [
+        {
+          "a": "Groucho Marx",
+          "alt": [
+            "Groucho",
+            "Marx"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Answered with \"Inside cinema.\" The meeting had opened with Roman refusing condolences: \"I have all the condolences I need. Tummy full.\"",
+      "ev": "A little Groucho Marx for ya."
+    },
+    {
+      "id": "s04e06-f15",
+      "scene": "Roman at the studio",
+      "cat": "place",
+      "niche": 5,
+      "plain": "Lectured about the studio's values, Roman calls Los Angeles an incredibly evolved, ruthlessly segregated city built on what?",
+      "oblique": "Told the creative community has values, the youngest co-CEO describes its home city as ruthlessly segregated and built on what?",
+      "cryptic": "Lectured about values in Hollywood, the youngest son calls Los Angeles a ruthlessly segregated city built on what?",
+      "answers": [
+        {
+          "a": "A geological fault",
+          "alt": [
+            "geological fault",
+            "a fault",
+            "fault line",
+            "a fault line"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "The concern raised was \"The rightward lean from ATN\" and its favourable coverage of Mencken. Roman's answer: \"Mencken's IP, just like anything.\"",
+      "ev": "you built on this geological fault here."
+    },
+    {
+      "id": "s04e06-f16",
+      "scene": "Gerri confronts Roman",
+      "cat": "deed",
+      "niche": 5,
+      "plain": "Roman tells Gerri the studio chief he fired won't be \"on the fucking street\". Which part of the business might she be kicked up to?",
+      "oblique": "Defending his firing of the head of the studio, the youngest co-CEO says she'll be kicked up to which division, or walk with a producer deal?",
+      "cryptic": "After a studio chief is fired, her new boss insists she'll either be kicked up to which division or walk away with a fat producer deal?",
+      "answers": [
+        {
+          "a": "International",
+          "alt": [
+            "International division",
+            "the international division"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "His defence: \"I didn't fire her. Okay? I said that she was fired to her, that's all.\" Gerri: she has outside counsel and \"a lot of relationships\".",
+      "ev": "We'll kick her up to International,"
+    },
+    {
+      "id": "s04e06-f17",
+      "scene": "Kendall and the launch team",
+      "cat": "object",
+      "niche": 3,
+      "plain": "What does Kendall ask the production team to build on stage for the launch: \"Small, plywood, basic brickwork, nothing crazy\"?",
+      "oblique": "With a day to go, the elder co-CEO asks his event team for a practical build he can walk through on stage. What?",
+      "cryptic": "For a product launch the next day, a co-chief executive demands a practical build on stage that he can walk through. What?",
+      "answers": [
+        {
+          "a": "A house",
+          "alt": [
+            "house",
+            "a model house",
+            "a plywood house",
+            "a Living Plus house",
+            "a playhouse"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "With ATN on one wall and \"Face aging on the wall here.\" On the day, \"the guys couldn't achieve everything\" and they plan to throw something over it.",
+      "ev": "Could we build me a Living Plus house?"
+    },
+    {
+      "id": "s04e06-f18",
+      "scene": "Kendall and the launch team",
+      "cat": "object",
+      "niche": 4,
+      "plain": "What does Kendall want to appear above the house on stage?",
+      "oblique": "The elder co-CEO wants a visual effect hovering over his plywood stage house. What?",
+      "cryptic": "A co-chief executive wants something to materialise above the model house on his launch stage, an effect he says he saw in Germany. What?",
+      "answers": [
+        {
+          "a": "Clouds",
+          "alt": [
+            "cloud",
+            "the clouds"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "On launch morning the technician is told \"Hit on the clouds\", and Kendall: \"that's not the clouds... I told you, I saw it in Berlin.\" He drops them: \"Because they weren't clouds.\"",
+      "ev": "Maybe clouds appear above the house."
+    },
+    {
+      "id": "s04e06-f19",
+      "scene": "Kendall and the launch team",
+      "cat": "line",
+      "niche": 4,
+      "plain": "What is Kendall's \"cool new rule\" for the launch team?",
+      "oblique": "Told his stage house may not be feasible by tomorrow, the elder co-CEO imposes which rule and makes the crew thank him for it?",
+      "cryptic": "Preparing a launch, a co-chief executive makes his crew thank him in unison for a new rule. What is the rule?",
+      "answers": [
+        {
+          "a": "No one can say no",
+          "alt": [
+            "nobody can say no",
+            "no one says no",
+            "no saying no"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Prompted by \"Don't say no, Denny.\" The crew chant back: \"Thank you, Kendall... For the cool new rule.\"",
+      "ev": "No one can say no."
+    },
+    {
+      "id": "s04e06-f20",
+      "scene": "Kendall and the launch team",
+      "cat": "name",
+      "niche": 4,
+      "plain": "Which analyst does Kendall want \"primed to throw some softballs\" at the launch?",
+      "oblique": "The friendly analyst the elder co-CEO plans to plant in the audience ends up asking him about the buyer's tweet. Who is it?",
+      "cryptic": "The analyst a co-chief executive had primed to throw softballs ends up asking him about the buyer's offensive tweet. Name him.",
+      "answers": [
+        {
+          "a": "Raj",
+          "alt": []
+        }
+      ],
+      "grade": "exact",
+      "note": "Raj opens with \"congratulations on a great presentation\" and then asks how Kendall feels about Lukas Matsson's tweet \"right now\".",
+      "ev": "And let's get Raj primed to"
+    },
+    {
+      "id": "s04e06-f21",
+      "scene": "Shiv and Tom at the investor reception",
+      "cat": "line",
+      "niche": 3,
+      "plain": "What game does Shiv teach Tom at the investor reception?",
+      "oblique": "At the reception, the estranged couple settle who damaged whom with a game: \"first one to stop, loses\". What's it called?",
+      "cryptic": "At an investor reception, an estranged wife proposes a game for herself and her husband in which the first to stop loses. What is it called?",
+      "answers": [
+        {
+          "a": "Bitey",
+          "alt": [
+            "bitey"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"You bite me, I bite you, see who can take it.\" Afterwards: \"Tom Wambsgans finally made me feel something.\" Before it, Tom apologised \"for fucking you up\" and she said he was \"the one after the one\".",
+      "ev": "You want to play bitey?"
+    },
+    {
+      "id": "s04e06-f22",
+      "scene": "The longevity pitch",
+      "cat": "line",
+      "niche": 5,
+      "plain": "Musing on alternatives to death, Roman lists being loaded onto a chip, floating around as a gas, and living in what?",
+      "oblique": "Riffing on the launch's promise of longer life, the youngest co-CEO suggests floating around as a gas or living inside which animal?",
+      "cryptic": "Riffing on a product promising longer life, the youngest son suggests floating around as a gas or living inside which animal?",
+      "answers": [
+        {
+          "a": "A tortoise",
+          "alt": [
+            "tortoise",
+            "a turtle"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Also on the list: getting \"fired up someone's ass\" on a chip. His conclusion: \"Death just feels very 'one size fits all.'\"",
+      "ev": "float around as a gas, live in a tortoise"
+    },
+    {
+      "id": "s04e06-f23",
+      "scene": "Gerri confronts Roman",
+      "cat": "line",
+      "niche": 3,
+      "plain": "Gerri warns Roman that he is a weak monarch in a dangerous what?",
+      "oblique": "Telling him to reverse the studio firing, the general counsel warns the youngest co-CEO he's a weak monarch in a dangerous what?",
+      "cryptic": "The general counsel warns the youngest son that he is a weak monarch in a dangerous what?",
+      "answers": [
+        {
+          "a": "Interregnum",
+          "alt": []
+        }
+      ],
+      "grade": "exact",
+      "note": "Roman: \"No, I'm what's left.\" Gerri reminds him she's \"not on the kill list\", so \"Matsson will be very angry.\"",
+      "ev": "in a dangerous interregnum."
+    },
+    {
+      "id": "s04e06-f24",
+      "scene": "Gerri confronts Roman",
+      "cat": "org",
+      "niche": 4,
+      "plain": "Firing Gerri, Roman names one failure: not closing off liabilities over claims against which part of the company?",
+      "oblique": "Sacking the general counsel \"for a list of failures I choose not to outline\", the youngest co-CEO names just one, involving claims against which division?",
+      "cryptic": "Firing the woman who told him not to fire someone, the youngest son cites unresolved claims against which division?",
+      "answers": [
+        {
+          "a": "Waystar Cruises",
+          "alt": [
+            "Cruises",
+            "the cruise division",
+            "cruise line",
+            "the cruises"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"That'll play nicely. Let's do that.\" He offers her a choice: do the paperwork herself, or he'll \"get somebody a bit sharper\". Gerri: \"You fucking asshole!\"",
+      "ev": "against Waystar Cruises"
+    },
+    {
+      "id": "s04e06-f25",
+      "scene": "Roman tells Kendall",
+      "cat": "name",
+      "niche": 3,
+      "plain": "When Roman says he fired Gerri, Kendall identifies her as whose godmother?",
+      "oblique": "Told that the general counsel has been fired, the elder co-CEO points out she is godmother to whom?",
+      "cryptic": "Told that his brother has fired the general counsel, the elder co-chief executive points out that she is godmother to whom?",
+      "answers": [
+        {
+          "a": "Shiv",
+          "alt": [
+            "Siobhan",
+            "Shiv Roy"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Kendall's verdict: \"Fuck it, bro. Why not? Drop her in the end zone.\" He suggests firing Frank and Karl next, and \"fucking eat Greg\".",
+      "ev": "Shiv's godmother, Gerri?"
+    },
+    {
+      "id": "s04e06-f26",
+      "scene": "Roman tells Kendall",
+      "cat": "line",
+      "niche": 4,
+      "plain": "In Kendall's imagined press write-up of the firings, \"some are saying\" the dynamic Waystar duo are what?",
+      "oblique": "Putting on \"the Dad goggles\", the elder co-CEO imagines a story saying the brothers might have what it takes, calling them what?",
+      "cryptic": "Imagining the headlines after his brother's firing spree, a co-chief executive predicts that some will call them what?",
+      "answers": [
+        {
+          "a": "Young turks",
+          "alt": [
+            "two young turks",
+            "the young turks"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "His headline: \"Dynamic Waystar duo shake up their senior leadership team. Grumble quote, grumble quote, caveat.\"",
+      "ev": "these two young turks"
+    },
+    {
+      "id": "s04e06-f27",
+      "scene": "Tom and Shiv argue",
+      "cat": "insult",
+      "niche": 4,
+      "plain": "When Tom warns Shiv about keeping her options open with Matsson, whose \"truth bombs\" does she say they are?",
+      "oblique": "Warned about getting close to the buyer, the only Roy daughter mocks her husband's \"truth bombs\" as coming from whom?",
+      "cryptic": "Warned about her closeness to the buyer, a wife dismisses her husband's truth bombs as coming from whom?",
+      "answers": [
+        {
+          "a": "The phony man",
+          "alt": [
+            "phony man",
+            "phony",
+            "a phony"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Tom had pictured them all living \"in a big old Matsson house... singing Matsson songs\". He then says \"I think I want you\"; she: \"you shouldn't have betrayed me. Phony.\"",
+      "ev": "Truth bombs from from the phony man."
+    },
+    {
+      "id": "s04e06-f28",
+      "scene": "Tom and Shiv argue",
+      "cat": "place",
+      "niche": 4,
+      "plain": "Defending his love of money, Tom dares Shiv to throw out her jewels and come and live with him where?",
+      "oblique": "Admitting he loves his career, suits and watches, the ATN chief dares his wife to give up her jewels and live with him where?",
+      "cryptic": "Defending his love of money, a husband dares his wife to give up her jewels and live with him where?",
+      "answers": [
+        {
+          "a": "A trailer park",
+          "alt": [
+            "trailer park",
+            "a trailer"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "First she'd have to trade \"your necklaces and your jewels for a date at a three-star Italian.\" Her reply: \"Well, I'd follow you anywhere for love, Tom Wambsgans.\"",
+      "ev": "me in a trailer park."
+    },
+    {
+      "id": "s04e06-f29",
+      "scene": "The sound edit",
+      "cat": "insult",
+      "niche": 4,
+      "plain": "The sound editor doubts he can make Logan's clip say something new. What nickname is he given as he's told to make it happen?",
+      "oblique": "Ordered to rebuild a dead man's words from other bits of tape, the sound editor is given what nickname?",
+      "cryptic": "A sound editor told to rebuild a dead man's words from other bits is given what nickname?",
+      "answers": [
+        {
+          "a": "Mr. Snippy-snip",
+          "alt": [
+            "Snippy-snip",
+            "Mr Snippy snip",
+            "Mr. Snippy Snip"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Or I get in trouble. And I don't wanna get in trouble. I wanna get in the good books.\" The editor protests that technically he doesn't think he can.",
+      "ev": "Understand, Mr. Snippy-snip?"
+    },
+    {
+      "id": "s04e06-f30",
+      "scene": "The sound edit",
+      "cat": "line",
+      "niche": 3,
+      "plain": "In the doctored clip, what phrase replaces Logan's promise of \"a significant boost\" to the parks division's earnings?",
+      "oblique": "The late patriarch's promo is re-edited so that, instead of a significant boost, he promises the parks division what?",
+      "cryptic": "A dead man's promotional video is re-edited so that he promises the parks division what?",
+      "answers": [
+        {
+          "a": "Double the earnings",
+          "alt": [
+            "double",
+            "doubled earnings",
+            "doubling the earnings"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Played on stage, it gets \"Wow. Double the earnings,\" \"That's not fucking cool,\" and, with grudging admiration, \"That's really well edited.\"",
+      "ev": "and double the earnings of our parks division."
+    },
+    {
+      "id": "s04e06-f31",
+      "scene": "Kendall and the finance man",
+      "cat": "number",
+      "niche": 5,
+      "plain": "Kendall tells his finance man to \"go explosive\" and pushes the first-wave estimate of 500 units up to how many?",
+      "oblique": "Leaning on the parks finance man the night before the launch, the elder co-CEO asks if 500 units could become how many?",
+      "cryptic": "Telling his finance man to go explosive, a co-chief executive asks whether the first wave of 500 homes could be how many?",
+      "answers": [
+        {
+          "a": "1,000",
+          "alt": [
+            "1000",
+            "a thousand",
+            "one thousand"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Next: \"Two, three percent per month\" growth and \"Five years, we 10x revenue?\" The finance man asks, \"Can I talk to Karl?\"",
+      "ev": "Could that be 1,000?"
+    },
+    {
+      "id": "s04e06-f32",
+      "scene": "Kendall and the finance man",
+      "cat": "place",
+      "niche": 5,
+      "plain": "Which three states are named as the first wave of units in the launch projections?",
+      "oblique": "The parks finance man lists the three states in the first wave of the retirement-community rollout. Name them.",
+      "cryptic": "A finance man lists three states for the first wave of a retirement-community rollout the day before its launch. Name them.",
+      "answers": [
+        {
+          "a": "Florida",
+          "alt": []
+        },
+        {
+          "a": "Colorado",
+          "alt": []
+        },
+        {
+          "a": "Arizona",
+          "alt": []
+        }
+      ],
+      "grade": "exact",
+      "note": "Before going on stage Kendall tells Roman he's \"gone even bigger in Colorado\": \"enough to make you lose your faith in capitalism.\"",
+      "ev": "the first wave being Florida, Colorado, Arizona, 500."
+    },
+    {
+      "id": "s04e06-f33",
+      "scene": "Shiv tips off Matsson",
+      "cat": "insult",
+      "niche": 5,
+      "plain": "What nickname does Shiv use when she phones Matsson to warn him the launch is going ahead?",
+      "oblique": "Calling the buyer to tip him off about her brothers' plans, the only Roy daughter greets him with what nickname?",
+      "cryptic": "Phoning the buyer to tip him off, the only daughter greets him with what nickname?",
+      "answers": [
+        {
+          "a": "Sweedey",
+          "alt": [
+            "Swedey",
+            "Sweedy",
+            "Swedie"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Matsson's objection: \"I don't like real estate. It's not scalable, and I don't want the hassle of unwinding.\"",
+      "ev": "Hey, Lukas. Hey, Sweedey."
+    },
+    {
+      "id": "s04e06-f34",
+      "scene": "Shiv tips off Matsson",
+      "cat": "deed",
+      "niche": 4,
+      "plain": "Asked how she could possibly stop the launch, Shiv is offered two ideas by Matsson: turn off the lights, or what?",
+      "oblique": "The buyer asks his inside source to stop her brothers' launch and suggests cutting the lights or what?",
+      "cryptic": "The buyer suggests to his inside source two ways to stop a product launch: cutting the lights, or what?",
+      "answers": [
+        {
+          "a": "A bomb threat",
+          "alt": [
+            "bomb threat",
+            "phone in a bomb threat"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Shiv: \"I'm not about to start dropping stage weights on people's heads.\" He says he'll \"have a think about it\".",
+      "ev": "You can turn off the lights, or, uh, bomb threat."
+    },
+    {
+      "id": "s04e06-f35",
+      "scene": "Kendall's dressing room",
+      "cat": "object",
+      "niche": 3,
+      "plain": "What has Kendall had made for Roman to wear at the launch?",
+      "oblique": "Before the launch, the elder co-CEO hands his brother a matching garment and says \"Co-pilots.\" What is it?",
+      "cryptic": "Before a launch, the elder co-chief executive hands his brother a matching garment and says \"Co-pilots.\" What garment?",
+      "answers": [
+        {
+          "a": "A flight jacket",
+          "alt": [
+            "flight jacket",
+            "bomber jacket",
+            "jacket"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "No clouds now: \"We're just gonna do an acoustic set. Ken and Rome unplugged.\" Roman then gets cold feet about speaking.",
+      "ev": "Flight jacket, co-pilots."
+    },
+    {
+      "id": "s04e06-f36",
+      "scene": "Kendall's dressing room",
+      "cat": "name",
+      "niche": 5,
+      "plain": "Getting cold feet before the launch, one brother suggests dumping the presentation on which executive, since it's his division?",
+      "oblique": "Backstage, one co-CEO suggests offloading the real-estate launch onto the executive whose division it is. Who?",
+      "cryptic": "Backstage before a launch, one brother suggests offloading the presentation onto which executive, since it's his division?",
+      "answers": [
+        {
+          "a": "Ray",
+          "alt": [
+            "Ray Kennedy",
+            "Kennedy"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Maybe I'm just worried that I can sell it\", and \"pitching fuckin' playhouses and living forever\". Kendall: \"It's big-swing time.\"",
+      "ev": "Maybe we just dump it on fucking Ray."
+    },
+    {
+      "id": "s04e06-f37",
+      "scene": "Karl corners Kendall",
+      "cat": "number",
+      "niche": 4,
+      "plain": "Karl tells Kendall he has been the CFO of major public companies for how long?",
+      "oblique": "Threatening to squeal, the finance chief reminds the elder co-CEO how long he's been a public-company CFO. How long?",
+      "cryptic": "Threatening to squeal, the finance chief reminds a co-chief executive how long he's been CFO of public companies. How long?",
+      "answers": [
+        {
+          "a": "Over two decades",
+          "alt": [
+            "two decades",
+            "20 years",
+            "twenty years",
+            "over twenty years",
+            "over 20 years"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"I know a thing or two about a thing or two.\" And: \"You have my dick in your hand, Ken. But I've got yours in mine.\"",
+      "ev": "for over two decades,"
+    },
+    {
+      "id": "s04e06-f38",
+      "scene": "ATN's investor video",
+      "cat": "number",
+      "niche": 5,
+      "plain": "ATN's investor video says election-night coverage four years ago drew how many viewers across a dozen networks?",
+      "oblique": "The news network's investor-day sizzle reel boasts that fully half of how many election-night viewers four years earlier were watching it?",
+      "cryptic": "A news network's investor-day video boasts that fully half of how many election-night viewers four years earlier were tuned to it?",
+      "answers": [
+        {
+          "a": "71.4 million",
+          "alt": [
+            "71.4m",
+            "71.4",
+            "71,400,000"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"And fully half of them were tuned to ATN.\" The year ahead will be good \"for America, for democracy, and for ATN ad revenue\".",
+      "ev": "drew 71.4 million viewers"
+    },
+    {
+      "id": "s04e06-f39",
+      "scene": "Kendall's speech",
+      "cat": "line",
+      "niche": 4,
+      "plain": "Kendall opens his launch speech with \"Big shoes. Big hat.\" Big what?",
+      "oblique": "Stepping on stage in his father's place, the elder co-CEO riffs: big shoes, big hat, and big what?",
+      "cryptic": "Stepping into his late father's place on stage, a co-chief executive riffs: big shoes, big hat, big what?",
+      "answers": [
+        {
+          "a": "Nervous breakdown",
+          "alt": [
+            "a nervous breakdown",
+            "breakdown"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "He then thanks the teleprompter (\"thanks, prompter\"), drawing \"Don't talk to the teleprompter, amateur\" from backstage.",
+      "ev": "Big nervous breakdown."
+    },
+    {
+      "id": "s04e06-f40",
+      "scene": "Kendall's speech",
+      "cat": "line",
+      "niche": 4,
+      "plain": "Watching the speech from the wings, what is the product sarcastically \"rebranded\" as?",
+      "oblique": "Backstage, someone heckling the elder co-CEO's longevity pitch gives the product what new name?",
+      "answers": [
+        {
+          "a": "Kendall Goes Woo-Woo",
+          "alt": [
+            "Kendall goes woo woo",
+            "Kendall Goes Woo Woo"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "The heckling continues: \"If I cringe any harder, I might become a fossil.\"",
+      "ev": "rebranded \"Kendall Goes Woo-Woo.\""
+    },
+    {
+      "id": "s04e06-f41",
+      "scene": "Kendall's speech",
+      "cat": "line",
+      "niche": 4,
+      "plain": "When Matsson phones during the speech to say he doesn't like it, what does Shiv sarcastically say he doesn't want to make?",
+      "oblique": "On the phone to the buyer mid-launch, the only Roy daughter sums up the product as what?",
+      "cryptic": "On the phone to the buyer during the launch, the only daughter sums up her brother's product as what?",
+      "answers": [
+        {
+          "a": "Prison camps for grannies",
+          "alt": [
+            "prison camps"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "The reply suggests Kendall is \"riding the bullshit unicycle\" and \"maybe someone could put a stick in the spokes?\"",
+      "ev": "make prison camps for grannies?"
+    },
+    {
+      "id": "s04e06-f42",
+      "scene": "Matsson's tweet",
+      "cat": "line",
+      "niche": 3,
+      "plain": "What does Matsson tweet in the middle of the launch?",
+      "oblique": "Midway through the brothers' investor day, the buyer posts a Holocaust joke. What does it say?",
+      "cryptic": "During a retirement-community launch, the buyer tweets a Holocaust joke. What are its three words?",
+      "answers": [
+        {
+          "a": "Doderick macht frei",
+          "alt": [
+            "Doderik macht frei",
+            "Dodderick macht frei",
+            "Doderick"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Spelling as captioned. Backstage, the plan is to warn Kendall before he \"base jump into a buzzsaw\". Later: \"the motherfucker deleted it.\"",
+      "ev": "\"Doderick macht frei.\""
+    },
+    {
+      "id": "s04e06-f43",
+      "scene": "Matsson's tweet",
+      "cat": "line",
+      "niche": 4,
+      "plain": "Asked from the floor about Matsson's tweet, what does Kendall first say he's not going to do to it?",
+      "oblique": "Asked on stage about the buyer's Nazi-slogan joke, the elder co-CEO first says he won't do what to it?",
+      "cryptic": "Asked on stage about the buyer's Holocaust tweet, a co-chief executive first says he won't do what to it?",
+      "answers": [
+        {
+          "a": "Fave it",
+          "alt": [
+            "fave",
+            "favourite it",
+            "favorite it",
+            "like it"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Then: \"I have so much time and respect for what he's built. Now, personally, I wouldn't have said that.\"",
+      "ev": "Well, uh, I'm not gonna fave it."
+    },
+    {
+      "id": "s04e06-f44",
+      "scene": "Matsson's tweet",
+      "cat": "line",
+      "niche": 3,
+      "plain": "Apologising on stage for Matsson's tweet, how does Kendall explain the man?",
+      "oblique": "Smoothing over the buyer's Holocaust joke, the elder co-CEO tells investors the Swede is very what?",
+      "cryptic": "Explaining away the buyer's Holocaust tweet on stage, a co-chief executive excuses him as being very what?",
+      "answers": [
+        {
+          "a": "He's very European",
+          "alt": [
+            "European",
+            "very European"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "He pivots to the product as \"physical social media in the real world\". Tom, waiting to go on: \"He's just promised them eternal life.\"",
+      "ev": "He's very European."
+    },
+    {
+      "id": "s04e06-f45",
+      "scene": "Tom on stage",
+      "cat": "line",
+      "niche": 3,
+      "plain": "Following Kendall on stage, what does Tom tell each member of the audience they are?",
+      "oblique": "Following the elder co-CEO on stage, the ATN chair points at the audience and tells each of them what they are. What?",
+      "cryptic": "In the episode after \"Kill List\", the son-in-law follows a co-chief executive on stage and tells everyone in the room what they are. What?",
+      "answers": [
+        {
+          "a": "An ATN Citizen",
+          "alt": [
+            "ATN Citizen",
+            "ATN Citizens"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "He ends with \"And I'm an ATN Citizen.\" Before going on he'd been told the screen behind him would just be black.",
+      "ev": "You are an ATN Citizen."
+    },
+    {
+      "id": "s04e06-f46",
+      "scene": "The doctored clip",
+      "cat": "deed",
+      "niche": 3,
+      "plain": "In the doctored clip of Logan that Roman watches near the end, what \"fairly historic announcement\" does Logan make?",
+      "oblique": "Near the end, the youngest co-CEO watches a re-edited video of his late father making an announcement about him. What does it say?",
+      "cryptic": "Near the end of the episode after \"Kill List\", the youngest son watches a re-edited video of his father making a fairly historic announcement about him. What is announced?",
+      "answers": [
+        {
+          "a": "That Roman has a micro dick and always gets it wrong",
+          "alt": []
+        }
+      ],
+      "grade": "open",
+      "note": "Built from the same promo footage (\"I'm convinced that...\"), it plays on a loop several times.",
+      "ev": "has a micro dick and always gets it wrong."
+    },
+    {
+      "id": "s04e06-f47",
+      "scene": "Tom and Shiv: the election party",
+      "cat": "deed",
+      "niche": 3,
+      "plain": "Whose election-night party does Tom suggest he should host?",
+      "oblique": "The ATN chief floats taking over hosting of an annual election-night party. Whose party was it?",
+      "answers": [
+        {
+          "a": "Logan's",
+          "alt": [
+            "Logan",
+            "Dad's",
+            "her dad's",
+            "Logan Roy's",
+            "her father's",
+            "Shiv's dad's"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Shiv agrees on terms: \"strictly party and strategy.\" Her closing line: \"I can't help it if I find strategy sexy, though.\"",
+      "ev": "Your dad's party? You think maybe I should host?"
+    }
+  ],
+  "lists": [
+    {
+      "id": "s04e06-l01",
+      "title": "What the sounding board gets called",
+      "prompt": "While Kendall rehearses his growth pitch, Greg is called four different names by the brothers. Name them.",
+      "oblique": "Name the four names the gangly cousin is called while acting as a sounding board for the launch pitch.",
+      "items": [
+        {
+          "a": "Dr. Sarcasmo",
+          "alt": [
+            "Dr Sarcasmo",
+            "Doctor Sarcasmo",
+            "Sarcasmo"
+          ],
+          "clue": "After he questions 'unbelievable growth'"
+        },
+        {
+          "a": "Pitch wall",
+          "alt": [
+            "pitch-wall"
+          ],
+          "clue": "Told to stand easy"
+        },
+        {
+          "a": "Pitch bot",
+          "alt": [
+            "pitch-bot",
+            "pitchbot"
+          ],
+          "clue": "Asked if it's dope"
+        },
+        {
+          "a": "Scrub",
+          "alt": [],
+          "clue": "\"Beat it\""
+        }
+      ],
+      "ordered": false,
+      "note": "The night before the launch; \"Pitch bot!\" is shouted again at the celebration.",
+      "ev": "Okay, all right, Dr. Sarcasmo."
+    },
+    {
+      "id": "s04e06-l02",
+      "title": "Fun, the second essential",
+      "prompt": "Kendall's second promise for the new communities is fun. Name the five kinds of entertainment he lists.",
+      "oblique": "Name the five entertainment offerings the elder co-CEO promises residents under 'Two, fun'.",
+      "items": [
+        {
+          "a": "Hyperlocal news",
+          "alt": [
+            "local news"
+          ]
+        },
+        {
+          "a": "Movie-themed events",
+          "alt": [
+            "movie themed events",
+            "movie events"
+          ]
+        },
+        {
+          "a": "Advance screenings",
+          "alt": [
+            "screenings"
+          ]
+        },
+        {
+          "a": "ATN debate and discussions",
+          "alt": [
+            "ATN debates",
+            "ATN debate"
+          ]
+        },
+        {
+          "a": "Multimedia events",
+          "alt": [
+            "multimedia events from cooking to premium access sports",
+            "cooking",
+            "premium access sports"
+          ]
+        }
+      ],
+      "ordered": false,
+      "note": "From the speech; the three essentials are total peace of mind, fun, and health and happiness.",
+      "ev": "hyperlocal news, movie-themed events, advance screenings"
+    },
+    {
+      "id": "s04e06-l03",
+      "title": "Who's next?",
+      "prompt": "Hearing Roman has fired Gerri, Kendall suggests four more people Roman could fire or otherwise dispose of next. Name them.",
+      "oblique": "Name the four people the elder co-CEO jokingly lines up for his brother's next firings.",
+      "items": [
+        {
+          "a": "Frank",
+          "alt": [
+            "Frank Vernon"
+          ],
+          "clue": "Fired"
+        },
+        {
+          "a": "Karl",
+          "alt": [
+            "Karl Muller"
+          ],
+          "clue": "Fired"
+        },
+        {
+          "a": "Greg",
+          "alt": [
+            "Greg Hirsch"
+          ],
+          "clue": "Eaten"
+        },
+        {
+          "a": "Kendall",
+          "alt": [
+            "Ken",
+            "himself",
+            "me"
+          ],
+          "clue": "\"and fire me, man\""
+        }
+      ],
+      "ordered": false,
+      "note": "\"You're on fire.\" Roman worries it's a bit big; Kendall tells him to put on \"the Dad goggles\".",
+      "ev": "fire Frank, fire Karl, fucking eat Greg, and fire me"
+    },
+    {
+      "id": "s04e06-l04",
+      "title": "The launch crew",
+      "prompt": "Name the six members of the launch and finance team Kendall addresses or mentions by first name as he prepares the event.",
+      "oblique": "Name the six staffers the elder co-CEO names while building his launch: producer, analyst wrangler, AV, set builder, lighting and numbers.",
+      "items": [
+        {
+          "a": "Jade",
+          "alt": [],
+          "clue": "Takes his orders"
+        },
+        {
+          "a": "Lana",
+          "alt": [],
+          "clue": "Analyst double check, with Hugo"
+        },
+        {
+          "a": "Kush",
+          "alt": [],
+          "clue": "Briefs the AV team on lighting cues"
+        },
+        {
+          "a": "Denny",
+          "alt": [
+            "Danny"
+          ],
+          "clue": "Must not say no"
+        },
+        {
+          "a": "John",
+          "alt": [],
+          "clue": "Told to hit the clouds"
+        },
+        {
+          "a": "Peter",
+          "alt": [
+            "Pete"
+          ],
+          "clue": "Told to go explosive"
+        }
+      ],
+      "ordered": false,
+      "note": "Across the prep scenes the night before and the morning of the launch.",
+      "ev": "Let's get Lana and Hugo on analyst"
+    }
+  ],
+  "people": [
+    {
+      "name": "Angela",
+      "alt": [],
+      "kind": "seen",
+      "role": "Crew member on the promo shoot, called over to take the shine off Logan.",
+      "clues": [
+        "I'm only heard about in old footage.",
+        "A director asks if I'm nearby.",
+        "My job is to take the shine off the patriarch's face."
+      ],
+      "ev": "Angela, are you nearby?"
+    },
+    {
+      "name": "Sarah",
+      "alt": [
+        "Sara"
+      ],
+      "kind": "mentioned",
+      "role": "Shiv's assistant, who books her empty rooms so she can cry.",
+      "clues": [
+        "I find somewhere quiet for my boss.",
+        "My boss is too busy to grieve without me.",
+        "I schedule the only daughter's crying."
+      ],
+      "ev": "And so, uh, Sarah has"
+    },
+    {
+      "name": "Tellis",
+      "alt": [],
+      "kind": "mentioned",
+      "role": "Source cited as saying Matsson doesn't have the juice to go past 192.",
+      "clues": [
+        "I'm cited once during a rehearsal.",
+        "I know the buyer's limits.",
+        "I say he can't go above 192."
+      ],
+      "ev": "Tellis says he doesn't have juice past 192."
+    },
+    {
+      "name": "Joy Palmer",
+      "alt": [
+        "Joy",
+        "Palmer"
+      ],
+      "kind": "seen",
+      "role": "Head of the film studio, fired by Roman at their first meeting after raising ATN's coverage of Mencken.",
+      "clues": [
+        "I offer sincere condolences, which are refused.",
+        "I raise the rightward lean of the news network.",
+        "The youngest co-CEO fires me in our first meeting."
+      ],
+      "ev": "I can, uh, ask Joy Palmer"
+    },
+    {
+      "name": "Jade",
+      "alt": [],
+      "kind": "seen",
+      "role": "Launch producer taking Kendall's orders about analysts, softballs and lighting.",
+      "clues": [
+        "I'm told to pass some lines to the youngest son.",
+        "I'm asked about lighting cues for the AV team.",
+        "I'm the first name the elder co-CEO calls as he plans the launch."
+      ],
+      "ev": "Uh, hey, uh, Jade, um"
+    },
+    {
+      "name": "Lana",
+      "alt": [],
+      "kind": "mentioned",
+      "role": "Staffer put on the analyst double check with Hugo.",
+      "clues": [
+        "I'm paired with the PR chief.",
+        "My job is checking who's confirmed.",
+        "Analysts are my beat before the launch."
+      ],
+      "ev": "Let's get Lana and Hugo on analyst"
+    },
+    {
+      "name": "Raj",
+      "alt": [],
+      "kind": "seen",
+      "role": "Friendly analyst Kendall wants primed with softballs, who instead asks about Matsson's tweet.",
+      "clues": [
+        "I congratulate the presenter on a great presentation.",
+        "I was supposed to lob softballs.",
+        "I ask about the buyer's tweet in the Q and A."
+      ],
+      "ev": "And let's get Raj primed to"
+    },
+    {
+      "name": "Kush",
+      "alt": [],
+      "kind": "mentioned",
+      "role": "Member of the launch's AV team, to be briefed on lighting cues.",
+      "clues": [
+        "I'm mentioned once, with the AV team.",
+        "Lighting cues need to reach me.",
+        "The launch producer is meant to brief me."
+      ],
+      "ev": "so we can brief Kush"
+    },
+    {
+      "name": "Denny",
+      "alt": [
+        "Danny"
+      ],
+      "kind": "seen",
+      "role": "Production lead asked to build a stage house overnight; prompts the no-one-can-say-no rule.",
+      "clues": [
+        "I call a plan \"an exciting vision, but\".",
+        "I'm asked to check with the team about a plywood house.",
+        "\"Don't say no\" is said to me twice."
+      ],
+      "ev": "Don't say no, Denny."
+    },
+    {
+      "name": "Peter",
+      "alt": [
+        "Pete"
+      ],
+      "kind": "seen",
+      "role": "Parks finance man pushed by Kendall to inflate the projections.",
+      "clues": [
+        "I say numbers aren't just numbers, they're numbers.",
+        "I ask if I can talk to the CFO.",
+        "I'm told to go explosive on the first-wave units."
+      ],
+      "ev": "Go explosive, Pete."
+    },
+    {
+      "name": "John",
+      "alt": [],
+      "kind": "seen",
+      "role": "Technician told to cue the cloud effect on launch morning.",
+      "clues": [
+        "I'm addressed only on launch morning.",
+        "What I project is not what was wanted.",
+        "I'm told to hit the clouds."
+      ],
+      "ev": "Yeah. Yeah. John. Hit it."
+    },
+    {
+      "name": "Ray Kennedy",
+      "alt": [
+        "Ray",
+        "Kennedy"
+      ],
+      "kind": "mentioned",
+      "role": "Waystar executive whose division the launch falls under; a brother suggests dumping the presentation on him.",
+      "clues": [
+        "I'm not in the room, only mentioned backstage.",
+        "It's said to be my division.",
+        "A nervous co-CEO suggests I give the launch speech instead."
+      ],
+      "ev": "Maybe we just dump it on fucking Ray."
+    }
+  ],
+  "beats": [
+    {
+      "t": "Kendall reviews outtakes of Logan recording a promo for the company's new retirement-community product.",
+      "w": 1
+    },
+    {
+      "t": "Matsson's jet stops to refuel so he can recruit Shiv as his source inside Waystar.",
+      "w": 2
+    },
+    {
+      "t": "Kendall and Roman tell the senior team Matsson had a meltdown in Norway, but the old guard are unconcerned.",
+      "w": 2
+    },
+    {
+      "t": "Shiv works out that her brothers are trying to kill the deal and confronts them.",
+      "w": 2
+    },
+    {
+      "t": "Shiv is found crying in a room her assistant booked for that purpose.",
+      "w": 1
+    },
+    {
+      "t": "In Los Angeles, Roman fires studio chief Joy Palmer at their first meeting.",
+      "w": 3
+    },
+    {
+      "t": "Kendall demands a plywood house with clouds above it for the launch stage and bans the word no.",
+      "w": 1
+    },
+    {
+      "t": "Shiv and Tom trade bites at the investor reception after he apologises to her.",
+      "w": 1
+    },
+    {
+      "t": "Roman fires Gerri after she tells him to reverse the studio firing.",
+      "w": 3
+    },
+    {
+      "t": "The brothers have Logan's promo doctored to promise doubled earnings, and Kendall pushes finance to inflate the projections.",
+      "w": 2
+    },
+    {
+      "t": "Karl warns Kendall he will squeal if the numbers on stage embarrass him.",
+      "w": 1
+    },
+    {
+      "t": "Kendall's launch lifts the share price despite Matsson tweeting a Holocaust joke just before the Q and A.",
+      "w": 3
+    }
+  ],
+  "quotes": [
+    {
+      "q": "Don't criticize my jet interior. It hurts.",
+      "by": "Matsson",
+      "to": "Shiv",
+      "ctx": "On his jet during the refuelling stop."
+    },
+    {
+      "q": "you can't hate me, you don't know me well enough.",
+      "by": "Matsson",
+      "to": "Shiv",
+      "ctx": "Recruiting her as his inside source."
+    },
+    {
+      "q": "I have all the condolences I need. Tummy full.",
+      "by": "Roman",
+      "to": "Joy Palmer and her team",
+      "ctx": "Opening the studio meeting."
+    },
+    {
+      "q": "You cannot win against the money. The money is gonna wash you away.",
+      "by": "Gerri",
+      "to": "Roman",
+      "ctx": "Just before he fires her."
+    },
+    {
+      "q": "Gerri told me that that was a bad move and I should sorta roll that back, so I, uh, I fired Gerri.",
+      "by": "Roman",
+      "to": "Kendall",
+      "ctx": "Reporting his day."
+    },
+    {
+      "q": "Tom Wambsgans finally made me feel something.",
+      "by": "Shiv",
+      "to": "Tom",
+      "ctx": "After the biting game at the investor reception."
+    },
+    {
+      "q": "Throw out your necklaces and your jewels for a date at a three-star Italian.",
+      "by": "Tom",
+      "to": "Shiv",
+      "ctx": "Defending his love of money."
+    },
+    {
+      "q": "You have my dick in your hand, Ken. But I've got yours in mine.",
+      "by": "Karl",
+      "to": "Kendall",
+      "ctx": "Backstage before the launch."
+    },
+    {
+      "q": "Death just feels very \"one size fits all.\"",
+      "by": "Roman",
+      "to": "Kendall",
+      "ctx": "Discussing the longevity pitch."
+    },
+    {
+      "q": "How am I supposed to follow this? He's just promised them eternal life.",
+      "by": "Tom",
+      "to": "Shiv",
+      "ctx": "Waiting in the wings during Kendall's speech."
+    }
+  ],
+  "oddities": [
+    {
+      "t": "A billionaire stops his jet to refuel so he can meet a woman, then declines to get off the plane.",
+      "ev": "convenient location to refuel"
+    },
+    {
+      "t": "Shiv's assistant books her empty rooms so she can schedule time to cry.",
+      "ev": "so that I can have a moment to cry."
+    },
+    {
+      "t": "Roman insists he didn't fire the studio chief; he only told her she was fired.",
+      "ev": "I said that she was fired to her, that's all."
+    },
+    {
+      "t": "Kendall commissions an overnight plywood house for the stage, with clouds above it.",
+      "ev": "Small, plywood, basic brickwork, nothing crazy."
+    },
+    {
+      "t": "An estranged husband and wife play a biting game at an investor reception to see who can take more.",
+      "ev": "you bite me, I bite you, see who can take it."
+    },
+    {
+      "t": "Roman proposes living inside a tortoise as one way around death.",
+      "ev": "float around as a gas, live in a tortoise"
+    },
+    {
+      "t": "An editor is pressed into making a dead man promise to double a division's earnings.",
+      "ev": "\"double the earnings\" instead of \"a significant boost.\""
+    },
+    {
+      "t": "A finance man defends his projections by explaining that numbers aren't just numbers; they're numbers.",
+      "ev": "numbers aren't just numbers. They're numbers."
+    },
+    {
+      "t": "The buyer suggests a bomb threat as a way to stop a product launch.",
+      "ev": "You can turn off the lights, or, uh, bomb threat."
+    },
+    {
+      "t": "Part of the pitch to retirement-community residents is that staff can tell visiting family they're out.",
+      "ev": "tell them you're out if you need a break."
+    },
+    {
+      "t": "The acquiring company's founder tweets a Holocaust joke during the target's investor day.",
+      "ev": "It's a Holocaust joke."
+    },
+    {
+      "t": "Roman watches a doctored clip of his dead father announcing that Roman has a micro dick.",
+      "ev": "has a micro dick and always gets it wrong."
+    }
+  ],
+  "poorly": [
+    {
+      "text": "Private jet stops to refuel so its owner can recruit a recently bereaved woman as an informant without getting off the plane.",
+      "why": "Private jet stops to refuel = Matsson's \"convenient location to refuel\". Recruit as an informant = \"My girl on the inside.\" Recently bereaved woman = Shiv, days after Logan's death. Without getting off the plane = \"no reason for me to get off the plane\"; she has to board.",
+      "target": "episode"
+    },
+    {
+      "text": "Employee dismissed for warning her supervisor that his dismissal of another employee had not gone through Legal and HR.",
+      "why": "Employee dismissed = Gerri, fired by Roman. Warning that his dismissal of another employee had not gone through Legal and HR = \"you absolutely cannot fire a studio executive without speaking to Legal and HR\" about the firing of Joy Palmer.",
+      "target": "episode"
+    },
+    {
+      "text": "Dead man's earnings forecast for a parks division revised upward by a sound editor; shares rise.",
+      "why": "Dead man = Logan. Earnings forecast revised upward = his promo re-cut from \"a significant boost\" to \"double the earnings of our parks division\". By a sound editor = \"Mr. Snippy-snip\". Shares rise = \"Price rocket\" after the launch.",
+      "target": "episode"
+    },
+    {
+      "text": "Separated couple settle who hurt whom more by biting each other's arms at an investors' drinks reception.",
+      "why": "Separated couple = Shiv and Tom. Settle who hurt whom = Tom says sorry \"for fucking you up\"; Shiv says he \"hardly scratched the surface\". Biting each other's arms = the game of Bitey (\"Give me your arm\"). Investors' drinks reception = the investor reception the night before the launch.",
+      "target": "episode"
+    }
+  ]
+}

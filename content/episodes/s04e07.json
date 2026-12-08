@@ -1,0 +1,1659 @@
+{
+ "ep": "s04e07",
+ "title": "Tailgate Party",
+ "body": {
+  "start": 1,
+  "end": 2063
+ },
+ "facts": [
+  {
+   "id": "s04e07-f01",
+   "scene": "Cold open: Tom and Shiv in bed",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Bringing Shiv the latest numbers in bed on election eve, what festive title does Tom give himself?",
+   "oblique": "Arriving with hot, fresh polling for his estranged wife on the morning before the vote, what seasonal title does the head of ATN give himself?",
+   "cryptic": "On the morning before a presidential vote, a husband brings his wife polling numbers in bed and announces himself under a festive alias. What is it?",
+   "answers": [
+    {
+     "a": "Father Sexmas",
+     "alt": [
+      "Sexmas",
+      "Father Sex-mas"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Why, hot, fresh polling.\" Tom then weighs whether to 'amplify to gin up our maniacs, or deny, shit on, and bury'.",
+   "ev": "guess what Father Sexmas has brought you"
+  },
+  {
+   "id": "s04e07-f02",
+   "scene": "Cold open: Tom and Shiv in bed",
+   "cat": "number",
+   "niche": 3,
+   "plain": "According to the 'hot, fresh polling' Tom brings Shiv on election eve, by how many points is Jimenez ahead?",
+   "oblique": "The fresh polling the ATN chief brings to bed on election eve has the Democratic nominee in front. By how many points?",
+   "cryptic": "On the eve of the vote, the head of a news network shows his wife polling that has the Democrat in front. By how many points?",
+   "answers": [
+    {
+     "a": "Four",
+     "alt": [
+      "4",
+      "four points",
+      "4 points",
+      "up by four"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Shiv's reply is \"Jesus. How're you gonna play?\" The next day's ATN line, per Tom, is that the Democrats' positive polls are 'a Radical Misinformation Plot'.",
+   "ev": "Jimenez up by four."
+  },
+  {
+   "id": "s04e07-f03",
+   "scene": "Cold open: Matsson's phone call",
+   "cat": "food",
+   "niche": 4,
+   "plain": "Shiv relays Matsson's refusal to come to the party: he won't swim around a 'brain-dead, legacy media, putrid' fuckfest. Which canapé does he name in his description?",
+   "oblique": "The Swedish buyer at first refuses to attend the election-eve party, dismissing it as a pre-election, brain-dead, putrid legacy-media 'fuckfest'. Which canapé does he single out?",
+   "cryptic": "Phoning in his refusal to attend an election-eve party, a tech founder lists its faults, ending with a single canapé. Which one?",
+   "answers": [
+    {
+     "a": "Stuffed mushrooms",
+     "alt": [
+      "stuffed mushroom",
+      "stuffed-mushroom",
+      "mushrooms",
+      "mushroom"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "In full: \"my dad's bullshit, pre-election, brain-dead, AOL-era, legacy media, putrid, stuffed-mushroom fuckfest.\" He changes his mind once Shiv tells him the brothers are going regulatory.",
+   "ev": "legacy media, putrid, stuffed-mushroom fuckfest"
+  },
+  {
+   "id": "s04e07-f04",
+   "scene": "Cold open: Tom and Shiv in bed",
+   "cat": "object",
+   "niche": 2,
+   "plain": "What creature is the 'little party prezzie' Shiv gives Tom on the morning of the election-eve party?",
+   "oblique": "What creature is the gift a Roy daughter gives her husband to celebrate co-hosting a party after their 'little break'?",
+   "cryptic": "A wife gives her husband a present on the morning of an election-eve party, explaining 'I love you, but you kill me, and I kill you.' What is it?",
+   "answers": [
+    {
+     "a": "A scorpion",
+     "alt": [
+      "scorpion"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Tom: \"Who's the scorpion?\" Shiv: \"You, I guess.\" It comes back in the night's fight: \"Should we have a real conversation?\" \"With a scorpion? No.\"",
+   "ev": "Uh, a a scorpion?"
+  },
+  {
+   "id": "s04e07-f05",
+   "scene": "Rava visits Kendall",
+   "cat": "name",
+   "niche": 4,
+   "plain": "Rava tells Kendall that the man who pushed past Sophie in the street had a quote on his shirt. Whose name was on the shirt?",
+   "oblique": "The eldest son's ex-wife says their daughter was shoved in the street by a man wearing merchandise for one of the network's own on-air stars. Which one?",
+   "cryptic": "On election eve, the eldest son's daughter is jostled in the street by a man wearing a news host's merchandise. Whose?",
+   "answers": [
+    {
+     "a": "Ravenhead",
+     "alt": [
+      "Mark Ravenhead"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Sophie felt the comment was 'racially tinged'; she now doesn't want to go to school, where kids have started 'this whole anti-ATN thing'.",
+   "ev": "guy had on a Ravenhead shirt"
+  },
+  {
+   "id": "s04e07-f06",
+   "scene": "Rava visits Kendall",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Stung by Rava's accusation that he runs a racist news organisation, Kendall insists he is breaking his back for the kids across how many continents?",
+   "oblique": "Told by his ex-wife to 'just maybe call your fucking daughter', the eldest son protests that his work spans how many continents?",
+   "cryptic": "After his daughter is shoved in the street, a father tells his ex-wife he is breaking his back for the children 'to make the world safe' on how many continents?",
+   "answers": [
+    {
+     "a": "Six",
+     "alt": [
+      "6",
+      "six continents"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Six continents. Okay? I'm breaking my back, and it's all for them.\" Rava laughs. The theme music cuts in on \"And to make the world safe.\"",
+   "ev": "The things I'm working on. Six continents."
+  },
+  {
+   "id": "s04e07-f07",
+   "scene": "After the titles: ordering dirt on Matsson",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Ordering 'undue diligence' on Matsson by phone, a Roy brother calls the man on the other end a 'deputy rat-fucker' and tells him objecting is unbecoming. What is the man's name?",
+   "oblique": "Demanding that someone 'get that dirt' on the Swedish buyer, one of the siblings tells the investigator on the line that objecting to his job description is 'unbecoming'. What is the investigator called?",
+   "cryptic": "A phone call commissioning opposition research on a corporate buyer ends with the researcher told that a certain vulgar job title is nothing to object to. What is his first name?",
+   "answers": [
+    {
+     "a": "Tomas",
+     "alt": [
+      "Tomás",
+      "Thomas"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Apparently insignificant details could be very useful to me. To us.\" The deep dive comes back mid-party: Matsson has been sending his comms chief blood and bits of hair. The captions do not label the caller.",
+   "ev": "Don't object to being a rat-fucker, Tomas."
+  },
+  {
+   "id": "s04e07-f08",
+   "scene": "The funeral management committee",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Connor says he has just come from seeing Logan's body again and the others should go too. What does a sibling ask if they'd be doing, sitting there?",
+   "oblique": "The eldest brother keeps visiting his dead father in the funeral home and urges the others to go. What does a sibling ask if they'd just be doing, sitting there?",
+   "cryptic": "A son keeps visiting his late father's body and urges his siblings to go; one asks whether they should just sit there as if doing which park pastime?",
+   "answers": [
+    {
+     "a": "Feeding the ducks",
+     "alt": [
+      "feeding ducks",
+      "like I'm feeding the ducks",
+      "feed the ducks"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Someone has already quipped that Logan \"woke up on the right side of the coffin today\". Connor finds it consoling 'how much he's not there'.",
+   "ev": "Sit there like I'm feeding the ducks?"
+  },
+  {
+   "id": "s04e07-f09",
+   "scene": "The funeral management committee",
+   "cat": "insult",
+   "niche": 3,
+   "plain": "Arriving late to the family meeting after his Living+ launch, Kendall is hailed as 'the man who's gonna lead us to eternal life' and given what two-word title?",
+   "oblique": "Having promised investors longer lives in a luxury retirement community, the eldest son arrives late to a sibling meeting and is hailed by which corporate messianic title?",
+   "cryptic": "After launching a product that promised to extend life, a brother arrives late to a sibling meeting and is christened a corporate messiah. With what two words?",
+   "answers": [
+    {
+     "a": "Waystar Jesus",
+     "alt": [
+      "Waystar Christ"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Shiv's greeting is \"Well, here he is. Kendall Plus.\" Everyone laughs; Kendall apologises for being late.",
+   "ev": "lead us to eternal life. Waystar Jesus."
+  },
+  {
+   "id": "s04e07-f10",
+   "scene": "The funeral management committee",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Connor says the exciting part of the polling isn't the top line. In which state does he claim to be 'exploding'?",
+   "oblique": "Which state does the fringe presidential candidate say he is 'exploding' in, at 'four, five, six percent'?",
+   "cryptic": "A third-party candidate, before chairing a meeting to plan his father's funeral, boasts he's polling up to six percent in one state. Which?",
+   "answers": [
+    {
+     "a": "Alaska",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"In Alaska, I'm exploding. Four, five, six percent.\" Earlier a sibling mocks his 'Red Guards' who will 'turn police stations into cuddle puddles'.",
+   "ev": "In Alaska, I'm exploding."
+  },
+  {
+   "id": "s04e07-f11",
+   "scene": "The funeral management committee",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Convening the funeral management committee, Connor fears a 'three-day grief-a-thon'. How many minutes does he want the service to run?",
+   "oblique": "Chairing the planning group for his father's funeral, the eldest son warns against a 'three-day grief-a-thon'. What tight running time, in minutes, does he want?",
+   "cryptic": "The eldest of four siblings chairs a 'funeral management committee' and asks for a service of what length, in minutes?",
+   "answers": [
+    {
+     "a": "90",
+     "alt": [
+      "ninety",
+      "90 minutes",
+      "ninety minutes"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Before that, Connor's list of Marcia's wishes is met with \"Just fuck Marcia\", \"Seconded\" and \"Carried\".",
+   "ev": "we really want a tight 90."
+  },
+  {
+   "id": "s04e07-f12",
+   "scene": "Kendall pitches Nate",
+   "cat": "org",
+   "niche": 5,
+   "plain": "Pitching Nate on blocking the GoJo deal, Kendall suggests which national-security committee might have a word to say about Matsson's extreme politics and Holocaust jokes?",
+   "oblique": "Lobbying the Democratic operative at the party, the eldest son says which national-security review body might object to the buyer's extreme politics and Holocaust jokes?",
+   "cryptic": "At an election-eve party a son lobbies a Democratic aide to sink a foreign takeover, suggesting an acronymed committee might object to the buyer's Holocaust jokes. Which?",
+   "answers": [
+    {
+     "a": "CFIUS",
+     "alt": [
+      "C.F.I.U.S.",
+      "Committee on Foreign Investment in the United States"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Kendall also floats the DOJ or FTC balking at the 'sports overlap' and the FCC over foreign ownership of broadcast. Nate: \"Man, I forgot how eager you were to get laid at a party.\"",
+   "ev": "I think maybe CFIUS might have"
+  },
+  {
+   "id": "s04e07-f13",
+   "scene": "Tom briefs the caterers",
+   "cat": "food",
+   "niche": 4,
+   "plain": "Tom tells the catering staff to push a 'light, fruity red' and to say a little fizz is normal. Which two things must they not say about it?",
+   "oblique": "The host of the election-eve party coaches the waiters to sell a slightly fizzy red as 'sophisticated'. Which two facts about the wine are they told to keep quiet?",
+   "cryptic": "Before an election-eve party, a host coaches staff to call a fizzy red 'light, fruity' and 'sophisticated'. Which two facts about the wine are they forbidden to mention?",
+   "answers": [
+    {
+     "a": "German",
+     "alt": [
+      "it's German",
+      "Germany"
+     ]
+    },
+    {
+     "a": "Biodynamic",
+     "alt": [
+      "it's biodynamic"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Just say it's a light, fruity red. And, yes, a little bit of fizz is normal. It's sophisticated.\" In the fight, Shiv's offence includes fobbing him off with 'that fuckin' undrinkable wine'.",
+   "ev": "biodynamic and don't say it's German"
+  },
+  {
+   "id": "s04e07-f14",
+   "scene": "Tom and Shiv before the party",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Tom tells Shiv he is already tired thinking about how tired he's going to be on election day. What word does he coin for it?",
+   "oblique": "The ATN chief, short on sleep, tells his wife he's tired in advance of the long night ahead. What word does he coin for it?",
+   "cryptic": "On election eve a husband explains that he is already worn out thinking about how worn out he will be. What hyphenated word does he coin?",
+   "answers": [
+    {
+     "a": "Pre-tired",
+     "alt": [
+      "pretired",
+      "pre tired"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "He blames her: \"someone isn't letting someone get a lot of sleep.\" Tiredness becomes his refrain all night, until Shiv snaps: \"Keep fucking telling everyone.\"",
+   "ev": "And turns out, I'm pre-tired."
+  },
+  {
+   "id": "s04e07-f15",
+   "scene": "Tom and Shiv before the party",
+   "cat": "culture",
+   "niche": 3,
+   "plain": "Telling Shiv that Matsson is now coming because her brothers want to spook the deal, which comedy film does Tom name them after?",
+   "oblique": "Explaining why the Swedish buyer has decided to attend after all, the ATN chief refers to his wife's brothers by which film title?",
+   "cryptic": "A husband explains that his wife's two brothers are trying to spook a takeover on regulatory grounds, calling them by the title of a 1994 comedy. Which?",
+   "answers": [
+    {
+     "a": "Dumb and Dumber",
+     "alt": [
+      "Dumb & Dumber"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Shiv sees Matsson's arrival as her 'chance to dance' to secure her spot 'post-Roy-pocalypse'. Tom then confesses the brothers also want Nate invited.",
+   "ev": "Because Dumb and Dumber are trying to spook the deal"
+  },
+  {
+   "id": "s04e07-f16",
+   "scene": "Tom and Greg as guests arrive",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Tom tells Greg to sweeten things with Matsson unless he's aligned with the 'dumpster brothers'. Since Matsson hates him, which team does Greg say he's on?",
+   "oblique": "Told by his boss to curry favour with the Swedish buyer, the gangly cousin says the buyer hates him, so he must belong to which team?",
+   "cryptic": "An awkward relative, advised to court a buyer who despises him, declares himself on a team named with a portmanteau of two brothers. What's the team?",
+   "answers": [
+    {
+     "a": "Team Ken-Ro",
+     "alt": [
+      "Ken-Ro",
+      "KenRo",
+      "Ken Ro",
+      "Team KenRo"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Tom's advice came with \"you might wanna sweeten that beat, too\"; Greg: \"I'd love to feather that bed.\" Before this, Tom refuses coffee: \"If I drink a coffee, then I won't be able to sleep later. Think, Greg.\"",
+   "ev": "So I think I'm team Ken-Ro."
+  },
+  {
+   "id": "s04e07-f17",
+   "scene": "Phoenix",
+   "cat": "org",
+   "niche": 4,
+   "plain": "Which group of Mencken supporters is said to have firebombed a campaign office in Phoenix?",
+   "oblique": "Which far-right faction backing the Republican nominee is blamed for an attack on a campaign office in Arizona on election eve?",
+   "cryptic": "On election eve, partygoers are rattled by an attack on a campaign office in Arizona. Which band of the Republican candidate's supporters is blamed?",
+   "answers": [
+    {
+     "a": "The O'Malleys",
+     "alt": [
+      "O'Malleys",
+      "O'Malley",
+      "OMalleys",
+      "the O'Malley fucks"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Earlier Kendall had muttered \"Victory vans. Those O'Malley fucks.\" Someone downplays the attack as 'a pair of firecrackers taped together'; Connor later calls it 'the pop-pops in Phoenix'.",
+   "ev": "The O'Malleys firebombed"
+  },
+  {
+   "id": "s04e07-f18",
+   "scene": "Tom greets Nate",
+   "cat": "name",
+   "niche": 4,
+   "plain": "How does Tom formally greet Nate when he arrives at the party?",
+   "oblique": "How does the host formally greet his wife's ex, the Democratic operative, at the election-eve party?",
+   "cryptic": "Greeting his wife's former lover at an election-eve party, a host uses the full form of the guest's first name. What is it?",
+   "answers": [
+    {
+     "a": "Nathaniel",
+     "alt": [
+      "Hello, Nathaniel",
+      "Nathanial"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Nate: \"Appreciate the invite.\" Tom: \"Well, I've missed you.\" Nate promises not to drink too much of the wine.",
+   "ev": "Hello, Nathaniel. Tom. Appreciate the invite."
+  },
+  {
+   "id": "s04e07-f19",
+   "scene": "Tom greets Nate",
+   "cat": "food",
+   "niche": 5,
+   "plain": "Nate promises Tom he won't drink too much of his wine. What does Tom tell him to gobble instead, adding there's plenty more where that came from?",
+   "oblique": "When his wife's old flame promises not to drink too much at the party, what does the host invite him to gobble?",
+   "cryptic": "Greeting his wife's old flame, an election-eve host says 'there's plenty more where that came from' about which cured dish?",
+   "answers": [
+    {
+     "a": "Gravadlax",
+     "alt": [
+      "gravlax",
+      "my gravadlax",
+      "gravad lax"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"You gobble my gravadlax, pal.\" Tom adds that the 'light and fruity' wine separates the connoisseurs 'from the weekend Malbec morons'.",
+   "ev": "You gobble my gravadlax, pal."
+  },
+  {
+   "id": "s04e07-f20",
+   "scene": "Tom greets Nate",
+   "cat": "insult",
+   "niche": 5,
+   "plain": "A guest called Len jokingly warns Nate to keep away from Tom. What does he call Tom as he wards him off?",
+   "oblique": "A pundit at the party pretends to protect the Democratic aide from the host with a cry of 'Back!' What does he call the host?",
+   "cryptic": "At an election-eve party, a guest jokingly wards off the head of a news network with 'Back,' calling him what?",
+   "answers": [
+    {
+     "a": "Foul news demon",
+     "alt": [
+      "a foul news demon",
+      "news demon"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Tom fires back \"No, you. You're the foul demon,\" says \"Nice to see you, Len. Good one,\" then, as Len leaves: \"Fuckin' asshole.\"",
+   "ev": "Back, foul news demon."
+  },
+  {
+   "id": "s04e07-f21",
+   "scene": "Roman's offer to Connor",
+   "cat": "place",
+   "niche": 3,
+   "plain": "To get Connor to drop out, Roman relays a follow-up offer from Mencken's people. Which city is the first ambassadorial posting he asks Connor about?",
+   "oblique": "Asked to quit the race ten hours before the polls open, the eldest son is first offered an ambassadorship in which city?",
+   "cryptic": "A fringe candidate is asked to quit the race the night before the vote and is offered a diplomatic posting in a city he calls 'a little bit car-bomby'. Which city?",
+   "answers": [
+    {
+     "a": "Mogadishu",
+     "alt": [
+      "Somalia"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Connor: \"Little bit car-bomby. Hey, tell him UN.\" Later he reports back: \"Mogadishu is a no-go... It's a death sentence. Frankly, uh, we're insulted.\"",
+   "ev": "how familiar are you with Mogadishu?"
+  },
+  {
+   "id": "s04e07-f22",
+   "scene": "Roman's offer to Connor",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Roman suggests Connor could release a statement to divert which 'stream' into the 'Mencken river'?",
+   "oblique": "Asking the fringe candidate to quit, the youngest brother suggests diverting what coined 'stream' of supporters into the Republican's river?",
+   "cryptic": "A brother asks a fringe presidential candidate to divert his supporters into the rival nominee's 'river'. What does he call the candidate's stream of supporters?",
+   "answers": [
+    {
+     "a": "The Conhead stream",
+     "alt": [
+      "Conhead",
+      "Conheads",
+      "Conhead stream"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Connor: \"after all the blood and treasure I've expended, why on Earth would I want to do that?\" Roman: Mencken's people said 'For the good of the Republic.'",
+   "ev": "divert the Conhead stream to the Mencken river?"
+  },
+  {
+   "id": "s04e07-f23",
+   "scene": "Kendall's toast",
+   "cat": "name",
+   "niche": 4,
+   "plain": "Whom does Kendall single out in his welcome toast as 'the Pod Goddess'?",
+   "oblique": "Opening the party, which podcaster does the eldest son warn everybody to watch out for?",
+   "cryptic": "Toasting the guests at a party the night before the vote, a host warns everyone to be careful what they say around a 'Pod Goddess'. Name her.",
+   "answers": [
+    {
+     "a": "Carly Flight",
+     "alt": [
+      "Carly",
+      "Flight"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Careful what you say,\" she agrees. Later Shiv tells Matsson that Carly loved him.",
+   "ev": "Who we got here? Carly Flight."
+  },
+  {
+   "id": "s04e07-f24",
+   "scene": "Kendall's toast",
+   "cat": "food",
+   "niche": 4,
+   "plain": "In Kendall's welcome speech, what is 'as always' shipped to whoever comes closest to predicting tomorrow's electoral count?",
+   "oblique": "At the family's traditional election-eve party, what prize goes to the guest who best predicts the electoral count?",
+   "cryptic": "At the first election-eve party without the patriarch, what snack is promised to whoever best predicts the electoral count?",
+   "answers": [
+    {
+     "a": "Kettle corn",
+     "alt": [
+      "kettlecorn"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Kendall calls it their 'first tailgate party without the big guy' and promises: 'we're all gonna stay sane, and we're all gonna stay friends.'",
+   "ev": "As always, kettle corn, over there,"
+  },
+  {
+   "id": "s04e07-f25",
+   "scene": "Matsson arrives",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Welcoming Matsson after his noisy entrance, Kendall jokes that he doesn't get his sister's what in the deal?",
+   "oblique": "Welcoming the Swedish buyer, the eldest son jokes that the acquisition does not include the hostess's home. What kind of home does he call it?",
+   "cryptic": "Welcoming a buyer to an election-eve party, a host jokes that the deal doesn't include his sister's home. What kind of home does he call it?",
+   "answers": [
+    {
+     "a": "Triplex",
+     "alt": [
+      "the triplex",
+      "my sister's triplex",
+      "a triplex"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Matsson: \"Hey. We haven't closed yet. So... We'll see what happens.\" His party arrived mid-way through Kendall's moment of silence for Logan, Oskar talking loudly in Swedish.",
+   "ev": "my sister's triplex in the"
+  },
+  {
+   "id": "s04e07-f26",
+   "scene": "The siblings regroup",
+   "cat": "line",
+   "niche": 3,
+   "plain": "What rhyming name do the siblings give their operation to keep Matsson away from the big wigs?",
+   "oblique": "What rhyming codename is given to the plan to steer the Swedish buyer away from the high-value guests?",
+   "cryptic": "Siblings plan to keep a buyer away from the high-value guests, refill his glass and call him Looney Tunes behind his back. What rhyming operation name do they give it?",
+   "answers": [
+    {
+     "a": "Nuke the Luke",
+     "alt": [
+      "Operation Nuke the Luke"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Kendall's instructions: 'guide him away from the high-value targets, refill his glass, run him in circles, tell people he's Looney Tunes behind his back.' Signed off with \"Let's smash that Swede.\"",
+   "ev": "just like, Nuke the Luke."
+  },
+  {
+   "id": "s04e07-f27",
+   "scene": "The siblings regroup",
+   "cat": "food",
+   "niche": 4,
+   "plain": "One brother explains he can't stick close to Matsson himself because there is too much of what between them?",
+   "oblique": "Why can't one of the brothers shadow the Swedish buyer at the party? Because there's too much of what between them?",
+   "cryptic": "A brother asks his sister to shadow a foreign buyer at a party, explaining that there's too much of what between the two men?",
+   "answers": [
+    {
+     "a": "Peanut butter",
+     "alt": [
+      "too much peanut butter"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The captions do not label the speaker. Matsson had emailed a yes to Logan's old invitation 'like, four minutes before walking in'.",
+   "ev": "too much peanut butter between us"
+  },
+  {
+   "id": "s04e07-f28",
+   "scene": "Tom courts Matsson",
+   "cat": "food",
+   "niche": 4,
+   "plain": "As Tom fawns over him, Matsson tells Shiv he's about to take a shit in her husband's mouth, and Tom will say it tastes like what?",
+   "oblique": "Watching the ATN chief suck up to him, the Swedish buyer tells the hostess her husband would praise the flavour of his excrement. What would he say it tastes like?",
+   "cryptic": "A buyer tells a hostess that her fawning husband would describe the taste of the buyer's excrement as which tropical flavour?",
+   "answers": [
+    {
+     "a": "Coconut",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Tom had just asked whether Matsson was 'hands-on or more of an overview guy'. Matsson follows the compliment on the flat with: \"who'll get to keep it in the divorce?\"",
+   "ev": "it tastes like coconut."
+  },
+  {
+   "id": "s04e07-f29",
+   "scene": "Tom courts Matsson",
+   "cat": "name",
+   "niche": 5,
+   "plain": "As Shiv leads Matsson away from Tom, Greg says it's good to see him. What wrong name is Greg called in reply?",
+   "oblique": "As the hostess steers the Swedish buyer away, the gangly cousin says it's good to see him. What wrong name comes back?",
+   "cryptic": "As a buyer is led away from a fawning host, a tall hanger-on says it's good to see him and is answered with the wrong name. Which?",
+   "answers": [
+    {
+     "a": "Gary",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Yeah, yeah. You too, Gary.\" Later the same night Matsson upgrades him to 'Mr. Nephew'.",
+   "ev": "You too, Gary."
+  },
+  {
+   "id": "s04e07-f30",
+   "scene": "Shiv coaches Matsson",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Shiv warns Matsson that his enemies will portray him as some jerk-off coder from which city?",
+   "oblique": "Coaching the buyer on schmoozing, the hostess warns his enemies will paint him as a 'jerk-off coder' from his home city. Which?",
+   "cryptic": "A hostess warns a buyer that his enemies will paint him as a lowly coder from his home city; he cheerfully agrees that's what he is. Which city?",
+   "answers": [
+    {
+     "a": "Gothenburg",
+     "alt": [
+      "Göteborg",
+      "Goteborg"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "He has just suggested his strategy might be to scream 'people are data' and stick his dick in the guac. Then he introduces Ebba, who says, \"Oh, I'm, you know, who cares?\"",
+   "ev": "jerk-off coder from Gothenburg."
+  },
+  {
+   "id": "s04e07-f31",
+   "scene": "Shiv coaches Matsson",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Shiv advises Matsson to fire his lobbyists, saying he needs rainmakers and not what?",
+   "oblique": "The hostess tells the Swedish buyer his lobbyists are useless: he needs rainmakers, not whom?",
+   "cryptic": "Advising a foreign buyer to sack his lobbyists, a hostess says he needs rainmakers rather than whom?",
+   "answers": [
+    {
+     "a": "Weather forecasters",
+     "alt": [
+      "weathermen",
+      "forecasters",
+      "weather forecaster"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Ebba says it's 'more Andreas'. Matsson sums up his staff: a number two 'moon-beamed on edibles' and a communication officer 'terrified of communicating'.",
+   "ev": "rainmakers and not weather forecasters."
+  },
+  {
+   "id": "s04e07-f32",
+   "scene": "Roman and Connor negotiate",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Offered Oman, Connor wonders whether it is a poor man's version of one country or a rich man's version of another. Name both.",
+   "oblique": "Offered a posting in a Gulf sultanate, the fringe candidate asks whether it's a poor man's version of one neighbour or a rich man's version of another. Which two countries?",
+   "cryptic": "Haggling over a posting to a Gulf sultanate, a fringe candidate asks whether it's a poor man's version of one neighbour or a rich man's version of another. Name both.",
+   "answers": [
+    {
+     "a": "Saudi Arabia",
+     "alt": [
+      "Saudi"
+     ]
+    },
+    {
+     "a": "Yemen",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Hmm. I have to check. See what my wo-man thinks about O-man.\"",
+   "ev": "Poor man's Saudi Arabia or rich man's Yemen?"
+  },
+  {
+   "id": "s04e07-f33",
+   "scene": "Roman and Connor negotiate",
+   "cat": "culture",
+   "niche": 3,
+   "plain": "Angling for North Korea, Connor says nobody knows what it's like, so he could open it up the way which president did China?",
+   "oblique": "Haggling with the youngest brother over an ambassadorship, the fringe candidate offers to open up North Korea the way which president opened up China?",
+   "cryptic": "Bargaining for a diplomatic posting, a candidate on one percent asks for a nuclear hermit state, promising to open it up like which US president?",
+   "answers": [
+    {
+     "a": "Nixon",
+     "alt": [
+      "Richard Nixon",
+      "Richard Milhous Nixon"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman: \"Con, they're not gonna put you anywhere with nukes.\" Connor: \"I don't think I wanna go anywhere that doesn't have nukes.\"",
+   "ev": "I could open it up like Nixon did China."
+  },
+  {
+   "id": "s04e07-f34",
+   "scene": "Roman and Connor negotiate",
+   "cat": "place",
+   "niche": 5,
+   "plain": "Connor wants to creep up through Europe's underbelly via the Balkans and, after 'a couple of senior departures', reach which capital by Christmas?",
+   "oblique": "Planning a diplomatic career like a military campaign, the fringe candidate wants to come up through the Balkans and reach which capital by Christmas?",
+   "cryptic": "Planning his diplomatic career like an invasion, a fringe candidate wants to come up through the Balkans and reach which European capital by Christmas?",
+   "answers": [
+    {
+     "a": "Berlin",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman counters that 'They may be willing to talk Slovenia or Slovakia.' Connor: \"I think I'm a no on the Slos.\"",
+   "ev": "Berlin by Christmas?"
+  },
+  {
+   "id": "s04e07-f35",
+   "scene": "Matsson works the room",
+   "cat": "insult",
+   "niche": 3,
+   "plain": "Pitching himself to guests in front of Shiv and Nate, what single word does Matsson use for the Roy brothers?",
+   "oblique": "Arguing someone has to pick up the assets, the Swedish buyer asks if it should really be the hostess's brothers, whom he calls what?",
+   "cryptic": "A foreign buyer, apologising to his hostess first, calls her brothers by which single dismissive compound word?",
+   "answers": [
+    {
+     "a": "Failsons",
+     "alt": [
+      "the failsons",
+      "fail sons",
+      "failson"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"They will do what he did, but they will do it stupider and uglier, and less amenable.\" Shiv chips in that Lukas is 'actually pretty amenable'; he promises 'major leadership changes at the top of ATN' within earshot of Tom.",
+   "ev": "Shiv, uh, but the failsons?"
+  },
+  {
+   "id": "s04e07-f36",
+   "scene": "Shiv makes her ask",
+   "cat": "object",
+   "niche": 5,
+   "plain": "Asking Matsson what he's done for her lately, Shiv says she doesn't mind heaving him around like a great lump of what?",
+   "oblique": "Before asking the Swedish buyer for a very significant role, the hostess says she's been heaving him around like a great lump of what, 'making you shine'?",
+   "cryptic": "A hostess who has spent the night parading a foreign buyer around compares him to a great lump of which wood?",
+   "answers": [
+    {
+     "a": "Pine",
+     "alt": [
+      "a lump of pine",
+      "pine wood"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Her ask: 'a very, very, very significant role'. Matsson: \"Three verys. Wow.\" She sells herself: \"I'm hot shit and I'm ready to go.\"",
+   "ev": "around like a great lump of pine"
+  },
+  {
+   "id": "s04e07-f37",
+   "scene": "Shiv recruits Greg",
+   "cat": "insult",
+   "niche": 5,
+   "plain": "Asking Greg to look after Matsson, what does Shiv call him, borrowing a 1950s rock'n'roll song title?",
+   "oblique": "Wanting the gangly cousin to babysit the Swedish buyer, the hostess hails him by which 1950s song title?",
+   "cryptic": "Wanting a gangly cousin to babysit a buyer, a hostess hails him by the title of a 1957 Larry Williams song. Which?",
+   "answers": [
+    {
+     "a": "Bony Moronie",
+     "alt": [
+      "Boney Moronie",
+      "Bony Maronie"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Her instructions: 'Just find him a blunt. Or something stronger. Point his dick in the direction of some fissile material.' Greg notes Matsson dislikes 'my particular flavor of me'.",
+   "ev": "Hey, Bony Moronie."
+  },
+  {
+   "id": "s04e07-f38",
+   "scene": "Tom among the guests",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Which guest asks Tom about his plans after the deal, saying he hears Tom 'may be headed elsewhere'?",
+   "oblique": "Which guest needles the ATN chief at his own party by asking about his plans once the takeover goes through?",
+   "cryptic": "An election-eve host, just described as 'a one-pepper menu item', is asked by a guest where he's headed after the takeover. Name the guest.",
+   "answers": [
+    {
+     "a": "Scott Sailer",
+     "alt": [
+      "Scott",
+      "Sailer"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Tom: \"Why? Wh what did you hear?\" \"Well, maybe I heard wrong.\" Moments before, Shiv had assured him that 'Mr. Mild here is a one-pepper menu item.'",
+   "ev": "Sorry. Excuse me, Scott."
+  },
+  {
+   "id": "s04e07-f39",
+   "scene": "The deep dive on Matsson",
+   "cat": "object",
+   "niche": 3,
+   "plain": "According to the deep dive on Matsson, he has been 'creeping on' his head of communications by sending her weird things. Name two.",
+   "oblique": "The brothers' opposition research says the Swedish buyer has been sending his comms chief 'weird shit'. Name two of the items.",
+   "cryptic": "Opposition research on a tech founder, gleefully shared at a party, says he's been sending his communications chief weird things. Name two.",
+   "answers": [
+    {
+     "a": "Blood",
+     "alt": []
+    },
+    {
+     "a": "Hair",
+     "alt": [
+      "bits of hair"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Perhaps some other things.\" \"Num, num, num.\" The brothers then try to rope in Nate: \"you wanna hear something nasty about someone terrible?\"",
+   "ev": "Blood, bits of hair."
+  },
+  {
+   "id": "s04e07-f40",
+   "scene": "Nate leaves",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Explaining why he has to leave Kendall's company, Nate says Daniel's people are uncomfortable and which person 'likes to yap'?",
+   "oblique": "The Democratic operative cuts short his chat with the eldest son because it 'looks a little cozy' and somebody likes to yap. Who?",
+   "cryptic": "A Democratic aide leaves an election-eve party early because his candidate's people dislike the optics and someone there 'likes to yap'. Who?",
+   "answers": [
+    {
+     "a": "Coop",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Kendall: \"Don't play hall monitor with me, bro.\" Nate's exit line: \"I'm not Gil. You're not Logan. That's a good thing.\"",
+   "ev": "Coop likes to yap"
+  },
+  {
+   "id": "s04e07-f41",
+   "scene": "Connor and Willa consider Oman",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Where in Oman does Connor think he and Willa would live?",
+   "oblique": "Selling his wife on the Gulf posting, the fringe candidate says they'd live in a compound in which city?",
+   "cryptic": "A fringe candidate tries to sell his wife on a sultanate, promising a compound that is definitely above ground. In which city?",
+   "answers": [
+    {
+     "a": "Muscat",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Willa: \"would it be above ground?\" Connor reads out 'Pearl of Arabia' and 'The Sultan's word has the force of the law', and boasts of diplomatic plates: 'You can basically drive on the sidewalk.'",
+   "ev": "In Muscat, I should think."
+  },
+  {
+   "id": "s04e07-f42",
+   "scene": "Greg and the Swedes",
+   "cat": "deed",
+   "niche": 3,
+   "plain": "When Matsson complains that he can't fire one of his staff, Greg offers to do it for him on the spot. Whom?",
+   "oblique": "Citing his 'recent experience in this arena', the gangly cousin offers to fire which of the Swedish buyer's staff for him at the party?",
+   "cryptic": "An eager underling offers to fire a buyer's senior communications officer for him at a party; she tells her boss she wishes he would. Name her.",
+   "answers": [
+    {
+     "a": "Ebba",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Matsson suggested she has 'sort of tenure 'cause we've mingled'. Greg: \"It's not the attitude of the employee that we want at our company.\" She walks out and spills the India numbers to Kendall and Roman.",
+   "ev": "I'd fire her if you want."
+  },
+  {
+   "id": "s04e07-f43",
+   "scene": "Greg and Matsson at the kids' table",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Matsson marvels at how many 'scalps' Greg took in three days of firings?",
+   "oblique": "The Swedish buyer is impressed by the number of 'scalps' the gangly cousin claims in three days of layoffs. How many?",
+   "cryptic": "A buyer revises his low opinion of an underling who boasts of how many 'scalps' in three days?",
+   "answers": [
+    {
+     "a": "100",
+     "alt": [
+      "a hundred",
+      "one hundred",
+      "hundred"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Matsson: \"I thought you were backwash at the bottom of the gene pool, but this is something else.\" Greg: \"HR says I'm the right guy for the job because it looks like I care but I don't.\"",
+   "ev": "a hundred scalps in three days?"
+  },
+  {
+   "id": "s04e07-f44",
+   "scene": "Greg and Matsson at the kids' table",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Pulling Matsson away from Greg, what punning nickname does Shiv give Greg?",
+   "oblique": "Breaking up the 'brains trust', the hostess tells the cousin who has been firing ATN staff to sit, using what punning nickname?",
+   "cryptic": "A hostess leaves behind a lanky man who has been firing staff by video call, telling him to sit with a pun on a cloaked figure of death. What does she call him?",
+   "answers": [
+    {
+     "a": "Slim Reaper",
+     "alt": [
+      "the Slim Reaper"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "She adds: \"A butcher with a smile.\" Greg had greeted her with \"Welcome to the kids table!\"",
+   "ev": "You sit, Slim Reaper."
+  },
+  {
+   "id": "s04e07-f45",
+   "scene": "Roman and Gerri",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Gerri warns Roman she will sue and go public with his pictures if anything undermines her narrative within how many years?",
+   "oblique": "The fired general counsel sets out her requirements to the son who fired her: undermine her narrative within how long and she goes public with his pictures?",
+   "cryptic": "A fired executive tells her former boss she holds pictures of his genitals and will use them if he undermines her story within how many years?",
+   "answers": [
+    {
+     "a": "Five years",
+     "alt": [
+      "5",
+      "five",
+      "5 years"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Her first demand: \"Eye-watering sums. Hundreds of millions of dollars.\" Roman had opened with \"I got a whole purse full of sorries\" and an impression of her ordering a martini.",
+   "ev": "anytime in the next five years"
+  },
+  {
+   "id": "s04e07-f46",
+   "scene": "Roman loses patience with Connor",
+   "cat": "food",
+   "niche": 4,
+   "plain": "When Connor has 'a slight change of heart' about dropping out, what does Roman tell him to eat?",
+   "oblique": "When the fringe candidate wavers on the Mencken offer, what does the youngest brother tell him to eat?",
+   "cryptic": "A fringe candidate backs away from an embassy offer, and his brother yells at him to eat what?",
+   "answers": [
+    {
+     "a": "The carrot",
+     "alt": [
+      "carrot",
+      "the fucking carrot"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman tells Connor to 'tell your \"wife\" to shut the fuck up, cover her shoulders, and pack a fucking bag for Oman'. Connor: \"There's one person here who doesn't think I'm a joke.\"",
+   "ev": "Eat the fucking carrot."
+  },
+  {
+   "id": "s04e07-f47",
+   "scene": "Matsson and the brothers",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Looking out over the city, Matsson says that compared with Singapore and Seoul, New York is like what?",
+   "oblique": "Gazing from the hostess's window, the Swedish buyer says that next to two Asian cities, Manhattan looks like which theme park?",
+   "cryptic": "From a high window, a foreign founder calls the host city 'second-world' and compares it with which toy-brick theme park?",
+   "answers": [
+    {
+     "a": "Legoland",
+     "alt": [
+      "Lego land",
+      "Lego"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Kendall: \"You know we still run shit, though?\" Matsson: \"nothing happens in New York that doesn't happen everywhere.\" The brothers suggest he get that 'written on a cup'.",
+   "ev": "Compared to Singapore, Seoul, it's like Legoland."
+  },
+  {
+   "id": "s04e07-f48",
+   "scene": "Kendall and Frank",
+   "cat": "line",
+   "niche": 3,
+   "plain": "What does Kendall call his plan for Waystar to acquire GoJo instead of the other way round?",
+   "oblique": "Pitching his old godfather-figure on a counter-bid, what does the eldest son call the plan to have the target swallow the buyer?",
+   "cryptic": "A son pitches his father's oldest lieutenant on turning a takeover around so the target eats the buyer. What does he call it?",
+   "answers": [
+    {
+     "a": "Reverse Viking",
+     "alt": [
+      "going reverse Viking",
+      "a reverse Viking"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"We pillage their village.\" Frank sings 'La, la, la' rather than hear it. Kendall's terms: \"One head, one crown. But I'll need ballast.\"",
+   "ev": "We go reverse Viking."
+  },
+  {
+   "id": "s04e07-f49",
+   "scene": "Kendall and Frank",
+   "cat": "food",
+   "niche": 4,
+   "plain": "Asked by Kendall whether he found ways to have fun at the party, what does Frank say the red wine smells like?",
+   "oblique": "Asked by the eldest son if he enjoyed the evening, the old company veteran complains the red wine smells like what?",
+   "cryptic": "At the end of an election-eve party, the patriarch's oldest lieutenant reports that the red wine smells like what?",
+   "answers": [
+    {
+     "a": "Wet dog",
+     "alt": [
+      "a wet dog"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Kendall then asks for 'five' as 'Just Franky and Kenny. Not CEO and Chair.'",
+   "ev": "The red wine smells like wet dog."
+  },
+  {
+   "id": "s04e07-f50",
+   "scene": "Tom ends the party",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Tom throws everybody out of the party by announcing the title of which Ronald Reagan film?",
+   "oblique": "The host clears his apartment of America's most important people by calling out the title of which 1951 comedy starring a future president?",
+   "cryptic": "A host clears his election-eve party by shouting the title of a 1951 film starring a future Republican president and a chimpanzee. Which?",
+   "answers": [
+    {
+     "a": "Bedtime for Bonzo",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Sorry, but please get the fuck out of my house now... Go home, cry.\" Guests mutter \"Fuck Tom\" on the way out.",
+   "ev": "Bedtime for Bonzo!"
+  }
+ ],
+ "lists": [
+  {
+   "id": "s04e07-l01",
+   "title": "Ambassador Connor",
+   "prompt": "Name the six postings floated in Roman and Connor's negotiation over a Mencken ambassadorship (not counting Connor's own request for the UN).",
+   "oblique": "The night before the vote, a fringe candidate haggles over where he'd be sent as ambassador. Name the six places floated.",
+   "items": [
+    {
+     "a": "Mogadishu",
+     "alt": [
+      "Somalia"
+     ],
+     "clue": "First offer: 'a little bit car-bomby'"
+    },
+    {
+     "a": "Slovenia",
+     "alt": [],
+     "clue": "One of 'the Slos'"
+    },
+    {
+     "a": "Slovakia",
+     "alt": [],
+     "clue": "The other of 'the Slos'"
+    },
+    {
+     "a": "South Korea",
+     "alt": [
+      "Korea"
+     ],
+     "clue": "Top ten GDP"
+    },
+    {
+     "a": "North Korea",
+     "alt": [],
+     "clue": "Like Nixon did China"
+    },
+    {
+     "a": "Oman",
+     "alt": [
+      "Muscat"
+     ],
+     "clue": "Poor man's Saudi Arabia"
+    }
+   ],
+   "ordered": false,
+   "note": "Two rounds during the party: Roman's first offer, then 'all the options' after Connor reports Mogadishu is 'a death sentence'.",
+   "ev": "They may be willing to talk Slovenia or Slovakia."
+  },
+  {
+   "id": "s04e07-l02",
+   "title": "Going hard regulatory",
+   "prompt": "Pitching Shiv on inviting Nate, the brothers say 'We go hard regulatory' and list four bodies. Name them.",
+   "oblique": "Two brothers plan to slow a takeover by threatening it with regulators. Name the four bodies they list.",
+   "items": [
+    {
+     "a": "DOJ",
+     "alt": [
+      "Department of Justice",
+      "Justice Department"
+     ],
+     "clue": "Justice"
+    },
+    {
+     "a": "FTC",
+     "alt": [
+      "Federal Trade Commission"
+     ],
+     "clue": "Trade"
+    },
+    {
+     "a": "FCC",
+     "alt": [
+      "Federal Communications Commission"
+     ],
+     "clue": "Communications"
+    },
+    {
+     "a": "EU",
+     "alt": [
+      "European Union",
+      "European Commission"
+     ],
+     "clue": "Across the Atlantic"
+    }
+   ],
+   "ordered": false,
+   "note": "Morning meeting at Shiv's, after Connor leaves. 'Even just the threat creates a ton more risk for Matsson.'",
+   "ev": "We go hard regulatory. DOJ, FTC, FCC, EU."
+  },
+  {
+   "id": "s04e07-l03",
+   "title": "Named in the toast",
+   "prompt": "Name the five guests Kendall calls out by name in his welcome toast.",
+   "oblique": "Opening the first election-eve party without his father, the eldest son greets five guests by name. Who?",
+   "items": [
+    {
+     "a": "Carly Flight",
+     "alt": [
+      "Carly",
+      "Flight"
+     ],
+     "clue": "The Pod Goddess"
+    },
+    {
+     "a": "Larry",
+     "alt": [
+      "Larry Radford"
+     ],
+     "clue": "Half of a couple"
+    },
+    {
+     "a": "Mary",
+     "alt": [
+      "Mary Radford"
+     ],
+     "clue": "The other half"
+    },
+    {
+     "a": "Len",
+     "alt": [],
+     "clue": "Giveth and taketh away"
+    },
+    {
+     "a": "Nate",
+     "alt": [
+      "Nate Sofrelli",
+      "Sofrelli"
+     ],
+     "clue": "Moonwalked here"
+    }
+   ],
+   "ordered": false,
+   "note": "Kendall's toast, just before the moment of silence that Matsson's arrival interrupts.",
+   "ev": "Larry, Mary. Lovely."
+  },
+  {
+   "id": "s04e07-l04",
+   "title": "Shiv's bestiary",
+   "prompt": "In the post-party fight, Shiv sarcastically runs through what Tom thinks she and he are. Name the four creatures.",
+   "oblique": "Mocking her husband's gift during their worst fight, a wife lists four creatures. Name them.",
+   "items": [
+    {
+     "a": "Scorpion",
+     "alt": [
+      "a scorpion"
+     ],
+     "clue": "The gift"
+    },
+    {
+     "a": "Hyena",
+     "alt": [
+      "a hyena"
+     ],
+     "clue": "Scavenger"
+    },
+    {
+     "a": "Street rat",
+     "alt": [
+      "rat"
+     ],
+     "clue": "Urban"
+    },
+    {
+     "a": "Snake",
+     "alt": [
+      "a snake",
+      "dead snake"
+     ],
+     "clue": "Worn as a necktie"
+    }
+   ],
+   "ordered": false,
+   "note": "\"Here's a dead snake to wear as a necktie, Tom. Why aren't you laughing?\"",
+   "ev": "You're a hyena. You're a You're a street rat."
+  }
+ ],
+ "people": [
+  {
+   "name": "Tomas",
+   "alt": [
+    "Tomás",
+    "Thomas"
+   ],
+   "kind": "mentioned",
+   "role": "Researcher on the phone commissioned to dig up dirt on Matsson.",
+   "clues": [
+    "Asked for 'undue diligence'.",
+    "Told objecting to his job title is 'unbecoming'.",
+    "A 'deputy rat-fucker'."
+   ],
+   "ev": "Don't object to being a rat-fucker, Tomas."
+  },
+  {
+   "name": "Sophie Roy",
+   "alt": [
+    "Sophie"
+   ],
+   "kind": "mentioned",
+   "role": "Kendall and Rava's daughter, shoved in the street and now afraid to go to school.",
+   "clues": [
+    "Her school started an anti-ATN movement.",
+    "Was near MOMA with friends.",
+    "Kendall's daughter."
+   ],
+   "ev": "Sophie doesn't want to go to school."
+  },
+  {
+   "name": "Mark Ravenhead",
+   "alt": [
+    "Ravenhead"
+   ],
+   "kind": "mentioned",
+   "role": "ATN host whose name was on the shirt of the man who pushed Sophie.",
+   "clues": [
+    "His shirt carried a quote.",
+    "A 'racially tinged' comment followed.",
+    "ATN personality on merchandise."
+   ],
+   "ev": "guy had on a Ravenhead shirt"
+  },
+  {
+   "name": "Valerie",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "Party guest Shiv is seen working early in the evening.",
+   "clues": [
+    "One of the A-team.",
+    "Shiv tells Matsson to hit her first along with Nate and Carly.",
+    "Shiv is 'hitting' her."
+   ],
+   "ev": "Looks like, uh, Shiv's hitting Valerie."
+  },
+  {
+   "name": "Nate Sofrelli",
+   "alt": [
+    "Nate",
+    "Nathaniel",
+    "Sofrelli"
+   ],
+   "kind": "seen",
+   "role": "Jimenez adviser invited at the brothers' request; Tom calls him Nathaniel.",
+   "clues": [
+    "'Key on tech and trade'.",
+    "Leaves early because things 'look a little cozy'.",
+    "Shiv's ex, greeted by his full first name."
+   ],
+   "ev": "Hello, Nathaniel."
+  },
+  {
+   "name": "Len",
+   "alt": [],
+   "kind": "seen",
+   "role": "Party guest and media figure who jokes with Tom.",
+   "clues": [
+    "Calls the host a 'foul news demon'.",
+    "Tom calls him an asshole once he's gone.",
+    "Giveth and taketh away."
+   ],
+   "ev": "Len giveth and Len taketh away."
+  },
+  {
+   "name": "Carly Flight",
+   "alt": [
+    "Carly",
+    "Flight"
+   ],
+   "kind": "seen",
+   "role": "Podcaster at the party.",
+   "clues": [
+    "Shiv reports she loved Matsson.",
+    "Guests should be careful what they say.",
+    "The Pod Goddess."
+   ],
+   "ev": "Carly Flight."
+  },
+  {
+   "name": "Larry Radford",
+   "alt": [
+    "Larry",
+    "Radford"
+   ],
+   "kind": "seen",
+   "role": "Guest greeted in Kendall's toast.",
+   "clues": [
+    "Named with his wife.",
+    "Greeted as 'Lovely'.",
+    "Paired with Mary."
+   ],
+   "ev": "Larry, Mary."
+  },
+  {
+   "name": "Mary Radford",
+   "alt": [
+    "Mary",
+    "Radford"
+   ],
+   "kind": "seen",
+   "role": "Guest greeted in Kendall's toast.",
+   "clues": [
+    "Named with her husband.",
+    "Greeted as 'Lovely'.",
+    "Paired with Larry."
+   ],
+   "ev": "Larry, Mary."
+  },
+  {
+   "name": "Oskar Guðjohnsen",
+   "alt": [
+    "Oskar",
+    "Oskar Gudjohnsen",
+    "Guðjohnsen",
+    "Gudjohnsen"
+   ],
+   "kind": "seen",
+   "role": "Matsson's number two; interrupts the moment of silence and abuses Greg.",
+   "clues": [
+    "Talks loudly in Swedish during a moment of silence.",
+    "'Moon-beamed on edibles'.",
+    "Matsson threatens to fire him; he loves it."
+   ],
+   "ev": "Seriously, Oskar. I'm gonna fire you."
+  },
+  {
+   "name": "Ebba",
+   "alt": [],
+   "kind": "seen",
+   "role": "GoJo's senior comms officer; leaks the inflated India subscriber numbers.",
+   "clues": [
+    "'The only PR person in the world who hates talking to people.'",
+    "Will be out in February anyway.",
+    "Greg offers to fire her."
+   ],
+   "ev": "You remember Ebba?"
+  },
+  {
+   "name": "Andreas Bloc",
+   "alt": [
+    "Andreas",
+    "Bloc"
+   ],
+   "kind": "mentioned",
+   "role": "GoJo executive who handles lobbying, per Ebba.",
+   "clues": [
+    "Lobbying is more his arena.",
+    "Named by a shy comms officer.",
+    "GoJo colleague."
+   ],
+   "ev": "It's more Andreas"
+  },
+  {
+   "name": "Daniel Jimenez",
+   "alt": [
+    "Jimenez",
+    "Daniel"
+   ],
+   "kind": "mentioned",
+   "role": "Democratic presidential nominee, up by four on election eve.",
+   "clues": [
+    "'Troubled by out-of-control algos'.",
+    "His people dislike Nate being seen with Kendall.",
+    "Democratic nominee."
+   ],
+   "ev": "Daniel is troubled by out-of-control algos."
+  },
+  {
+   "name": "Scott Sailer",
+   "alt": [
+    "Scott",
+    "Sailer"
+   ],
+   "kind": "seen",
+   "role": "Guest who needles Tom about his future after the deal.",
+   "clues": [
+    "'Maybe I heard wrong.'",
+    "Asks the host where he's headed.",
+    "Hears Tom may be headed elsewhere."
+   ],
+   "ev": "Excuse me, Scott."
+  },
+  {
+   "name": "Coop",
+   "alt": [],
+   "kind": "seen",
+   "role": "Guest who 'likes to yap'; joins Tom and Shiv on the Phoenix news.",
+   "clues": [
+    "Calls the Phoenix attack 'scary shit'.",
+    "Reason a Democrat leaves early.",
+    "Likes to yap."
+   ],
+   "ev": "Coop likes to yap"
+  },
+  {
+   "name": "Pam",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "Person Shiv tells Tom to call about ATN's misinformation-plot line.",
+   "clues": [
+    "Could rein in a chyron.",
+    "Shiv is being needled about the network.",
+    "Tom should call her."
+   ],
+   "ev": "But you should call Pam on that"
+  },
+  {
+   "name": "Frank Vernon",
+   "alt": [
+    "Frank",
+    "Franky",
+    "Francis Vernon"
+   ],
+   "kind": "seen",
+   "role": "Waystar chair Kendall courts to block the GoJo deal; gets the nickname Franky.",
+   "clues": [
+    "Says the red wine smells like wet dog.",
+    "Sings to avoid hearing the plan.",
+    "'Just ___ and Kenny.'"
+   ],
+   "ev": "Just Franky and Kenny."
+  }
+ ],
+ "beats": [
+  {
+   "t": "On election eve Tom brings Shiv fresh polling in bed and gives her a scorpion as a party present.",
+   "w": 1
+  },
+  {
+   "t": "Rava tells Kendall their daughter was pushed in the street by a man in a Ravenhead shirt, and they row about his parenting.",
+   "w": 2
+  },
+  {
+   "t": "Connor convenes a funeral management committee, and who gives the eulogy is left open.",
+   "w": 1
+  },
+  {
+   "t": "Kendall and Roman have Shiv invite Nate to push a regulatory threat to the GoJo deal, and Shiv secretly tells Matsson to come.",
+   "w": 2
+  },
+  {
+   "t": "Greg fires ATN's international staff over a video call, reading from a script.",
+   "w": 1
+  },
+  {
+   "t": "Roman passes on the Mencken camp's offer of an ambassadorship if Connor drops out, and they haggle from Mogadishu to Oman.",
+   "w": 2
+  },
+  {
+   "t": "Matsson arrives during Kendall's moment of silence for Logan, and Shiv works the room with him, asking for a very significant role.",
+   "w": 2
+  },
+  {
+   "t": "Greg offers to fire Ebba for Matsson; she then tells Kendall and Roman that GoJo's India subscriber numbers are inflated.",
+   "w": 3
+  },
+  {
+   "t": "Matsson admits to Shiv that the India numbers are overstated, and she agrees to keep helping him.",
+   "w": 3
+  },
+  {
+   "t": "Gerri rejects Roman's apology and threatens to publish his explicit photos if he undermines her.",
+   "w": 1
+  },
+  {
+   "t": "Tom and Shiv have a vicious fight after she spends the party implying he'll be fired, and Tom throws the guests out.",
+   "w": 3
+  },
+  {
+   "t": "Kendall asks Frank to help him block the deal and have Waystar acquire GoJo, then claims the eulogy for himself.",
+   "w": 2
+  }
+ ],
+ "quotes": [
+  {
+   "q": "I hereby convene this funeral management committee.",
+   "by": "Connor",
+   "to": "Shiv, Roman and Kendall",
+   "ctx": "The morning sibling meeting about Logan's funeral."
+  },
+  {
+   "q": "You gobble my gravadlax, pal. There's plenty more where that came from.",
+   "by": "Tom",
+   "to": "Nate",
+   "ctx": "Greeting Nate at the party."
+  },
+  {
+   "q": "We watch history. We make history, and then one day, we become it.",
+   "by": "Kendall",
+   "to": "The guests",
+   "ctx": "His welcome toast before the moment of silence."
+  },
+  {
+   "q": "I am a jerk-off coder from Gothenburg.",
+   "by": "Matsson",
+   "to": "Shiv",
+   "ctx": "Shiv's coaching on how his enemies will portray him."
+  },
+  {
+   "q": "Like if there were two Indias, it would make sense.",
+   "by": "Matsson",
+   "to": "Shiv",
+   "ctx": "Explaining the overstated subscriber numbers."
+  },
+  {
+   "q": "I got a whole purse full of sorries.",
+   "by": "Roman",
+   "to": "Gerri",
+   "ctx": "His attempted apology for firing her."
+  },
+  {
+   "q": "Con! Man! Eat the fucking carrot.",
+   "by": "Roman",
+   "to": "Connor",
+   "ctx": "When Connor backs away from dropping out."
+  },
+  {
+   "q": "You were fucking me for a fucking ladder because your whole family is striving and parochial.",
+   "by": "Shiv",
+   "to": "Tom",
+   "ctx": "The post-party fight."
+  },
+  {
+   "q": "We go reverse Viking. We pillage their village.",
+   "by": "Kendall",
+   "to": "Frank",
+   "ctx": "Pitching a GoJo acquisition at the end of the night."
+  },
+  {
+   "q": "Bedtime for Bonzo! Sorry, but please get the fuck out of my house now.",
+   "by": "Tom",
+   "to": "The guests",
+   "ctx": "Ending the party after the fight."
+  }
+ ],
+ "oddities": [
+  {
+   "t": "The wife's present to her husband on the morning of the party they are co-hosting is a scorpion.",
+   "ev": "Uh, a a scorpion?"
+  },
+  {
+   "t": "A man fires an entire international news staff over a video call by reading a script, pausing to hum.",
+   "ev": "Doo, doo, doo, doo, doo,"
+  },
+  {
+   "t": "Host tells caterers not to mention that the red is German or biodynamic, and that the fizz is normal.",
+   "ev": "a little bit of fizz is normal"
+  },
+  {
+   "t": "Ten hours before polls open, a presidential candidate is offered an embassy in Mogadishu to quit.",
+   "ev": "polls open in ten hours?"
+  },
+  {
+   "t": "The prize for predicting the electoral count is kettle corn, shipped.",
+   "ev": "will be shipped to whoever is closest"
+  },
+  {
+   "t": "A guest asks the hosts, in their own home, which of them gets to keep it in the divorce.",
+   "ev": "keep it in the divorce?"
+  },
+  {
+   "t": "A tech founder is alleged to have sent his comms chief blood and bits of hair.",
+   "ev": "Sending her some weird shit."
+  },
+  {
+   "t": "The election-eve 'firebombing' is said to have been a pair of firecrackers taped together.",
+   "ev": "A pair of firecrackers taped together."
+  },
+  {
+   "t": "A man offers to fire a stranger's publicist for him at a party, citing recent experience.",
+   "ev": "I've got some recent experience in this, uh, arena."
+  },
+  {
+   "t": "A woman explains to her former boss that she holds pictures of his genitalia and will use them.",
+   "ev": "pictures of your genitalia"
+  },
+  {
+   "t": "Diplomatic plates are pitched to a candidate's wife on the grounds that you can drive on the sidewalk.",
+   "ev": "You can basically drive on the sidewalk."
+  },
+  {
+   "t": "A foreign national tells a presidential candidate he has his vote, if he could vote.",
+   "ev": "You got my vote, a hundred percent,"
+  }
+ ],
+ "poorly": [
+  {
+   "text": "A man credited with a hundred dismissals in three days offers, as a favour at a party, to fire a stranger's publicist.",
+   "why": "A man credited with a hundred dismissals = Greg, whose '100 scalps in three days' impress Matsson; offers, as a favour at a party = 'I'd fire her if you want... Would you do that for me? Instantly'; a stranger's publicist = Ebba, GoJo's senior comms.",
+   "target": "episode"
+  },
+  {
+   "text": "Hours before polls open, a one-percent candidate is offered a car-bomby embassy to quit, haggles up to a sultanate, and stays in.",
+   "why": "One-percent candidate = Connor ('Connor's one percent'); car-bomby embassy = Mogadishu ('Little bit car-bomby'); haggles up to a sultanate = Roman runs him through the Slos and the Koreas to Oman; stays in = his 'slight change of heart', on Willa's advice.",
+   "target": "episode"
+  },
+  {
+   "text": "Host coaches caterers to sell a slightly fizzy red as light and fruity; a guest later reports the red smells like wet dog.",
+   "why": "Host coaches caterers = Tom: 'don't say it's biodynamic and don't say it's German... a little bit of fizz is normal'; a guest later = Frank telling Kendall 'The red wine smells like wet dog.'",
+   "target": "episode"
+  },
+  {
+   "text": "Fired executive attends a party to tell her former boss she holds pictures of his genitals, publishable if he crosses her within five years.",
+   "why": "Fired executive = Gerri, whom Roman fired two episodes earlier; her former boss = Roman, whose explicit photos she has; publishable if he crosses her within five years = 'if I ever get a whiff of anything undermining my narrative anytime in the next five years, I will sue and I will go public'.",
+   "target": "episode"
+  }
+ ]
+}

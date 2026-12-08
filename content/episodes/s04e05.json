@@ -1,0 +1,1555 @@
+{
+  "ep": "s04e05",
+  "title": "Kill List",
+  "body": {
+    "start": 1,
+    "end": 1890
+  },
+  "facts": [
+    {
+      "id": "s04e05-f01",
+      "scene": "Cold open: Kendall arrives at the office",
+      "cat": "culture",
+      "niche": 3,
+      "plain": "Which Jay-Z track is playing as Kendall strides back into the office for his first full morning as co-CEO?",
+      "oblique": "Which Jay-Z track is in Kendall's ears as he walks in to take up the job his father's death has just handed him?",
+      "cryptic": "In the episode after \"Honeymoon States\", a newly installed joint chief executive walks into work to a Jay-Z track whose title suits the occasion a little too well. Name it.",
+      "answers": [
+        {
+          "a": "Takeover",
+          "alt": [
+            "The Takeover"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "The episode opens on the lyrics before the music goes muffled and Kendall steps out. Jay-Z's track is a diss record, which makes it an odd choice for a man days into mourning.",
+      "ev": "God MC, me, Jay-Hova"
+    },
+    {
+      "id": "s04e05-f02",
+      "scene": "Cold open: Kendall arrives at the office",
+      "cat": "name",
+      "niche": 5,
+      "plain": "Arriving at Waystar in the cold open, Kendall thanks one man by name just before Hugo greets him. Who?",
+      "oblique": "On his first morning back, the new co-CEO thanks someone by name moments before the PR chief arrives to \"smooth and say welcome home\". Who is thanked?",
+      "cryptic": "In the episode after \"Honeymoon States\", the very first spoken words thank one man by name. Who?",
+      "answers": [
+        {
+          "a": "Fikret",
+          "alt": []
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Thanks, Fikret\" is the first line of dialogue in the episode, and Fikret never speaks. Hugo then appears with a cluster of new staff.",
+      "ev": "Thanks, Fikret. Hey, Ken."
+    },
+    {
+      "id": "s04e05-f03",
+      "scene": "Cold open: Kendall arrives at the office",
+      "cat": "line",
+      "niche": 4,
+      "plain": "Kendall asks Hugo who the strangers trailing him are. What two-word answer does Hugo give?",
+      "oblique": "The new co-CEO asks who the unfamiliar people at the PR chief's heels are. What two-word phrase comes back?",
+      "cryptic": "A grieving son's first morning as joint boss begins with a PR man explaining away a group of new staff with a two-word euphemism. What is it?",
+      "answers": [
+        {
+          "a": "Additional manpower",
+          "alt": [
+            "additional manpower for the new role",
+            "manpower"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Kendall's reply: \"Welcome, 'additional manpower.' They can fuck off until I need them.\" Roman calls them \"condolence assistants\" and Kendall wonders whether the Old Guard are loading them up \"with human listening devices\".",
+      "ev": "Uh, additional manpower for the new role."
+    },
+    {
+      "id": "s04e05-f04",
+      "scene": "Cold open: Kendall arrives at the office",
+      "cat": "insult",
+      "niche": 4,
+      "plain": "Hugo wants a candid shot of Kendall and Roman before take-off, captioned \"Stepping up\". Which pun on their job title does Kendall call \"kinda the bad version\"?",
+      "oblique": "The PR chief pitches a candid photo of the two new joint chiefs under the caption \"Stepping up\". Which pun on their title is \"kinda the bad version\"?",
+      "cryptic": "A PR man wants a \"Stepping up\" photo of two siblings newly sharing the top job. What pun on their title does one of them call the bad version?",
+      "answers": [
+        {
+          "a": "CE-bros",
+          "alt": [
+            "CE bros",
+            "CEbros",
+            "CEO bros",
+            "C.E.-bros"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Kendall: \"Shall we, maybe, not do the bad version?\" Hugo: \"Agreed.\" The staff applaud as he walks the floor.",
+      "ev": "\"CE-bros\" is kinda the bad version."
+    },
+    {
+      "id": "s04e05-f05",
+      "scene": "Cold open: Kendall arrives at the office",
+      "cat": "food",
+      "niche": 4,
+      "plain": "Kendall tells Hugo he'd like more time at the Norway end, perhaps to get in early and slip a Mickey into what?",
+      "oblique": "Before flying out to meet the Swedish buyer, Kendall jokes about arriving early to spike something of his. What?",
+      "cryptic": "Before flying north to meet a Swedish buyer, one of the new joint chiefs jokes about getting in early to drug a dish. Which dish?",
+      "answers": [
+        {
+          "a": "Meatballs",
+          "alt": [
+            "Matsson's meatballs",
+            "his meatballs",
+            "Swedish meatballs"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Kendall wants to \"show my face, check in with the grays, and then get to the plane\". Hugo sighs and promises the plane will be ready.",
+      "ev": "slip a Mickey in Matsson's meatballs"
+    },
+    {
+      "id": "s04e05-f06",
+      "scene": "Roman's office: the Romey A-Team",
+      "cat": "name",
+      "niche": 5,
+      "plain": "Roman asks a member of his new team to go and fetch Shiv. What is the team member's name?",
+      "oblique": "Showing off what Kendall calls the \"Romey A-Team\", Roman sends one of them to fetch his sister. Name the errand-runner.",
+      "cryptic": "In the episode after \"Honeymoon States\", the youngest son sends a member of his brand-new team to fetch his sister. Name the person sent.",
+      "answers": [
+        {
+          "a": "Bastian",
+          "alt": [
+            "Sebastian"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Roman has camped out early \"just getting briefed\". The team then reels off studio problems: a red-flag call, robot-film reshoots, a producer on leave.",
+      "ev": "Uh, Bastian. Could you get Shiv, please?"
+    },
+    {
+      "id": "s04e05-f07",
+      "scene": "Roman's office: the Romey A-Team",
+      "cat": "culture",
+      "niche": 4,
+      "plain": "The studio's troubled robot film needs reshoots. What one-word subtitle follows the colon in its title?",
+      "oblique": "Waystar's expensive film about a robot sleeping in a cave has a one-word subtitle. What is it?",
+      "cryptic": "The tentpole film haunting the new joint chiefs is about a robot in a cave, and its subtitle says so. What is the subtitle?",
+      "answers": [
+        {
+          "a": "Hibernation",
+          "alt": []
+        }
+      ],
+      "grade": "exact",
+      "note": "Kalispitron: Hibernation. Its reshoots get okayed (\"We're balls deep already\") and Kendall later has its three-hour rough cut screened for GoJo.",
+      "ev": "Kalispitron: Hibernation, rough cut."
+    },
+    {
+      "id": "s04e05-f08",
+      "scene": "The Old Guard's check-in",
+      "cat": "line",
+      "niche": 3,
+      "plain": "Matsson suddenly summons division heads and EVPs to Norway. What purpose does Frank read out from the request?",
+      "oblique": "When the Swedish buyer asks for half the executive floor to come to Norway, what three-word purpose does the summons give?",
+      "cryptic": "The would-be buyer sends a list of names he wants flown to Norway. What three-word purpose is read out from his message?",
+      "answers": [
+        {
+          "a": "Cultural compatibility check",
+          "alt": [
+            "cultural compatibility",
+            "a cultural compatibility check"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Gerri calls it \"early, but it is smart\"; one sibling calls the list of names \"sinister as fuck\". Roman had just been told not to freak out.",
+      "ev": "\"Cultural compatibility check.\""
+    },
+    {
+      "id": "s04e05-f09",
+      "scene": "The Old Guard's check-in",
+      "cat": "insult",
+      "niche": 5,
+      "plain": "One theory for Matsson's mass summons is that he doesn't want to deal only with Kendall and Roman. What alliterative nickname are they given?",
+      "oblique": "Speculating why the buyer wants everyone in Norway, someone suggests he'd rather not be stuck with the two new joint chiefs. What alliterative nickname are they given?",
+      "cryptic": "As executives puzzle over a summons to Norway, someone suggests the buyer can't face dealing only with the two new joint chiefs, giving them what alliterative nickname?",
+      "answers": [
+        {
+          "a": "The B-roll brothers",
+          "alt": [
+            "B-roll brothers",
+            "B roll brothers"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "The captions leave the speaker unlabelled. B-roll is the filler footage cut around the main shot.",
+      "ev": "with the B-roll brothers?"
+    },
+    {
+      "id": "s04e05-f10",
+      "scene": "The Old Guard's check-in",
+      "cat": "line",
+      "niche": 3,
+      "plain": "What rhyming rallying cry does Kendall give just before the opening titles?",
+      "oblique": "Agreeing to play ball and take everyone to Norway, the elder new co-CEO sends the room off with which four-word rhyme?",
+      "cryptic": "Just before the opening titles of the episode after \"Honeymoon States\", a new joint chief executive gives a four-word rhyming battle cry. What is it?",
+      "answers": [
+        {
+          "a": "Let's bleed the Swede",
+          "alt": [
+            "bleed the Swede"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Roman's \"Get it\" comes just before. Earlier Kendall said the aim was to \"squeeze an extra three, four dollars a share\".",
+      "ev": "Let's bleed the Swede."
+    },
+    {
+      "id": "s04e05-f11",
+      "scene": "The flight to Norway",
+      "cat": "number",
+      "niche": 4,
+      "plain": "Going over studio overages on the plane, what sunk cost is quoted for the robot film?",
+      "oblique": "On the flight out, the tentpole about a sleepy robot in a cave is said to have swallowed how much already?",
+      "cryptic": "On the way to Norway, the new bosses are told that a film about a sleepy robot in a cave has already sunk how much money?",
+      "answers": [
+        {
+          "a": "$225 million",
+          "alt": [
+            "225",
+            "225 million",
+            "225 mil",
+            "225m",
+            "$225m"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "About three weeks of reshoots add \"like 25 mil, plus CGI\". The reaction: \"how is that a quarter of a bill?\"",
+      "ev": "225 mil sunk cost."
+    },
+    {
+      "id": "s04e05-f12",
+      "scene": "The flight to Norway",
+      "cat": "name",
+      "niche": 5,
+      "plain": "On the plane, Hugo is told that anyone briefing the press against Logan will be crucified. Whose name is given as the example, with an unflattering prefix?",
+      "oblique": "On the flight, the PR chief is told anyone briefing against the dead patriarch will be crucified, and is handed one name with a ratty prefix. Whose?",
+      "cryptic": "On the flight to Norway, the PR man is told that anyone briefing against the dead patriarch will be crucified, starting with whom?",
+      "answers": [
+        {
+          "a": "Sam",
+          "alt": [
+            "Ratfucker Sam"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Prompted by Shiv's complaint about pieces that \"knife Dad\" and imply his younger sons covered for him. The speaker is one of the brothers; the captions do not say which.",
+      "ev": "Ratfucker Sam, okay?"
+    },
+    {
+      "id": "s04e05-f13",
+      "scene": "The flight to Norway",
+      "cat": "deed",
+      "niche": 3,
+      "plain": "On the plane, what does Kendall casually offer to do for Shiv, \"just to mention it\", as \"a nice thing for you\"?",
+      "oblique": "Mid-flight, the elder new co-CEO offers his sister a favour concerning her estranged husband, \"just to mention it\". What is it?",
+      "answers": [
+        {
+          "a": "Fire Tom (\"cut Tom's throat\")",
+          "alt": []
+        }
+      ],
+      "grade": "open",
+      "note": "Shiv deflects: she's \"up to my fucking eyeballs in investor conference shit\" and suggests they speak to Gerri. By the end she is the one telling Tom to fire Cyd.",
+      "ev": "We can cut Tom's throat."
+    },
+    {
+      "id": "s04e05-f14",
+      "scene": "The flight to Norway",
+      "cat": "name",
+      "niche": 3,
+      "plain": "Who is GoJo's deputy of comms, the ex-Winter Olympian the Old Guard joke about on the flight?",
+      "oblique": "Name the Swedish buyer's deputy communications chief, a former Winter Olympian.",
+      "cryptic": "Name the Swedish company's deputy communications chief, whom the old guard dismiss as a possible choker.",
+      "answers": [
+        {
+          "a": "Andreas Bloc",
+          "alt": [
+            "Andreas",
+            "Bloc",
+            "Andreas Block"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Ray asks Hugo if he's looking forward to meeting \"your Winter Olympian\". At the brunch a Waystar man needles Andreas about nearly getting a bronze, and Hugo mutters \"Guy's a dick.\"",
+      "ev": "Oh, Andreas Bloc?"
+    },
+    {
+      "id": "s04e05-f15",
+      "scene": "The flight to Norway",
+      "cat": "number",
+      "niche": 5,
+      "plain": "According to Hugo, how big a lead did GoJo's ex-Olympian comms deputy blow at the Sochi Winter Games?",
+      "oblique": "The PR chief says the buyer's ski-jumping deputy comms chief blew how big a lead at Sochi?",
+      "cryptic": "On the flight, the PR man brands his Scandinavian opposite number a \"possible choker\" for blowing a lead of what size at a Winter Games?",
+      "answers": [
+        {
+          "a": "Seven points",
+          "alt": [
+            "7",
+            "seven",
+            "7 points",
+            "seven-point",
+            "7-point"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"He's a possible choker, Ray. Possible choker.\" Ray: \"Choke him out.\" Earlier Ray scoffed: \"A ski jumper. You can hardly stand up.\"",
+      "ev": "The guy blew a seven-point lead"
+    },
+    {
+      "id": "s04e05-f16",
+      "scene": "The flight to Norway",
+      "cat": "number",
+      "niche": 5,
+      "plain": "Ray warns that when GoJo acquired a video game publisher, staff retention was below what figure?",
+      "oblique": "Ray Kennedy warns the plane that when the buyer acquired a games publisher, it kept fewer than what percentage of staff?",
+      "cryptic": "On the flight, a veteran executive warns that the buyer went through a video game publisher like fire ants, keeping fewer than what percentage of the staff?",
+      "answers": [
+        {
+          "a": "10%",
+          "alt": [
+            "10",
+            "ten",
+            "ten percent",
+            "10 percent"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"They went through the place like fire ants.\" Mark Rosenstock adds: \"Insular, weird, brutal motherfuckers. And we're dead.\"",
+      "ev": "Less than ten percent retention."
+    },
+    {
+      "id": "s04e05-f17",
+      "scene": "The GoJo retreat: pre-negotiation",
+      "cat": "deed",
+      "niche": 4,
+      "plain": "Frank tells the brothers that, rather than playing hardball, their father often liked to open a negotiation how?",
+      "oblique": "The patriarch's oldest lieutenant warns the new co-CEOs against hardball and recalls how the old man would often begin. How?",
+      "cryptic": "Before two brothers go up to negotiate in Norway, their father's oldest lieutenant recalls how the old man often liked to begin. How?",
+      "answers": [
+        {
+          "a": "With a joke",
+          "alt": [
+            "a joke",
+            "joke",
+            "start with a joke",
+            "by starting with a joke",
+            "telling a joke"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Frank prefaces it with \"everyone has a plan until they get punched in the mouth.\" The huddle moves straight past him to the numbers: under 144, unhappiness; over 144, happiness.",
+      "ev": "Often he would just start with a joke."
+    },
+    {
+      "id": "s04e05-f18",
+      "scene": "The GoJo retreat: Connor calls",
+      "cat": "place",
+      "niche": 4,
+      "plain": "Connor phones Roman just before the negotiation. Where does he say he's calling from?",
+      "oblique": "The eldest son rings from a real Manhattan funeral home just as the brothers are about to negotiate. Which one?",
+      "cryptic": "As two brothers prepare to negotiate in Norway, their half-brother rings from which real Manhattan funeral home?",
+      "answers": [
+        {
+          "a": "Frank E. Campbell",
+          "alt": [
+            "Frank E Campbell",
+            "Frank Campbell",
+            "Campbell",
+            "Frank E. Campbell Funeral Chapel"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Roman: \"now is not a good time.\" Connor wants permission to start \"throwing my weight around\" in the embalming room.",
+      "ev": "Uh, I'm at Frank E. Campbell."
+    },
+    {
+      "id": "s04e05-f19",
+      "scene": "The GoJo retreat: Connor calls",
+      "cat": "culture",
+      "niche": 4,
+      "plain": "Connor reports that Marcia wants Logan's body in a kilt. A member of which band does he fear Logan will look like?",
+      "oblique": "The eldest son says the widow wants the patriarch laid out in a kilt, which will make him look like a member of which band?",
+      "cryptic": "The patriarch's widow wants him laid out in a kilt; his eldest son fears he'll look like a member of which 1970s band?",
+      "answers": [
+        {
+          "a": "Bay City Rollers",
+          "alt": [
+            "Bay City Roller",
+            "the Bay City Rollers"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"I am genuinely concerned that he will look odd and I'll be blamed.\" Kendall offers to let him send photos; Roman: \"He's not taking him to the fucking beach.\"",
+      "ev": "like a fucking Bay City Roller"
+    },
+    {
+      "id": "s04e05-f20",
+      "scene": "The GoJo retreat: Connor calls",
+      "cat": "line",
+      "niche": 4,
+      "plain": "Before he goes into the embalming room to make some asks, what does Connor request from his siblings?",
+      "oblique": "Phoning from the funeral home, the eldest son asks his siblings for a two-word French permission so he can't be blamed later. What is it?",
+      "cryptic": "Phoning from the funeral home, the eldest son asks his siblings for a French form of permission before he goes into the embalming room. What?",
+      "answers": [
+        {
+          "a": "Carte blanche",
+          "alt": []
+        }
+      ],
+      "grade": "exact",
+      "note": "Kendall grants it: \"Carte blanche, you're empowered. No recriminations.\" Connor had to \"cancel on a room full of working-class Whites in Cleveland\" for this.",
+      "ev": "Carte blanche, you're empowered."
+    },
+    {
+      "id": "s04e05-f21",
+      "scene": "The GoJo brunch",
+      "cat": "line",
+      "niche": 5,
+      "plain": "Ebba greets Karolina in Swedish when the two comms chiefs meet at the brunch. What does she say?",
+      "oblique": "The buyer's head of comms greets her Waystar opposite number in Swedish. With which two words?",
+      "cryptic": "At a Norwegian retreat, the buyer's head of comms greets her American counterpart in Swedish. With which two words?",
+      "answers": [
+        {
+          "a": "God eftermiddag",
+          "alt": [
+            "good afternoon"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Swedish for \"good afternoon\". She then introduces herself to the room as \"Comms and Public Affairs\".",
+      "ev": "EBBA: Hi. God eftermiddag."
+    },
+    {
+      "id": "s04e05-f22",
+      "scene": "The GoJo brunch",
+      "cat": "line",
+      "niche": 4,
+      "plain": "Tom introduces himself to Oskar at the brunch. How does Oskar place him?",
+      "oblique": "When ATN's chief introduces himself to the buyer's right-hand man, how does the right-hand man place him?",
+      "answers": [
+        {
+          "a": "Tom of Siobhan",
+          "alt": [
+            "of Siobhan",
+            "Siobhan's Tom"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Tom adds \"And, uh, ATN,\" then offers Oskar \"a little guide of our forest, you know, the mighty oaks of Waystar and the deadwood.\"",
+      "ev": "Oh, yeah, Tom. Tom of, uh, Siobhan."
+    },
+    {
+      "id": "s04e05-f23",
+      "scene": "The GoJo brunch",
+      "cat": "culture",
+      "niche": 4,
+      "plain": "Matsson sees the size of the Waystar contingent and says they're \"rolling deep\". Which crew are they compared to in reply?",
+      "oblique": "When the Swedish buyer greets the American delegation with \"Rolling deep, huh?\", which crew comes back as the comparison?",
+      "cryptic": "The buyer greets a large American delegation with \"Rolling deep, huh?\" Which crew is the reply?",
+      "answers": [
+        {
+          "a": "Rock Steady Crew",
+          "alt": [
+            "the Rock Steady Crew",
+            "Rock Steady"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Matsson's follow-up: \"Outmaneuvered me. I'm solo, baby,\" and he asks if they're scared to talk \"without the village elders\".",
+      "ev": "Rock Steady Crew."
+    },
+    {
+      "id": "s04e05-f24",
+      "scene": "Up top: the first negotiation",
+      "cat": "org",
+      "niche": 4,
+      "plain": "Matsson tells Roman at least he didn't find his father himself, with what still running?",
+      "oblique": "Offering a kind of condolence, the Swedish buyer says at least the youngest son didn't discover his father himself, with what still running?",
+      "cryptic": "Offering condolences of a sort, the buyer says at least the youngest son didn't find his father himself, with what still running?",
+      "answers": [
+        {
+          "a": "BMW",
+          "alt": [
+            "a BMW",
+            "the BMW"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"That shit can be traumatic.\" Then: \"No sorries for Lukas?\" and \"It's not a competition.\"",
+      "ev": "BMW still running."
+    },
+    {
+      "id": "s04e05-f25",
+      "scene": "Up top: the first negotiation",
+      "cat": "number",
+      "niche": 3,
+      "plain": "What is Matsson's joke opening offer for the entire Waystar operation?",
+      "oblique": "The Swedish buyer opens by proposing to buy the whole company for what price, before laughing that he's kidding?",
+      "cryptic": "In the episode before \"Living+\", the buyer opens with a joke offer for the entire company. How much?",
+      "answers": [
+        {
+          "a": "$1",
+          "alt": [
+            "1",
+            "one dollar",
+            "a dollar",
+            "one single dollar",
+            "1 dollar"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Sorry, man, your face was...\" Then the real ask: he wants ATN back in, at 187 a share, fifty-fifty cash and stock.",
+      "ev": "For the price of one single dollar."
+    },
+    {
+      "id": "s04e05-f26",
+      "scene": "Up top: the first negotiation",
+      "cat": "insult",
+      "niche": 5,
+      "plain": "When the brothers won't say whether they like his new number, Matsson suggests they check in with Waystar's old guard. What does he call them?",
+      "oblique": "Pressing the two new co-CEOs on his offer, the buyer suggests they consult the veterans waiting outside, calling them what?",
+      "cryptic": "When two brothers balk at his new number, the buyer suggests they check in with the elders waiting outside, calling them what?",
+      "answers": [
+        {
+          "a": "The boiled eggs",
+          "alt": [
+            "boiled eggs"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "He then needles: \"Oh, you like it a little bit, don't you? ... A bit of bubbles?\" Kendall calls it \"a material change\".",
+      "ev": "with the boiled eggs out there?"
+    },
+    {
+      "id": "s04e05-f27",
+      "scene": "The siblings regroup",
+      "cat": "line",
+      "niche": 4,
+      "plain": "Picturing a future where they keep ATN and add PGN, one brother calls himself, his brother and Shiv what?",
+      "oblique": "Imagining keeping the news network and adding the Pierce company, one of the new co-CEOs names the sibling trio what?",
+      "cryptic": "Imagining keeping the news network and adding another media company, one brother pictures himself, his brother and their sister as which trio?",
+      "answers": [
+        {
+          "a": "The Three Fuckateers",
+          "alt": [
+            "Three Fuckateers",
+            "Fuckateers"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Shiv arrives straight after with \"a bad rumor\": ATN has an open line to Mencken's campaign, dialled in on the editorial morning conference.",
+      "ev": "The Three Fuckateers."
+    },
+    {
+      "id": "s04e05-f28",
+      "scene": "The siblings regroup",
+      "cat": "culture",
+      "niche": 5,
+      "plain": "Told that Logan wanted to keep ATN, one brother replies that he also wanted to poison one historical figure and hang another. Name both.",
+      "oblique": "Reminded that the patriarch wanted to keep his news network, a son retorts that the old man also wanted to poison a Soviet leader and hang a South African one. Name both.",
+      "cryptic": "Told that their father wanted to keep the news network, one son replies that the old man also wanted to poison one 20th-century leader and hang another. Name both.",
+      "answers": [
+        {
+          "a": "Brezhnev",
+          "alt": [
+            "Leonid Brezhnev"
+          ]
+        },
+        {
+          "a": "Mandela",
+          "alt": [
+            "Nelson Mandela"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"It doesn't mean he's always right.\" Before that, the suggestion was to keep \"one of his old sweaters. Less racist.\"",
+      "ev": "wanted to poison Brezhnev and and hang Mandela."
+    },
+    {
+      "id": "s04e05-f29",
+      "scene": "Tom and Greg's intelligence",
+      "cat": "object",
+      "niche": 4,
+      "plain": "According to Greg's gossip for Tom, what does Matsson wear when he's sleeping with randoms?",
+      "oblique": "The gangly cousin tells ATN's chief what the Swedish buyer wears during sex with strangers. What?",
+      "cryptic": "The gangly cousin's intelligence on the buyer: when he sleeps with strangers he lies back wearing what?",
+      "answers": [
+        {
+          "a": "Noise-cancelling headphones",
+          "alt": [
+            "headphones",
+            "noise cancelling headphones",
+            "noise-canceling headphones",
+            "cans"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Listening to podcasts, \"cans on\". Tom: \"I'm not sure how I'm gonna use that to my advantage.\" Greg also reports some say Ebba, some say Oskar keeps the list of names.",
+      "ev": "he does noise-cancelling headphones."
+    },
+    {
+      "id": "s04e05-f30",
+      "scene": "Tom and Greg at Matsson's table",
+      "cat": "culture",
+      "niche": 5,
+      "plain": "Perching at Matsson's table, Tom reminds him they once laughed at Sun Valley mocking whose cargo shorts?",
+      "oblique": "Trying to ingratiate himself, ATN's chief reminds the buyer of the time they mocked a tech CEO's cargo shorts at Sun Valley. Whose?",
+      "cryptic": "Trying to ingratiate himself with the buyer, the son-in-law recalls them mocking a tech executive's cargo shorts at a summer media conference in Idaho. Whose?",
+      "answers": [
+        {
+          "a": "Sundar",
+          "alt": [
+            "Sundar Pichai",
+            "Pichai"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"The creases.\" Matsson's lukewarm \"Okay. Yeah. Okay.\" and the table moves on to whether France will \"pull a Greece\".",
+      "ev": "Sundar's, uh, cargo shorts"
+    },
+    {
+      "id": "s04e05-f31",
+      "scene": "Tom and Greg at Matsson's table",
+      "cat": "org",
+      "niche": 3,
+      "plain": "Weighing in on whether France will make it, Greg cites a great article he read where?",
+      "oblique": "Joining the buyer's debate on France's future, the gangly cousin cites an article from which publication?",
+      "cryptic": "Joining a debate on France's future at the buyer's table, the gangly cousin cites a great article he read in which publication?",
+      "answers": [
+        {
+          "a": "The Economist",
+          "alt": [
+            "Economist"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Tom mocks him with a \"S'il vous plaît!\". Greg concludes that \"the baguette might be mightier than the bagel\", and Matsson asks who he is: \"I don't remember you from the list.\"",
+      "ev": "in The Economist about it"
+    },
+    {
+      "id": "s04e05-f32",
+      "scene": "The second negotiation",
+      "cat": "insult",
+      "niche": 3,
+      "plain": "After Kendall says he fundamentally disagrees, Matsson says he doesn't care what Kendall thinks and calls him what?",
+      "oblique": "The Swedish buyer, having called him \"Vaulter guy\", finishes off the elder co-CEO with a musical insult. What?",
+      "cryptic": "In the second negotiation in Norway, the buyer dismisses one of the brothers with a musical insult. What does he call him?",
+      "answers": [
+        {
+          "a": "A tribute band",
+          "alt": [
+            "tribute band"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Earlier in the same exchange: \"Oh, sure. Lecture me, Vaulter guy.\" and Waystar is \"a parts shop. Good parts, yes. Bad brand.\"",
+      "ev": "You're a tribute band."
+    },
+    {
+      "id": "s04e05-f33",
+      "scene": "The sauna",
+      "cat": "food",
+      "niche": 5,
+      "plain": "When Oskar chants the executives into the sauna, the poor bastards are said to be hanging in the window like what?",
+      "oblique": "Herded into the steam by Matsson's lieutenant, the Waystar veterans are said to be hanging in the window like which dish?",
+      "cryptic": "Chanted into a Norwegian sauna by their hosts, a group of executives is said to be hanging in the window like which dish?",
+      "answers": [
+        {
+          "a": "Peking duck",
+          "alt": [
+            "Peking ducks",
+            "duck",
+            "Peking roast duck"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Oskar: \"All right, it's time! Time for sauna.\" Then the chant, \"Sauna! Sauna!\", and scattered applause.",
+      "ev": "Hanging in the window like Peking duck."
+    },
+    {
+      "id": "s04e05-f34",
+      "scene": "Shiv and Matsson by the fire",
+      "cat": "insult",
+      "niche": 4,
+      "plain": "Introducing Ebba to Shiv, how does Matsson describe his head of comms?",
+      "oblique": "The Swedish buyer introduces his head of comms to the only Roy daughter as a kind of household product. What?",
+      "cryptic": "The buyer introduces his head of communications to the only daughter as a household product that keeps the men \"smelling clean\". What product?",
+      "answers": [
+        {
+          "a": "An estrogen air freshener",
+          "alt": [
+            "estrogen air freshener",
+            "air freshener",
+            "oestrogen air freshener"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Ebba: \"It's okay, I keep notes. When I walk, it either goes in my book, or they pay me off.\" Later Matsson admits he sent her his blood.",
+      "ev": "Ebba is like an estrogen air freshener"
+    },
+    {
+      "id": "s04e05-f35",
+      "scene": "Shiv and Matsson by the fire",
+      "cat": "object",
+      "niche": 5,
+      "plain": "Asked how bad the negotiation was, Shiv describes it as majestic stags sparring with hard-ons made of what?",
+      "oblique": "The only daughter sums up her brothers' bout with the buyer as majestic stags sparring with erections made of which material?",
+      "cryptic": "Asked how bad the negotiation was, the only daughter describes majestic stags sparring with erections made of which material?",
+      "answers": [
+        {
+          "a": "Memory foam",
+          "alt": [
+            "memory-foam"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"It was a breathtaking spectacle.\" Matsson says he likes to fuck around \"like psilocybin at breakfast\", but with money: \"just say the fucking number.\"",
+      "ev": "with their memory foam hard-ons?"
+    },
+    {
+      "id": "s04e05-f36",
+      "scene": "Shiv and Matsson by the fire",
+      "cat": "number",
+      "niche": 3,
+      "plain": "How much of his own frozen blood was in the brick Matsson first sent Ebba \"as a joke\"?",
+      "oblique": "The Swedish buyer confides he sent his comms chief, an ex, a frozen brick of his own blood. What volume?",
+      "cryptic": "The buyer confides that he once sent a former girlfriend a frozen brick of his own blood. How much was in it?",
+      "answers": [
+        {
+          "a": "Half a liter",
+          "alt": [
+            "half a litre",
+            "0.5 liters",
+            "0.5 litres",
+            "500 ml",
+            "500ml",
+            "half-a-liter",
+            "half liter",
+            "half litre"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"I just kept doing it. Again, and again, and again.\" Shiv: \"Deniability is difficult, given she has so much of your blood.\"",
+      "ev": "A half-a-liter frozen blood brick."
+    },
+    {
+      "id": "s04e05-f37",
+      "scene": "Kendall and Roman by the fire",
+      "cat": "culture",
+      "niche": 5,
+      "plain": "Which song plays over the speakers at the GoJo retreat in the evening, just before Kendall tells Roman he wants to tank the deal?",
+      "oblique": "What track by Andy Cooper is playing at the buyer's retreat just before the elder co-CEO confesses he wants to blow the deal up?",
+      "cryptic": "Just before one brother tells the other he wants to blow up their father's deal, a song plays over the speakers telling everyone to step aside. Name it.",
+      "answers": [
+        {
+          "a": "Leave It to the Expert",
+          "alt": [
+            "Leave It to the Experts",
+            "Leave it to the expert"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "By Andy Cooper, per the caption. Kendall then makes his case: Matsson is \"a card trick\" who will \"destroy everything Dad built\".",
+      "ev": "Step aside And leave it to the expert"
+    },
+    {
+      "id": "s04e05-f38",
+      "scene": "Kendall briefs Greg and Jess",
+      "cat": "number",
+      "niche": 4,
+      "plain": "Kendall has Jess set up a 4K giant-screen showing of the robot film's rough cut for GoJo. How long is it?",
+      "oblique": "To sour the buyer, the elder co-CEO books a 4K screening of the studio's troubled robot film. What running time does he specify?",
+      "cryptic": "To make the deal look worse, one of the new joint chiefs books a 4K screening of the troubled robot film's rough cut. How long is the cut?",
+      "answers": [
+        {
+          "a": "Three hours",
+          "alt": [
+            "3 hours",
+            "3",
+            "three",
+            "full three hours"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Jess is told to \"liaise with their AV guy\" for tomorrow morning. Watching it, Greg says GoJo is \"killing off GoJo members one by one like Kalispitron. Or Zanaplax.\"",
+      "ev": "screen, full three hours."
+    },
+    {
+      "id": "s04e05-f39",
+      "scene": "Shiv and Tom on the terrace",
+      "cat": "place",
+      "niche": 5,
+      "plain": "Making small talk with Shiv, Tom says he hears Jimenez thinks he's going to be tap dancing across which body of water?",
+      "oblique": "ATN's chief tells his wife the Democratic candidate thinks he'll be tap dancing across which body of water?",
+      "cryptic": "Chatting with his wife at the retreat, the son-in-law reports that a presidential candidate expects to be tap dancing across which lake?",
+      "answers": [
+        {
+          "a": "Lake Michigan",
+          "alt": [
+            "Michigan"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Shiv warns him the GoJo people are \"coming down from molly\" and his shoes are \"like looking at the sun\", then scuffs them: \"your shoes are so fucking white.\"",
+      "ev": "tap dancing across Lake Michigan."
+    },
+    {
+      "id": "s04e05-f40",
+      "scene": "Shiv and Tom on the terrace",
+      "cat": "insult",
+      "niche": 4,
+      "plain": "Shiv bites Tom's ear and says his earlobes are thick and chewy, like what?",
+      "oblique": "Nipping her estranged husband's ear, the only daughter compares the earlobe to which seafood?",
+      "cryptic": "At a Norwegian retreat, a wife bites her husband's ear and says the lobe is thick and chewy like what?",
+      "answers": [
+        {
+          "a": "Barnacle meat",
+          "alt": [
+            "barnacles",
+            "barnacle"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "She then tells him Matsson is \"very conventionally attractive\" and broad, and that by comparison Tom is wiry: \"You're like a fucking spelunker.\"",
+      "ev": "Yeah, like barnacle meat."
+    },
+    {
+      "id": "s04e05-f41",
+      "scene": "The ridge",
+      "cat": "insult",
+      "niche": 3,
+      "plain": "In his tirade on the ridge, Roman calls Matsson an \"inhuman fucking\" what?",
+      "oblique": "Turning on the buyer for dragging them to Norway days after their father died, the youngest son calls him an inhuman fucking what?",
+      "cryptic": "On a ridge in Norway, the youngest son tells the buyer he hates him, having called him an inhuman what?",
+      "answers": [
+        {
+          "a": "Dogman",
+          "alt": [
+            "dog man",
+            "dog-man"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"You dragged this thing out for six fucking months.\" Then: \"We are sand in the gears,\" and finally \"it's a negotiating tactic, you stupid cunt.\"",
+      "ev": "you inhuman fucking dogman."
+    },
+    {
+      "id": "s04e05-f42",
+      "scene": "The ridge",
+      "cat": "culture",
+      "niche": 3,
+      "plain": "Suspecting the brothers of Scooby-Dooing him, Matsson asks if they went to which studio's business school?",
+      "oblique": "Told the theme parks are haunted and the big movie is shitty, the buyer asks whether the two new co-CEOs studied at which animation studio's business school?",
+      "cryptic": "Accused of claiming their theme parks are haunted, two brothers are asked which animation studio's business school they attended.",
+      "answers": [
+        {
+          "a": "Hanna-Barbera",
+          "alt": [
+            "Hanna Barbera"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"His two big boys playing Scooby-Doos.\" When he calls Logan a prick, the reply is \"Okay. Pedant's corner. Our dad was not a prick, okay?\" Matsson: \"All right, sure. But he was.\"",
+      "ev": "Hanna-Barbera fucking business school?"
+    },
+    {
+      "id": "s04e05-f43",
+      "scene": "The revised offer",
+      "cat": "number",
+      "niche": 2,
+      "plain": "What revised price per share does Matsson phone through to Frank after the ridge?",
+      "oblique": "After the youngest son tells him he hates him, the buyer phones the patriarch's oldest lieutenant with a revised per-share price. What is it?",
+      "cryptic": "After the youngest son tells him he hates him, the buyer phones a veteran director with a revised price per share. What is it?",
+      "answers": [
+        {
+          "a": "$192",
+          "alt": [
+            "192",
+            "one-ninety-two",
+            "one hundred ninety-two",
+            "192 dollars"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "A five-dollar bump on 187. Gerri: \"Wow, he really wanted ATN.\" Frank: \"Hail the conquering heroes.\"",
+      "ev": "Revised offer. One-ninety-two."
+    },
+    {
+      "id": "s04e05-f44",
+      "scene": "The revised offer",
+      "cat": "line",
+      "niche": 4,
+      "plain": "Karl's victory cry after the 192 offer: \"We came, we saw, we\" what?",
+      "oblique": "When the revised offer lands, the CFO adapts Caesar. We came, we saw, we what?",
+      "cryptic": "When the buyer's improved offer lands, the finance chief adapts Caesar: we came, we saw, we what?",
+      "answers": [
+        {
+          "a": "Pillaged",
+          "alt": [
+            "pillage"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "He follows it with \"We raided the Vikings.\" Minutes later his name is read off the severance list.",
+      "ev": "We came, we saw, we pillaged."
+    },
+    {
+      "id": "s04e05-f45",
+      "scene": "Shiv and Tom: the deal",
+      "cat": "name",
+      "niche": 3,
+      "plain": "Which ATN executive does Shiv tell Tom has to go, because she's \"power-crazed post-Dad\" and too close to Mencken?",
+      "oblique": "With the news network now part of the sale, the only daughter tells her husband to fire which executive, the one in operational charge of the line to the Mencken campaign?",
+      "cryptic": "Once the deal includes the news network, the only daughter tells her husband which news executive has grown too close to a presidential candidate and must go.",
+      "answers": [
+        {
+          "a": "Cyd",
+          "alt": [
+            "Cyd Peach",
+            "Peach",
+            "Sid"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Roman earlier admitted \"Cyd's in operational charge\" of the open line. Shiv to Tom: \"Don't get an erection, Tom. It's weird.\"",
+      "ev": "Cyd's getting too close to Mencken."
+    },
+    {
+      "id": "s04e05-f46",
+      "scene": "Shiv and Tom: the deal",
+      "cat": "deed",
+      "niche": 3,
+      "plain": "Matsson calls Shiv after the 192 offer and asks if she's with her brothers. What does he want her to send him?",
+      "oblique": "After his revised offer, the buyer rings the only Roy daughter with a request about her brothers. What does he want?",
+      "cryptic": "After the price jumps, the buyer phones the only daughter, asks if she's with her brothers, and makes a request. What does he want?",
+      "answers": [
+        {
+          "a": "A photo of her brothers' faces",
+          "alt": []
+        }
+      ],
+      "grade": "open",
+      "note": "Shiv laughs: \"Yeah, sure.\" She had just told Tom she had an \"important call\" and walked off.",
+      "ev": "Could you send me a photo of their faces?"
+    },
+    {
+      "id": "s04e05-f47",
+      "scene": "The severance list",
+      "cat": "name",
+      "niche": 3,
+      "plain": "Who managed to get hold of GoJo finance's early draft list of potential severance costs?",
+      "oblique": "Which assistant obtained the buyer's draft list of severance costs that Gerri reads aloud?",
+      "cryptic": "In the episode before \"Living+\", a draft list of potential severance costs is read aloud amid the celebrations. Which assistant obtained it?",
+      "answers": [
+        {
+          "a": "Jess",
+          "alt": [
+            "Jess Jordan"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Gerri: \"It's highly provisional. It's caveated, subject to change.\" She reads it \"in seemingly no particular order\".",
+      "ev": "It's just, uh, Jess managed"
+    },
+    {
+      "id": "s04e05-f48",
+      "scene": "The severance list",
+      "cat": "insult",
+      "niche": 5,
+      "plain": "As Gerri reads Hugo's name off the severance list, someone shouts \"That\" what \"motherfucker!\"?",
+      "oblique": "When the PR chief's name is read off the buyer's severance list, which skiing word does the outburst use?",
+      "cryptic": "When the PR man's name is read off the buyer's list of severance costs, the outburst blames which kind of skier?",
+      "answers": [
+        {
+          "a": "Slalom",
+          "alt": [
+            "slalom motherfucker"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "A dig at Andreas Bloc, the ex-Olympian (ski jumper, not slalom) deputy comms chief. Karl's reaction to his own name: \"Let the good times roll.\"",
+      "ev": "That slalom motherfucker!"
+    }
+  ],
+  "lists": [
+    {
+      "id": "s04e05-l01",
+      "title": "Surplus to requirements",
+      "prompt": "Name the five Waystar executives Gerri reads off GoJo's draft list of potential severance costs.",
+      "oblique": "Name the five veterans read off the buyer's leaked severance list at the celebration.",
+      "items": [
+        {
+          "a": "Ray Kennedy",
+          "alt": [
+            "Ray",
+            "Kennedy"
+          ],
+          "clue": "Read first"
+        },
+        {
+          "a": "Mark Rosenstock",
+          "alt": [
+            "Mark",
+            "Rosenstock"
+          ],
+          "clue": "Called GoJo \"brutal motherfuckers\" on the plane"
+        },
+        {
+          "a": "Hugo Baker",
+          "alt": [
+            "Hugo",
+            "Baker"
+          ],
+          "clue": "The PR chief"
+        },
+        {
+          "a": "Frank Vernon",
+          "alt": [
+            "Frank",
+            "Vernon"
+          ],
+          "clue": "The patriarch's oldest lieutenant"
+        },
+        {
+          "a": "Karl Muller",
+          "alt": [
+            "Karl",
+            "Muller",
+            "Müller"
+          ],
+          "clue": "The CFO"
+        }
+      ],
+      "ordered": false,
+      "note": "The last scene. Karolina, Gerri and Tom are not on it.",
+      "ev": "In seemingly no particular order"
+    },
+    {
+      "id": "s04e05-l02",
+      "title": "Per-share prices",
+      "prompt": "Seven different per-share prices are named in this episode, from targets to offers. Name them.",
+      "oblique": "Name every per-share figure mentioned on the Norway trip, from the old price to the final one.",
+      "items": [
+        {
+          "a": "144",
+          "alt": [
+            "$144"
+          ],
+          "clue": "Last week's price; the line between happiness and unhappiness"
+        },
+        {
+          "a": "145",
+          "alt": [
+            "$145"
+          ],
+          "clue": "What they'd settle for, low end"
+        },
+        {
+          "a": "146",
+          "alt": [
+            "$146"
+          ],
+          "clue": "Settle for, high end; also the 'keep ATN' pitch on the ridge"
+        },
+        {
+          "a": "147",
+          "alt": [
+            "$147"
+          ],
+          "clue": "Aiming for"
+        },
+        {
+          "a": "148",
+          "alt": [
+            "$148"
+          ],
+          "clue": "Hoping for"
+        },
+        {
+          "a": "187",
+          "alt": [
+            "$187"
+          ],
+          "clue": "Matsson's offer with ATN folded back in"
+        },
+        {
+          "a": "192",
+          "alt": [
+            "$192",
+            "one-ninety-two"
+          ],
+          "clue": "The revised offer"
+        }
+      ],
+      "ordered": false,
+      "note": "The targets come from the pre-negotiation huddle; 187 from Matsson up top; 192 by phone to Frank at the end.",
+      "ev": "Aiming for 147, hoping for 148."
+    },
+    {
+      "id": "s04e05-l03",
+      "title": "Greg's names for the gang",
+      "prompt": "Trying to join the siblings' huddle, Greg reels off four names for the group he imagines himself part of. Name them.",
+      "oblique": "Name the four labels the gangly cousin gives the sibling huddle he wants to be in on.",
+      "items": [
+        {
+          "a": "The Quad Squad",
+          "alt": [
+            "Quad Squad",
+            "the Quad"
+          ]
+        },
+        {
+          "a": "The Roy Patrol",
+          "alt": [
+            "Roy Patrol"
+          ]
+        },
+        {
+          "a": "The old team",
+          "alt": [
+            "old team"
+          ]
+        },
+        {
+          "a": "The da family",
+          "alt": [
+            "da family",
+            "the family"
+          ]
+        }
+      ],
+      "ordered": false,
+      "note": "Shiv: \"Da fuck?\" and sends him for coffee. Later he leaks to a journalist as \"Quad Squad type shit\".",
+      "ev": "the Quad Squad. The the Roy Patrol."
+    },
+    {
+      "id": "s04e05-l04",
+      "title": "On screen",
+      "prompt": "Name the five films or cartoons that characters invoke as comparisons in this episode.",
+      "oblique": "Name the five screen titles the characters reach for on the Norway trip.",
+      "items": [
+        {
+          "a": "Bugsy Malone",
+          "alt": [
+            "Bugsy"
+          ],
+          "clue": "Tom fears being whacked by its cast"
+        },
+        {
+          "a": "Snakes on a Plane",
+          "alt": [
+            "Snakes on a Plane!"
+          ],
+          "clue": "End of the old guard's pep talk"
+        },
+        {
+          "a": "The Great Escape",
+          "alt": [
+            "Great Escape"
+          ],
+          "clue": "What Shiv calls the deal, for Tom"
+        },
+        {
+          "a": "March of the Penguins",
+          "alt": [
+            "March of the Emperor Penguins"
+          ],
+          "clue": "Roman, as the old guard file in"
+        },
+        {
+          "a": "Popeye",
+          "alt": [
+            "Popeye the Sailor"
+          ],
+          "clue": "\"I am what I am what I am\""
+        }
+      ],
+      "ordered": false,
+      "note": "Spread across the office, the plane, the second negotiation and the end.",
+      "ev": "the cast of Bugsy Malone over there."
+    }
+  ],
+  "people": [
+    {
+      "name": "Fikret",
+      "alt": [],
+      "kind": "seen",
+      "role": "Thanked by Kendall as he arrives back at the office on his first morning as co-CEO; the episode's first spoken word after the song.",
+      "clues": [
+        "I am spoken to but never speak.",
+        "A Jay-Z track is still fading out when I am thanked.",
+        "The new co-CEO's very first words of the episode are addressed to me."
+      ],
+      "ev": "Thanks, Fikret."
+    },
+    {
+      "name": "Bastian",
+      "alt": [],
+      "kind": "seen",
+      "role": "Member of Roman's new team (the \"Romey A-Team\"), sent to fetch Shiv.",
+      "clues": [
+        "I work for a new co-CEO who is camping out early to get briefed.",
+        "My boss's brother calls us the A-Team.",
+        "I'm the one sent to get the sister."
+      ],
+      "ev": "Uh, Bastian. Could you get Shiv, please?"
+    },
+    {
+      "name": "Ebba",
+      "alt": [],
+      "kind": "seen",
+      "role": "GoJo's head of comms and public affairs; the ex to whom Matsson has repeatedly sent frozen blood.",
+      "clues": [
+        "I keep notes, and when I walk it goes in a book or I get paid off.",
+        "My boss calls me an estrogen air freshener.",
+        "I greet Karolina with \"God eftermiddag\"."
+      ],
+      "ev": "this is Ebba, our head of comms."
+    },
+    {
+      "name": "Oskar Guðjohnsen",
+      "alt": [
+        "Oskar Gudjohnsen",
+        "Oskar",
+        "Gudjohnsen",
+        "Guðjohnsen"
+      ],
+      "kind": "seen",
+      "role": "Matsson's right-hand man at GoJo; rumoured keeper of the list of names, and leader of the sauna chant.",
+      "clues": [
+        "Some say I keep the list; some say the comms chief does.",
+        "I place Tom as belonging to his wife.",
+        "I chant \"Sauna! Sauna!\" until the Americans go in."
+      ],
+      "ev": "Oskar Gudjohnsen? I'm Tom."
+    },
+    {
+      "name": "Andreas Bloc",
+      "alt": [
+        "Andreas",
+        "Bloc",
+        "Andreas Block"
+      ],
+      "kind": "seen",
+      "role": "GoJo's deputy of comms, an ex-Winter Olympian ski jumper mocked by the Waystar side.",
+      "clues": [
+        "Hugo says I blew a seven-point lead.",
+        "A Waystar man tells me I nearly got a bronze at Sochi, and shouts \"Tuck!\"",
+        "I'm the buyer's deputy comms chief and a former Olympic ski jumper."
+      ],
+      "ev": "Oh, Andreas Bloc?"
+    },
+    {
+      "name": "Ray Kennedy",
+      "alt": [
+        "Ray",
+        "Kennedy"
+      ],
+      "kind": "seen",
+      "role": "Waystar executive in the old guard; warns about GoJo's \"fire ants\" record and ends up first on the severance list.",
+      "clues": [
+        "I say the buyer kept less than ten percent of a video game publisher's staff.",
+        "I tell the PR chief to \"Choke him out.\"",
+        "Mine is the first name read from the severance list."
+      ],
+      "ev": "possible choker, Ray. Possible choker."
+    },
+    {
+      "name": "Mark Rosenstock",
+      "alt": [
+        "Mark",
+        "Rosenstock"
+      ],
+      "kind": "seen",
+      "role": "Waystar executive; calls GoJo \"Insular, weird, brutal motherfuckers\" and is second on the severance list.",
+      "clues": [
+        "I call the buyers \"Incredibly meritocratic.\"",
+        "\"And we're dead,\" I conclude on the plane.",
+        "I'm read second off the leaked severance list."
+      ],
+      "ev": "Mark"
+    },
+    {
+      "name": "Sam",
+      "alt": [
+        "Ratfucker Sam"
+      ],
+      "kind": "mentioned",
+      "role": "Named as an example of someone briefing against Logan who will be \"crucified\".",
+      "clues": [
+        "I'm only ever mentioned, on a plane to Norway.",
+        "Someone suspects me of knifing the dead patriarch in the press.",
+        "My name comes with a rodent-based prefix."
+      ],
+      "ev": "Ratfucker Sam, okay?"
+    },
+    {
+      "name": "Cyd Peach",
+      "alt": [
+        "Cyd",
+        "Peach",
+        "Sid"
+      ],
+      "kind": "mentioned",
+      "role": "ATN executive in operational charge of the open line to Mencken's campaign; Shiv tells Tom she has to go.",
+      "clues": [
+        "I'm said to be power-crazed since the patriarch died.",
+        "My network has an open line to a campaign's editorial morning conference.",
+        "Shiv wants Tom to fire me for getting too close to Mencken."
+      ],
+      "ev": "Cyd's in operational charge."
+    },
+    {
+      "name": "Daniel Jimenez",
+      "alt": [
+        "Jimenez",
+        "Daniel"
+      ],
+      "kind": "mentioned",
+      "role": "Presidential candidate; Tom hears he thinks he'll be \"tap dancing across Lake Michigan\".",
+      "clues": [
+        "Tom's gossip about me is cut short by a warning about molly.",
+        "I'm said to expect to be tap dancing across a Great Lake.",
+        "I'm the Democratic candidate in the coming election."
+      ],
+      "ev": "Jimenez thinks he's gonna be tap dancing"
+    }
+  ],
+  "beats": [
+    {
+      "t": "Kendall arrives for his first morning as co-CEO and Hugo introduces new staff the brothers suspect are the Old Guard's spies.",
+      "w": 1
+    },
+    {
+      "t": "Matsson summons the siblings, division heads and EVPs to a GoJo retreat in Norway for a cultural compatibility check.",
+      "w": 2
+    },
+    {
+      "t": "On the flight the old guard fret about GoJo's brutal reputation and mock its Olympian deputy comms chief.",
+      "w": 1
+    },
+    {
+      "t": "Connor phones from the funeral home worried that Marcia wants Logan buried in a kilt, and is given carte blanche.",
+      "w": 1
+    },
+    {
+      "t": "Matsson offers 187 a share but demands that ATN, which Logan carved out, be folded back into the deal.",
+      "w": 3
+    },
+    {
+      "t": "Shiv learns ATN has an open line to Mencken's campaign and the siblings argue over whether to sell the network.",
+      "w": 2
+    },
+    {
+      "t": "Tom and Greg join Matsson's table to discuss France, and Greg has to explain who he is.",
+      "w": 1
+    },
+    {
+      "t": "Matsson confides to Shiv that he repeatedly sent his head of comms his own frozen blood, and Shiv offers to advise him.",
+      "w": 2
+    },
+    {
+      "t": "Kendall persuades Roman to tank the sale, and they have Greg leak bad-vibes stories and screen their troubled robot film for GoJo.",
+      "w": 3
+    },
+    {
+      "t": "On a ridge Roman tells Matsson he hates him for dragging them out days after their father's death, then calls it a negotiating tactic.",
+      "w": 3
+    },
+    {
+      "t": "Matsson raises his offer to 192 by phoning Frank, and the board-level team celebrates.",
+      "w": 2
+    },
+    {
+      "t": "Gerri reads out a leaked GoJo severance list naming most of the old guard, while Shiv tells Tom to fire Cyd.",
+      "w": 2
+    }
+  ],
+  "quotes": [
+    {
+      "q": "Okay, so what's bubbling? You know, short-range top-lines?",
+      "by": "Kendall",
+      "to": "Roman",
+      "ctx": "In Roman's office, asking his brother's team for the morning's business."
+    },
+    {
+      "q": "I happen to think we're being acquired by a high-caliber organization.",
+      "by": "Hugo",
+      "to": "the old guard",
+      "ctx": "On the flight to Norway."
+    },
+    {
+      "q": "Incredibly meritocratic. Insular, weird, brutal motherfuckers. And we're dead.",
+      "by": "Mark Rosenstock",
+      "to": "the old guard",
+      "ctx": "On the flight, on GoJo's culture."
+    },
+    {
+      "q": "Okay, well, why don't you tuck your boner away, Karl?",
+      "by": "Roman",
+      "to": "Karl",
+      "ctx": "Reporting Matsson's 187 offer to the old guard."
+    },
+    {
+      "q": "Well, therein hangs a tale. Greg Hirsch. Ory. Gregory Hirsch.",
+      "by": "Greg",
+      "to": "Matsson",
+      "ctx": "When Matsson says he doesn't remember Greg from the list."
+    },
+    {
+      "q": "a lot of yelling. Small men, big veins.",
+      "by": "Matsson",
+      "to": "Kendall and Roman",
+      "ctx": "The second negotiation, on what ATN is."
+    },
+    {
+      "q": "Deniability is difficult, given she has so much of your blood.",
+      "by": "Shiv",
+      "to": "Matsson",
+      "ctx": "By the fire, after he says he'll just deny the Ebba story."
+    },
+    {
+      "q": "His two big boys playing Scooby-Doos.",
+      "by": "Matsson",
+      "to": "Kendall and Roman",
+      "ctx": "On the ridge, on what Logan would think."
+    },
+    {
+      "q": "if a deal collapses in the woods and no one hears it, is it an SEC violation?",
+      "by": "Roman",
+      "to": "Kendall",
+      "ctx": "Walking back from the ridge as a helicopter passes."
+    },
+    {
+      "q": "Hey, it's a home run, boys. Hail the conquering heroes.",
+      "by": "Frank",
+      "to": "Kendall and Roman",
+      "ctx": "After Matsson phones through 192."
+    }
+  ],
+  "oddities": [
+    {
+      "t": "On his first morning as co-CEO, Kendall is assigned staff that Roman calls condolence assistants.",
+      "ev": "Did you get the condolence assistants?"
+    },
+    {
+      "t": "The buyer's deputy head of communications is a former Olympic ski jumper.",
+      "ev": "deputy of comms is a ski jumper."
+    },
+    {
+      "t": "While negotiating a multibillion-dollar sale in Norway, the siblings take a call about whether their father's corpse should wear a kilt.",
+      "ev": "putting him in a kilt"
+    },
+    {
+      "t": "A Waystar executive at the buffet, told to leave some for everyone else, explains that he metabolises fast because he is dynamic.",
+      "ev": "I metabolize fast because I'm dynamic."
+    },
+    {
+      "t": "Roman sizes up the corporate retreat venue as a wedding factory for lawyers' daughters.",
+      "ev": "the fucking 50K wedding mill"
+    },
+    {
+      "t": "The buyer's opening offer for the entire company is one dollar, as a joke.",
+      "ev": "For the price of one single dollar."
+    },
+    {
+      "t": "Tom tells a European tech billionaire that when America's Paris burns, they'll just build another.",
+      "ev": "Paris, and when it burns, we'll build another."
+    },
+    {
+      "t": "Greg's intelligence on the buyer is that he listens to podcasts on noise-cancelling headphones during sex.",
+      "ev": "he does noise-cancelling headphones."
+    },
+    {
+      "t": "Executives are chanted into a sauna by their hosts and watched through the glass.",
+      "ev": "Hanging in the window like Peking duck."
+    },
+    {
+      "t": "The buyer of a global media company repeatedly mailed an employee he had dated bricks of his own frozen blood.",
+      "ev": "A half-a-liter frozen blood brick."
+    },
+    {
+      "t": "Shiv bites Tom's ear and says it tastes like barnacle meat.",
+      "ev": "Your earlobes are thick and chewy."
+    },
+    {
+      "t": "To put a buyer off, the brothers screen a film whose first two hours are a robot asleep.",
+      "ev": "the first two hours of the movie is a sleeping robot"
+    }
+  ],
+  "poorly": [
+    {
+      "text": "Man who repeatedly sent an employee he once dated his frozen blood receives free crisis-communications advice from a recently bereaved woman.",
+      "why": "Man who repeatedly sent ... frozen blood = Matsson's half-litre blood bricks to Ebba, his head of comms. Free crisis-communications advice = Shiv's \"three-point PR plan\", starting with \"stop sending people your blood\". Recently bereaved woman = Shiv, days after Logan's death.",
+      "target": "episode"
+    },
+    {
+      "text": "Presidential hopeful cancels an event in the Midwest to stop his stepmother dressing his late father like a 1970s Scottish pop group.",
+      "why": "Presidential hopeful = Connor. Cancels an event in the Midwest = \"cancel on a room full of working-class Whites in Cleveland\". Stepmother = Marcia. Dressing his late father = putting Logan's body in a kilt. Scottish pop group = \"like a fucking Bay City Roller\".",
+      "target": "episode"
+    },
+    {
+      "text": "Insulted to his face on a hillside, a buyer raises his offer by five dollars a share.",
+      "why": "Insulted to his face = Roman calls Matsson an \"inhuman fucking dogman\" and says \"I fucking hate you\". On a hillside = the ridge above the GoJo retreat. Raises his offer by five dollars a share = the revised offer of 192, up from 187.",
+      "target": "episode"
+    },
+    {
+      "text": "At an office celebration, a leaked spreadsheet of projected severance costs is read aloud by one of the few senior staff not on it.",
+      "why": "Office celebration = the party after the 192 offer. Leaked spreadsheet of projected severance costs = the GoJo finance draft list Jess got hold of. Read aloud by one not on it = Gerri reads out Ray, Mark, Hugo, Frank and Karl; she, Karolina and Tom are not on it.",
+      "target": "episode"
+    }
+  ]
+}

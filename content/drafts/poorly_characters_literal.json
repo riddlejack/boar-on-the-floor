@@ -1,0 +1,648 @@
+[
+ {
+  "k": "poorly",
+  "id": "c-logan",
+  "who": {
+   "a": "Logan Roy",
+   "alt": [
+    "Logan",
+    "Roy",
+    "Dad",
+    "Logan Roy"
+   ]
+  },
+  "text": "Man who never served collects war medals out of respect, and once hit the au pair with his car, saying she was too short.",
+  "why": "Never served / out of respect = at Thanksgiving Logan shows off his medal collection; Ewan: 'He never served', Logan: 'I collect 'em out of respect.' Au pair = before the charity ball Roman tells Frank that Logan 'didn't apologize when he hit our au pair with his car. \"It was her fault for being too short,\" he said.'",
+  "level": 1
+ },
+ {
+  "k": "poorly",
+  "id": "c-kendall",
+  "who": {
+   "a": "Kendall Roy",
+   "alt": [
+    "Kendall",
+    "Ken",
+    "Kenny",
+    "Roy"
+   ]
+  },
+  "text": "Executive caught shoplifting candy and vape fluid later models a corporate restructuring on 323 BC and suspects his air conditioning has been hacked.",
+  "why": "Shoplifting = while Roman is at management training, Gerri tells Shiv that Kendall has been caught stealing 'Candy and vape fluid, I believe.' 323 BC = pitching his breakup of the company after his press conference, Kendall says 'we're looking at, uh, 323 B.C., basically... Alexander is dead.' Air conditioning = on the day he forces his way back into the office: 'they've hacked my AC.'",
+  "level": 1
+ },
+ {
+  "k": "poorly",
+  "id": "c-shiv",
+  "who": {
+   "a": "Shiv Roy",
+   "alt": [
+    "Shiv",
+    "Siobhan",
+    "Siobhan Roy",
+    "Roy"
+   ]
+  },
+  "text": "Woman takes her cousin's last twenty dollars at a hospital, and years later has her assistant find her places to cry.",
+  "why": "Last twenty = at the hospital after Logan's stroke, Shiv asks Greg for cash; 'just my last twenty', then 'I just got mugged by Shiv.' Places to cry = during the GoJo investor day she is found in a booked room: 'Sarah has sometimes found me somewhere so that I can have a moment to cry.'",
+  "level": 1
+ },
+ {
+  "k": "poorly",
+  "id": "c-roman",
+  "who": {
+   "a": "Roman Roy",
+   "alt": [
+    "Roman",
+    "Rome",
+    "Romulus",
+    "Roy"
+   ]
+  },
+  "text": "Man assures wedding guests his satellite launch went great; it had exploded on the pad, after he pushed to bring it forward.",
+  "why": "At Shiv's wedding reception Tabitha asks how the launch went and Roman says 'Great, actually. It went great.' Gerri then tells him it 'exploded on the launch pad'. Pushed to bring it forward = 'I did put a lot of pressure to accelerate the launch, even though there were concerns.' (Two guys lost thumbs.)",
+  "level": 1
+ },
+ {
+  "k": "poorly",
+  "id": "c-connor",
+  "who": {
+   "a": "Connor Roy",
+   "alt": [
+    "Connor",
+    "Con",
+    "Roy"
+   ]
+  },
+  "text": "Man who once told a senator his face brings dead babies to mind won't check his coat, having lost one in a fusion restaurant.",
+  "why": "Dead babies = at Shiv's wedding Connor introduces himself to Senator Eavis ('Huge skeptic') and says 'I look at your face and, no offense, but I see dead babies.' Coat = at Kendall's fortieth he refuses the coat check and the complimentary cashmere: 'I lost a Norwegian Wool in a fusion restaurant in Vancouver.'",
+  "level": 1
+ },
+ {
+  "k": "poorly",
+  "id": "c-tom",
+  "who": {
+   "a": "Tom Wambsgans",
+   "alt": [
+    "Tom",
+    "Wambsgans",
+    "Tommy"
+   ]
+  },
+  "text": "Executive picks his preferred prison for its kosher vending machines and sturdy bunks, worries about burping toilet wine, and is never sent.",
+  "why": "During the shareholder-crisis weekend Tom tells Shiv he is 'leaning towards FCI Otisville as my number one... Kosher vending machines and sturdy bunks', and later that from the prison blogs he worried 'What if I forget to burp the toilet wine?' Never sent = Kendall's immunity deal and the Mencken deal end the investigation; Tom ends the series as CEO.",
+  "level": 1
+ },
+ {
+  "k": "poorly",
+  "id": "c-greg",
+  "who": {
+   "a": "Greg Hirsch",
+   "alt": [
+    "Greg",
+    "Gregory",
+    "Hirsch",
+    "Cousin Greg",
+    "Greg the Egg"
+   ]
+  },
+  "text": "Grandson, told he cannot sue a living grandparent, plans to sue the environmental charity instead, and is chanted for by a crowd that hates it.",
+  "why": "At the Dundee dinner Ewan offers Greg's inheritance (about $250 million) to Greenpeace. On the shareholder-meeting day Greg learns 'I can't sue Ewan while he's still alive, but I can sue Greenpeace.' At the political conference a right-wing crowd chants 'Greg! Greg! Greg!' while someone shouts 'Fuck Greenpeace!'",
+  "level": 1
+ },
+ {
+  "k": "poorly",
+  "id": "c-gerri",
+  "who": {
+   "a": "Gerri Kellman",
+   "alt": [
+    "Gerri",
+    "Kellman",
+    "Gerri Bear"
+   ]
+  },
+  "text": "Widow does up a younger colleague's buttons, then tells him to work at a slaughterhouse and learn the price of a gallon of milk.",
+  "why": "Widow = her husband Baird died. The morning after the Pierce dinner fiasco Roman can't do his buttons ('Are they fucking made of soap?'); Gerri says 'Come here.' Her business advice: 'do the management training program, ground floor. Work at a slaughterhouse. Learn the price of a gallon of milk.'",
+  "level": 1
+ },
+ {
+  "k": "poorly",
+  "id": "c-frank",
+  "who": {
+   "a": "Frank Vernon",
+   "alt": [
+    "Frank",
+    "Vernon",
+    "Franky"
+   ]
+  },
+  "text": "Executive fired the day before declines the chairmanship by quoting a poem he also recites silently through quarterly audits.",
+  "why": "The day after Logan's stroke, Frank (fired by Logan at the birthday) turns down Kendall's chairmanship: 'I am just an attendant lord, here to swell a scene or two' (Prufrock). At the Argestes conference: 'I like to recite Prufrock internally while we check we're GAAP compliant.'",
+  "level": 1
+ },
+ {
+  "k": "poorly",
+  "id": "c-karl",
+  "who": {
+   "a": "Karl Muller",
+   "alt": [
+    "Karl",
+    "Muller"
+   ]
+  },
+  "text": "Finance chief holds up an escape because he feels he needs a sandwich; his exit plan is a half-stake in an island with his brother-in-law.",
+  "why": "Sandwich = fleeing Kendall's press conference: 'Where's Karl?' 'He really feels he needs a sandwich.' Island = at Logan's wake Karl wants his package: 'I am halfway in on a Greek island with my brother-in-law.'",
+  "level": 1
+ },
+ {
+  "k": "poorly",
+  "id": "c-marcia",
+  "who": {
+   "a": "Marcia Roy",
+   "alt": [
+    "Marcia"
+   ]
+  },
+  "text": "Wife asks her husband's new colleague about her sexual-health testing; later, her adviser warns that her numbers will sound very, very large.",
+  "why": "At the Dundee preview Marcia asks Rhea 'Are you regularly tested for sexually transmitted diseases?... He and I still sleep together.' Before the shareholder meeting her adviser presents her terms: 'the numbers I'm going to propose will sound like very, very large numbers' but 'very reasonable' given an acrimonious divorce.",
+  "level": 1
+ },
+ {
+  "k": "poorly",
+  "id": "c-willa",
+  "who": {
+   "a": "Willa Ferreyra",
+   "alt": [
+    "Willa",
+    "Ferreyra"
+   ]
+  },
+  "text": "Playwright whose show has construction sand where desert sand should be later wants her late father-in-law's things cleared for a cow-print couch.",
+  "why": "Sand = at the preview of her play (Sands) in the Dundee episode: 'It's construction sand, and it's supposed to be desert sand.' Cow-print couch = in the finale, as Connor divides Logan's belongings, Willa would 'get rid of pretty much everything. I have some pretty cool stuff coming in, like a cow print couch.'",
+  "level": 1
+ },
+ {
+  "k": "poorly",
+  "id": "c-stewy",
+  "who": {
+   "a": "Stewy Hosseini",
+   "alt": [
+    "Stewy",
+    "Hosseini",
+    "Stewart"
+   ]
+  },
+  "text": "Investor believes eating a burger fast enough burns off the calories, and greets old friends posing as a cab driver offering a flat rate.",
+  "why": "Burger = lunch with Kendall in the first season: 'if you eat it fast enough it actually burns off the calories. It's like a loophole.' Cab = the night before the GoJo vote he pulls up on the siblings: 'Oh, you guys want a taxicab ride?... Flat rate. I'll give you good price.'",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "c-hugo",
+  "who": {
+   "a": "Hugo Baker",
+   "alt": [
+    "Hugo",
+    "Baker"
+   ]
+  },
+  "text": "Communications man whose daughter, with whom he hardly talks, happened to sell a block of shares just before news of a death went public.",
+  "why": "At Logan's wake Hugo confides to Kendall: 'my daughter, she happened to sell a bunch of Waystar stock just before the news about your father went public. A total coincidence.' And: 'I don't even have a relationship with Juliet... we hardly talk.'",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "c-karolina",
+  "who": {
+   "a": "Karolina Novotney",
+   "alt": [
+    "Karolina",
+    "Novotney"
+   ]
+  },
+  "text": "Head of communications proposes a timeline and drafts a contact list, just in case, while a man is still receiving CPR a few feet away.",
+  "why": "On the plane in the wedding-day episode, while 'They're still pumping on him', Karolina says 'it might be smart for us to start putting together a timeline. And also, I've been drawing up, just in case... a contact list.'",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "c-matsson",
+  "who": {
+   "a": "Lukas Matsson",
+   "alt": [
+    "Matsson",
+    "Lukas",
+    "Lukas Matsson"
+   ]
+  },
+  "text": "Man sleeps on a camping mat until he has researched the world's best mattress, and sent an ex-girlfriend bricks of his own frozen blood.",
+  "why": "Camping mat = at his lakeside house during Caroline's wedding: 'I'm sleeping on a camping mat on the floor until I get a deep dive on the best mattress in the world.' Blood = at the Norway retreat he tells Shiv that after a break-up 'I sent her some of my blood. A half-a-liter frozen blood brick... I just kept doing it.' (The ex is Ebba.)",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "c-kerry",
+  "who": {
+   "a": "Kerry Castellabate",
+   "alt": [
+    "Kerry",
+    "Castellabate"
+   ]
+  },
+  "text": "Assistant told a focus group found her arms a little un-TV brings a lawyer friend to a funeral in case entry is an issue.",
+  "why": "Arms = after her ATN anchor audition Greg passes on the focus group: 'the arms aren't right, you know, or they're a little un-TV.' Funeral = arriving at Logan's funeral: 'my friend, who's a lawyer 'cause I thought that there might be an issue in terms of entry.'",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "c-colin",
+  "who": {
+   "a": "Colin Stiles",
+   "alt": [
+    "Colin",
+    "Stiles"
+   ]
+  },
+  "text": "Bodyguard who pins his employer's great-nephew in the street later goes through that young man's date's phone because she posted on social media.",
+  "why": "Pins = Greg, arriving uninvited at the 80th birthday, is grabbed by Colin in the street ('I'm Marianne's Greg'). Phone = at Logan's last birthday party Colin prepares to search Bridget's phone: 'She posted to social media.'",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "c-jess",
+  "who": {
+   "a": "Jess Jordan",
+   "alt": [
+    "Jess",
+    "Jordan"
+   ]
+  },
+  "text": "Assistant relays a threat to grind her employer's bones to make bread, and is later asked to make sure a rabbit has water.",
+  "why": "Bones = after the press conference, Logan negotiates through her: 'He's going to grind up your bones to make his bread.' Rabbit = Kendall has bought Iverson a giant rabbit: 'Rabbit-cam, for the kids', then at the airport 'Just make sure the rabbit has water.' 'Yeah.'",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "c-rava",
+  "who": {
+   "a": "Rava Roy",
+   "alt": [
+    "Rava",
+    "Roy"
+   ]
+  },
+  "text": "Ex-wife teases that her new partner might leave cocaine on the children's tablets, and advises a man boasting of 120 push-ups to have a line.",
+  "why": "Tablets = deal day in the pilot: she hopes this one won't leave coke 'smeared all over the kids' iPads', then 'Kendall, I'm fucking with you.' Push-ups = before Shiv's wedding Kendall insists he is fine after 120 push-ups; Rava: 'Have a fuckin' line if you need one that badly.'",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "c-ewan",
+  "who": {
+   "a": "Ewan Roy",
+   "alt": [
+    "Ewan",
+    "Roy"
+   ]
+  },
+  "text": "Man who sees his brother's channels only where he goes for noodles once crossed out the bird sightings he doubted in his brother's boyhood log.",
+  "why": "Noodles = at Thanksgiving: 'I see them at the place I go for noodles... And I'm embarrassed.' Bird log = at the Dundee dinner Logan tells Greg 'I used to keep a log of the birds I'd see. Your grandpa would go through it and scrub out the ones he didn't believe I'd seen.'",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "c-rhea",
+  "who": {
+   "a": "Rhea Jarrell",
+   "alt": [
+    "Rhea",
+    "Jarrell"
+   ]
+  },
+  "text": "Chief executive asked for her resignation by one media family is named to run its rival, thanked for planning a wonderful funeral, and never starts.",
+  "why": "Resignation = at the Argestes conference Nan Pierce: 'I would like your resignation.' Funeral = at Logan's 50-years dinner in Dundee Kendall's toast: 'Shout out to Rhea for planning a wonderful funeral. I mean, memorial.' Named = Logan appoints her CEO before the Senate hearing; on the yacht 'Rhea's out' and 'Rhea isn't coming in.'",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "c-caroline",
+  "who": {
+   "a": "Caroline Collingwood",
+   "alt": [
+    "Caroline",
+    "Collingwood",
+    "Lady Caroline",
+    "Mother"
+   ]
+  },
+  "text": "Mother recalls a young relative looked like a misshapen egg at birth, serves pigeon full of lead shot, and finds eyes revolting.",
+  "why": "Egg = greeting Greg at Shiv's wedding: 'You're Greg the Egg! When you were born you looked like a little misshapen egg.' Pigeon = the Dodds-visit trip to England: 'There's quite a lot of shot in the pigeon, so mind how you go.' Eyes = the day after the funeral: 'There's something about eyes... blobs of jelly rolling around in your head.'",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "c-lawrence",
+  "who": {
+   "a": "Lawrence Yee",
+   "alt": [
+    "Lawrence",
+    "Yee"
+   ]
+  },
+  "text": "Founder whose company keeps a beehive upstairs sells it to people he called bloated dinosaurs, then watches them dismiss the staff.",
+  "why": "Dinosaurs = in the pilot he throws Kendall out as 'a bunch of bloated dinosaurs', then accepts the 140 offer. Beehive = 'they have their own beehive upstairs.' Dismissal = Kendall guts Vaulter on Logan's orders while Lawrence protests: 'Because your dad told you to?'",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "c-peter",
+  "who": {
+   "a": "Peter Munion",
+   "alt": [
+    "Peter",
+    "Munion",
+    "Peter Munion"
+   ]
+  },
+  "text": "Groom who lost his flat over a salmon-smoking business; his wife freezes the ends of the loaf, which he does not like.",
+  "why": "Flat = before his wedding to Caroline in Tuscany she explains he had 'a bit of bad luck with a salmon-smoking business and he lost his place in Pimlico.' Loaf ends = in the finale: 'Peter doesn't like the knobbies, so I freeze them... The loaf ends.'",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "c-mencken",
+  "who": {
+   "a": "Jeryd Mencken",
+   "alt": [
+    "Mencken",
+    "Jeryd",
+    "Jeryd Mencken"
+   ]
+  },
+  "text": "Politician willing to borrow from a saint, a dictator or a fictional taxi driver sends an election-night text reading eggplant, eggplant, flag.",
+  "why": "Borrow = in Logan's bathroom at the Virginia conference Roman asks about fascism: 'St. Augustine, Thomas Aquinas, Schumacher. I'll borrow from anyone... if Franco or H or Travis Bickle had a good pitch.' Text = election night, Roman: 'I have got eggplant, eggplant, flag from Mencken.'",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "c-comfry",
+  "who": {
+   "a": "Comfry Pellits",
+   "alt": [
+    "Comfry",
+    "Comfrey",
+    "Pellits"
+   ]
+  },
+  "text": "Publicist with cartoon-hero lunchboxes to resell from her apartment is asked for a jetpack exit through a ceiling that takes 48 hours to retract.",
+  "why": "At Kendall's fortieth she tells Greg she has 'all these He-Man lunchboxes in my apartment, and I have to resell them on eBay', and she is 'working on a jetpack for him to leave through the retractable ceiling that takes 48 hours to move.'",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "c-gil",
+  "who": {
+   "a": "Gil Eavis",
+   "alt": [
+    "Gil",
+    "Eavis",
+    "Senator Eavis"
+   ]
+  },
+  "text": "Senator who spells out the pun in a dead man's nickname at a hearing, and on election night texts four smileys.",
+  "why": "Hearing = at the Senate hearing on the cruise scandal he spells out 'Mo Lester. Molester.' Smileys = on election night Roman reports 'I got four smileys from Gil.'",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "c-alon",
+  "who": {
+   "a": "Alon Parfit",
+   "alt": [
+    "Alon",
+    "Parfit",
+    "the therapist",
+    "Dr. Parfit"
+   ]
+  },
+  "text": "Consultant recommended for recent work with a sultan opens with a poem he calls a prayer, then smashes his teeth in a shallow pool.",
+  "why": "At Connor's ranch Gerri sells him: 'He just worked with the Sultan of Brunei.' He opens with 'a little prayer' (Larkin's This Be The Verse). Goaded with chants of 'Jump', he dives into the shallow end: 'He smashed his teeth out in the pool.'",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "c-mondale",
+  "who": {
+   "a": "Mondale",
+   "alt": [
+    "Mondale",
+    "the dog"
+   ]
+  },
+  "text": "Pet whose good-luck wishes are voiced by its owner, whose hips excuse a couple from dinner, and who stops recognising the wife's scent.",
+  "why": "Good luck = on Tom's first day at corporate Tom supplies the dog's replies: 'Good luck, Tom!' 'Hope it goes well!' Hips = Tom and Shiv leave the Pierce dinner over the dog: 'We think it's arthritis. His hips.' Scent = at the start of season four Tom tells Shiv he no longer recognises her scent.",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "c-andrew-dodds",
+  "who": {
+   "a": "Andrew Dodds",
+   "alt": [
+    "Andrew",
+    "Dodds",
+    "the waiter",
+    "Andrew Dodds"
+   ]
+  },
+  "text": "Waiter sent home with a full shift's pay and a sweetener jokes about keeping a guest in a cow shed with a corrugated iron roof.",
+  "why": "At Shiv's wedding Logan has him thrown out for spilling a drink; he tells Kendall he was paid for the whole shift 'And a sweetener.' Driving, he jokes about kidnapping Kendall: a cow shed that's 'only got a corrugated iron roof, so it's gonna be fuckin' cold.' Moments later the car goes into the water.",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "c-bill",
+  "who": {
+   "a": "Bill Lockhart",
+   "alt": [
+    "Bill",
+    "Lockhart",
+    "Bill Lockhart"
+   ]
+  },
+  "text": "Retiree prints a typed file so nothing is in his handwriting, then cheers on former colleagues who have just agreed to give him up.",
+  "why": "Handwriting = at his retirement before the charity ball he air-gaps the computer: 'I'm gonna create a Word document for you, and then I'm gonna print it, because I don't want anything with my handwriting on it.' Cheer = after Logan's team decides to give up Bill for the cover-up, he turns up at the Senate hearing: 'I'm rootin' for ya out there!'",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "c-oskar",
+  "who": {
+   "a": "Oskar Guðjohnsen",
+   "alt": [
+    "Oskar",
+    "Gudjohnsen",
+    "Guðjohnsen"
+   ]
+  },
+  "text": "Deputy answers his boss's phone, chants visiting executives into a sauna, and arranges a photograph by calling out three musketeers.",
+  "why": "Phone = at the wake he picks up 'on Lukas's phone'. Sauna = at the Norway retreat: 'All right, it's time! Time for sauna.' Photo = in the finale's signing photos: 'Three musketeers.'",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "c-ebba",
+  "who": {
+   "a": "Ebba",
+   "alt": [
+    "Ebba"
+   ]
+  },
+  "text": "Communications chief introduced by her boss as an estrogen air freshener; a visitor offers to fire her for him, so she leaks the subscriber numbers.",
+  "why": "Air freshener = Matsson introduces his head of comms to Shiv at the Norway retreat. Fire = at the election-eve party Greg offers to fire her on the spot ('It's not the attitude of the employee that we want'); she walks out and tells Kendall and Roman the India subscriber numbers are inflated.",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "c-darwin",
+  "who": {
+   "a": "Darwin Perry",
+   "alt": [
+    "Darwin",
+    "Perry"
+   ]
+  },
+  "text": "Election-night statistician gets wasabi in his eyes, which a colleague rinses with lemon sparkling water, insisting it is natural, before a state is called.",
+  "why": "On election night the bodega-sushi wasabi gets into Darwin's eyes; Greg rinses them with La Croix ('No, it's natural! Like, medical!'), Tom: 'That's lemon!', Darwin: 'It's just a hint of lemon.' Then: 'Darwin? You good to call it?'",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "c-jonah",
+  "who": {
+   "a": "Jonah",
+   "alt": [
+    "Jonah"
+   ]
+  },
+  "text": "Junior news employee serves as his boss's footstool after losing a bet; a senator later asks the boss about the practice under oath.",
+  "why": "During the Ravenhead vetting episode Jonah lies under Tom's feet: 'We had a bet, Jonah lost.' At the Senate hearing Tom is asked whether he has ever 'used another human being as a footstool'.",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "c-bridget",
+  "who": {
+   "a": "Bridget",
+   "alt": [
+    "Bridget"
+   ]
+  },
+  "text": "Plus-one asks a man in his eighties for a selfie, adds 'Ka-ching, am I right?', and has her phone searched by his bodyguard for posting.",
+  "why": "Greg's date at Logan's last birthday party: 'I just asked Logan for a selfie... And I was, like, \"Ka-ching. Am I right?\"' Colin then goes through her phone: 'She posted to social media.'",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "c-grace",
+  "who": {
+   "a": "Grace",
+   "alt": [
+    "Grace"
+   ]
+  },
+  "text": "Woman told by her boyfriend to give a waiter her number later consoles his sister over a race the sister's candidate had won.",
+  "why": "Number = at the charity-ball dinner Roman: 'Grace, would you like to give this man your number?' Race = at Thanksgiving: 'So sorry to hear about your woman, Shiv' (Joyce had won). Roman dumps her the same day for liking his studio's turkey film.",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "c-mo",
+  "who": {
+   "a": "Mo (Lester McClintock)",
+   "alt": [
+    "Mo",
+    "Lester",
+    "Lester McClintock",
+    "Uncle Mo",
+    "McClintock",
+    "Mo Lester"
+   ]
+  },
+  "text": "Hospice patient whose old boss asks to be reminded in a week or two; his eulogy confirms he was a man and lived seventy-eight years.",
+  "why": "Hospice = at Logan's check-up he hears Mo has a week or two to live: 'Nah, remind me in a week or two.' Eulogy = at the funeral during Roman's training: 'when a man dies, it is sad... Lester was alive for 78 years. But no more.'",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "c-iverson",
+  "who": {
+   "a": "Iverson Roy",
+   "alt": [
+    "Iverson"
+   ]
+  },
+  "text": "Boy tells his grandfather he lost a memory game and is grabbed for it; given a giant rabbit, he looks up the world's biggest carrot.",
+  "why": "Memory game = Thanksgiving: 'You lost, Grandpa. You lose', Logan grabs him, Kendall: 'take your hands off him.' Rabbit = Kendall: 'I just bought him a fucking giant rabbit. So, now he's, like, Googling where he can buy the world's biggest carrot.'",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "c-marianne",
+  "who": {
+   "a": "Marianne Hirsch",
+   "alt": [
+    "Marianne",
+    "Greg's mom",
+    "Greg's mother"
+   ]
+  },
+  "text": "Mother whose son guaranteed her gold card panic-buys smoothie blenders and gold coins after a press conference; he cancels the card.",
+  "why": "After Kendall's press conference Greg explains to Comfry: 'Cancelling my mom's credit card... I guaranteed her gold card... she's over here panic buying NutriBullets and buying a lot of Krugerrands... And she never even drinks the smoothies.'",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "c-ravenhead",
+  "who": {
+   "a": "Mark Ravenhead",
+   "alt": [
+    "Ravenhead",
+    "Mark",
+    "Mark Ravenhead"
+   ]
+  },
+  "text": "Broadcaster married, by coincidence, in a chapel below a dictator's mountain retreat, has read a certain book a couple of times, or skimmed it.",
+  "why": "In the protest episode it emerges he married in a chapel below the Eagle's Nest; 'His agent assures me that it was a coincidence, they were on vacation.' Vetted by Tom, he says he has read Mein Kampf 'a couple of times', then 'I skimmed it.'",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "c-sandi",
+  "who": {
+   "a": "Sandi Furness",
+   "alt": [
+    "Sandi",
+    "Furness"
+   ]
+  },
+  "text": "Daughter negotiating for her father wants a veto over any family member becoming chief executive, and is told apart as the one who can talk.",
+  "why": "At the shareholder-meeting negotiation Sandi demands the veto ('And veto right'), which the Roys refuse. When a call is announced as Sandi, Connor asks 'Which one?' 'The one who can talk.'",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "c-lisa",
+  "who": {
+   "a": "Lisa Arthur",
+   "alt": [
+    "Lisa",
+    "Arthur",
+    "Lisa Arthur"
+   ]
+  },
+  "text": "Lawyer turns down a woman and takes on her brother, who calls himself her puppet and later has her described as toxic.",
+  "why": "After the press conference Lisa tells Shiv 'I am unavailable to help you' and takes Kendall, who says 'I am your puppet.' After the DOJ interview Kendall tells Comfry 'Lisa's out. Turns out she's a toxic person.'",
+  "level": 3
+ }
+]

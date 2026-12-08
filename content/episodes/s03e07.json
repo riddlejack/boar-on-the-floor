@@ -1,0 +1,1672 @@
+{
+ "ep": "s03e07",
+ "title": "Too Much Birthday",
+ "body": {
+  "start": 1,
+  "end": 2153
+ },
+ "facts": [
+  {
+   "id": "s03e07-f01",
+   "scene": "Cold open: Kendall's rehearsal",
+   "cat": "culture",
+   "niche": 2,
+   "plain": "Which Billy Joel song does Kendall rehearse in the cold open and plan to sing at his party?",
+   "oblique": "Kendall rehearses a ballad by the Piano Man for his party, a number he later abandons. Which song?",
+   "cryptic": "In the episode after \"What It Takes\", the eldest son rehearses a Billy Joel song for a performance he later calls 'master's degree hokum'. Which song?",
+   "answers": [
+    {
+     "a": "Honesty",
+     "alt": [
+      "Honesty by Billy Joel"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The plan, as he describes it when pulling it: 'dressed in a tuxedo, nailed to a cross, singing \"Honesty\" by Billy Joel'. The stage hand's joke: 'You ready to crucify Billy Joel?'",
+   "ev": "singing \"Honesty\" by Billy Joel?"
+  },
+  {
+   "id": "s03e07-f02",
+   "scene": "Cold open: Kendall's rehearsal",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Rehearsing his birthday performance, Kendall says he can accommodate anything because he has gone what?",
+   "oblique": "Planning to 'go nut-nut' at his own party, Kendall says second-guessing would make it collapse, because he has become what?",
+   "cryptic": "Rehearsing his song for his fortieth, the eldest son says he can accommodate anything and that second-guessing would make it collapse, because he has 'gone' what?",
+   "answers": [
+    {
+     "a": "Anti-fragile",
+     "alt": [
+      "antifragile",
+      "anti fragile"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Just fucking go nut-nut. Pure excess, full bore... I've gone anti-fragile. I can accommodate anything. If I start second guessing, it collapses.\" Then into the mic: \"This is the full fucking thing!\"",
+   "ev": "No, it's like I've gone anti-fragile."
+  },
+  {
+   "id": "s03e07-f03",
+   "scene": "Morning: the GoJo prep",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "After Tom breaks up Shiv and Roman's bickering with a pep talk about helping Logan make the deal, what film hero is he sarcastically called?",
+   "oblique": "When Shiv's husband rallies the squabbling siblings to go help their father land GoJo, he gets mocked with the name of which Mel Gibson character?",
+   "cryptic": "A son-in-law urges two bickering siblings to go help their father make a deal, and is mocked as which Scottish freedom fighter from the movies?",
+   "answers": [
+    {
+     "a": "Braveheart",
+     "alt": [
+      "William Wallace"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Nice rally call, Braveheart.\" Tom: \"I try, I try.\" Roman had stayed up all night 'with my assholes' on integration benefits and deal detail.",
+   "ev": "Nice rally call, Braveheart."
+  },
+  {
+   "id": "s03e07-f04",
+   "scene": "Morning: the GoJo prep",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Asked whether he's going tonight, what two-word name is used for Kendall's birthday party?",
+   "oblique": "In the morning, Kendall's birthday bash is referred to by a two-word nickname. What is it?",
+   "cryptic": "In the episode after \"What It Takes\", the morning before the eldest son's fortieth, his party is mocked with a two-word name. What is it?",
+   "answers": [
+    {
+     "a": "Ken Fest",
+     "alt": [
+      "Kenfest",
+      "Ken-Fest"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'I wouldn't think so... if Matsson does, maybe for follow up?' The predictions: 'Your brother in a porta-potty rolling down a hill' and 'pure rubbernecking'.",
+   "ev": "And you're going tonight? -Ken Fest?"
+  },
+  {
+   "id": "s03e07-f05",
+   "scene": "Morning: Logan's office",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Shiv complains Logan is having a midlife crisis aged 80. How many years younger than him does she say his assistant is?",
+   "oblique": "Watching their father with his young assistant, Shiv says he's sleeping with someone how many years his junior?",
+   "cryptic": "A daughter complains her father is having a midlife crisis at 80, sleeping with an assistant how many years younger than him?",
+   "answers": [
+    {
+     "a": "50",
+     "alt": [
+      "fifty",
+      "50 years"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman's reply: 'It's not a crisis. That's normal. It's the opposite of a crisis. We should all be so fucking lucky.'",
+   "ev": "an assistant who's 50 years younger than him"
+  },
+  {
+   "id": "s03e07-f06",
+   "scene": "Morning: Logan's office",
+   "cat": "line",
+   "niche": 5,
+   "plain": "Explaining why the champagne is out, how does Gerri describe the first signal from her DOJ contacts: 'We've had a' what?",
+   "oblique": "Breaking the news that the DOJ thinks Kendall overpromised, the company's general counsel says 'We've had a' what?",
+   "cryptic": "The morning of the eldest son's fortieth, the company's general counsel explains the champagne: 'We've had a' what, from the Justice Department?",
+   "answers": [
+    {
+     "a": "Vibration",
+     "alt": [
+      "a vibration"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The word from DOJ: 'perhaps some men were terribly naughty back in the day, but nothing systemic, nothing sanctioned. It's going to be a number. Nothing custodial. For anyone.'",
+   "ev": "We've had a vibration."
+  },
+  {
+   "id": "s03e07-f07",
+   "scene": "Morning: Logan's office",
+   "cat": "name",
+   "niche": 5,
+   "plain": "When Gerri says she's been speaking to a contact with connections at DOJ, whose name does someone suggest?",
+   "oblique": "The general counsel's source at the Justice Department is left unnamed, but someone guesses at a first name. Which?",
+   "cryptic": "Asked about a contact with connections at the Justice Department, someone in the patriarch's office guesses a first name. What is it?",
+   "answers": [
+    {
+     "a": "Laurie",
+     "alt": [
+      "Lori",
+      "Laurie's"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"-with connections at DOJ. -Laurie?\" The answer is a deflection: 'Well, we have a number of friends.'",
+   "ev": "with connections at DOJ. -Laurie?"
+  },
+  {
+   "id": "s03e07-f08",
+   "scene": "Morning: Logan's office",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "As the toasts to justice flow, which song lyric is sung out just before a dash 'to the little boy's room'?",
+   "oblique": "Celebrating that 'nothing custodial' is coming, someone asks to be topped up and belts out a line from which song?",
+   "cryptic": "Told no one will go to prison, a celebrant asks for a top-up and sings a line from which country-folk hit before heading to the bathroom?",
+   "answers": [
+    {
+     "a": "Take Me Home, Country Roads",
+     "alt": [
+      "Country Roads",
+      "Take Me Home Country Roads"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Top me up, why don't ya? Take me home, country roads! Just gonna run to the little boy's room.\" The captions do not label the speaker; the next scene is Tom bursting into Greg's stall.",
+   "ev": "Take me home, country roads!"
+  },
+  {
+   "id": "s03e07-f09",
+   "scene": "Tom finds Greg in the bathroom",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Squeezing into Greg's bathroom stall, what does Tom call the pair of them now that they're free?",
+   "oblique": "Celebrating in a bathroom stall that 'no one is going to jail', Tom gives himself and Greg a collective name. What is it?",
+   "cryptic": "A man squeezes into a colleague's bathroom stall to scream that no one is going to jail, giving the pair of them a collective name. What is it?",
+   "answers": [
+    {
+     "a": "The Waystar Two",
+     "alt": [
+      "Waystar Two",
+      "Waystar 2"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Hey, scooch over a little bit, buddy.\" Then: \"Gerri spoke to the DOJ and the Waystar Two are free.\" Greg: \"Okay. Is it real?\"",
+   "ev": "the Waystar Two are free"
+  },
+  {
+   "id": "s03e07-f10",
+   "scene": "Kendall's party prep: the RSVPs",
+   "cat": "number",
+   "niche": 5,
+   "plain": "Checking his RSVPs, Kendall is told what percentage of his A-list are yeses, and what percentage are maybes?",
+   "oblique": "Before the party, Kendall's events team gives him the A-list response rate as two percentages. What are they?",
+   "cryptic": "Hours before his fortieth, the host is given the A-list response as two percentages: yeses and maybes. Give both.",
+   "answers": [
+    {
+     "a": "80",
+     "alt": [
+      "80 percent",
+      "80%",
+      "eighty"
+     ]
+    },
+    {
+     "a": "15",
+     "alt": [
+      "15 percent",
+      "15%",
+      "fifteen"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I think about 80 percent of your A-list is yeses and 15 percent are maybes.\" Kendall: \"Well, maybes are nos, let's not live in a dream world.\"",
+   "ev": "about 80 percent of your A-list is yeses"
+  },
+  {
+   "id": "s03e07-f11",
+   "scene": "Logan's office: Matsson snubs the meeting",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Instead of coming to meet Logan himself, what has Matsson sent, according to the message Logan gets?",
+   "oblique": "The GoJo founder doesn't show up for his meeting with Logan. What is he said to have sent instead?",
+   "cryptic": "A Scandinavian founder skips his meeting with an ageing media mogul and sends his CFO and a team instead. What are they called in the message the mogul receives?",
+   "answers": [
+    {
+     "a": "Sherpas",
+     "alt": [
+      "Sherpa"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Logan: \"It's off. Tell these kids to fuck off. Meeting cancelled.\" Then: 'He's going to this fucking party, isn't he? ... Getting his nails done, asshole whitened?'",
+   "ev": "He's sent Sherpas. He's not coming."
+  },
+  {
+   "id": "s03e07-f12",
+   "scene": "Logan's office: Matsson snubs the meeting",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Making the case for courting Matsson, someone warns this could be the last chance to avoid which graveyard?",
+   "oblique": "Pushing Logan to court the GoJo founder after his snub, one of the room says this could be their last chance to avoid what kind of graveyard?",
+   "cryptic": "After a tech founder snubs a meeting, the media mogul is told this could be his last chance to avoid which graveyard?",
+   "answers": [
+    {
+     "a": "The legacy media graveyard",
+     "alt": [
+      "legacy media graveyard",
+      "legacy media"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Logan's counter: 'We have other options.' The other option, it turns out, is Pierce again.",
+   "ev": "the legacy media graveyard"
+  },
+  {
+   "id": "s03e07-f13",
+   "scene": "Logan's office: Matsson snubs the meeting",
+   "cat": "name",
+   "niche": 3,
+   "plain": "With GoJo wobbling, Frank is said to have reached out to whom about Pierce?",
+   "oblique": "As a backup to GoJo, Logan's longest-serving lieutenant has reopened talks with the matriarch of the family whose company the Roys failed to buy in season two. Name her.",
+   "cryptic": "As a tech deal wobbles, the patriarch's oldest lieutenant is said to have reopened talks with the matriarch of a liberal news dynasty. Name her by first name.",
+   "answers": [
+    {
+     "a": "Nan",
+     "alt": [
+      "Nan Pierce"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Frank's reached out to Nan about Pierce.\" Shiv: \"What? Seriously? We're going after Pierce again?\" Logan: \"It's exciting.\"",
+   "ev": "Frank's reached out to Nan about Pierce."
+  },
+  {
+   "id": "s03e07-f14",
+   "scene": "Logan's office: Matsson snubs the meeting",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Arguing GoJo is their only window, one of Logan's children warns they'll end up as a pilot fish nibbling leftovers from whose teeth?",
+   "oblique": "Pushing the GoJo deal, one of the siblings warns that otherwise the company will be a pilot fish nibbling leftovers from which tech billionaire's teeth?",
+   "cryptic": "Arguing for a streaming acquisition, a sibling warns that without it the company will be a pilot fish nibbling leftovers from which tech titan's teeth?",
+   "answers": [
+    {
+     "a": "Bezos",
+     "alt": [
+      "Jeff Bezos"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The pitch: GoJo gets them 'into streaming... sports betting... social media.' Kerry's view of Matsson: 'He thinks he's a genius. He's made one good piece of tech. Fuck him.'",
+   "ev": "nibbling leftovers from Bezos's fucking teeth"
+  },
+  {
+   "id": "s03e07-f15",
+   "scene": "Arrival at the party",
+   "cat": "object",
+   "niche": 4,
+   "plain": "Guests at Kendall's party are asked to hand in their coats and what else, because 'Kendall would like his present to be everyone being present'?",
+   "oblique": "At the door of Kendall's fortieth, greeters collect coats and one other thing so that everyone will be 'present'. What?",
+   "cryptic": "At the door of a fortieth birthday, guests are asked to surrender their coats and one other item, because the host's present is everyone being present. What item?",
+   "answers": [
+    {
+     "a": "Phones",
+     "alt": [
+      "their phones",
+      "phone",
+      "mobile phones",
+      "cell phones"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Tom: 'Yeah, you're gonna have to tase us.' Connor: 'I will remain coated, thank you, as is my right.'",
+   "ev": "hand in their coats and phones"
+  },
+  {
+   "id": "s03e07-f16",
+   "scene": "Arrival at the party",
+   "cat": "deed",
+   "niche": 4,
+   "plain": "Connor first blames his injury on 'ranch stuff'. How does he say he actually got hurt?",
+   "oblique": "Connor turns up to his brother's party injured after sharing a Cognac with Maxim over polling results. What was he doing when he slipped?",
+   "cryptic": "A presidential hopeful arrives at his brother's fortieth injured, having slipped after celebrating some polling results with a Cognac. Doing what?",
+   "answers": [
+    {
+     "a": "An Irish jig",
+     "alt": [
+      "Irish jig",
+      "a jig",
+      "jig",
+      "dancing an Irish jig",
+      "doing a little Irish jig"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Don't say, 'had a fall,' that sounds like I'm 89.\" Roman: 'Okay, ranch stuff... Got it. Real cowboy.'",
+   "ev": "slipped doing a little Irish jig"
+  },
+  {
+   "id": "s03e07-f17",
+   "scene": "Arrival at the party",
+   "cat": "name",
+   "niche": 4,
+   "plain": "Roman is asked where his girlfriend is: 'busy' again. What short name is she called?",
+   "oblique": "At the party, Roman's absent girlfriend is asked after by a pet name. What is it?",
+   "cryptic": "Arriving at his brother's party alone, the youngest son is asked where his girlfriend is and whether he killed her. What short name is she called?",
+   "answers": [
+    {
+     "a": "Tabs",
+     "alt": [
+      "Tabitha"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"So, where's Tabs? She busy?\" \"Yeah.\" \"Again? Did you kill her?\" Roman: 'She's just a bit boring is all.'",
+   "ev": "So, where's Tabs? She busy?"
+  },
+  {
+   "id": "s03e07-f18",
+   "scene": "Tom and Greg at the party",
+   "cat": "name",
+   "niche": 4,
+   "plain": "Teasing Greg about his crush on Comfry, Tom uses Greg's full name. What is Greg's middle name?",
+   "oblique": "When Greg asks after Kendall's publicist, Tom spots the crush and addresses him by his full three-part name. What is the middle name?",
+   "cryptic": "At a fortieth birthday, a man teases a younger relative about a crush on the host's publicist, using his full three-part name. What is the middle name?",
+   "answers": [
+    {
+     "a": "John",
+     "alt": [
+      "Gregory John Hirsch"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Gregory John Hirsch. You got a crush?\" Earlier, Greg introduces himself to Tom as 'Gregory Hirsch, uh, not going to prison.'",
+   "ev": "Gregory John Hirsch."
+  },
+  {
+   "id": "s03e07-f19",
+   "scene": "Tom and Greg at the party",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Tom says Greg asking out Comfry would be like a haunted scarecrow asking out whom?",
+   "oblique": "Warning Greg that Kendall's publicist is out of his league, Tom compares it to a haunted scarecrow asking out which First Lady?",
+   "cryptic": "Told a lanky young man fancies the host's publicist, his mentor says it's like a haunted scarecrow asking out which famously glamorous widow?",
+   "answers": [
+    {
+     "a": "Jackie Onassis",
+     "alt": [
+      "Jackie O",
+      "Jacqueline Kennedy Onassis",
+      "Jackie Kennedy",
+      "Onassis"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"It's a suicide mission... She's a goddess. And you're a nine-foot Cro-Magnon man.\" Greg's planned line: \"You're like a fascinating book I'd like to crack open.\"",
+   "ev": "a haunted scarecrow asking out Jackie Onassis"
+  },
+  {
+   "id": "s03e07-f20",
+   "scene": "Tom and Greg at the party",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Asked by Greg how he got Shiv, Tom claims his manhood is the size of what?",
+   "oblique": "Challenged on how he landed a woman 'out of his league', Tom boasts he has a dick the size of what, and fucks like a bullet train?",
+   "cryptic": "Asked how he landed his wife, a man boasts that he fucks like a bullet train and is endowed like what tree?",
+   "answers": [
+    {
+     "a": "A red sequoia",
+     "alt": [
+      "red sequoia",
+      "sequoia",
+      "a sequoia",
+      "redwood"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I got a dick the size of a red sequoia and I fuck like a bullet train. Okay? Satisfied?\" Greg: \"Prove it.\"",
+   "ev": "a dick the size of a red sequoia"
+  },
+  {
+   "id": "s03e07-f21",
+   "scene": "The VIP room",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Kendall teases Roman for not bringing a card. Roman says he couldn't find one that said both 'Happy Birthday' and what?",
+   "oblique": "Roman explains turning up to his brother's fortieth without a card: he couldn't find one that combined birthday wishes with which other greeting?",
+   "cryptic": "Chided for bringing no card to his brother's fortieth, the youngest son says he couldn't find one that combined 'Happy Birthday' with which other greeting?",
+   "answers": [
+    {
+     "a": "Get Well Soon",
+     "alt": [
+      "get well"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Kendall: 'You normally write me such lovely letters.' Roman's earlier welcome: 'I heard this was going to be a five-dimensional catastrophe and I want to watch you crash and burn.'",
+   "ev": "both \"Happy Birthday\" and \"Get Well Soon.\""
+  },
+  {
+   "id": "s03e07-f22",
+   "scene": "The VIP room",
+   "cat": "object",
+   "niche": 4,
+   "plain": "Handing over Logan's envelope, what does Roman joke the gift from him and Dad is: Kendall's baby teeth and what?",
+   "oblique": "Roman passes his brother an envelope from their father and jokes it contains his baby teeth and what?",
+   "cryptic": "A brother hands over an envelope from their father on the birthday boy's fortieth, joking that it holds his baby teeth and what?",
+   "answers": [
+    {
+     "a": "An iTunes gift card",
+     "alt": [
+      "iTunes gift card",
+      "iTunes card",
+      "an iTunes card"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"It's, uh, your baby teeth and an iTunes gift card. It's nice.\" It is actually Logan's offer to buy Kendall out.",
+   "ev": "your baby teeth and an iTunes gift card"
+  },
+  {
+   "id": "s03e07-f23",
+   "scene": "Kendall and Naomi",
+   "cat": "number",
+   "niche": 3,
+   "plain": "How much is Logan offering to buy Kendall out of his share in the company?",
+   "oblique": "Kendall tells Naomi his father's birthday 'present' is an offer to buy out his stake. For how much?",
+   "cryptic": "At his fortieth, the eldest son tells his girlfriend his father's 'Trojan mindfuck' of a present is an offer for his stake. How much?",
+   "answers": [
+    {
+     "a": "$2 billion",
+     "alt": [
+      "2 billion",
+      "two billion",
+      "2 bill",
+      "two bill",
+      "2bn",
+      "$2bn"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Two bill. But it's a mind game.\" Kendall: 'He's trying to slip a maggot in the candy apple.'",
+   "ev": "Two bill. But it's a mind game."
+  },
+  {
+   "id": "s03e07-f24",
+   "scene": "Kendall and Naomi",
+   "cat": "org",
+   "niche": 5,
+   "plain": "In his fantasy of taking Logan's money, Kendall names two 'illustrious newspapers' he'd buy. Which?",
+   "oblique": "Daydreaming about the buyout money, Kendall pictures buying a Canadian paper and a Californian one to print a front page of his father 'eating dog dick every day for a year'. Name both papers.",
+   "cryptic": "Daydreaming about taking his father's money, a man pictures buying two newspapers, one Canadian and one Californian, for a year of insulting front pages. Name both.",
+   "answers": [
+    {
+     "a": "The Globe and Mail",
+     "alt": [
+      "Globe and Mail",
+      "Globe & Mail"
+     ]
+    },
+    {
+     "a": "LA Times",
+     "alt": [
+      "Los Angeles Times",
+      "the LA Times",
+      "L.A. Times"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Also on the list: 'a diamond the size of the Ritz-Carlton'.",
+   "ev": "the Globe and Mail, the LA Times"
+  },
+  {
+   "id": "s03e07-f25",
+   "scene": "Kendall and Naomi",
+   "cat": "place",
+   "niche": 4,
+   "plain": "In Kendall's fantasy of taking the buyout, where are he and Naomi living, smoking hash and learning to turn a lathe?",
+   "oblique": "Kendall's sarcastic version of a life after cashing out puts him and his girlfriend in which North African city?",
+   "cryptic": "Mocking the idea of cashing out, a man imagines himself with his girlfriend in a North African city, smoking hash and learning to turn a lathe. Which city?",
+   "answers": [
+    {
+     "a": "Marrakesh",
+     "alt": [
+      "Marrakech",
+      "Marrakesh, Morocco"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"And we're living in Marrakesh and I'm fucking you and smoking hash and learning how to turn a lathe?\"",
+   "ev": "And we're living in Marrakesh"
+  },
+  {
+   "id": "s03e07-f26",
+   "scene": "The treehouse door",
+   "cat": "object",
+   "niche": 4,
+   "plain": "Barring his siblings from his treehouse, Kendall claims it is made from which famous tree?",
+   "oblique": "Calling himself 'a defender of liberal democracy', Kendall claims his rebuilt childhood treehouse is made from which tree of American legend?",
+   "cryptic": "Barring his siblings from his rebuilt childhood treehouse, a man calls himself a defender of liberal democracy and claims the timber comes from which legendary tree?",
+   "answers": [
+    {
+     "a": "George Washington's cherry tree",
+     "alt": [
+      "Washington's cherry tree",
+      "the cherry tree",
+      "cherry tree"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"You're a Nazi lover. And you're a Nazi lover. And I'm a defender of liberal democracy. And this here is made from George Washington's cherry tree.\" Roman: a 40-year-old who rebuilds his childhood treehouse 'should immediately go on the sex offender registry.'",
+   "ev": "from George Washington's cherry tree"
+  },
+  {
+   "id": "s03e07-f27",
+   "scene": "Kendall and Matsson in the treehouse",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Greeting Matsson in the treehouse, Kendall hails him as 'the Odin of' what?",
+   "oblique": "Welcoming the GoJo founder to his treehouse, Kendall calls him the Norse god of what?",
+   "cryptic": "Welcoming a Scandinavian tech founder to his treehouse, the host calls him 'my man, my myth, my monolith' and the Norse god of what?",
+   "answers": [
+    {
+     "a": "Codin'",
+     "alt": [
+      "coding",
+      "codin",
+      "the Odin of codin'"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"There he is. Lukas Matsson. The Odin of codin'. My man, my myth, my fucking monolith.\" Matsson: 'Do I look like I'm having a good time?'",
+   "ev": "Lukas Matsson. The Odin of codin'."
+  },
+  {
+   "id": "s03e07-f28",
+   "scene": "Kendall and Matsson in the treehouse",
+   "cat": "org",
+   "niche": 4,
+   "plain": "Kendall tells Matsson that Waystar buying GoJo makes as much sense as which company buying which?",
+   "oblique": "Kendall tells the GoJo founder his father's bid makes no sense, comparing it to a struggling rail operator buying an electric-car maker. Name both.",
+   "cryptic": "Trying to sour a tech founder on his father's bid, a man compares it to a national rail operator buying an electric-car maker. Name both companies.",
+   "answers": [
+    {
+     "a": "Amtrak",
+     "alt": []
+    },
+    {
+     "a": "Tesla",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Amtrak buys Tesla. I mean, if anything, you should buy him.\" Matsson: 'Well, I really appreciate your impartial read.'",
+   "ev": "Amtrak buys Tesla."
+  },
+  {
+   "id": "s03e07-f29",
+   "scene": "Kendall and Matsson in the treehouse",
+   "cat": "insult",
+   "niche": 5,
+   "plain": "Kendall warns Matsson that Logan has sent his siblings to schmooze him. What does he call them?",
+   "oblique": "Kendall describes his brother and sister to the GoJo founder as 'emissaries from the Grand Old Duke of Old' and as Logan's what?",
+   "cryptic": "Warning a tech founder that his siblings are coming for him, a man calls them emissaries from 'the Grand Old Duke of Old' and their father's what?",
+   "answers": [
+    {
+     "a": "Winged dildos",
+     "alt": [
+      "his winged dildos",
+      "winged dildo"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Dad wants to buy you, so he sent his winged dildos to schmooze.\" Matsson: 'Even the look on my face is commercially sensitive.'",
+   "ev": "his winged dildos to schmooze"
+  },
+  {
+   "id": "s03e07-f30",
+   "scene": "Kendall and Matsson in the treehouse",
+   "cat": "name",
+   "niche": 4,
+   "plain": "Matsson asks for 'privacy, pussy, pasta'. Who does Kendall call over to help, describing him as a one-man dark web?",
+   "oblique": "When the GoJo founder asks for 'privacy, pussy, pasta', which member of Kendall's entourage is offered as 'a one-man dark web'?",
+   "cryptic": "When a tech founder asks for privacy, sex and pasta, the host summons a fixer he calls 'a one-man dark web'. Name him.",
+   "answers": [
+    {
+     "a": "Reece",
+     "alt": [
+      "Reese"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Like pussy, coke, wristwatches, fucking garganelli, he's like a one-man dark web. Yo, Reece! Reece, customer for your candy store, man. He's not a good guy. Enjoy.\"",
+   "ev": "Done. Reece can help you out."
+  },
+  {
+   "id": "s03e07-f31",
+   "scene": "Kendall and Rava",
+   "cat": "culture",
+   "niche": 3,
+   "plain": "What act of kids who do Wu-Tang covers has Kendall booked for his party?",
+   "oblique": "Trying to stop Rava leaving early, Kendall boasts of a children's covers act he's booked, 'better than it sounds'. What is it called?",
+   "cryptic": "At his fortieth, the host boasts to his ex-wife of a booked children's act that covers a Staten Island hip-hop group. What is it called?",
+   "answers": [
+    {
+     "a": "Tiny Wu-Tang Clan",
+     "alt": [
+      "Tiny Wu-Tang",
+      "the Tiny Wu-Tang Clan",
+      "Tiny Wu Tang Clan"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"These kids we found that do Wu-Tang covers. It's better than it sounds. Trust me.\" When he pulls his own set, he cancels them too: 'Tell 'em they've got it all ahead of them.'",
+   "ev": "And we got the Tiny Wu-Tang Clan."
+  },
+  {
+   "id": "s03e07-f32",
+   "scene": "Kendall and Rava",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Kendall mocks Rava's idea of a birthday: pasta alfredo, three glasses of Chablis, lights out by 11, and which two friends?",
+   "oblique": "Sneering at his ex-wife's idea of a quiet birthday, Kendall imagines her with two named friends and some pasta alfredo. Name the friends.",
+   "cryptic": "At his fortieth, a man mocks his ex-wife's idea of a birthday: pasta alfredo, three glasses of Chablis, lights out by 11, and two friends. Name them.",
+   "answers": [
+    {
+     "a": "Sarah",
+     "alt": [
+      "Sara"
+     ]
+    },
+    {
+     "a": "Orla",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Just Sarah and Orla and some, uh, some pasta alfredo? Three glasses of Chablis if you're feeling naughty, and lights out by 11?\" Rava: 'That actually sounds really nice to me.'",
+   "ev": "Just Sarah and Orla and some"
+  },
+  {
+   "id": "s03e07-f33",
+   "scene": "Kendall and Rava",
+   "cat": "name",
+   "niche": 4,
+   "plain": "Rava wants to leave Kendall's party early because her partner has an early start. What's his name?",
+   "oblique": "Kendall calls his ex-wife's new man 'a nice little poseable action figure'. What is the man's name?",
+   "cryptic": "At his fortieth, the host calls his ex-wife's new partner 'a nice little poseable action figure' and asks whether he has genitals. What is the partner's name?",
+   "answers": [
+    {
+     "a": "Gary",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Gary has, uh, an early start.\" Kendall: \"Okay. Gary's gotta be fresh for the big meet!\"",
+   "ev": "Gary has, uh, an early start."
+  },
+  {
+   "id": "s03e07-f34",
+   "scene": "Kendall and Rava",
+   "cat": "name",
+   "niche": 5,
+   "plain": "As Rava leaves, Kendall sends his love to her boyfriend, deliberately getting his name wrong. What name does he use?",
+   "oblique": "Parting from his ex-wife after she mentions the nanny being questioned, Kendall sends his love to her new man under the wrong name. Which name?",
+   "cryptic": "Parting from his ex-wife at his fortieth, a man sends his love to her new partner under a wrong name, and is corrected. What wrong name does he use?",
+   "answers": [
+    {
+     "a": "Kevin",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Give my love to Kevin.\" Rava, sighing: the correct name. She had just told him the firm's 'goons' were quizzing the nanny 'about how often you lose your temper with the kids.'",
+   "ev": "Give my love to Kevin."
+  },
+  {
+   "id": "s03e07-f35",
+   "scene": "Kendall and Rava",
+   "cat": "object",
+   "niche": 4,
+   "plain": "How does Rava describe the wrapping on the present the kids made for Kendall, which never reaches him?",
+   "oblique": "The present Kendall's children made him goes missing at the party. What animal is on its wrapping paper?",
+   "cryptic": "A man's children make him a present for his fortieth, which goes missing at the party. What animal is on its wrapping paper?",
+   "answers": [
+    {
+     "a": "Rabbits",
+     "alt": [
+      "rabbit",
+      "bunnies",
+      "bunny",
+      "rabbit wrapping paper"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"It had rabbit wrapping paper.\" Kendall to staff: 'Can we trace that gift, please? Priority one.' He later says it 'will be logged'.",
+   "ev": "It had rabbit wrapping paper."
+  },
+  {
+   "id": "s03e07-f36",
+   "scene": "Kendall and Greg",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "How does Kendall greet Greg when Greg asks for a moment just before Kendall's set?",
+   "oblique": "When the cousin who switched sides asks for a word at the party, Kendall greets him with what rhyming epithet?",
+   "cryptic": "At his fortieth, the host greets a lanky cousin who abandoned his cause with a rhyming two-word insult. What is it?",
+   "answers": [
+    {
+     "a": "The snitch bitch",
+     "alt": [
+      "snitch bitch"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Hey, Greg! The snitch bitch.\" Kendall goes on to call him 'the world's biggest fucking parasite. You're a human tapeworm.' Then: 'I'm kidding. ... Or am I?'",
+   "ev": "Hey, Greg! The snitch bitch."
+  },
+  {
+   "id": "s03e07-f37",
+   "scene": "Kendall and Greg",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Forbidding Greg to ask out Comfry, Kendall says he wants clean lines, and invokes which separation?",
+   "oblique": "Telling Greg his publicist is off limits because she works for him, Kendall cites 'clean lines' and which constitutional separation?",
+   "cryptic": "Forbidding a cousin from dating his publicist, a man invokes clean lines and a constitutional separation that would later become a season-four episode title. Which?",
+   "answers": [
+    {
+     "a": "Church and State",
+     "alt": [
+      "church & state",
+      "separation of church and state"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Too complicated. She works for me. Clean lines. Church and State, okay?\" Greg repeats it to Comfry later; she asks him out anyway.",
+   "ev": "Clean lines. Church and State, okay?"
+  },
+  {
+   "id": "s03e07-f38",
+   "scene": "Connor's coat",
+   "cat": "object",
+   "niche": 4,
+   "plain": "What does a staffer offer Connor in exchange for his coat, saying they're being handed out to prestige guests?",
+   "oblique": "Kendall wants Connor out of his coat. What does a staffer offer him as a 'complimentary' replacement?",
+   "cryptic": "A host who thinks a guest's coat is 'souring the vibe' sends staff to offer him what, supposedly handed out to prestige guests?",
+   "answers": [
+    {
+     "a": "A cashmere sweater",
+     "alt": [
+      "cashmere sweater",
+      "a sweater",
+      "sweater",
+      "cashmere"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Connor declines: 'I lost a Norwegian Wool in a fusion restaurant in Vancouver.' Willa: 'he's running to be the next President... so maybe you should show him some fucking respect.'",
+   "ev": "a complimentary cashmere sweater"
+  },
+  {
+   "id": "s03e07-f39",
+   "scene": "The VIP room",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Asking Kendall which business folks have come, a sibling names Stewy, Lukas Matsson and Lawrence. What surname is given for Lawrence?",
+   "oblique": "Kendall says it's time to build bridges, and the Vaulter founder is among the business guests asked about. What surname does he get?",
+   "cryptic": "Asked which business guests are at his fortieth, the host is checked on a hedge-fund friend, a Swedish founder and the man whose digital-media company the family bought and gutted. What surname is given for the last?",
+   "answers": [
+    {
+     "a": "Yee",
+     "alt": [
+      "Lawrence Yee"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Stewy? I mean, honestly, we could do with building some bridges. So, yeah, Lawrence Yee? Lukas Matsson?\" Kendall: 'Yeah, yeah. They're all here. Somewhere.'",
+   "ev": "So, yeah, Lawrence Yee? Lukas Matsson?"
+  },
+  {
+   "id": "s03e07-f40",
+   "scene": "Roman and Matsson",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Matsson asks Roman when Logan will die: less than a year, or more like how many years?",
+   "oblique": "The GoJo founder bluntly asks Roman about his father's health: are we talking less than a year, or more like how many?",
+   "cryptic": "A tech founder asks the youngest son when his father will die: less than a year, or more like how many years?",
+   "answers": [
+    {
+     "a": "Five",
+     "alt": [
+      "5",
+      "five years",
+      "5 years"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"'Cause if it's five, that's-- it's a long time.\" Roman: 'Go easy there, chief!' Matsson: 'I don't like the idea of a man hanging over me.'",
+   "ev": "less than a year, or it's more like five years?"
+  },
+  {
+   "id": "s03e07-f41",
+   "scene": "Roman and Matsson",
+   "cat": "org",
+   "niche": 3,
+   "plain": "Which Waystar streaming platform does Roman promise Matsson they'll burn after a GoJo deal?",
+   "oblique": "Selling Matsson on a merger, Roman offers to burn the codes and 'acid bath' the servers of which in-house streaming service?",
+   "cryptic": "Courting a tech founder, the youngest son offers to burn his own company's streaming platform, codes and servers. Name the platform.",
+   "answers": [
+    {
+     "a": "StarGo",
+     "alt": [
+      "Star Go",
+      "Stargo"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"And StarGo we burn, obviously.\" Matsson: 'Yes, please.' Roman: 'StarGo truly, truly is a piece of shit.'",
+   "ev": "and StarGo we burn, obviously."
+  },
+  {
+   "id": "s03e07-f42",
+   "scene": "Roman and Matsson",
+   "cat": "deed",
+   "niche": 3,
+   "plain": "While waiting for the StarGo landing page to load, what does Roman do to his phone to impress Matsson?",
+   "oblique": "Matsson can't do it near other men, so Roman does it alone, on the company's streaming app open on his phone. Do what?",
+   "cryptic": "To win over a tech founder, an executive opens his company's streaming app on his phone and does what to it while it loads?",
+   "answers": [
+    {
+     "a": "Pisses on it",
+     "alt": [
+      "piss on it",
+      "urinates on it",
+      "pees on it",
+      "pisses on the app",
+      "urinate on it",
+      "pee on it"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Why don't we just, like, take a big old piss on our app?\" Matsson: 'I can't piss near other men due to we don't know what reason.' The page is still loading at 'twenty-one, twenty-two'.",
+   "ev": "take a big old piss on our app"
+  },
+  {
+   "id": "s03e07-f43",
+   "scene": "Comfry and Greg",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Comfry says Kendall had her try to call which rock star 'to rescue the vibe'?",
+   "oblique": "After his set is pulled, Kendall's publicist is told to phone which New Jersey rock legend to rescue the party?",
+   "cryptic": "As a fortieth-birthday party sags, the host's publicist is told to call which New Jersey rock star 'to rescue the vibe'?",
+   "answers": [
+    {
+     "a": "Springsteen",
+     "alt": [
+      "Bruce Springsteen",
+      "Bruce"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "That got countermanded; next came a jetpack for him 'to leave through the retractable ceiling that takes 48 hours to move'.",
+   "ev": "Ken had me try to call Springsteen"
+  },
+  {
+   "id": "s03e07-f44",
+   "scene": "Comfry and Greg",
+   "cat": "object",
+   "niche": 4,
+   "plain": "Comfry spent a week sourcing '80s lunchboxes to serve canapés from. Which cartoon hero is on the ones now piled in her apartment?",
+   "oblique": "Kendall changed his mind about serving canapés from lunchboxes like the one he took to school, leaving his publicist to resell them on eBay. Which cartoon hero do they feature?",
+   "cryptic": "A host changes his mind about serving canapés from vintage lunchboxes, leaving his publicist with a stack to resell on eBay. Which 1980s cartoon hero is on them?",
+   "answers": [
+    {
+     "a": "He-Man",
+     "alt": [
+      "He Man",
+      "Heman"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"...and his office wants receipts. So if you wanna ask me out, then ask me out.\" Greg does; she says yes.",
+   "ev": "all these He-Man lunchboxes"
+  },
+  {
+   "id": "s03e07-f45",
+   "scene": "The compliment tunnel",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Walking the compliment tunnel with Greg, what does a complimenter say to Tom that he takes as sarcasm?",
+   "oblique": "In the party's compliment tunnel, a hired flatterer tells Shiv's husband something faintly religious, and he bristles. What?",
+   "cryptic": "Walking a corridor of paid flatterers at a fortieth, a man who has just learned he won't be prosecuted is told something that sounds like a prayer, and takes offence. What?",
+   "answers": [
+    {
+     "a": "You're so full of grace",
+     "alt": [
+      "full of grace",
+      "so full of grace"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Full of fucking what?\" Greg explains he's 'had a little cocaine'; Tom: 'Dude, don't say that... I'm a public figure who could one day run for high office or lead a Fortune 500.'",
+   "ev": "You're so full of grace."
+  },
+  {
+   "id": "s03e07-f46",
+   "scene": "Naomi's present",
+   "cat": "object",
+   "niche": 3,
+   "plain": "What present does Naomi give Kendall while he's hunting for his kids' lost gift?",
+   "oblique": "While he's searching for the missing present from his children, Kendall's girlfriend gives him her own gift, which he already owns one of. What is it?",
+   "cryptic": "At his fortieth, a man's girlfriend gives him a gift he points out he already has, asking whether it's inscribed. What is it?",
+   "answers": [
+    {
+     "a": "A watch",
+     "alt": [
+      "watch",
+      "wristwatch"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"It's a watch.\" Kendall: 'I don't wanna be a dick, but I have a watch... Is it inscribed?' Naomi: 'No, it's just a stupid watch.'",
+   "ev": "It's a watch. -Okay. Wow."
+  },
+  {
+   "id": "s03e07-f47",
+   "scene": "Roman and Shiv late in the party",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Roman mocks Shiv's dancing, which onlookers feared was a breakdown. What ballet pun does he give it?",
+   "oblique": "Told she looked like she'd swallowed her tongue on the dance floor, Shiv gets a Tchaikovsky pun from Roman. What is it?",
+   "cryptic": "Late at a fortieth, the youngest son mocks his sister's dancing with a pun on a Nutcracker number. What does he call it?",
+   "answers": [
+    {
+     "a": "The Dance of the Sugar Plum Failure",
+     "alt": [
+      "Dance of the Sugar Plum Failure",
+      "Sugar Plum Failure"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I heard it looked like a cry for help. 'The Dance of the Sugar Plum Failure.'\" Shiv had just asked whether he got to Matsson; he won't say.",
+   "ev": "\"The Dance of the Sugar Plum Failure.\""
+  },
+  {
+   "id": "s03e07-f48",
+   "scene": "Roman and Shiv late in the party",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Roman says Shiv is having a bad day, hearing she must keep sharing her apartment with whom? Give his phrase for Tom.",
+   "oblique": "Roman taunts Shiv that she must now keep living with her husband, who isn't going to prison after all. What item of furniture does he call Tom?",
+   "cryptic": "Taunting his sister that her husband won't be going to prison after all, the youngest son calls the husband what kind of 'old' furniture?",
+   "answers": [
+    {
+     "a": "The old meat wardrobe",
+     "alt": [
+      "meat wardrobe",
+      "old meat wardrobe",
+      "the meat wardrobe"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"...you have to continue to share your apartment with the old meat wardrobe, but, you know, try to keep your wig on, yeah?\"",
+   "ev": "with the old meat wardrobe"
+  },
+  {
+   "id": "s03e07-f49",
+   "scene": "Roman and Shiv late in the party",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Roman taunts that Daddy doesn't love his little what, even when she does her little Daddy dance?",
+   "oblique": "Gloating that Logan now prefers him, Roman mocks Shiv by a nickname for her hair colour. What is it?",
+   "cryptic": "Gloating that their father now prefers him, the youngest son mocks his sister with a nickname for her hair colour. What is it?",
+   "answers": [
+    {
+     "a": "Carrot top",
+     "alt": [
+      "little carrot top",
+      "carrottop",
+      "carrot-top"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Oh, Daddy doesn't love his little carrot top even when she does her little Daddy dance.\" Shiv: 'I fucking hate you, man.'",
+   "ev": "love his little carrot top"
+  },
+  {
+   "id": "s03e07-f50",
+   "scene": "Kendall confronts his siblings",
+   "cat": "name",
+   "niche": 3,
+   "plain": "Kendall accuses Shiv of liking the spying on his daughter. Name the two children of his mentioned in the row.",
+   "oblique": "Kendall discovers his father's side has been spying on his family. Name the two children named in the argument.",
+   "cryptic": "At his fortieth, the eldest son learns his father's side has had people spying on his family. Name the two children mentioned in the row.",
+   "answers": [
+    {
+     "a": "Sophie",
+     "alt": [
+      "Sophie Roy"
+     ]
+    },
+    {
+     "a": "Iverson",
+     "alt": [
+      "Iverson Roy"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"You like the spying, Shiv? On my daughter? On your niece?\" Roman: 'Of course we are. It's a fucking party game.' Then: \"Fucking Sophie and Iverson? They're kids.\"",
+   "ev": "Fucking Sophie and Iverson? They're kids."
+  }
+ ],
+ "lists": [
+  {
+   "id": "s03e07-l01",
+   "title": "The RSVPs",
+   "prompt": "Checking his RSVPs, Kendall asks 'who's in?' Name all thirteen first names read out from the A-list: twelve yeses and one still a maybe.",
+   "oblique": "Hours before his fortieth, the host is read the names on his A-list who have replied. Name all thirteen: twelve yeses and one maybe.",
+   "items": [
+    {
+     "a": "Dion",
+     "alt": [],
+     "clue": "1st name read out (yes)"
+    },
+    {
+     "a": "Barry",
+     "alt": [],
+     "clue": "2nd (yes)"
+    },
+    {
+     "a": "JP",
+     "alt": [
+      "J.P.",
+      "J P"
+     ],
+     "clue": "3rd, two initials (yes)"
+    },
+    {
+     "a": "David",
+     "alt": [],
+     "clue": "4th (yes)"
+    },
+    {
+     "a": "Anna",
+     "alt": [],
+     "clue": "5th (yes)"
+    },
+    {
+     "a": "Tom",
+     "alt": [],
+     "clue": "6th (yes)"
+    },
+    {
+     "a": "Tory",
+     "alt": [],
+     "clue": "7th (yes)"
+    },
+    {
+     "a": "Jeff",
+     "alt": [],
+     "clue": "8th (yes)"
+    },
+    {
+     "a": "Elon",
+     "alt": [],
+     "clue": "9th (yes)"
+    },
+    {
+     "a": "Lukas",
+     "alt": [
+      "Lucas",
+      "Lukas Matsson",
+      "Matsson"
+     ],
+     "clue": "10th (yes)"
+    },
+    {
+     "a": "Jennifer",
+     "alt": [],
+     "clue": "11th (yes)"
+    },
+    {
+     "a": "Emma",
+     "alt": [],
+     "clue": "12th, last yes"
+    },
+    {
+     "a": "Chloe",
+     "alt": [],
+     "clue": "'still a maybe'"
+    }
+   ],
+   "ordered": false,
+   "note": "Early in the episode, Kendall's party prep: \"Um, Dion, Barry, JP, David, Anna, Tom, Tory, Jeff, Elon, Lukas, Jennifer and Emma, yeses. Chloe is still a maybe.\" Kendall then asks about 'the sibs'. First names only; the read-out is unlabelled, with Comfry's caption label appearing on the next line.",
+   "ev": "Dion, Barry, JP, David"
+  },
+  {
+   "id": "s03e07-l02",
+   "title": "Kendall's futurists",
+   "prompt": "Showing his siblings the 'likely directions of society' exhibit, Kendall says he consulted four thinkers. Name them (surnames are enough).",
+   "oblique": "A man turning forty commissions an installation on the future of society and says he consulted four pop futurists. Name them.",
+   "items": [
+    {
+     "a": "Gladwell",
+     "alt": [
+      "Malcolm Gladwell"
+     ],
+     "clue": "The Tipping Point"
+    },
+    {
+     "a": "Harari",
+     "alt": [
+      "Yuval Noah Harari",
+      "Yuval Harari"
+     ],
+     "clue": "Sapiens"
+    },
+    {
+     "a": "Lovelock",
+     "alt": [
+      "James Lovelock"
+     ],
+     "clue": "Gaia"
+    },
+    {
+     "a": "Popcorn",
+     "alt": [
+      "Faith Popcorn"
+     ],
+     "clue": "Trend forecaster with a snack surname"
+    }
+   ],
+   "ordered": false,
+   "note": "In the VIP tour. Connor reads out his own entry, 'President.', and Roman notes that in it Connor 'did, however, actually shit your bag', which Connor blames on a camping trip and bad fish.",
+   "ev": "Gladwell and Harari, and Lovelock and Popcorn"
+  },
+  {
+   "id": "s03e07-l03",
+   "title": "Where Matsson can work",
+   "prompt": "Roman tells Matsson he need never speak to Logan, because he works out of four cities. Name them.",
+   "oblique": "Selling a tech founder on a deal in which he'd never have to deal with the patriarch, the youngest son lists the four cities he works out of. Name them.",
+   "items": [
+    {
+     "a": "Austin",
+     "alt": [
+      "Austin, Texas"
+     ],
+     "clue": "Texas"
+    },
+    {
+     "a": "London",
+     "alt": [],
+     "clue": "UK"
+    },
+    {
+     "a": "Stockholm",
+     "alt": [],
+     "clue": "Home turf"
+    },
+    {
+     "a": "Geneva",
+     "alt": [
+      "Genève"
+     ],
+     "clue": "Where the smoke signals come from"
+    }
+   ],
+   "ordered": false,
+   "note": "Roman and Matsson's talk, late in the party: '...Geneva, whatever. Totally separate corporate identities.' Any message 'from Geneva... goes through me.'",
+   "ev": "Austin, London, Stockholm, Geneva"
+  },
+  {
+   "id": "s03e07-l04",
+   "title": "Who isn't here",
+   "prompt": "Asked 'Who's here?' at his party, Kendall answers 'Who isn't?' His siblings list four who aren't. Name them.",
+   "oblique": "When the host of a fortieth boasts that everyone is there, his siblings list four absences. Name them.",
+   "items": [
+    {
+     "a": "Your dad",
+     "alt": [
+      "dad",
+      "father",
+      "Logan"
+     ],
+     "clue": "First"
+    },
+    {
+     "a": "Your mom",
+     "alt": [
+      "mom",
+      "mother",
+      "Caroline"
+     ],
+     "clue": "Second"
+    },
+    {
+     "a": "Your wife and kids",
+     "alt": [
+      "wife and kids",
+      "wife",
+      "kids",
+      "Rava and the kids"
+     ],
+     "clue": "Third"
+    },
+    {
+     "a": "Any real friends",
+     "alt": [
+      "real friends",
+      "friends"
+     ],
+     "clue": "Roman's closer"
+    }
+   ],
+   "ordered": false,
+   "note": "In the VIP room, just after Roman asks about the giant replica of their mother's anatomy. Kendall's comeback is the business guests: Stewy, Lawrence Yee, Lukas Matsson.",
+   "ev": "Your dad. -Your mom. -Your wife and kids."
+  }
+ ],
+ "people": [
+  {
+   "name": "Gregory John Hirsch",
+   "alt": [
+    "Greg",
+    "Greg Hirsch",
+    "Gregory Hirsch"
+   ],
+   "kind": "seen",
+   "role": "Greg; his middle name, John, is spoken by Tom at the party.",
+   "clues": [
+    "I introduced myself at a party as 'not going to prison'.",
+    "I asked out my cousin's publicist and she said yes.",
+    "Tom used my full name when he spotted my crush on Comfry."
+   ],
+   "ev": "Gregory John Hirsch."
+  },
+  {
+   "name": "Lawrence Yee",
+   "alt": [
+    "Lawrence",
+    "Yee"
+   ],
+   "kind": "mentioned",
+   "role": "Vaulter founder, named with his surname as one of the business guests at Kendall's party.",
+   "clues": [
+    "I was asked about in the same breath as Stewy and Lukas Matsson.",
+    "Kendall says his party is about building bridges, and I'm one of them.",
+    "I founded the digital outlet the Roys bought in season two."
+   ],
+   "ev": "So, yeah, Lawrence Yee?"
+  },
+  {
+   "name": "Comfry Pellits",
+   "alt": [
+    "Comfry",
+    "Comf",
+    "Pellits"
+   ],
+   "kind": "seen",
+   "role": "Kendall's publicist and party organiser, who agrees to a date with Greg.",
+   "clues": [
+    "I spent a week sourcing He-Man lunchboxes that were then cancelled.",
+    "I warned a suitor I might have to brief the press against him, 'targeted rather than terminal'.",
+    "Kendall's PR, asked out by Greg."
+   ],
+   "ev": "This is fucking cool, Comfry."
+  },
+  {
+   "name": "Berry Schneider",
+   "alt": [
+    "Berry",
+    "Barry",
+    "Schneider"
+   ],
+   "kind": "seen",
+   "role": "Member of Kendall's team at the party who tells Shiv and Roman that Kendall is in the VIP area.",
+   "clues": [
+    "I told two siblings where to find the birthday boy.",
+    "My one-word answer was 'VIP'.",
+    "One of Kendall's people, greeted by Roman."
+   ],
+   "ev": "Oh, hey, hey, Berry."
+  },
+  {
+   "name": "Reece",
+   "alt": [
+    "Reese"
+   ],
+   "kind": "seen",
+   "role": "Fixer in Kendall's circle, offered to Matsson as 'a one-man dark web'.",
+   "clues": [
+    "Pussy, coke, wristwatches, garganelli: I can get it.",
+    "The host called me 'not a good guy'.",
+    "Kendall sent Lukas Matsson to my 'candy store'."
+   ],
+   "ev": "Yo, Reece! Reece, customer"
+  },
+  {
+   "name": "Gary",
+   "alt": [
+    "Kevin"
+   ],
+   "kind": "mentioned",
+   "role": "Rava's new partner, whose early start is her reason to leave the party.",
+   "clues": [
+    "The birthday boy called me a nice little poseable action figure.",
+    "I had to be fresh for 'the big meet'.",
+    "Rava's boyfriend, whom Kendall calls Kevin."
+   ],
+   "ev": "Gary has, uh, an early start."
+  },
+  {
+   "name": "Sarah",
+   "alt": [
+    "Sara"
+   ],
+   "kind": "mentioned",
+   "role": "Friend of Rava's, named in Kendall's mockery of her idea of a birthday.",
+   "clues": [
+    "I'm imagined at a birthday with pasta alfredo.",
+    "Three glasses of Chablis and lights out by 11 with me and one other friend.",
+    "Named alongside Orla as Rava's friend."
+   ],
+   "ev": "Just Sarah and Orla and some"
+  },
+  {
+   "name": "Orla",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "Friend of Rava's, named in Kendall's mockery of her idea of a birthday.",
+   "clues": [
+    "I'm imagined at a quiet birthday with pasta alfredo.",
+    "Kendall pictures me with Rava and three glasses of Chablis.",
+    "Named second, after Sarah."
+   ],
+   "ev": "Just Sarah and Orla and some"
+  },
+  {
+   "name": "Sophie Roy",
+   "alt": [
+    "Sophie"
+   ],
+   "kind": "mentioned",
+   "role": "Kendall's daughter; her father learns his family has been spied on.",
+   "clues": [
+    "My father asked his sister whether she liked the spying on me.",
+    "Shiv's niece.",
+    "Kendall's daughter, named with my brother in the treehouse row."
+   ],
+   "ev": "Fucking Sophie and Iverson?"
+  },
+  {
+   "name": "Iverson Roy",
+   "alt": [
+    "Iverson"
+   ],
+   "kind": "mentioned",
+   "role": "Kendall's son, named in the row about spying on Kendall's family.",
+   "clues": [
+    "Someone in the treehouse row protests that I'm just a kid.",
+    "My sister and I made our father a present wrapped in rabbit paper.",
+    "Kendall's son."
+   ],
+   "ev": "Fucking Sophie and Iverson?"
+  },
+  {
+   "name": "Laurie",
+   "alt": [
+    "Lori"
+   ],
+   "kind": "mentioned",
+   "role": "Name floated as Gerri's contact 'with connections at DOJ'.",
+   "clues": [
+    "My name was guessed and left unconfirmed.",
+    "The answer was 'we have a number of friends'.",
+    "Possibly the source of the good news from the Justice Department."
+   ],
+   "ev": "with connections at DOJ. -Laurie?"
+  },
+  {
+   "name": "Tabitha",
+   "alt": [
+    "Tabs"
+   ],
+   "kind": "mentioned",
+   "role": "Roman's girlfriend, absent from the party and called 'a bit boring'.",
+   "clues": [
+    "I was 'busy' again.",
+    "My boyfriend said I'm just a bit boring.",
+    "Roman's girlfriend, asked after by a short name."
+   ],
+   "ev": "So, where's Tabs?"
+  },
+  {
+   "name": "Maxim Pierce",
+   "alt": [
+    "Maxim"
+   ],
+   "kind": "mentioned",
+   "role": "Connor's adviser, with whom Connor shared a Cognac before his Irish-jig fall.",
+   "clues": [
+    "I brought some polling results.",
+    "We shared a Cognac, and then my candidate danced.",
+    "Connor's adviser, present when he slipped doing an Irish jig."
+   ],
+   "ev": "Maxim and I actually got"
+  }
+ ],
+ "beats": [
+  {
+   "t": "Kendall rehearses Billy Joel's 'Honesty' for his birthday, declaring he has gone anti-fragile.",
+   "w": 1
+  },
+  {
+   "t": "Gerri brings word from DOJ that the case will end in a fine and nobody will go to prison, and the family toasts justice.",
+   "w": 2
+  },
+  {
+   "t": "Tom squeezes into Greg's bathroom stall to scream that the Waystar Two are free.",
+   "w": 1
+  },
+  {
+   "t": "Matsson skips the GoJo meeting and Logan agrees to let Shiv and Roman court him at Kendall's party, giving Roman something to hand Kendall in person.",
+   "w": 2
+  },
+  {
+   "t": "Connor arrives at the party injured from an Irish jig and refuses to give up his coat.",
+   "w": 1
+  },
+  {
+   "t": "Kendall tells Naomi that Logan has offered to buy him out for two billion dollars.",
+   "w": 2
+  },
+  {
+   "t": "Kendall bars Shiv and Roman from his treehouse, and Shiv learns Roman's name is on the buyout offer.",
+   "w": 2
+  },
+  {
+   "t": "Rava leaves early and tells Kendall the firm's investigators have been questioning the nanny about his temper.",
+   "w": 1
+  },
+  {
+   "t": "Roman wins Matsson over, urinates on the StarGo app, and secures a Monday meeting with Logan.",
+   "w": 3
+  },
+  {
+   "t": "Kendall pulls his crucifixion performance and hunts frantically for the present his children made him.",
+   "w": 2
+  },
+  {
+   "t": "Greg asks Comfry out and she says yes, while Tom sulks in the compliment tunnel.",
+   "w": 1
+  },
+  {
+   "t": "Kendall confronts Shiv and Roman over the spying on his children, and the row ends in a scuffle.",
+   "w": 3
+  }
+ ],
+ "quotes": [
+  {
+   "q": "It's the opposite of a crisis. We should all be so fucking lucky.",
+   "by": "Roman",
+   "to": "Shiv",
+   "ctx": "On Logan and his young assistant."
+  },
+  {
+   "q": "it's like a haunted scarecrow asking out Jackie Onassis. It's a suicide mission.",
+   "by": "Tom",
+   "to": "Greg",
+   "ctx": "On Greg's crush on Comfry."
+  },
+  {
+   "q": "I got a dick the size of a red sequoia and I fuck like a bullet train.",
+   "by": "Tom",
+   "to": "Greg",
+   "ctx": "Asked how he got Shiv."
+  },
+  {
+   "q": "I think a 40-year-old man who rebuilds his childhood treehouse should immediately go on the sex offender registry.",
+   "by": "Roman",
+   "to": "Shiv",
+   "ctx": "Outside Kendall's treehouse."
+  },
+  {
+   "q": "Even the look on my face is commercially sensitive.",
+   "by": "Matsson",
+   "to": "Kendall",
+   "ctx": "In the treehouse, asked about Logan's bid."
+  },
+  {
+   "q": "it's like 15 layers overdetermined master's degree fucking hokum.",
+   "by": "Kendall",
+   "to": "his performance staff",
+   "ctx": "Pulling his crucifixion number."
+  },
+  {
+   "q": "I'm a public figure who could one day run for high office or lead a Fortune 500.",
+   "by": "Tom",
+   "to": "Greg",
+   "ctx": "In the compliment tunnel, after Greg mentions his cocaine."
+  },
+  {
+   "q": "I took the wrong drugs in the wrong order, and I can't get happy.",
+   "by": "Tom",
+   "to": "Greg",
+   "ctx": "Leaving the compliment tunnel."
+  },
+  {
+   "q": "Intruders have breached the masturbatorium!",
+   "by": "Roman",
+   "to": "Kendall",
+   "ctx": "When Kendall throws him and Shiv out."
+  },
+  {
+   "q": "Hey, Dad. I nailed him. I am the only child you'll ever need. You can kill the others.",
+   "by": "Roman",
+   "to": "Logan",
+   "ctx": "Leaving the party after landing Matsson."
+  }
+ ],
+ "oddities": [
+  {
+   "t": "Guests enter a fortieth birthday party through a giant replica of the host's mother's anatomy.",
+   "ev": "a giant replica of someone's vagina"
+  },
+  {
+   "t": "A man injures himself doing an Irish jig after a Cognac and first calls it 'ranch stuff'.",
+   "ev": "slipped doing a little Irish jig"
+  },
+  {
+   "t": "A rebuilt childhood treehouse is said to be made from George Washington's cherry tree.",
+   "ev": "from George Washington's cherry tree"
+  },
+  {
+   "t": "An executive urinates on his own company's streaming app while it loads, to impress a potential buyer.",
+   "ev": "take a big old piss on our app"
+  },
+  {
+   "t": "A publicist has a week's worth of '80s He-Man lunchboxes in her apartment to resell on eBay.",
+   "ev": "all these He-Man lunchboxes"
+  },
+  {
+   "t": "A man plans to be crucified in a tuxedo while singing Billy Joel at his own birthday party.",
+   "ev": "nailed to a cross, singing \"Honesty\" by Billy Joel?"
+  },
+  {
+   "t": "A children's band that covers the Wu-Tang Clan is booked for a 40th birthday party.",
+   "ev": "kids we found that do Wu-Tang covers"
+  },
+  {
+   "t": "A presidential candidate refuses to check his coat because he once lost one in a fusion restaurant in Vancouver.",
+   "ev": "in a fusion restaurant in Vancouver"
+  },
+  {
+   "t": "Party staff are told to offer complimentary cashmere sweaters to get one guest out of his coat.",
+   "ev": "We're handing them out to prestige guests."
+  },
+  {
+   "t": "A publicist is asked to arrange a jetpack exit through a retractable ceiling that takes 48 hours to move.",
+   "ev": "the retractable ceiling that takes 48 hours"
+  },
+  {
+   "t": "Two men celebrate their freedom from prosecution in a single bathroom stall.",
+   "ev": "the Waystar Two are free"
+  }
+ ],
+ "poorly": [
+  {
+   "text": "Man injured doing an Irish jig refuses to surrender his coat at a birthday party, citing a previous loss in Vancouver.",
+   "why": "Man injured doing an Irish jig = Connor, who slipped after a Cognac with Maxim; refuses to surrender his coat = he won't use the coat check and turns down the cashmere sweater; a previous loss in Vancouver = 'I lost a Norwegian Wool in a fusion restaurant in Vancouver.'",
+   "target": "episode"
+  },
+  {
+   "text": "Executive urinates on his own company's streaming app while it loads; a tech founder agrees to a Monday meeting.",
+   "why": "Executive = Roman; his company's streaming app = StarGo, still loading at 'twenty-one, twenty-two'; tech founder = Lukas Matsson, who can't piss near other men; Monday meeting = 'How's Monday?' 'Monday is great.'",
+   "target": "episode"
+  },
+  {
+   "text": "Publicist left with a stack of vintage cartoon lunchboxes to resell agrees to a date with the man she may have to brief against.",
+   "why": "Publicist = Comfry; vintage cartoon lunchboxes = the He-Man lunchboxes Kendall cancelled, now for sale on eBay; the man she may have to brief against = Greg, whom she warned 'I might have to brief the press against you'; he asks her out and she says yes.",
+   "target": "episode"
+  },
+  {
+   "text": "Man turning forty cancels his own staged crucifixion and spends the rest of the night tracing a present wrapped in rabbit paper.",
+   "why": "Man turning forty = Kendall; staged crucifixion = the tuxedo-and-cross 'Honesty' number he pulls as 'master's degree hokum'; present wrapped in rabbit paper = the gift his children made him, which Rava left 'with one of the people' and which never turns up.",
+   "target": "episode"
+  }
+ ]
+}

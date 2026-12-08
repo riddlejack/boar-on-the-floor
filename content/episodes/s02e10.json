@@ -1,0 +1,1656 @@
+{
+  "ep": "s02e10",
+  "title": "This Is Not for Tears",
+  "body": {
+    "start": 17,
+    "end": 978
+  },
+  "facts": [
+    {
+      "id": "s02e10-f01",
+      "scene": "Cold open: Greg sworn in",
+      "cat": "line",
+      "niche": 3,
+      "plain": "Asked by Senator Eavis to confirm that he is Tom's executive assistant, Greg answers in a strange archaic formula. What does he say?",
+      "oblique": "Asked by the populist senator who has long hounded the family to confirm his job title, Tom's assistant answers in a strange archaic formula. What does he say?",
+      "cryptic": "Sworn in before a Senate committee in the season-two finale, a young witness confirms his job title in the manner of a medieval herald, then explains he merely wishes to answer 'in the affirmative fashion'. What were his words?",
+      "answers": [
+        {
+          "a": "If it is to be said, so it be so it is",
+          "alt": [
+            "so it be so it is",
+            "if it is to be said so it be",
+            "so it be",
+            "if it is to be said"
+          ]
+        }
+      ],
+      "grade": "open",
+      "note": "He first manages a plain \"Yes\", then clears his throat and upgrades it. Eavis: \"You can speak to us normally.\" Greg: \"So I shall.\"",
+      "ev": "If it is to be said, so it be so it is"
+    },
+    {
+      "id": "s02e10-f02",
+      "scene": "Watching the hearing",
+      "cat": "name",
+      "niche": 3,
+      "plain": "Watching Greg testify, Hugo suggests adding which colleague to make 'a decent bundle of leadership meat to feed the sharks'?",
+      "oblique": "Watching the hearing, the communications deputy who came over from parks and cruises suggests adding which colleague to the bundle of leadership meat for the sharks?",
+      "cryptic": "As a cousin testifies in Washington, a communications deputy proposes his own boss as part of 'a decent bundle of leadership meat to feed the sharks'. Whom does he propose?",
+      "answers": [
+        {
+          "a": "Karolina",
+          "alt": [
+            "Karolina Novotney",
+            "Novotney"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Logan's verdict on Hugo: \"Slippery cunt. Knife your boss? You're a nasty bastard, aren't you?\" Hugo: \"Hey, you asked, Logan.\"",
+      "ev": "If you added Karolina that's a decent bundle of leadership meat"
+    },
+    {
+      "id": "s02e10-f03",
+      "scene": "The shareholder's call",
+      "cat": "name",
+      "niche": 4,
+      "plain": "During Greg's testimony a big shareholder rings Logan directly, to Logan's annoyance, and tells him the company needs cover. Who is he?",
+      "oblique": "While the cousin is on the stand, a major investor calls the patriarch's phone himself to say he wants 'something to show you get it'. Name him.",
+      "cryptic": "In the season-two finale, a big shareholder calls the patriarch direct and, after 'taking soundings', tells him who should probably fall on the sword: the patriarch himself. Name the caller.",
+      "answers": [
+        {
+          "a": "Philippe Layton",
+          "alt": [
+            "Phillipe Layton",
+            "Philippe",
+            "Phillipe",
+            "Layton",
+            "Phillippe"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"How's he fucking calling me direct now?\" Logan greets him with \"Good to connect, Phillipe\" and \"I've always got time for my big shareholders.\" Captions spell him Phillipe; the credits Philippe.",
+      "ev": "Good to connect, Phillipe."
+    },
+    {
+      "id": "s02e10-f04",
+      "scene": "The shareholder's call",
+      "cat": "name",
+      "niche": 5,
+      "plain": "To impress a wavering shareholder on the phone, Logan says he's on his way to see which 'very bullish' investor?",
+      "oblique": "Playing for time with a wavering shareholder, the patriarch drops the name of a supportive investor he claims to be about to visit. Who?",
+      "cryptic": "Phoning with a nervous investor in the season-two finale, the patriarch claims to be en route to see another backer who is 'very supportive. Very bullish.' Name that backer.",
+      "answers": [
+        {
+          "a": "Datu",
+          "alt": []
+        }
+      ],
+      "grade": "exact",
+      "note": "\"I'm on my way to see Datu in Venice. He's very supportive.\" The caller's reply, \"That's great. But...\", shows it didn't help.",
+      "ev": "I'm on my way to see Datu in Venice."
+    },
+    {
+      "id": "s02e10-f05",
+      "scene": "The shareholder's call",
+      "cat": "name",
+      "niche": 4,
+      "plain": "When the shareholder says he needs a name to show the company 'gets it', which three executives does Logan offer, one after another?",
+      "oblique": "Asked by a big investor for a sacrifice, the patriarch rattles off three of his senior people as candidates. Name all three.",
+      "cryptic": "In the season-two finale, an investor on the phone wants a scapegoat and the patriarch reels off three of his oldest lieutenants. Name them.",
+      "answers": [
+        {
+          "a": "Gerri",
+          "alt": [
+            "Gerri Kellman",
+            "Kellman"
+          ]
+        },
+        {
+          "a": "Karl",
+          "alt": [
+            "Karl Muller",
+            "Muller"
+          ]
+        },
+        {
+          "a": "Frank",
+          "alt": [
+            "Frank Vernon",
+            "Vernon"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Uh you need a name? Uh Gerri? Karl? Frank?\" The caller has a different answer: \"we feel that probably it should be you.\"",
+      "ev": "you need a name? Uh Gerri? Karl? Frank?"
+    },
+    {
+      "id": "s02e10-f06",
+      "scene": "Connor and Willa head for the yacht",
+      "cat": "name",
+      "niche": 4,
+      "plain": "Willa doesn't want to read her opening-night reviews, but Connor says he has to once the roundup arrives. Who sends it?",
+      "oblique": "The playwright doesn't want to read the reviews, but her partner must, to find out if he's 'financially ruined'. Who sends the bundle?",
+      "cryptic": "A playwright on holiday dreads her notices; the full bundle arrives on a tablet from a publicist identified only by her first name and job. What is her name?",
+      "answers": [
+        {
+          "a": "Michelle",
+          "alt": [
+            "PR Michelle"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "First \"after Michelle sends the roundup\", then \"Full bundle just came in from PR Michelle.\" Connor: \"Just ignore the headline, okay?\"",
+      "ev": "Full bundle just came in from PR Michelle."
+    },
+    {
+      "id": "s02e10-f07",
+      "scene": "Boarding the yacht",
+      "cat": "line",
+      "niche": 4,
+      "plain": "Connor mangles a proverb as he and Willa are first aboard the yacht. According to him, what does the early worm catch?",
+      "oblique": "Arriving first at the family's floating holiday, the eldest son mangles a proverb about early risers. What does his early worm catch?",
+      "cryptic": "First aboard the family yacht in the season-two finale, a would-be president mixes up the bird and the worm. What does his early worm catch?",
+      "answers": [
+        {
+          "a": "The best cabin",
+          "alt": [
+            "best cabin",
+            "a cabin",
+            "the cabin",
+            "cabin"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Followed by \"Port out. Starboard home.\" He has just told Willa \"Shoes off, baby.\"",
+      "ev": "Early worm catches the best cabin."
+    },
+    {
+      "id": "s02e10-f08",
+      "scene": "Boarding the yacht",
+      "cat": "place",
+      "niche": 4,
+      "plain": "Welcoming the family to 'our city on the water', someone says the yacht is like which city, but it smells nice?",
+      "oblique": "The yacht is welcomed as 'our city on the water' and compared to a famous city, with one improvement. Which city?",
+      "cryptic": "As the siblings board for the season-two finale, the vessel is hailed as a 'city on the water' that, unlike the real thing, smells nice. Which city is the comparison?",
+      "answers": [
+        {
+          "a": "Venice",
+          "alt": [
+            "Venezia"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Welcome to our city on the water. It's like Venice, but it smells nice.\" Tom clears his throat in the middle of it.",
+      "ev": "It's like Venice, but it smells nice"
+    },
+    {
+      "id": "s02e10-f09",
+      "scene": "Boarding the yacht",
+      "cat": "line",
+      "niche": 4,
+      "plain": "Shiv says Marcia's refit of the yacht is her version of what?",
+      "oblique": "The patriarch's wife has had his yacht refitted while she is away from him. What does his daughter say it is her version of?",
+      "cryptic": "In the season-two finale, the absent stepmother's makeover of the family yacht is likened to a classic act of revenge by a wronged wife. Which act?",
+      "answers": [
+        {
+          "a": "Cutting up his ties",
+          "alt": [
+            "cutting up his ties",
+            "cutting his ties",
+            "cut up his ties",
+            "cutting up ties"
+          ]
+        }
+      ],
+      "grade": "open",
+      "note": "\"Is this Marcia's refit?\" \"It's like her version of cutting up his ties.\" The refit is why there's a no-shoes rule on the teak deck.",
+      "ev": "It's like her version of cutting up his ties."
+    },
+    {
+      "id": "s02e10-f10",
+      "scene": "Greg on deck",
+      "cat": "culture",
+      "niche": 4,
+      "plain": "Greg wishes he had answered every one of the senators' questions with the title of which song?",
+      "oblique": "Replaying his Senate testimony, Tom's assistant wishes he'd opened with a reggae classic and repeated it to every question. Which song?",
+      "cryptic": "In the episode after 'DC', the cousin who testified fantasises about answering every senator's question with the title of a Bob Marley song. Which one?",
+      "answers": [
+        {
+          "a": "No Woman, No Cry",
+          "alt": [
+            "No Woman No Cry"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Like, what if I said, 'No woman, no cry' to every single question?\" His other fantasy answer: \"I volunteer as tribute.\"",
+      "ev": "\"No woman, no cry\" - to every single question?"
+    },
+    {
+      "id": "s02e10-f11",
+      "scene": "Greg on deck",
+      "cat": "culture",
+      "niche": 5,
+      "plain": "Besides a reggae song title, Greg considers answering the senators with 'I volunteer as tribute'. Which film franchise is that from?",
+      "oblique": "The assistant's second fantasy reply to the Senate committee borrows a line about volunteering as tribute. From which franchise?",
+      "cryptic": "A season-two witness wishes he'd told the senators 'I volunteer as tribute'. Which dystopian franchise is he quoting?",
+      "answers": [
+        {
+          "a": "The Hunger Games",
+          "alt": [
+            "Hunger Games"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Katniss Everdeen's line when she takes her sister's place at the Reaping. Greg: \"Or, like, 'I volunteer as tribute'.\"",
+      "ev": "Or, like, \"I volunteer as tribute\"."
+    },
+    {
+      "id": "s02e10-f12",
+      "scene": "Shoes off on the teak deck",
+      "cat": "line",
+      "niche": 4,
+      "plain": "Greg worries about the no-shoes rule because his toenails are not 'aesthetically pleasing'. What rhyming four-word reply does he get?",
+      "oblique": "Told the refitted teak deck means no shoes, the unpaid-looking cousin frets about his toenails. What's the rhyming comeback?",
+      "cryptic": "On a refitted teak deck where shoes are banned, a guest frets that his toenails are unsightly. What nautical rhyme is he told?",
+      "answers": [
+        {
+          "a": "Sails out, nails out",
+          "alt": [
+            "sails out nails out",
+            "sails out, nails out, bro"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"That's the one rule on these things, man. Teak deck, no shoes.\" Greg had tried \"Uh I might not.\" The toenail trouble pays off later as a benign fungus.",
+      "ev": "Sails out, nails out, bro."
+    },
+    {
+      "id": "s02e10-f13",
+      "scene": "Roman back from Turkey",
+      "cat": "line",
+      "niche": 4,
+      "plain": "Asked if he's ready to 'step up', Greg starts explaining the problem with his foot. What title does Tom offer for Greg's memoir?",
+      "oblique": "Asked whether he's ready to 'step up', the cousin starts explaining his foot condition. What memoir title does his boss suggest?",
+      "cryptic": "In the season-two finale, a cousin mistakes 'step up' for a question about his feet and offers a diagnosis. His boss says it would make a great memoir title. What title?",
+      "answers": [
+        {
+          "a": "A Benign Fungus",
+          "alt": [
+            "Benign Fungus"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Roman: \"Hey, Greg. You ready to step up?\" Greg: \"It's a fungus, they think. Benign fungus.\" Tom: \"Great title for your memoir.\"",
+      "ev": "Great title for your memoir. - What's that? - A Benign Fungus"
+    },
+    {
+      "id": "s02e10-f14",
+      "scene": "Willa is a GIF",
+      "cat": "name",
+      "niche": 3,
+      "plain": "Willa announces on deck that she's become a GIF. Who sent it in?",
+      "oblique": "The playwright learns she has been turned into a meme. Which group, named after her partner, sent it to her?",
+      "cryptic": "On a family yacht, a playwright is thrilled to learn she has been memed. Which fan base, named after her partner, sent it in?",
+      "answers": [
+        {
+          "a": "One of the Conheads",
+          "alt": [
+            "Conheads",
+            "a Conhead",
+            "Conhead",
+            "the Conheads"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"I'm a GIF now!\" Connor: \"Oh, the Conheads are loving this.\" Later he tells Logan he has \"the Conheads\" behind his campaign.",
+      "ev": "One of the Conheads sent it in."
+    },
+    {
+      "id": "s02e10-f15",
+      "scene": "The hostages return",
+      "cat": "culture",
+      "niche": 3,
+      "plain": "When Roman comes back from Turkey, Frank welcomes him with a comparison to which hero, asking whether he rode out on sheep?",
+      "oblique": "When the son who was held at gunpoint in Asia Minor returns, Logan's oldest lieutenant greets him as which wanderer of myth?",
+      "cryptic": "In the episode after 'DC', a son returns from a hostage scare and the patriarch's oldest lieutenant compares him to a Greek hero who escaped a cave under livestock. Which hero?",
+      "answers": [
+        {
+          "a": "Odysseus",
+          "alt": [
+            "Ulysses"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Back like Odysseus. Did you ride out on sheep?\" Shiv has just hailed the trio as \"the heroes of Asia. Asia Minor! The lions of Turkey!\"",
+      "ev": "Back like Odysseus. Did you ride out on sheep?"
+    },
+    {
+      "id": "s02e10-f16",
+      "scene": "The hostages return",
+      "cat": "food",
+      "niche": 4,
+      "plain": "Kendall asks Roman how he escaped from the Four Seasons. Out of what does he suggest Roman built a glider?",
+      "oblique": "Mocking his brother's ordeal at a luxury hotel, the second son asks if he escaped by building a glider out of what?",
+      "cryptic": "In the season-two finale, a man held at a luxury hotel is asked whether he escaped by building a glider out of a menu item. Which one?",
+      "answers": [
+        {
+          "a": "A Caesar salad",
+          "alt": [
+            "Caesar salad",
+            "Caesar"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"You were staying at a Four Seasons, right? So how did you escape?\" Roman answers that it was actually scary, then mimics \"Caesar salad\" in gibberish.",
+      "ev": "build a glider - out of a Caesar salad?"
+    },
+    {
+      "id": "s02e10-f17",
+      "scene": "Roman's report to Logan",
+      "cat": "org",
+      "niche": 4,
+      "plain": "Asked by Logan if he's okay after Turkey, Roman says he's had worse experiences at hotels. Which hotel chain does he cite?",
+      "oblique": "Brushing off his hostage ordeal, the youngest son says he's had worse hotel experiences. At which chain?",
+      "cryptic": "Freed from a hostage scare in the season-two finale, a son tells his father he has had worse hotel stays. Which chain does he name?",
+      "answers": [
+        {
+          "a": "Marriott",
+          "alt": [
+            "a Marriott",
+            "the Marriott"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"I've had worse experiences at hotels. I once stayed at a Marriott.\" He adds that the White House said it sent a warship, \"but I think it was already there.\"",
+      "ev": "I once stayed at a Marriott."
+    },
+    {
+      "id": "s02e10-f18",
+      "scene": "Roman's report to Logan",
+      "cat": "food",
+      "niche": 5,
+      "plain": "Roman says the ambassador took them out for a shitty lunch and someone from the agency gave them 'the ol' waterboard' with which wine?",
+      "oblique": "After the embassy lunch, the youngest son claims an intelligence officer gave them a waterboarding with which wine?",
+      "cryptic": "Describing his debrief after a hostage scare, a son jokes that a spy gave him a waterboarding with a red wine. Which grape?",
+      "answers": [
+        {
+          "a": "Merlot",
+          "alt": []
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Then the ambassador took us out for a shitty lunch and someone from the agency gave us the ol' Merlot waterboard.\" Logan: \"So on the money.\"",
+      "ev": "gave us the ol' Merlot waterboard"
+    },
+    {
+      "id": "s02e10-f19",
+      "scene": "Kendall and Roman catch up",
+      "cat": "line",
+      "niche": 3,
+      "plain": "Kendall tells Roman a lot of people say his Senate testimony was a deliberate distraction. Which term, new to Roman, does he use?",
+      "oblique": "The brother who testified in Washington says people describe his performance with a term for throwing something dead on the table. What's the word?",
+      "cryptic": "In the season-two finale, a son claims his testimony in Washington was a deliberate distraction, using a term his brother has never heard. What is it?",
+      "answers": [
+        {
+          "a": "Deadcatting",
+          "alt": [
+            "dead-catting",
+            "dead catting",
+            "deadcat",
+            "dead cat",
+            "dead cat on the table"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Dead cat on the table. Suddenly, everyone's looking at the dead cat, and not talking about your dad.\" Roman: \"No, you drew the fire.\"",
+      "ev": "a lot of people are saying I was deadcatting"
+    },
+    {
+      "id": "s02e10-f20",
+      "scene": "Roman's report to Logan",
+      "cat": "name",
+      "niche": 4,
+      "plain": "Logan is told that Eduard and his father hold titular responsibility for the sovereign wealth, but the president's son-in-law is now the key guy. What is his name?",
+      "oblique": "Logan is told the young Azeri from Dundee is being sidelined, and the real power is the president's daughter's husband. Name him.",
+      "cryptic": "In the season-two finale, the patriarch learns that the man who matters in a sovereign-wealth deal is the president's son-in-law. Name him.",
+      "answers": [
+        {
+          "a": "Zeynal",
+          "alt": []
+        }
+      ],
+      "grade": "exact",
+      "note": "\"The president's daughter's husband, Zeynal, is the key guy now, and Roman slam dunked it.\" Roman: \"Zeynal figured out who we were.\"",
+      "ev": "the president's daughter's husband, Zeynal, is the key guy"
+    },
+    {
+      "id": "s02e10-f21",
+      "scene": "Roman's report to Logan",
+      "cat": "number",
+      "niche": 4,
+      "plain": "How much do the Azeris say they can put into taking Waystar private?",
+      "oblique": "How much does the Caspian sovereign wealth fund say it can put in to take the company private, with Laird finding the rest?",
+      "cryptic": "In the season-two finale, the patriarch is told a sovereign wealth fund will put in a large sum to take his company private. How much?",
+      "answers": [
+        {
+          "a": "$10 billion",
+          "alt": [
+            "10 billion",
+            "ten billion",
+            "ten bil",
+            "10 bil",
+            "$10bn",
+            "10bn"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"The Azeris say they can put in ten bil. Laird can put together the rest, and the exit horizon's like six years.\" Roman later calls it \"one ten-bil mega-deal\".",
+      "ev": "The Azeris say they can put in ten bil."
+    },
+    {
+      "id": "s02e10-f22",
+      "scene": "Roman's report to Logan",
+      "cat": "number",
+      "niche": 5,
+      "plain": "In the pitch to take the company private, how long is the 'exit horizon'?",
+      "oblique": "The banker's plan for the sovereign wealth fund to take the company private comes with an exit horizon of how long?",
+      "cryptic": "A go-private plan presented to the patriarch on his yacht has the investors out after a set period. How long is the exit horizon?",
+      "answers": [
+        {
+          "a": "Six years",
+          "alt": [
+            "6 years",
+            "six",
+            "6"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Laird: \"I think they can move fast and, uh this sort of situation's all about relationships.\" Roman then kills it.",
+      "ev": "the exit horizon's like six years"
+    },
+    {
+      "id": "s02e10-f23",
+      "scene": "Roman kills the deal",
+      "cat": "food",
+      "niche": 5,
+      "plain": "Roman dismisses Zeynal as a cokey, bullshit, see-you-in-the-morning man. Which drink does he picture him with at 3 a.m.?",
+      "oblique": "The youngest son says the president's son-in-law 'ain't showing up' and paints him as a 3 a.m. drinker. Of what?",
+      "cryptic": "Talking his father out of a sovereign-wealth deal, a son describes its key backer as a man with a 3 a.m. drink who says 'see you in the morning'. Which drink?",
+      "answers": [
+        {
+          "a": "Scotch",
+          "alt": [
+            "whisky",
+            "whiskey",
+            "scotch whisky"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"He was a cokey, bullshit, 3:00 a.m. scotch and see-you-in-the-morning man. He ain't showing up.\" Roman also says Laird is \"bleating\" to Karl.",
+      "ev": "3:00 a.m. scotch and see-you-in-the-morning man"
+    },
+    {
+      "id": "s02e10-f24",
+      "scene": "Laird storms off",
+      "cat": "culture",
+      "niche": 5,
+      "plain": "After Logan passes on the go-private deal, Laird storms off with 'goodnight, ladies. Goodnight sweet ladies.' Which Shakespeare play is he quoting?",
+      "oblique": "When the patriarch backs away from his deal, the private-equity banker exits quoting Ophelia's farewell. Which play?",
+      "cryptic": "In the season-two finale, a spurned banker warns that 'someone's getting tossed out of the balloon' and leaves quoting a mad girl's farewell. From which play?",
+      "answers": [
+        {
+          "a": "Hamlet",
+          "alt": []
+        }
+      ],
+      "grade": "exact",
+      "note": "Ophelia's line in Act IV. Before it: \"SEC DOJ Foreign and Corrupt Practices. Someone's getting tossed out of the balloon and someone is likely going to jail.\"",
+      "ev": "Goodnight sweet ladies. And good luck."
+    },
+    {
+      "id": "s02e10-f25",
+      "scene": "Logan and Kendall",
+      "cat": "place",
+      "niche": 5,
+      "plain": "Logan asks whether Stewy is available. On which Greek island does Kendall say he is?",
+      "oblique": "Ready to cut a deal with his rival's investor, the patriarch asks if he's reachable. Which Greek island is he on?",
+      "cryptic": "In the season-two finale, the patriarch swallows his pride and asks whether his son's old friend, now a rival investor, is around. Which island is he on?",
+      "answers": [
+        {
+          "a": "Paxos",
+          "alt": [
+            "Paxi"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Earlier Kendall had suggested \"Stewy's in Greece\" and Logan said no. Later: \"Is Stewy available?\" \"I think so. He's on Paxos.\" \"It might be humiliating.\"",
+      "ev": "He's on Paxos."
+    },
+    {
+      "id": "s02e10-f26",
+      "scene": "Tom and Greg on deck",
+      "cat": "food",
+      "niche": 4,
+      "plain": "Tom warns Greg that if he ends up carrying the can for cruises, he'll be back to drinking what, from what?",
+      "oblique": "Tom tells his assistant, who has developed a favourite champagne, that if he takes the fall he'll be back to drinking what, from what?",
+      "cryptic": "In the season-two finale, an assistant complains that the pink fizz isn't his favourite. His boss warns he'll soon be drinking like a cat. What, from what?",
+      "answers": [
+        {
+          "a": "Milk from a saucer",
+          "alt": [
+            "milk from a saucer",
+            "milk out of a saucer",
+            "milk, saucer",
+            "milk"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Greg on the rosé: \"It's just not my favorite.\" Tom: \"Ooh, you got a favorite champagne now.\" Then: \"We're going private. Deal's off. There's gonna be a head on a spike.\"",
+      "ev": "you'll be back to drinking milk from a saucer."
+    },
+    {
+      "id": "s02e10-f27",
+      "scene": "Connor asks his father for help",
+      "cat": "org",
+      "niche": 5,
+      "plain": "Connor asks Logan to 'lean a little bit' on two papers for kinder reviews of Willa's play. Name them.",
+      "oblique": "The eldest son wants poster quotes like 'Kill for a ticket' for his girlfriend's play. Which two papers does he ask his father to lean on?",
+      "cryptic": "In the season-two finale, a theatre backer asks his media-owning father for 'just a spritz of praise' from two papers. Name both.",
+      "answers": [
+        {
+          "a": "The Chronicle",
+          "alt": [
+            "Chronicle"
+          ]
+        },
+        {
+          "a": "The Herald",
+          "alt": [
+            "Herald"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "His sample blurbs: \"Kill for a ticket\" or \"The theatrical event of the season\". Logan: \"I do not like to lean on my people.\"",
+      "ev": "The Chronicle or The Herald, just, uh could you lean"
+    },
+    {
+      "id": "s02e10-f28",
+      "scene": "Connor asks his father for help",
+      "cat": "deed",
+      "niche": 5,
+      "plain": "Pushing Logan to lean on the critics, Connor reminds him he once brought down which country's government, over grain subsidies?",
+      "oblique": "Asking his father for one lousy good review, the eldest son points out that he once toppled a foreign government over agricultural support. Which country's?",
+      "cryptic": "A season-two theatre backer argues that a man who once toppled a government over grain subsidies can surely fix one review. Which country?",
+      "answers": [
+        {
+          "a": "Canada",
+          "alt": [
+            "Canadian",
+            "a Canadian government",
+            "the Canadian government"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"You brought down a Canadian government over grain subsidies, you can't give me one fucking lousy review?\" Logan hits back about a fake Napoleon relic.",
+      "ev": "you brought down a Canadian government over grain subsidies"
+    },
+    {
+      "id": "s02e10-f29",
+      "scene": "Connor asks his father for help",
+      "cat": "number",
+      "niche": 3,
+      "plain": "Logan tells Connor he hears he spent how much on a fake Napoleon penis?",
+      "oblique": "Logan throws his eldest son's purchase of a counterfeit relic of the French emperor back at him. How much did it cost?",
+      "cryptic": "In the season-two finale, a father deflects a request for help by citing what his son spent on a fake relic of a French emperor's anatomy. How much?",
+      "answers": [
+        {
+          "a": "$500,000",
+          "alt": [
+            "500K",
+            "500,000",
+            "500000",
+            "500 thousand",
+            "five hundred thousand",
+            "half a million"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"I hear you jizzed 500K on a fake Napoleon dick.\" Connor: \"That's irrelevant.\" The relic was his wedding gift in season one.",
+      "ev": "I hear you jizzed 500K on a fake Napoleon dick."
+    },
+    {
+      "id": "s02e10-f30",
+      "scene": "Connor asks his father for help",
+      "cat": "number",
+      "niche": 4,
+      "plain": "Connor tells Logan that Willa's play is costing him how much a week?",
+      "oblique": "Explaining why he's 'not super liquid', the eldest son says his girlfriend's play costs him how much a week?",
+      "cryptic": "In the season-two finale, a man asks his father for 'a little 100 mil', explaining that his partner's play is costing him a weekly sum. How much?",
+      "answers": [
+        {
+          "a": "Half a million",
+          "alt": [
+            "half a mil",
+            "$500,000",
+            "500,000",
+            "500K",
+            "500000",
+            "half a million dollars"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"It's a half a mil a week. I've got Austerlitz, I've got my campaign.\" Logan will consider the 100 mil only if Connor quits his campaign: \"Everybody thinks you're a joke.\"",
+      "ev": "It's a half a mil a week."
+    },
+    {
+      "id": "s02e10-f31",
+      "scene": "The party after Logan's announcement",
+      "cat": "number",
+      "niche": 4,
+      "plain": "Roman runs a book on who'll be sacrificed. What odds does he offer Frank if he puts a million on himself?",
+      "oblique": "Taking bets on the coming execution, the youngest son offers the oldest lieutenant odds on himself. What odds?",
+      "cryptic": "On a yacht in the season-two finale, a son runs a book on which executive will be sacrificed and offers the patriarch's oldest lieutenant odds on himself. What odds?",
+      "answers": [
+        {
+          "a": "Four to one",
+          "alt": [
+            "4-1",
+            "4 to 1",
+            "four-to-one",
+            "4/1",
+            "4:1"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Want to put a million on yourself? I'll give you four-to-one odds. Make that ride home much sweeter.\" Karl, the CFO, is quoted six-to-one.",
+      "ev": "I'll give you four-to-one odds."
+    },
+    {
+      "id": "s02e10-f32",
+      "scene": "Logan and Kendall about Naomi",
+      "cat": "line",
+      "niche": 4,
+      "plain": "When Kendall says he asked Kerry to invite Naomi aboard, what practical shortage does Logan claim?",
+      "oblique": "Told his son has invited the Pierce heiress aboard, the patriarch says he wasn't properly informed and that the yacht may be short of what?",
+      "cryptic": "In the season-two finale, a son's girlfriend is invited aboard a superyacht and the owner says he isn't sure there's enough of something. Enough what?",
+      "answers": [
+        {
+          "a": "Provisions",
+          "alt": [
+            "enough provisions",
+            "food and provisions"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"I wasn't properly informed. And I'm just not sure we have enough provisions.\" Then: \"I just don't want you fucked on drugs. And she's part of it.\"",
+      "ev": "I'm just not sure we have enough provisions."
+    },
+    {
+      "id": "s02e10-f33",
+      "scene": "Tom and Shiv's threesome",
+      "cat": "line",
+      "niche": 4,
+      "plain": "With the guest for the threesome about to be invited up, Tom says he doesn't know if he has the vim for what?",
+      "oblique": "As his wife prepares to invite a third party to their cabin, the husband admits he may lack the vim for what?",
+      "cryptic": "In the season-two finale, a husband with 'death-sentence vibes' backs away from a planned threesome, saying he may lack the vim for what?",
+      "answers": [
+        {
+          "a": "The full dirty",
+          "alt": [
+            "full dirty"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "He downgrades step by step: could he watch, could she watch them, could she look through the keyhole from the bathroom. Shiv: \"you're turning our threesome into a twosome.\"",
+      "ev": "if I have the vim for the full dirty."
+    },
+    {
+      "id": "s02e10-f34",
+      "scene": "Breakfast",
+      "cat": "food",
+      "niche": 4,
+      "plain": "Offered something to drink at breakfast on the yacht, what does Connor order?",
+      "oblique": "Asked by a steward what he'll have at the morning meeting, the eldest son orders what, despite the hour?",
+      "cryptic": "On the morning a sacrifice is to be chosen, a guest asked what he'd like to drink orders something better suited to dinner. What?",
+      "answers": [
+        {
+          "a": "A full bottle of Burgundy",
+          "alt": [
+            "Burgundy",
+            "a bottle of Burgundy",
+            "full bottle of Burgundy"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"I will take a full bottle of Burgundy.\" \"For breakfast, Con?\" \"Well, yes, for breakfast. Why not?\" He has just been told to quit his campaign.",
+      "ev": "I will take a full bottle of Burgundy."
+    },
+    {
+      "id": "s02e10-f35",
+      "scene": "Breakfast",
+      "cat": "org",
+      "niche": 4,
+      "plain": "Before announcing that he'll take the fall himself, Logan says 'most things don't exist'. Which company does he say hardly exists?",
+      "oblique": "Opening the breakfast meeting, the patriarch argues that a famous Detroit carmaker is just 'a time-saving expression for a collection of financial interests'. Which?",
+      "cryptic": "At a breakfast in the season-two finale, the patriarch says a great American manufacturer 'hardly exists' but a family does. Which manufacturer?",
+      "answers": [
+        {
+          "a": "The Ford Motor Company",
+          "alt": [
+            "Ford Motor Company",
+            "Ford",
+            "Ford Motor"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"It's just a time-saving expression for a collection of financial interests. But this exists, because...\" someone whispers \"Family\" before he can say it.",
+      "ev": "The Ford Motor Company hardly exists."
+    },
+    {
+      "id": "s02e10-f36",
+      "scene": "Breakfast",
+      "cat": "line",
+      "niche": 4,
+      "plain": "Persuaded not to resign mid proxy fight, Logan says he needs one meaningful what to wave?",
+      "oblique": "Talked out of falling on his own sword, the patriarch says he needs one meaningful what to wave at the shareholders?",
+      "cryptic": "In the season-two finale, the patriarch explains that winning over a couple of big investors requires one meaningful trophy to wave. What kind of trophy?",
+      "answers": [
+        {
+          "a": "Skull",
+          "alt": [
+            "a skull",
+            "one meaningful skull",
+            "meaningful skull"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"I need one meaningful skull to wave. If the shareholders' meeting were tomorrow, we lose.\" Then: \"I'll take care of whoever it is.\"",
+      "ev": "I need one meaningful skull to wave."
+    },
+    {
+      "id": "s02e10-f37",
+      "scene": "Breakfast",
+      "cat": "deed",
+      "niche": 4,
+      "plain": "Making the case against Karl, Gerri quotes his old excuse that he 'had no idea it was that sort of establishment'. What had he gone for?",
+      "oblique": "Arguing that the CFO's copy book is 'a bit blotty', the general counsel quotes his excuse about an establishment. What had he supposedly gone there for?",
+      "cryptic": "At a breakfast to choose a sacrifice, one executive says another's copy book is 'a bit blotty', citing his daughters flying first class and an awkward visit to a parlour. What did he claim he went there for?",
+      "answers": [
+        {
+          "a": "A sports massage",
+          "alt": [
+            "sports massage",
+            "a massage",
+            "massage"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Expense accounts, daughters first class on the company coin.\" Then the quote. Tom: \"Karl sounds good.\" Someone adds: \"Sausage thief.\"",
+      "ev": "I just went for the sports massage."
+    },
+    {
+      "id": "s02e10-f38",
+      "scene": "Breakfast",
+      "cat": "insult",
+      "niche": 3,
+      "plain": "Making the case for sacrificing Tom, someone at the table says Tom 'shat the bed' over whom at the hearing?",
+      "oblique": "Arguing that the head of ATN is the logical fall guy, someone says he 'shat the bed' at the hearing over the former cruise boss, referred to by his crude nickname. What is it?",
+      "cryptic": "At a breakfast to choose a scapegoat, a husband is told he 'shat the bed' at the Senate over a former cruise executive, referred to by a crude pun. Which pun?",
+      "answers": [
+        {
+          "a": "Mo Lester",
+          "alt": [
+            "Mo-Lester",
+            "Lester McClintock",
+            "McClintock"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Tom, I fucking love you, dude, but you shat the bed over Mo Lester.\" Tom: \"I was sent in there as the fucking beating man.\" Kendall: \"You got suckered in by Eavis.\"",
+      "ev": "you shat the bed over Mo Lester."
+    },
+    {
+      "id": "s02e10-f39",
+      "scene": "Breakfast",
+      "cat": "number",
+      "niche": 5,
+      "plain": "When Tom is called 'the elephant in the room', how many other elephants are said to be in the room?",
+      "oblique": "Told he's the elephant in the room at the breakfast meeting, the husband points out the other elephants. How many?",
+      "cryptic": "In the season-two finale, a man nominated as scapegoat objects to being called 'the elephant in the room' and counts the others. How many?",
+      "answers": [
+        {
+          "a": "15",
+          "alt": [
+            "fifteen"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"There's no need to say the elephant in the room. There are 15 other elephants in the room.\" Then to Shiv: \"Why shouldn't it be you?\"",
+      "ev": "There are 15 other elephants in the room."
+    },
+    {
+      "id": "s02e10-f40",
+      "scene": "Breakfast",
+      "cat": "deed",
+      "niche": 4,
+      "plain": "Playing along with the hypothetical of sacrificing Shiv, what does Gerri say they'd highlight?",
+      "oblique": "If the daughter were the sacrifice, the general counsel says they'd point to something she did during the cruise affair. What?",
+      "cryptic": "At a breakfast choosing a scapegoat, the company lawyer sketches the case against the only daughter, highlighting one offence and her planned succession. Which offence?",
+      "answers": [
+        {
+          "a": "Witness tampering",
+          "alt": [
+            "tampering with witnesses",
+            "tampering with a witness"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"We'd highlight witness tampering and, uh, you know, that she was gonna take over, but... it probably doesn't work.\" Shiv: \"I've never been inside.\"",
+      "ev": "we'd highlight witness tampering"
+    },
+    {
+      "id": "s02e10-f41",
+      "scene": "Breakfast",
+      "cat": "culture",
+      "niche": 4,
+      "plain": "When someone suggests sacrificing Shiv and Tom together, what fairy-tale couple are they called?",
+      "oblique": "Someone proposes throwing the daughter and her husband overboard together, and gives the pair a fairy-tale name. What?",
+      "cryptic": "At a breakfast choosing a scapegoat, someone proposes offering up a husband and wife together and dubs them after a fairy tale. Which?",
+      "answers": [
+        {
+          "a": "Beauty and the Beast",
+          "alt": [
+            "Beauty & the Beast"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"What about both of them? Shiv and Tom. Beauty and the beast.\" The reply: Tom is not \"a big enough skull\".",
+      "ev": "Shiv and Tom. Beauty and the beast."
+    },
+    {
+      "id": "s02e10-f42",
+      "scene": "Breakfast",
+      "cat": "culture",
+      "niche": 4,
+      "plain": "When Roman suggests Tom with 'Greg sprinkles', which two Sesame Street characters does Connor compare the pair to?",
+      "oblique": "Roman proposes a package of the head of ATN plus his gangly assistant. Which two Sesame Street characters does the eldest son say he can start to see?",
+      "cryptic": "At a breakfast to choose a scapegoat, a son proposes a husband with his assistant 'as a sweetener', and his half-brother likens the pair to two puppets. Which two?",
+      "answers": [
+        {
+          "a": "Elmo",
+          "alt": []
+        },
+        {
+          "a": "Big Bird",
+          "alt": [
+            "Bigbird"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Elmo and Big Bird, I could start to see that. And then you throw in, like, a Karl, or a Frank, or a Ray.\" Roman: \"Like a Tom sundae with a little Greg cherry on top.\"",
+      "ev": "Elmo and Big Bird, I could start to see that."
+    },
+    {
+      "id": "s02e10-f43",
+      "scene": "Breakfast",
+      "cat": "culture",
+      "niche": 4,
+      "plain": "Offering to throw himself over the side for a golden parachute, Connor pitches himself as an éminence grise. Which cardinal does he compare himself to?",
+      "oblique": "The cash-strapped eldest son volunteers as the sacrifice, casting himself as the string-puller behind the throne. Which French cardinal does he name?",
+      "cryptic": "In the season-two finale, a cash-strapped son volunteers to be thrown into the volcano and recasts himself as a hidden power behind the throne. Which cardinal does he invoke?",
+      "answers": [
+        {
+          "a": "Richelieu",
+          "alt": [
+            "Cardinal Richelieu"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Old Richelieu here, skulking around in the background, pulling the strings all these years. Who knew?\" Logan: \"That's kind of you, Con... we'll bear it in mind.\"",
+      "ev": "So, uh, old Richelieu here"
+    },
+    {
+      "id": "s02e10-f44",
+      "scene": "Lunch: the verdict",
+      "cat": "insult",
+      "niche": 4,
+      "plain": "Told he's taking over as full chief operating officer, what does Roman call Frank, who is 'back in the next room'?",
+      "oblique": "Made sole COO in the season's final lunch, the youngest son asks about his cautious co-chief. What nickname does he use?",
+      "cryptic": "Promoted to sole chief operating officer at a lunch in the season-two finale, a son mocks the colleague he expected to share the job with. What does he call him?",
+      "answers": [
+        {
+          "a": "Captain Cautious",
+          "alt": []
+        }
+      ],
+      "grade": "exact",
+      "note": "\"What with fucking Captain Cautious back in the next room?\" Logan: \"Frank's gonna be responsible for the cruises clean up. You're on your own.\"",
+      "ev": "What with fucking Captain Cautious back in the next room?"
+    },
+    {
+      "id": "s02e10-f45",
+      "scene": "Tom and Shiv in the tender",
+      "cat": "name",
+      "niche": 5,
+      "plain": "Tom rejects a cove because he can see a sea urchin. Whom does he ask to take them to the next one?",
+      "oblique": "Searching for a swimming spot with his wife, the husband rejects one over a sea urchin and tells the boatman to move on. Name the boatman.",
+      "cryptic": "In the season-two finale, a couple hunt for 'the perfect' cove; one is rejected over a sea urchin, and the man at the helm is told to try the next. What is his name?",
+      "answers": [
+        {
+          "a": "Julius",
+          "alt": []
+        }
+      ],
+      "grade": "exact",
+      "note": "\"I can see a sea urchin.\" \"Next cove, please, Julius. There are infinite coves. Let's find the perfect one.\" Shiv: \"Oh, come on! Tom!\"",
+      "ev": "Next cove, please, Julius."
+    },
+    {
+      "id": "s02e10-f46",
+      "scene": "Logan meets Stewy",
+      "cat": "food",
+      "niche": 5,
+      "plain": "Laying out his 'one-bang, final-deal offer', what does Logan propose he and Stewy eat before they shake hands?",
+      "oblique": "Meeting the rival investor at a seaside table, the patriarch says the plan is: he says his piece, they eat a certain dish, they shake hands. Which dish?",
+      "cryptic": "In the season-two finale, a mogul offers a rival a take-it-or-leave-it settlement, proposing they then eat a particular seafood and shake hands. Which seafood?",
+      "answers": [
+        {
+          "a": "Octopus",
+          "alt": [
+            "octopi",
+            "octopuses",
+            "some octopi"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"I say this, we eat some octopi, we shake hands.\" Stewy had already eaten: \"I waited, but I was really hungry.\"",
+      "ev": "we eat some octopi, we shake hands."
+    },
+    {
+      "id": "s02e10-f47",
+      "scene": "Tom and Shiv on the rocks",
+      "cat": "object",
+      "niche": 4,
+      "plain": "Answering Shiv's 'I love you', Tom says he loves something else, then says goodbye and tells it it's dead. What?",
+      "oblique": "On a beach, the husband deflects his wife's 'I love you' by declaring his love for an object, then disposing of it. What object?",
+      "cryptic": "Just before telling his wife he is 'pretty unhappy', a husband declares love for an object, bids it goodbye and tells it it's dead. What object?",
+      "answers": [
+        {
+          "a": "A rock",
+          "alt": [
+            "rock",
+            "this rock",
+            "a stone",
+            "stone"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"I love this rock. Bye, rock. You're dead.\" Shiv: \"What does it mean?\" Then comes the wedding-night grievance about an open relationship.",
+      "ev": "I love this rock. Bye, rock."
+    },
+    {
+      "id": "s02e10-f48",
+      "scene": "Lunch: Tom eats Logan's chicken",
+      "cat": "food",
+      "niche": 4,
+      "plain": "After Tom eats his chicken, what does Logan wonder Tom will stick his cock into next?",
+      "oblique": "After his son-in-law thanks him and eats from his plate, the patriarch wonders which other dish is in danger. Which?",
+      "cryptic": "In the season-two finale, a son-in-law thanks the patriarch and eats the chicken off his plate. Which side dish does the patriarch wonder will be violated next?",
+      "answers": [
+        {
+          "a": "Potato salad",
+          "alt": [
+            "his potato salad",
+            "my potato salad"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Tom: \"Thank you, Logan. Thank you for the chicken.\" Logan: \"He ate my fucking chicken. So, what next? Stick his cock into my potato salad?\"",
+      "ev": "Stick his cock into my potato salad?"
+    },
+    {
+      "id": "s02e10-f49",
+      "scene": "Logan and Kendall",
+      "cat": "culture",
+      "niche": 4,
+      "plain": "Logan recalls that he and Marcia used to read to each other, and that he'd read her history. Which two historians does he name?",
+      "oblique": "Before telling his son he'll be the sacrifice, the patriarch recalls reading 'the big boys' of history aloud to his wife. Which two historians?",
+      "cryptic": "In the season-two finale, the patriarch recalls reading history aloud to his wife, naming the German prophet of decline and the chronicler of Rome's fall. Name both.",
+      "answers": [
+        {
+          "a": "Spengler",
+          "alt": [
+            "Oswald Spengler"
+          ]
+        },
+        {
+          "a": "Gibbon",
+          "alt": [
+            "Edward Gibbon"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"You know, Spengler, Gibbon, the big boys.\" It leads into the Incas who sacrificed a child to the sun, and Marcia's question about what you could love so much.",
+      "ev": "You know, Spengler, Gibbon, the big boys."
+    },
+    {
+      "id": "s02e10-f50",
+      "scene": "Before the press conference",
+      "cat": "number",
+      "niche": 5,
+      "plain": "Before Kendall's press conference, how many questions does Karolina say she'll let the reporters ask?",
+      "oblique": "Briefing the son about to take the blame, the head of communications says she'll allow reporters roughly how many questions?",
+      "cryptic": "Before a son faces the press to take the blame, the head of PR points out the water and says she'll cut the reporters off after a set number of questions. How many?",
+      "answers": [
+        {
+          "a": "Three",
+          "alt": [
+            "3"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"There's water by the side if you need it. I'm gonna let them hit like three questions and then that's it.\" Also: \"Your dad just texted. He's watching.\"",
+      "ev": "I'm gonna let them hit like three questions"
+    }
+  ],
+  "lists": [
+    {
+      "id": "s02e10-l01",
+      "title": "Logan's final-deal offer",
+      "prompt": "Logan offers Stewy a 'one-bang, final-deal' settlement of the proxy fight. Name its six terms.",
+      "oblique": "Name the six terms of the patriarch's take-it-or-leave-it offer to the rival investor at the seaside lunch.",
+      "items": [
+        {
+          "a": "Three board seats",
+          "alt": [
+            "board seats",
+            "3 board seats",
+            "three seats",
+            "board seats including Ken's"
+          ],
+          "clue": "Including Ken's"
+        },
+        {
+          "a": "A say in the next CEO",
+          "alt": [
+            "say in the next CEO",
+            "codified say",
+            "say in appointing the next CEO",
+            "CEO appointment"
+          ],
+          "clue": "Codified"
+        },
+        {
+          "a": "Remove the poison pill",
+          "alt": [
+            "poison pill",
+            "remove poison pill",
+            "drop the poison pill"
+          ],
+          "clue": "A defence goes"
+        },
+        {
+          "a": "A strategic review",
+          "alt": [
+            "strategic review"
+          ],
+          "clue": "Terms co-set with them"
+        },
+        {
+          "a": "Dismiss the litigation",
+          "alt": [
+            "dismiss litigation",
+            "drop litigation",
+            "litigation",
+            "drop the lawsuits"
+          ],
+          "clue": "On the proxy battle"
+        },
+        {
+          "a": "Spin off cruises",
+          "alt": [
+            "spin off the cruises",
+            "cruises",
+            "spin-off cruises"
+          ],
+          "clue": "The toxic division"
+        }
+      ],
+      "ordered": false,
+      "note": "Late in the episode, at a seaside table on Paxos. Stewy: \"No, I don't think that works.\"",
+      "ev": "Three board seats, including Ken's."
+    },
+    {
+      "id": "s02e10-l02",
+      "title": "The family mini break",
+      "prompt": "Tom asks Shiv what this yacht trip is. Name the five things she says a 'family mini break' involves.",
+      "oblique": "Name the five ingredients of the daughter's description of the post-Congress, pre-shareholder-meeting holiday.",
+      "items": [
+        {
+          "a": "Close family",
+          "alt": [
+            "family"
+          ],
+          "clue": "Who's invited"
+        },
+        {
+          "a": "Inflatables",
+          "alt": [
+            "inflatable"
+          ],
+          "clue": "Pool toys"
+        },
+        {
+          "a": "Mimosas",
+          "alt": [
+            "mimosa"
+          ],
+          "clue": "Brunch drink"
+        },
+        {
+          "a": "The CFO",
+          "alt": [
+            "CFO",
+            "chief financial officer",
+            "Karl"
+          ],
+          "clue": "Numbers man"
+        },
+        {
+          "a": "The general counsel",
+          "alt": [
+            "general counsel",
+            "Gerri",
+            "lawyer"
+          ],
+          "clue": "Legal"
+        }
+      ],
+      "ordered": false,
+      "note": "Early, on boarding. Tom: \"Yeah, you know, vacation's not a vacation without the chief financial officer.\"",
+      "ev": "close family, and inflatables, and mimosas, and the CFO"
+    },
+    {
+      "id": "s02e10-l03",
+      "title": "Candidates for the sacrifice",
+      "prompt": "At the breakfast on the yacht, nine people are floated as the 'blood sacrifice' for the cruise scandal before Logan settles on Kendall. Name them.",
+      "oblique": "Name the nine people proposed, by themselves or others, as the 'meaningful skull' at the breakfast meeting.",
+      "items": [
+        {
+          "a": "Logan",
+          "alt": [
+            "Logan Roy"
+          ],
+          "clue": "Proposes himself first"
+        },
+        {
+          "a": "Gerri",
+          "alt": [
+            "Gerri Kellman"
+          ],
+          "clue": "Center of the web"
+        },
+        {
+          "a": "Frank",
+          "alt": [
+            "Frank Vernon"
+          ],
+          "clue": "Why is he even here?"
+        },
+        {
+          "a": "Karl",
+          "alt": [
+            "Karl Muller"
+          ],
+          "clue": "Sports massage"
+        },
+        {
+          "a": "Tom",
+          "alt": [
+            "Tom Wambsgans"
+          ],
+          "clue": "Head of cruises"
+        },
+        {
+          "a": "Shiv",
+          "alt": [
+            "Siobhan",
+            "Shiv Roy"
+          ],
+          "clue": "Witness tampering"
+        },
+        {
+          "a": "Greg",
+          "alt": [
+            "Greg Hirsch"
+          ],
+          "clue": "Sprinkles"
+        },
+        {
+          "a": "Roman",
+          "alt": [
+            "Roman Roy"
+          ],
+          "clue": "Widely known as a horrible person"
+        },
+        {
+          "a": "Connor",
+          "alt": [
+            "Connor Roy"
+          ],
+          "clue": "Golden parachute into the volcano"
+        }
+      ],
+      "ordered": false,
+      "note": "The balloon debate in the middle of the episode. Ray is only floated as an example ('a Karl, or a Frank, or a Ray').",
+      "ev": "I think the obvious choice is me."
+    },
+    {
+      "id": "s02e10-l04",
+      "title": "Whose safety Logan disregarded",
+      "prompt": "In his press statement, Kendall accuses his father of a disregard for the safety of five groups. Name them.",
+      "oblique": "Name the five groups whose safety the scapegoat says his father disregarded, in the statement that ends the season.",
+      "items": [
+        {
+          "a": "Migrant workers",
+          "alt": [
+            "migrants"
+          ],
+          "clue": "First named"
+        },
+        {
+          "a": "Non-union workers",
+          "alt": [
+            "non-union",
+            "nonunion workers"
+          ],
+          "clue": "Not organised"
+        },
+        {
+          "a": "Union workers",
+          "alt": [
+            "union"
+          ],
+          "clue": "Organised"
+        },
+        {
+          "a": "Vulnerable performers",
+          "alt": [
+            "performers"
+          ],
+          "clue": "On stage"
+        },
+        {
+          "a": "Guests",
+          "alt": [
+            "passengers",
+            "cruise guests"
+          ],
+          "clue": "Last named"
+        }
+      ],
+      "ordered": false,
+      "note": "The final scene. It follows the line about Logan's \"twisted sense of loyalty to bad actors like Lester McClintock\".",
+      "ev": "migrant workers, non-union and union workers"
+    }
+  ],
+  "people": [
+    {
+      "name": "Philippe Layton",
+      "alt": [
+        "Phillipe Layton",
+        "Philippe",
+        "Phillipe",
+        "Layton"
+      ],
+      "kind": "seen",
+      "role": "Major Waystar shareholder who phones Logan direct during Greg's testimony and says the sacrifice should probably be Logan himself.",
+      "clues": [
+        "I called during a Senate hearing to say I wanted to vote his ticket 'on the fundamentals'.",
+        "I said you can't just flog the donkey for a few more laps and then let it die.",
+        "Offered Gerri, Karl or Frank, I told Logan Roy it should probably be him."
+      ],
+      "ev": "Good to connect, Phillipe."
+    },
+    {
+      "name": "Datu",
+      "alt": [],
+      "kind": "mentioned",
+      "role": "Investor Logan claims to be on his way to see in Venice, 'very supportive, very bullish'.",
+      "clues": [
+        "My name was dropped to reassure a shareholder who wanted a scalp.",
+        "Logan name-dropped me to a wavering shareholder as 'very bullish'.",
+        "Logan claimed to be on his way to see me in Venice."
+      ],
+      "ev": "see Datu in Venice"
+    },
+    {
+      "name": "Michelle",
+      "alt": [
+        "PR Michelle"
+      ],
+      "kind": "mentioned",
+      "role": "Publicist who sends Connor the roundup of reviews for Willa's play.",
+      "clues": [
+        "My bundle arrived on a tablet on the deck of a yacht.",
+        "Connor had to read what I sent to find out whether he was financially ruined.",
+        "I'm the PR who sends the reviews of Willa's play."
+      ],
+      "ev": "came in from PR Michelle"
+    },
+    {
+      "name": "Jamie Laird",
+      "alt": [
+        "Jaime Laird",
+        "Laird",
+        "Jamie",
+        "Jaime"
+      ],
+      "kind": "seen",
+      "role": "Private-equity banker pitching the go-private deal; storms off when Roman talks Logan out of it.",
+      "clues": [
+        "I left a yacht quoting Ophelia: 'Goodnight sweet ladies.'",
+        "I was in the hotel in Turkey when the guns came out, and I told Logan he could take his firm private.",
+        "Roman called me a man who'd be shoved aside as senior advisor unless I pulled 'major gravy' this year."
+      ],
+      "ev": "And you like it, Jaime?"
+    },
+    {
+      "name": "Zeynal",
+      "alt": [],
+      "kind": "mentioned",
+      "role": "The Azerbaijani president's son-in-law, now the key man behind the sovereign wealth fund.",
+      "clues": [
+        "Roman pictured me with a 3 a.m. scotch, saying 'see you in the morning'.",
+        "I figured out who the visitors were and gave them an hour.",
+        "I married the president's daughter and now matter more than Eduard."
+      ],
+      "ev": "the president's daughter's husband, Zeynal"
+    },
+    {
+      "name": "Eduard Asgarov",
+      "alt": [
+        "Eduard",
+        "Asgarov"
+      ],
+      "kind": "mentioned",
+      "role": "Young Azeri contact whose family holds 'titular responsibility' for the sovereign wealth fund but who is being sidelined.",
+      "clues": [
+        "My father and I have titular responsibility for a sovereign fortune.",
+        "By the time the deal was pitched, it was clear I was getting sidelined.",
+        "I met the Roys at the Dundee celebration and invited them to Turkey."
+      ],
+      "ev": "Eduard and his father have titular responsibility"
+    },
+    {
+      "name": "Julius",
+      "alt": [],
+      "kind": "seen",
+      "role": "Crewman driving Tom and Shiv's boat in search of the perfect cove.",
+      "clues": [
+        "I was told there are infinite coves.",
+        "A sea urchin cost me one stop.",
+        "Tom Wambsgans told me: next cove, please."
+      ],
+      "ev": "Next cove, please, Julius."
+    },
+    {
+      "name": "Lester McClintock",
+      "alt": [
+        "Mo Lester",
+        "McClintock",
+        "Lester"
+      ],
+      "kind": "mentioned",
+      "role": "The late cruise-division chief at the centre of the abuse cover-up, named in Kendall's statement.",
+      "clues": [
+        "Tom is told he 'shat the bed' over me in the Senate.",
+        "Kendall told the press his father had a twisted sense of loyalty to bad actors like me.",
+        "My nickname is a crude pun on what I was accused of."
+      ],
+      "ev": "bad actors like Lester McClintock"
+    },
+    {
+      "name": "Ray Kennedy",
+      "alt": [
+        "Ray",
+        "Kennedy"
+      ],
+      "kind": "mentioned",
+      "role": "Waystar executive floated only as an example of a garnish for the sacrifice.",
+      "clues": [
+        "My name came up as an optional extra, after a Karl or a Frank.",
+        "Connor threw me in to go with Elmo and Big Bird.",
+        "I'm the executive whose name is offered as a one-syllable garnish."
+      ],
+      "ev": "or a Frank, or a Ray"
+    }
+  ],
+  "beats": [
+    {
+      "t": "Greg testifies before a Senate committee in a strange, archaic register.",
+      "w": 2
+    },
+    {
+      "t": "A major shareholder rings Logan to say the company needs a sacrifice and it should probably be Logan himself.",
+      "w": 2
+    },
+    {
+      "t": "Connor and Willa leave New York after the opening night of her play to join the family on Logan's yacht.",
+      "w": 1
+    },
+    {
+      "t": "Roman, Karl and Laird return from the hostage scare in Turkey, and Roman persuades Logan that the sovereign-wealth deal to go private is not real.",
+      "w": 3
+    },
+    {
+      "t": "Connor asks Logan for 100 million and is told he must quit his presidential campaign first.",
+      "w": 2
+    },
+    {
+      "t": "Tom backs out of the threesome he and Shiv had planned.",
+      "w": 1
+    },
+    {
+      "t": "Naomi leaves the yacht, telling Kendall that his father loves 'the broken you'.",
+      "w": 1
+    },
+    {
+      "t": "Over breakfast the family and senior executives debate who should be sacrificed for the cruise scandal, and Tom emerges as the favourite.",
+      "w": 3
+    },
+    {
+      "t": "Logan offers Stewy a settlement of the proxy fight, and Stewy refuses it despite Kendall's threats.",
+      "w": 2
+    },
+    {
+      "t": "On a rocky beach Tom tells Shiv he is unhappy in their marriage.",
+      "w": 2
+    },
+    {
+      "t": "Tom eats Logan's chicken at lunch.",
+      "w": 1
+    },
+    {
+      "t": "Logan chooses Kendall as the sacrifice, but at the press conference Kendall denounces his father instead.",
+      "w": 3
+    }
+  ],
+  "quotes": [
+    {
+      "q": "I've had worse experiences at hotels. I once stayed at a Marriott.",
+      "by": "Roman",
+      "to": "Logan",
+      "ctx": "On the yacht, asked if he's okay after the hostage scare in Turkey."
+    },
+    {
+      "q": "Back like Odysseus. Did you ride out on sheep?",
+      "by": "Frank",
+      "to": "Roman",
+      "ctx": "Welcoming the returning party from Turkey aboard."
+    },
+    {
+      "q": "I hear you jizzed 500K on a fake Napoleon dick.",
+      "by": "Logan",
+      "to": "Connor",
+      "ctx": "When Connor asks him to lean on the critics reviewing Willa's play."
+    },
+    {
+      "q": "Ken, he loves the broken you. That's what he loves.",
+      "by": "Naomi",
+      "to": "Kendall",
+      "ctx": "In their cabin, as she prepares to leave the yacht."
+    },
+    {
+      "q": "Probably because I haven't done a stadium gig before.",
+      "by": "Tom",
+      "to": "Shiv",
+      "ctx": "Explaining why he might not be able to perform in the planned threesome."
+    },
+    {
+      "q": "Most things don't exist. The Ford Motor Company hardly exists.",
+      "by": "Logan",
+      "to": "the breakfast table",
+      "ctx": "Opening the meeting to choose a sacrifice."
+    },
+    {
+      "q": "Like a Tom sundae with a with a little Greg cherry on top.",
+      "by": "Roman",
+      "to": "Greg",
+      "ctx": "Explaining what 'Greg sprinkles' are at the breakfast."
+    },
+    {
+      "q": "What with fucking Captain Cautious back in the next room?",
+      "by": "Roman",
+      "to": "Logan",
+      "ctx": "On being made full chief operating officer at lunch."
+    },
+    {
+      "q": "Shanghaied into a into a open-borders free-fuck trade deal.",
+      "by": "Tom",
+      "to": "Shiv",
+      "ctx": "On the beach, about the open relationship she proposed on their wedding night."
+    },
+    {
+      "q": "He ate my fucking chicken.",
+      "by": "Logan",
+      "to": "Shiv",
+      "ctx": "After Tom thanks him and eats from his plate at lunch."
+    }
+  ],
+  "oddities": [
+    {
+      "t": "A witness under oath confirms his job title with 'If it is to be said, so it be so it is.'",
+      "ev": "If it is to be said, so it be so it is"
+    },
+    {
+      "t": "A young man wishes he had answered every question from a Senate committee with 'No woman, no cry'.",
+      "ev": "No woman, no cry\" - to every single question?"
+    },
+    {
+      "t": "A man freed after a hostage scare says he has had worse experiences at a Marriott.",
+      "ev": "I once stayed at a Marriott."
+    },
+    {
+      "t": "A finance chief nearly defecated in a bucket while held at gunpoint, and his colleague filmed it to humiliate him later.",
+      "ev": "Karl almost shat in a bucket, and I have it"
+    },
+    {
+      "t": "A man asks his father for 100 million dollars to cover his girlfriend's play and his presidential campaign.",
+      "ev": "hit you for like like, uh a little 100 mil"
+    },
+    {
+      "t": "A grown man orders a full bottle of Burgundy for breakfast.",
+      "ev": "I will take a full bottle of Burgundy."
+    },
+    {
+      "t": "A son runs a betting book, at four-to-one, on which colleague his father will send to prison.",
+      "ev": "I got a book going."
+    },
+    {
+      "t": "A meeting to pick a scapegoat considers a man's alleged visit to the wrong kind of sports-massage parlour.",
+      "ev": "I had no idea it was that sort of establishment"
+    },
+    {
+      "t": "A man rejects a swimming cove because he can see a sea urchin.",
+      "ev": "I can see a sea urchin."
+    },
+    {
+      "t": "A son-in-law eats his father-in-law's chicken; the father-in-law wonders whether the potato salad is next.",
+      "ev": "Stick his cock into my potato salad?"
+    },
+    {
+      "t": "A man tells a rock he loves it, says goodbye and pronounces it dead.",
+      "ev": "I love this rock. Bye, rock. You're dead."
+    },
+    {
+      "t": "A negotiator is threatened with having his penis cut off with a razor blade and replies that it doesn't matter.",
+      "ev": "Dude, it doesn't matter. It doesn't mean anything."
+    }
+  ],
+  "poorly": [
+    {
+      "text": "Husband tells a rock he loves it, then eats his father-in-law's chicken.",
+      "why": "Husband = Tom; tells a rock he loves it = \"I love this rock. Bye, rock. You're dead\" on the beach with Shiv; eats his father-in-law's chicken = \"Thank you for the chicken\" at lunch, prompting Logan's potato-salad line.",
+      "target": "episode"
+    },
+    {
+      "text": "Theatre backer asks his father to lean on two newspapers and is reminded of the 500K he spent on a penis.",
+      "why": "Theatre backer = Connor, paying half a mil a week for Willa's play; two newspapers = The Chronicle or The Herald; reminded of the 500K = Logan's \"you jizzed 500K on a fake Napoleon dick\".",
+      "target": "episode"
+    },
+    {
+      "text": "Witness answers a senator in the manner of a medieval herald, then wishes he had answered everything with a reggae song.",
+      "why": "Witness = Greg; medieval herald = \"If it is to be said, so it be so it is\"; reggae song = he later wishes he had said \"No woman, no cry\" to every single question.",
+      "target": "episode"
+    },
+    {
+      "text": "Freed hostage rates his captivity above a past stay at a Marriott, then talks his father out of ten billion dollars.",
+      "why": "Freed hostage = Roman, back from Turkey (\"I once stayed at a Marriott\"); talks his father out of ten billion dollars = Roman calls the Azeris' 'ten bil' go-private deal 'probably horse shit' and Logan drops it.",
+      "target": "episode"
+    }
+  ]
+}

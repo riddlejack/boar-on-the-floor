@@ -1,0 +1,1574 @@
+{
+ "ep": "s02e03",
+ "title": "Hunting",
+ "body": {
+  "start": 25,
+  "end": 1028
+ },
+ "facts": [
+  {
+   "id": "s02e03-f01",
+   "scene": "Cold open: Greg and the biographer",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Once Greg starts listing what makes his uncle frightening, the biographer asks whether he'd like the conversation to be held on what terms?",
+   "oblique": "When the gangly great-nephew starts cataloguing the patriarch's worst traits to the woman writing his life story, what journalistic arrangement does she offer him?",
+   "cryptic": "In the cold open of the episode after \"Vaulter\", a nervous young man insists he is not really at a meeting. What arrangement does the writer across the table offer, too late, to cover him?",
+   "answers": [
+    {
+     "a": "On background",
+     "alt": [
+      "background",
+      "deep background"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "She adds that anonymity has to be asked for at the outset: \"You can't do that retroactively.\" Greg's parting request is that the way he looks and gets up to leave be off the record.",
+   "ev": "Would you like this meeting to be on background?"
+  },
+  {
+   "id": "s02e03-f02",
+   "scene": "Tom and Greg on the estate",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Greg confesses to Tom that he was the one who talked to the biographer, but insists he never actually met her. What does he say he did instead, in his own coinage?",
+   "oblique": "Asking how good the family's in-house snoop is, the great-nephew swears he never actually met the woman writing the patriarch's biography. What did he do instead, in his own coinage?",
+   "cryptic": "Walking out across a Central European estate, a young man swears to his friend that he never met an author. What, by his own invented verb, did he do?",
+   "answers": [
+    {
+     "a": "Pre-met",
+     "alt": [
+      "pre-meet",
+      "premet",
+      "pre met",
+      "pre-meeting",
+      "a pre-meet",
+      "pre-met her"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"She tried to turn the pre-meet into a meet-meet, so I left.\" Tom tells him he has just handed over \"a valuable piece of capital\", then signs off: \"Trust no one, ever.\"",
+   "ev": "I didn't I pre-met her."
+  },
+  {
+   "id": "s02e03-f03",
+   "scene": "Logan's check-up",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Logan blames his chest pains on his doctor making him work out so much. Which Hollywood star does he say he has turned into?",
+   "oblique": "The patriarch blames his chest pains on his physician's exercise regime. Which Olympic swimmer turned screen star does he claim to have become?",
+   "cryptic": "Early in the episode after \"Vaulter\", an ailing patriarch complains that all the exercise has made him into which old movie Tarzan?",
+   "answers": [
+    {
+     "a": "Johnny Weissmuller",
+     "alt": [
+      "Weissmuller",
+      "Johnny Weismuller",
+      "Weismuller"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I'm Johnny fuckin' Weissmuller here.\" When the doctor starts listing the new meds' side effects (anxiety, paranoia, irritation), Logan tells him to fuck off.",
+   "ev": "I'm Johnny fuckin' Weissmuller here."
+  },
+  {
+   "id": "s02e03-f04",
+   "scene": "Logan's check-up / the morning after",
+   "cat": "name",
+   "niche": 3,
+   "plain": "During his check-up Logan hears that an old colleague is in a hospice with a week or two to live. After the dinner, the same man is named as the biographer's source. Who is he?",
+   "oblique": "The dying ex-executive the patriarch can't be bothered to visit turns out to be the person who talked to his biographer. Name him.",
+   "cryptic": "In the episode before \"Safe Room\", a dying man the patriarch declines to visit turns out to be the leak he has spent a weekend trying to smoke out. Name him.",
+   "answers": [
+    {
+     "a": "Mo",
+     "alt": [
+      "Mo Lester",
+      "Lester"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Logan's answer to the hospice news is \"Nah, remind me in a week or two.\" The next morning he hears Mo was the source and that he died overnight. Logan sends his condolences to Maria, then orders Sam to crack Mo's email.",
+   "ev": "Maria just called about Mo."
+  },
+  {
+   "id": "s02e03-f05",
+   "scene": "Logan's check-up",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Told mid-check-up that Shiv is on the line, Logan says he'll do her after the proxy meeting. For what time does he have her pencilled in?",
+   "oblique": "Told that his only daughter is holding on the line, the patriarch says he'll deal with her after the proxy meeting. When is she pencilled in for?",
+   "cryptic": "While a doctor checks his neck and shoulders, a father has his daughter's call pencilled in for what hour?",
+   "answers": [
+    {
+     "a": "Midnight",
+     "alt": [
+      "12am",
+      "12 a.m.",
+      "12 midnight",
+      "twelve"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "When they finally speak, he skips her Pierce worries and sends her to deal with Connor instead: \"You're unemployed. This is a job.\"",
+   "ev": "pencil it for midnight"
+  },
+  {
+   "id": "s02e03-f06",
+   "scene": "The PGM meeting",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Gerri recalls that the last time Logan went after PGM, the Pierces' surrogates called Waystar 'poison in the well of public discourse'. What two-word label did they also use?",
+   "oblique": "The general counsel remembers the abuse from the last attempt to buy the rival news network. Besides 'poison in the well of public discourse', what were the company called?",
+   "cryptic": "As the patriarch revives an old ambition to buy a respected rival news outfit, his general counsel recalls that the rival's surrogates once called them poison in the well of public discourse. What else did they call them?",
+   "answers": [
+    {
+     "a": "Cultural vandals",
+     "alt": [
+      "cultural vandal",
+      "vandals"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Gerri calls the approach \"an, um, interesting challenge\". Logan's reply: \"Well times have changed.\"",
+   "ev": "their surrogates called us \"cultural vandals\""
+  },
+  {
+   "id": "s02e03-f07",
+   "scene": "The PGM meeting",
+   "cat": "insult",
+   "niche": 5,
+   "plain": "In the PGM meeting, approaching the Pierce family is called delicate, like French kissing which animal?",
+   "oblique": "The delicacy of wooing the rival news dynasty, some of whose young cousins might want 'yacht money', is likened to French kissing which animal?",
+   "cryptic": "In a season-two boardroom, courting a news dynasty's cash-hungry younger cousins is compared to French kissing what?",
+   "answers": [
+    {
+     "a": "An armadillo",
+     "alt": [
+      "armadillo"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The line follows \"Oh, some of the young cousins want yacht money?\" The captions don't label who says either line. Logan's verdict: \"We're gonna fucking eat them up.\"",
+   "ev": "like French kissing an armadillo"
+  },
+  {
+   "id": "s02e03-f08",
+   "scene": "The huddle after the meeting",
+   "cat": "name",
+   "niche": 4,
+   "plain": "In the huddle after the PGM meeting, one theory for Logan's fixation is that a relative loves the network, so buying it would annoy him. Which relative?",
+   "oblique": "After the meeting, one theory for the patriarch's fixation on the rival network is that it's somebody's 'favorite news', so buying it would piss him off. Whose?",
+   "cryptic": "One theory for a media patriarch's obsession with a respected rival network is that a member of his family watches it as his favourite news. Who?",
+   "answers": [
+    {
+     "a": "Ewan",
+     "alt": [
+      "Uncle Ewan",
+      "Ewan Roy"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"It's 'cause Uncle Ewan watches it. It's his favorite news, so Dad wants to buy it to piss him off.\" The next question is whether he can't just take the batteries out of his remote.",
+   "ev": "It's 'cause Uncle Ewan watches it."
+  },
+  {
+   "id": "s02e03-f09",
+   "scene": "The huddle after the meeting",
+   "cat": "org",
+   "niche": 4,
+   "plain": "Besides PGM, which paper do the Pierces own, one the Roys 'fucking hate'?",
+   "oblique": "Besides its prestige network, which paper does the rival news dynasty own, one the patriarch's people 'fucking hate'?",
+   "cryptic": "Besides its respected news network, a patrician media family owns a paper the patriarch's people loathe. Name it.",
+   "answers": [
+    {
+     "a": "The New York Mail",
+     "alt": [
+      "New York Mail",
+      "the Mail",
+      "Mail",
+      "NY Mail"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The hatred comes from one hit piece about a museum reception. The grudge, someone says, is now \"a 20-billion-dollar crapshoot\".",
+   "ev": "Pierce also own the New York Mail"
+  },
+  {
+   "id": "s02e03-f10",
+   "scene": "The huddle after the meeting",
+   "cat": "place",
+   "niche": 5,
+   "plain": "Logan once lent ancient Greek military artifacts to which museum, and held a drinks reception there?",
+   "oblique": "The patriarch once lent a Malibu museum some ancient Greek military artifacts and threw a drinks reception, which a rival tabloid mocked. Which museum?",
+   "cryptic": "A tabloid's sneering write-up of a drinks reception for some lent antiquities is cited as the real reason for a 20-billion-dollar bid. Where was the reception?",
+   "answers": [
+    {
+     "a": "The Getty Villa",
+     "alt": [
+      "Getty Villa",
+      "the Getty",
+      "Getty"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"And to avenge that four inches of newsprint, we are rolling the dice on a 20-billion-dollar crapshoot.\"",
+   "ev": "ancient Greek military artifacts to the Getty Villa"
+  },
+  {
+   "id": "s02e03-f11",
+   "scene": "The huddle after the meeting",
+   "cat": "food",
+   "niche": 5,
+   "plain": "According to a rival tabloid's hit piece on Logan's reception for his lent Greek artifacts, what did he serve his guests?",
+   "oblique": "A hit piece about the patriarch's antiquities reception sneered at what he poured. What was it?",
+   "cryptic": "A grudge worth a 20-billion-dollar gamble began when a tabloid sneered at what one host poured at his antiquities reception. What was it?",
+   "answers": [
+    {
+     "a": "Warm white wine",
+     "alt": [
+      "warm white",
+      "warm wine",
+      "warm white wine"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The same piece said he thought Plato was one of the Marx Brothers. The whole grievance is put at \"four inches of newsprint\".",
+   "ev": "They said he served warm white wine"
+  },
+  {
+   "id": "s02e03-f12",
+   "scene": "The huddle after the meeting",
+   "cat": "culture",
+   "niche": 5,
+   "plain": "The same hit piece claimed Logan thought Plato was one of whom?",
+   "oblique": "A tabloid claimed the patriarch thought an ancient Greek philosopher belonged to which comedy act?",
+   "cryptic": "A tabloid once mocked a collector of Greek antiquities for thinking Plato belonged to which comedy family?",
+   "answers": [
+    {
+     "a": "The Marx Brothers",
+     "alt": [
+      "Marx Brothers",
+      "Marx Bros",
+      "the Marxes",
+      "Marx"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The second charge in the same hit piece, after the warm white wine. The Roys' grudge against the paper is put at \"four inches of newsprint\".",
+   "ev": "he thought Plato was one of the Marx brothers"
+  },
+  {
+   "id": "s02e03-f13",
+   "scene": "The PGM meeting",
+   "cat": "insult",
+   "niche": 5,
+   "plain": "When the room looks for an envoy the Pierce family liked, what pun on an American novelist's name gets attached to Frank?",
+   "oblique": "When the executives need a 'pointy-headed' envoy the patrician rival family liked, what pun on a novelist's name is given to Logan's exiled old lieutenant?",
+   "cryptic": "Needing 'dainty hands, in exquisite mittens' to approach a patrician news family, a boardroom remembers one heavyweight they liked, and gives him a punning nickname. What is it?",
+   "answers": [
+    {
+     "a": "Old Bore Vidal",
+     "alt": [
+      "Bore Vidal",
+      "Old Bore"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "In the same exchange he is \"Shakespeare Frank\" (\"They all love fucking Shakespeare Frank\") and, from someone less fond, \"Backstabber.\" The captions don't label who says which.",
+   "ev": "Old Bore Vidal."
+  },
+  {
+   "id": "s02e03-f14",
+   "scene": "The PGM meeting",
+   "cat": "line",
+   "niche": 4,
+   "plain": "As Kendall objects to bringing Frank back, he's reminded that Frank is pretty much his what?",
+   "oblique": "When the old lieutenant who sided with the failed coup is floated as the envoy to the rival family, the second son is reminded the man is pretty much his what?",
+   "cryptic": "As an exiled old lieutenant is brought in from the cold, the second son is reminded the man is pretty much his what?",
+   "answers": [
+    {
+     "a": "Godfather",
+     "alt": [
+      "his godfather",
+      "your godfather",
+      "a godfather"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Frank has just been summed up as \"power-hungry and status-obsessed, and, you know, avaricious\". Kendall: \"Those are just facts.\" Logan settles it: \"Guest of fucking honor at the retreat.\"",
+   "ev": "And pretty much your godfather"
+  },
+  {
+   "id": "s02e03-f15",
+   "scene": "Connor's campaign video",
+   "cat": "culture",
+   "niche": 3,
+   "plain": "Connor's tax-protest video has a knock-knock gag: 'ding-dong, who's there?' Who is it, with his hand in Connor's pants?",
+   "oblique": "The eldest son's homemade campaign video has a doorbell gag. Who turns out to be at the door, hand down his pants?",
+   "cryptic": "A rancher's tax-protest video features a doorbell, a visitor and a hand down the rancher's pants. Whose hand?",
+   "answers": [
+    {
+     "a": "Uncle Sam",
+     "alt": [
+      "Uncle Sam's"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "It follows \"I ranch, I ride, I earn, and I give. Just like you.\" His policy is a flat tax \"headed down to zero within a decade or so\", and \"I ain't paying.\"",
+   "ev": "who's there? Uncle Sam."
+  },
+  {
+   "id": "s02e03-f16",
+   "scene": "Roman and Tabitha watch the video",
+   "cat": "line",
+   "niche": 5,
+   "plain": "Watching Connor's tax video, Roman and Tabitha hear he's only beta-testing it before he Instagrams it and enters what?",
+   "oblique": "The eldest son is said to be beta-testing his tax-protest video before he Instagrams it and enters what?",
+   "cryptic": "A would-be candidate is said to be beta-testing his campaign video before he Instagrams it and enters what, in his own phrase?",
+   "answers": [
+    {
+     "a": "The ideas primary",
+     "alt": [
+      "ideas primary",
+      "an ideas primary"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The quote marks are in the captions. Someone wonders if Connor even knows what a jail is: \"He literally only knows it from Monopoly.\"",
+   "ev": "Instagrams and enters the \"ideas primary\""
+  },
+  {
+   "id": "s02e03-f17",
+   "scene": "Roman and Tabitha watch the video",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Roman's girlfriend doubts a PGM purchase would ever be allowed. Roman says his father can do whatever he likes, because he's like a human what?",
+   "oblique": "When his girlfriend doubts regulators would let his father buy 'actual news', the youngest son says the old man is like a human what?",
+   "cryptic": "Asked whether anyone would let his father buy the most respected name in news, a son replies that the old man is like a human what?",
+   "answers": [
+    {
+     "a": "Saudi Arabia",
+     "alt": [
+      "a human Saudi Arabia",
+      "Saudi"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Her objection: \"My parents watch that. That's like actual news.\" Roman: \"He can do whatever the fuck he likes.\"",
+   "ev": "He's like a human Saudi Arabia."
+  },
+  {
+   "id": "s02e03-f18",
+   "scene": "Roman and Tabitha watch the video",
+   "cat": "culture",
+   "niche": 3,
+   "plain": "Roman's plan: land the Pierce deal, kill Kendall, be crowned king. Just like in which play?",
+   "oblique": "The youngest son's plan to land the rival-network deal, kill his brother and take the crown is 'just like' which play?",
+   "cryptic": "A youngest son plots to broker a deal, kill his brother and be crowned, 'just like' which play, whether or not that actually happens in it?",
+   "answers": [
+    {
+     "a": "Hamlet",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Told that may not even happen in Hamlet: \"I don't care. Just like Hamlet.\" Tabitha then supplies Naomi's address, which prompts \"Ew. You fucked her.\"",
+   "ev": "Just like in Hamlet."
+  },
+  {
+   "id": "s02e03-f19",
+   "scene": "Tom and Shiv on the phone",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Tom argues that after eating Pierce, no one would dare take on Waystar. What creature does he say it would be, bristling with dick?",
+   "oblique": "The son-in-law argues that swallowing the rival network would make the company too fearsome to attack. What would it be, 'bristling with dick'?",
+   "cryptic": "A son-in-law argues that a 20-billion-dollar acquisition would make the company too fearsome to tackle: a big angry what?",
+   "answers": [
+    {
+     "a": "Puffer fish",
+     "alt": [
+      "pufferfish",
+      "a puffer fish",
+      "puffer"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Dick over Pierce, dick over Sandy and Stewy, double our size.\" Shiv, who calls the plan \"batshit\", answers with her own animal image.",
+   "ev": "a big angry puffer fish bristling with dick"
+  },
+  {
+   "id": "s02e03-f20",
+   "scene": "Tom and Shiv on the phone",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "What is Shiv's image for Waystar trying to swallow PGM? Name both animals.",
+   "oblique": "The only daughter's image for the company swallowing the rival news network is one reptile eating another. Which two?",
+   "cryptic": "A sidelined daughter warns that a 20-billion-dollar acquisition won't fit, likening it to one reptile eating another. Which two?",
+   "answers": [
+    {
+     "a": "Snake",
+     "alt": [
+      "a snake",
+      "serpent"
+     ]
+    },
+    {
+     "a": "Crocodile",
+     "alt": [
+      "a crocodile",
+      "croc"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"It doesn't fit, it's too big.\" The deal, she says, either breaks them or takes half a decade to integrate.",
+   "ev": "It's a snake eating a crocodile."
+  },
+  {
+   "id": "s02e03-f21",
+   "scene": "Tom and Shiv on the phone",
+   "cat": "line",
+   "niche": 5,
+   "plain": "When Tom says he doesn't want to confront Logan in Hungary, Shiv pretends to phone which department to report that her meat-puppet has stopped working?",
+   "oblique": "When her husband balks at confronting her father at the retreat, the only daughter mock-phones which department to report her meat-puppet broken?",
+   "cryptic": "A wife whose husband won't do her bidding mock-phones a science-fiction service desk to report her meat-puppet broken. Which department?",
+   "answers": [
+    {
+     "a": "The replicant department",
+     "alt": [
+      "replicant department",
+      "replicant",
+      "replicants"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Tom, I'm joking. But I'm also not.\" She signs off: \"there's gonna be a new sheriff in town one day. So, rally the resistance, Deputy.\"",
+   "ev": "Is this the replicant department?"
+  },
+  {
+   "id": "s02e03-f22",
+   "scene": "The flight out",
+   "cat": "org",
+   "niche": 5,
+   "plain": "On the jet, Roman asks whether a fellow passenger has brought his own 'super soaker'. What maker does the owner proudly name?",
+   "oblique": "On the flight to the retreat, the youngest son mocks a passenger who has brought his own gun. What make is it?",
+   "cryptic": "On a jet full of executives bound for a boar shoot, one man has brought his own gun and names its maker. Which make?",
+   "answers": [
+    {
+     "a": "Blaser",
+     "alt": [
+      "a Blaser",
+      "Blazer"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I don't wanna get into a dick-measuring competition, but I have a better, more powerful dick than you.\" The captions don't label the gun's owner.",
+   "ev": "I got my own. Blaser."
+  },
+  {
+   "id": "s02e03-f23",
+   "scene": "The flight out",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "On his first private jet, Greg says it's like being in a very white, very wealthy band. Which band?",
+   "oblique": "On his first ride on the patriarch's jet, the great-nephew says he feels like a member of which very white, very wealthy band?",
+   "cryptic": "A young man on his first private flight says it's like being in which very white, very wealthy band?",
+   "answers": [
+    {
+     "a": "U2",
+     "alt": [
+      "U 2",
+      "U-2",
+      "you two"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "He is welcomed \"to the inner-sanctum\" and replies that it's \"Way nicer than the outer-sanctum.\" The next line promises red wine and killing shit.",
+   "ev": "It's like I'm in U2."
+  },
+  {
+   "id": "s02e03-f24",
+   "scene": "The flight out",
+   "cat": "name",
+   "niche": 3,
+   "plain": "When Logan learns an insider has talked to his biographer, whom is he offered to go through IT, emails and company phones?",
+   "oblique": "Told that someone close to him has talked to his biographer, the patriarch is offered a company investigator to comb emails and phones. Name him.",
+   "cryptic": "Told that an insider has talked to his biographer, a patriarch is offered a man who will go to IT and comb emails and company phones. Name the man.",
+   "answers": [
+    {
+     "a": "Sam",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Tom later calls him \"Rat-fucker Sam\" and says Sam background-checked him before he started dating Shiv. Logan: \"Fucking rats. Rats!\"",
+   "ev": "I can get Sam on it."
+  },
+  {
+   "id": "s02e03-f25",
+   "scene": "The flight out",
+   "cat": "place",
+   "niche": 3,
+   "plain": "On the plane, Kendall tells Greg that whoever talked will be chopped up and thrown into which river?",
+   "oblique": "The second son tells the great-nephew, who is the guilty party, that the leaker will end up in which river?",
+   "cryptic": "On a flight into Central Europe, a son tells the leaker, without knowing it, that the leaker will be chopped up and thrown into which river?",
+   "answers": [
+    {
+     "a": "The Danube",
+     "alt": [
+      "Danube",
+      "Blue Danube",
+      "the Blue Danube"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Greg's nervous reply: \"Right. Blue Danube no more.\"",
+   "ev": "throw them into the fucking Danube"
+  },
+  {
+   "id": "s02e03-f26",
+   "scene": "Frank arrives at the lodge",
+   "cat": "culture",
+   "niche": 5,
+   "plain": "Kendall hands Frank a welcome-back gift with an inscription on the back. It ends with men who did what?",
+   "oblique": "The returning old lieutenant's present is inscribed with a line of Tennyson about work 'not unbecoming men who' did what?",
+   "cryptic": "A returning exile is handed a gift engraved with a line from Tennyson's 'Ulysses'. It ends with men who did what?",
+   "answers": [
+    {
+     "a": "Strove with gods",
+     "alt": [
+      "strove with the gods",
+      "strove with gods"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The full line, from Tennyson's 'Ulysses': \"Some work of noble note may yet be done, not unbecoming men who strove with gods.\" Frank: \"That's nice. It's a nice thing.\"",
+   "ev": "not unbecoming men who strove with gods"
+  },
+  {
+   "id": "s02e03-f27",
+   "scene": "Connor's penthouse",
+   "cat": "food",
+   "niche": 4,
+   "plain": "What turns out to be in the 'smoothie' Connor is blending when Shiv arrives?",
+   "oblique": "What's actually whirring in the eldest son's blender when his sister visits?",
+   "cryptic": "A would-be president greets his sister with the blender running. What's in it?",
+   "answers": [
+    {
+     "a": "Burgundy",
+     "alt": [
+      "Burgundy wine",
+      "a Burgundy"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "He says it softens the tannins, heightens the aromas and can \"age your wine five years in ten seconds. Truly.\"",
+   "ev": "What's in the smoothie? Burgundy."
+  },
+  {
+   "id": "s02e03-f28",
+   "scene": "Connor's penthouse",
+   "cat": "line",
+   "niche": 4,
+   "plain": "What does Connor call his technique of putting wine in a blender, and urge Shiv to start doing?",
+   "oblique": "What verb does the eldest son coin for ageing wine with a kitchen appliance?",
+   "cryptic": "A rancher who says it softens the tannins and heightens the aromas tells his sister she should start doing what to her wine?",
+   "answers": [
+    {
+     "a": "Hyper-decant",
+     "alt": [
+      "hyperdecant",
+      "hyper decant",
+      "hyper-decanting",
+      "hyperdecanting"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"You don't hyper-decant? You're just doing regular decanting?\" Shiv: \"If by regular decanting you mean pouring into my open mouth, yeah.\"",
+   "ev": "You should hyper-decant."
+  },
+  {
+   "id": "s02e03-f29",
+   "scene": "Connor's penthouse",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Name the two consultants Connor introduces as having joined his team.",
+   "oblique": "Name the two political operatives the eldest son introduces to his sister in his penthouse.",
+   "cryptic": "In the episode before \"Safe Room\", a sister is introduced to her brother's two new political consultants and calls them 'serious guys'. Name them.",
+   "answers": [
+    {
+     "a": "Eric Schulman",
+     "alt": [
+      "Schulman",
+      "Shulman",
+      "Eric Shulman",
+      "Eric"
+     ]
+    },
+    {
+     "a": "Bud Henley",
+     "alt": [
+      "Henley",
+      "Bud"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"You know Eric Schulman and Bud Henley, of course.\" Later, at the bar, Shiv warns Willa that men like that will \"suck ten million from him, and he won't even realize it's gone.\"",
+   "ev": "You know Eric Schulman and Bud Henley"
+  },
+  {
+   "id": "s02e03-f30",
+   "scene": "Connor's penthouse",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Connor opens his counter-offer to Shiv with the title of a 1993 Robert Redford film, which turns out to be his favourite. Which film?",
+   "oblique": "The eldest son frames a job offer to his sister with the title of a 1993 film about a millionaire buying a night with a married woman. Which film?",
+   "cryptic": "A rancher opens a job offer to his sister with the title of a 1993 Robert Redford film, which his girlfriend says is his favourite. Which film?",
+   "answers": [
+    {
+     "a": "Indecent Proposal",
+     "alt": [
+      "An Indecent Proposal"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I'd like to make a rather indecent proposal.\" Told she probably hasn't seen it: \"He has. Yeah, it's his favorite.\" The proposal is that Shiv \"run the whole shebang.\"",
+   "ev": "I'd like to make a rather indecent proposal."
+  },
+  {
+   "id": "s02e03-f31",
+   "scene": "Connor's penthouse",
+   "cat": "line",
+   "niche": 3,
+   "plain": "Asked what it would take for her to run Connor's campaign, what does Shiv give as her first condition?",
+   "oblique": "Offered the chance to run her eldest brother's presidential bid, the only daughter names two conditions. What's the first?",
+   "cryptic": "Offered the chance to 'run the whole shebang' of her brother's presidential bid, a sister names two conditions. What's the first?",
+   "answers": [
+    {
+     "a": "A lobotomy",
+     "alt": [
+      "lobotomy"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The second: \"And a total realignment of modern politics.\" Connor's reply: \"I will consider with my team.\"",
+   "ev": "change your mind? - A lobotomy."
+  },
+  {
+   "id": "s02e03-f32",
+   "scene": "The bar with Willa's cast",
+   "cat": "place",
+   "niche": 3,
+   "plain": "Willa tells Shiv that she and Connor support each other's dreams. His is the White House; what is hers?",
+   "oblique": "The eldest son's girlfriend says his dream is the White House. What's hers?",
+   "cryptic": "A playwright tells her partner's sister that his dream is the White House. What's hers?",
+   "answers": [
+    {
+     "a": "Broadway",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Shiv counters by asking how much Willa's play is going to cost. Willa: \"Okay, I'll think about it.\"",
+   "ev": "His dream is the White House. Mine is Broadway."
+  },
+  {
+   "id": "s02e03-f33",
+   "scene": "The bar with Willa's cast",
+   "cat": "culture",
+   "niche": 5,
+   "plain": "Which song by The Police plays as Shiv asks Willa to get Connor to pump the brakes?",
+   "oblique": "Which Police song is playing in the actors' bar while the only daughter lobbies the eldest son's girlfriend?",
+   "cryptic": "As a woman asks her brother's girlfriend to talk him out of running for president, which song by The Police is playing in the bar?",
+   "answers": [
+    {
+     "a": "Message in a Bottle",
+     "alt": [
+      "Message in a Bottle",
+      "Message In A Bottle"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The caption reads (\"MESSAGE IN A BOTTLE\" BY THE POLICE PLAYS). Willa had described the evening as \"a bunch of actors, you know, bitching in a shitty bar.\"",
+   "ev": "I thought it looked okay, but (\"MESSAGE IN A BOTTLE\" BY THE POLICE PLAYS) And you and Con"
+  },
+  {
+   "id": "s02e03-f34",
+   "scene": "The bar with Willa's cast",
+   "cat": "name",
+   "niche": 3,
+   "plain": "What is the name of the actor in Willa's cast whom Shiv flirts with and goes home with?",
+   "oblique": "Name the actor from the playwright's cast to whom the only daughter offers a 'full disclosure' about her open relationship.",
+   "cryptic": "In the episode before \"Safe Room\", a newly married woman tells an actor with no screens and no news that her relationship is open. What is his name?",
+   "answers": [
+    {
+     "a": "Chris",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "He doesn't follow the news, because \"these days, actually the real news comes from comedians\", and offers her the resin left \"in the downpipe\". When Connor appears on the bar TV, the verdict is \"He looks cute, though.\"",
+   "ev": "Hi. Chris. Shiv."
+  },
+  {
+   "id": "s02e03-f35",
+   "scene": "Karl and Gerri recruit Tom",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "As Karl and Gerri try to talk Tom into confronting Logan, Tom recalls a nickname Logan once gave him, a twist on a Dumas title. What was it?",
+   "oblique": "Flattered into raising the executives' doubts with the patriarch, the son-in-law recalls a literary nickname the old man once gave him. What was it?",
+   "cryptic": "Two senior executives try to flatter a son-in-law into telling the boss their doubts. He remembers a literary insult the boss once gave him. What was it?",
+   "answers": [
+    {
+     "a": "The Cunt of Monte Cristo",
+     "alt": [
+      "Cunt of Monte Cristo"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "It's laughed off as \"joshing\" and \"a testament to your closeness.\" Gerri's push: \"That's where heroes are born, Tom. On the battlefield.\" Tom: \"It's also commonly where they're killed, Gerri.\"",
+   "ev": "he did once call me \"The Cunt of Monte Cristo\""
+  },
+  {
+   "id": "s02e03-f36",
+   "scene": "The Pierce bank calls",
+   "cat": "insult",
+   "niche": 5,
+   "plain": "After the Pierce family bank warns them off, someone says the approach was meant to be choreographed. It was about as choreographed as a dog getting fucked on what?",
+   "oblique": "After the rival family's bank hears that Logan is 'on maneuvers', the supposedly choreographed approach is compared to a dog getting fucked on what?",
+   "cryptic": "After a news dynasty's bank hears of a takeover approach and takes fright, a manoeuvre meant to be choreographed is compared to a dog getting fucked on what?",
+   "answers": [
+    {
+     "a": "Roller-skates",
+     "alt": [
+      "roller skates",
+      "rollerskates",
+      "skates"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The news is introduced with \"I hate to be a party pooper, but I have poop.\" Logan: \"I've got snakes in the fucking basket... Fucking pygmies! Fucking lice!\" The captions don't label the roller-skates line.",
+   "ev": "a dog getting fucked on roller-skates"
+  },
+  {
+   "id": "s02e03-f37",
+   "scene": "The lodge dinner",
+   "cat": "line",
+   "niche": 5,
+   "plain": "Just before Logan's toast to 'our top team', what Italian instruction is given to the musicians?",
+   "oblique": "Before the host toasts his executives at the lodge dinner, what one-word Italian instruction quiets the band?",
+   "cryptic": "Before toasting 'our top team', a host quiets the musicians with what Italian instruction?",
+   "answers": [
+    {
+     "a": "Pianissimo",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Then: \"To our top team.\" \"And again. And again. Fill her up, fill her up.\" Later, \"Musicians! Thank you. Again.\"",
+   "ev": "A toast. Uh, musicians? - Pianissimo."
+  },
+  {
+   "id": "s02e03-f38",
+   "scene": "The lodge dinner",
+   "cat": "object",
+   "niche": 3,
+   "plain": "When Ray tries to step out to take a leak during dinner, what does Logan tell him to use?",
+   "oblique": "When a senior executive tries to leave the lodge dinner to relieve himself, what does the host tell him to use instead?",
+   "cryptic": "At a locked-down dinner in Central Europe, a man heading for the toilet is told to use something else, and is called a disgusting bastard for picking it up. What?",
+   "answers": [
+    {
+     "a": "A bucket",
+     "alt": [
+      "bucket",
+      "the bucket"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"We're locking down.\" Then: \"Jesus Christ, Ray. I'm pullin' your pisser. Put that bucket down, you disgusting bastard.\"",
+   "ev": "If you need a leak, piss in a bucket."
+  },
+  {
+   "id": "s02e03-f39",
+   "scene": "The lodge dinner",
+   "cat": "place",
+   "niche": 4,
+   "plain": "After a toast 'to old friends', Logan tells the table where Frank's trophy girlfriend is busy with a waiter. Which city?",
+   "oblique": "The host tells the table that his returning old lieutenant's trophy girlfriend is busy with a waiter. In which city?",
+   "cryptic": "After a toast 'to old friends', a host tells the room that his guest of honour's girlfriend is servicing a waiter in which city?",
+   "answers": [
+    {
+     "a": "Palermo",
+     "alt": [
+      "Palermo, Sicily"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Also in the tirade: three jobs applied for and none landed, and a vineyard that was \"a write-off\". Frank has come crawling back \"like a fucking worm\". Next morning Frank says he needs money \"to pay someone to kill a guy in Palermo.\"",
+   "ev": "sucking some waiter's dick in Palermo"
+  },
+  {
+   "id": "s02e03-f40",
+   "scene": "The lodge dinner",
+   "cat": "name",
+   "niche": 4,
+   "plain": "Going round the table for the mole, who is the first person Logan asks whether they're a rat?",
+   "oblique": "Looking for the mole at dinner, the host puts the question to the head of his news network first. Name her.",
+   "cryptic": "Looking for a mole around a dinner table, the patriarch's first suspect is the woman who runs his news network. Name her.",
+   "answers": [
+    {
+     "a": "Cyd",
+     "alt": [
+      "Cyd Peach",
+      "Peach",
+      "Sid"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "She says no. Next morning she offers to eat Tom's sausage. Tom: \"I'm sure you will, Cyd.\"",
+   "ev": "Cyd? Are you a rat?"
+  },
+  {
+   "id": "s02e03-f41",
+   "scene": "The lodge dinner",
+   "cat": "line",
+   "niche": 5,
+   "plain": "Asked whether his wife knows about his knowledge of the local whorehouse, Karl says she knows he's something of a what?",
+   "oblique": "Asked whether his 'old lady' knows about his familiarity with local brothels, the finance chief says she knows him to be something of a what?",
+   "cryptic": "Asked at dinner where the local whorehouse is, a finance chief says his wife knows him to be something of a what?",
+   "answers": [
+    {
+     "a": "A Libertine",
+     "alt": [
+      "libertine"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Logan offers to get her on the speakerphone to ask. Then: \"Everyone, phones on the table. Company and private.\"",
+   "ev": "She knows that I'm something of a Libertine"
+  },
+  {
+   "id": "s02e03-f42",
+   "scene": "Boar on the floor",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Calling Greg to his feet, Logan asks whether he got orders from his brother. What does Logan call his brother?",
+   "oblique": "Interrogating the great-nephew, the host asks whether he's taking orders from the boy's grandfather. What does he call him?",
+   "cryptic": "During a game of humiliation, a host asks a young man whether he's been taking orders from the host's own brother, whom he labels what?",
+   "answers": [
+    {
+     "a": "The Conscience of the Prairies",
+     "alt": [
+      "Conscience of the Prairies",
+      "Conscience of the Prairie"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Greg admits doubts and is sent to the corner anyway. \"But the rules are that you're spared if you tell the truth\" gets \"There are no fucking rules.\"",
+   "ev": "the fuckin' Conscience of the Prairies"
+  },
+  {
+   "id": "s02e03-f43",
+   "scene": "Boar on the floor",
+   "cat": "object",
+   "niche": 3,
+   "plain": "Once Roman's call with Naomi is exposed, Logan sets out to prove Roman is a moron by asking him the price of what?",
+   "oblique": "After the youngest son admits he took a call from the rival heiress as 'a nice surprise', what grocery question does his father put to him?",
+   "cryptic": "Unmasked over a phone call he meant as a nice surprise, a youngest son is quizzed by his father on the price of what?",
+   "answers": [
+    {
+     "a": "A gallon of milk",
+     "alt": [
+      "gallon of milk",
+      "milk",
+      "a gallon of milk"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman: \"Literally no one knows.\" Logan turns the question on Ray, then: \"I am surrounded by snakes and fucking morons. You're a bunch of silk-stocking fucks!\"",
+   "ev": "How much is a gallon of milk?"
+  },
+  {
+   "id": "s02e03-f44",
+   "scene": "Boar on the floor",
+   "cat": "line",
+   "niche": 5,
+   "plain": "When Logan turns the same grocery-price question on Ray, what clarification does Ray start to ask for?",
+   "oblique": "When the host turns his grocery question on a division head, what does the man try to clarify before he's cut off?",
+   "cryptic": "A division chief quizzed on a grocery price at dinner tries to check which kind he means. Which kind?",
+   "answers": [
+    {
+     "a": "Regular milk",
+     "alt": [
+      "regular",
+      "like regular milk"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Uh-Uh, wh I mean, like regular milk, or, uh\" is cut off by Logan's \"I am surrounded by snakes and fucking morons.\" Kendall then names who is lying: Karl, Ray, and Gerri, who is \"playing both sides\".",
+   "ev": "like regular milk, or"
+  },
+  {
+   "id": "s02e03-f45",
+   "scene": "The morning after",
+   "cat": "line",
+   "niche": 5,
+   "plain": "The next morning Logan apologises for the dinner getting 'a little bit fruity'. He blames jet-lag, meds and what?",
+   "oblique": "Apologising for the night before, the patriarch lists three excuses: jet-lag, his meds, and what?",
+   "cryptic": "Apologising for a night of executives oinking on the floor, a host lists three excuses: jet-lag, meds and what?",
+   "answers": [
+    {
+     "a": "Horseplay",
+     "alt": [
+      "horse play"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"But, you know jet-lag, meds, horseplay, right? Right?\" His listener: \"The jet-lag. I get the same way.\"",
+   "ev": "jet-lag, meds, horseplay, right?"
+  },
+  {
+   "id": "s02e03-f46",
+   "scene": "Roman and Gerri",
+   "cat": "object",
+   "niche": 5,
+   "plain": "Dressing the morning after, Roman can't do his buttons. What does he ask whether they're made of?",
+   "oblique": "The morning after his humiliation, the youngest son can't fasten his shirt. What does he ask whether the buttons are made of?",
+   "cryptic": "The morning after a humiliating dinner, a youngest son can't fasten his shirt and asks whether the buttons are made of what?",
+   "answers": [
+    {
+     "a": "Soap",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Gerri does them up. Roman: if he were capable of sudden movement he'd pounce. Gerri: \"I actually hear that a lot. Usually from men in their nineties.\"",
+   "ev": "Are they fucking made of soap?"
+  },
+  {
+   "id": "s02e03-f47",
+   "scene": "Roman and Gerri",
+   "cat": "name",
+   "niche": 4,
+   "plain": "Roman tells Gerri whose idea the Naomi phone call really was. Whom does he blame?",
+   "oblique": "The youngest son tells the general counsel that his freelance approach to the rival heiress was somebody else's idea. Whose?",
+   "cryptic": "After his freelance approach to a rival dynasty blows up, a youngest son tells an older colleague whom he is blaming. Whom?",
+   "answers": [
+    {
+     "a": "Tabitha",
+     "alt": [
+      "Tabby"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Gerri: \"Next time you need business advice, ask someone who knows what they're talking about.\" Her advice: the management training program, a slaughterhouse, and learning the price of a gallon of milk.",
+   "ev": "I'm blaming Tabitha, by the way."
+  },
+  {
+   "id": "s02e03-f48",
+   "scene": "Roman and Gerri",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Fed up with his father's fixation on a certain drink, Roman names the only two kinds of creature who drink it. Which two?",
+   "oblique": "The youngest son, mocked over a grocery price, says only two kinds of creature drink the stuff. Which two?",
+   "cryptic": "A youngest son, humiliated over a grocery price, says only two kinds of creature drink the stuff in question. Which two?",
+   "answers": [
+    {
+     "a": "Kittens",
+     "alt": [
+      "kitten",
+      "kitties"
+     ]
+    },
+    {
+     "a": "Perverts",
+     "alt": [
+      "pervert"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"What the fuck is his obsession with milk? You know who drinks milk? Kittens and perverts.\"",
+   "ev": "Kittens and perverts."
+  },
+  {
+   "id": "s02e03-f49",
+   "scene": "Frank's news",
+   "cat": "name",
+   "niche": 3,
+   "plain": "Frank tells Logan that Pierce's CEO has emailed, having heard about his approach, and says she can help. Name her.",
+   "oblique": "The old lieutenant reports that the rival company's chief executive has heard about the approach and offered to help. Name her.",
+   "cryptic": "In the episode before \"Safe Room\", the returned old lieutenant reports that a rival company's chief executive has emailed offering to help. Name her.",
+   "answers": [
+    {
+     "a": "Rhea Jarrell",
+     "alt": [
+      "Rhea",
+      "Jarrell",
+      "Rhea Jarell"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Logan: \"So can you bring me her head on a platter?\" Frank: \"I can bring you her head attached to the rest of her body.\"",
+   "ev": "Pierce's CEO, Rhea Jarrell, emailed"
+  }
+ ],
+ "lists": [
+  {
+   "id": "s02e03-l01",
+   "title": "Greg's uncle, off the record",
+   "prompt": "In the cold open, Greg tells the biographer the four things his uncle can be. Name them.",
+   "oblique": "The great-nephew's retrospectively off-the-record character sketch of the patriarch runs to four adjectives. Name them.",
+   "items": [
+    {
+     "a": "Scary",
+     "alt": [],
+     "clue": "first"
+    },
+    {
+     "a": "Vindictive",
+     "alt": [],
+     "clue": "second"
+    },
+    {
+     "a": "Paranoid",
+     "alt": [],
+     "clue": "third"
+    },
+    {
+     "a": "Violent",
+     "alt": [],
+     "clue": "the one he adds after a pause"
+    }
+   ],
+   "ordered": false,
+   "note": "The opening scene, before the titles. The biographer repeats the list under her breath as she writes.",
+   "ev": "he can be scary, vindictive, paranoid"
+  },
+  {
+   "id": "s02e03-l02",
+   "title": "Logan's war chest",
+   "prompt": "Walking in on his executives taking five, Logan lists the five forces fighting Sandy and Stewy's takeover. Name them.",
+   "oblique": "The patriarch lists five forces he's paying to fight the hostile takeover while his executives eat his pastries. Name them.",
+   "items": [
+    {
+     "a": "Three banks",
+     "alt": [
+      "banks",
+      "3 banks"
+     ],
+     "clue": "financial institutions, a number"
+    },
+    {
+     "a": "50 lawyers",
+     "alt": [
+      "lawyers",
+      "fifty lawyers"
+     ],
+     "clue": "legal, a round number"
+    },
+    {
+     "a": "Two PR agencies",
+     "alt": [
+      "PR agencies",
+      "2 PR agencies",
+      "PR"
+     ],
+     "clue": "spin"
+    },
+    {
+     "a": "DF King",
+     "alt": [
+      "DF Kings",
+      "D.F. King",
+      "D F King"
+     ],
+     "clue": "a real proxy-solicitation firm"
+    },
+    {
+     "a": "Private dicks",
+     "alt": [
+      "private detectives",
+      "private investigators",
+      "an army of private dicks",
+      "detectives",
+      "PIs"
+     ],
+     "clue": "an army of them"
+    }
+   ],
+   "ordered": false,
+   "note": "Early in the episode, at the meeting where Logan announces he's going for PGM again: \"but take five to eat my pastries, why don't ya?\"",
+   "ev": "I've got three banks, 50 lawyers, two PR agencies, DF Kings"
+  },
+  {
+   "id": "s02e03-l03",
+   "title": "A nice bit of Europe",
+   "prompt": "As the party walks out across the estate, Europe gets five adjectives in a row. Name them.",
+   "oblique": "Arriving at a Central European estate, one of the party admires 'a nice bit of' Europe with a string of five adjectives. Name them.",
+   "items": [
+    {
+     "a": "War-torn",
+     "alt": [
+      "war torn",
+      "wartorn"
+     ]
+    },
+    {
+     "a": "Spooky",
+     "alt": []
+    },
+    {
+     "a": "Anti-Semitic",
+     "alt": [
+      "antisemitic",
+      "anti semitic"
+     ]
+    },
+    {
+     "a": "Vampirey",
+     "alt": [
+      "vampiry",
+      "vampiric",
+      "vampire"
+     ]
+    },
+    {
+     "a": "Authoritarian",
+     "alt": []
+    }
+   ],
+   "ordered": false,
+   "note": "Just before Tom and Greg's talk about Rat-fucker Sam. The captions don't label the speaker; it leads straight into Tom's greeting to Greg.",
+   "ev": "war-torn, spooky, anti-Semitic, vampirey, authoritarian Europe"
+  },
+  {
+   "id": "s02e03-l04",
+   "title": "Connor's credo",
+   "prompt": "Connor's campaign video opens with four things he does, 'just like you'. Name them.",
+   "oblique": "The eldest son's tax-protest video opens with four first-person verbs. Name them.",
+   "items": [
+    {
+     "a": "Ranch",
+     "alt": [
+      "I ranch",
+      "ranching"
+     ]
+    },
+    {
+     "a": "Ride",
+     "alt": [
+      "I ride",
+      "riding"
+     ]
+    },
+    {
+     "a": "Earn",
+     "alt": [
+      "I earn",
+      "earning"
+     ]
+    },
+    {
+     "a": "Give",
+     "alt": [
+      "I give",
+      "giving"
+     ]
+    }
+   ],
+   "ordered": false,
+   "note": "The first lines of the video Roman and Tabitha watch: \"Logan it's Connor. I ranch, I ride, I earn, and I give. Just like you.\"",
+   "ev": "I ranch, I ride, I earn, and I give."
+  }
+ ],
+ "people": [
+  {
+   "name": "Michelle Pantsil",
+   "alt": [
+    "Pantsil",
+    "Michelle",
+    "Pencil"
+   ],
+   "kind": "seen",
+   "role": "Writer of an unauthorised biography of Logan; Greg's cold-open 'pre-meet' is with her.",
+   "clues": [
+    "Logan wonders whether she could be kept busy writing a movie for the next decade.",
+    "Her source turns out to be a dying man in a hospice.",
+    "She offers to put Greg's not-a-meeting on background."
+   ],
+   "ev": "Someone has spoken to Michelle Pantsil."
+  },
+  {
+   "name": "Mo Lester",
+   "alt": [
+    "Mo",
+    "Lester"
+   ],
+   "kind": "mentioned",
+   "role": "Former Waystar executive dying in a hospice; revealed as the biographer's source, he dies the night of the lodge dinner.",
+   "clues": [
+    "Logan's response to his death is to have his email cracked.",
+    "Logan asks to be reminded about visiting him 'in a week or two'.",
+    "The dying man who talked to the biographer."
+   ],
+   "ev": "Maria just called about Mo."
+  },
+  {
+   "name": "Maria",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "The contact who keeps Logan's office informed about Mo's decline and death.",
+   "clues": [
+    "Logan asks for his condolences to be passed on to her.",
+    "She wonders whether Logan would like to visit a hospice.",
+    "She calls about a dying man with a week or two to live."
+   ],
+   "ev": "I also talked to Maria."
+  },
+  {
+   "name": "Sam",
+   "alt": [
+    "Rat-fucker Sam"
+   ],
+   "kind": "seen",
+   "role": "Waystar's in-house investigator, flown to the retreat to find who talked to the biographer.",
+   "clues": [
+    "He background-checked Tom before Tom started dating Shiv.",
+    "He is to go to IT and comb emails and company phones.",
+    "Tom calls him a 'Rat-fucker'."
+   ],
+   "ev": "I can get Sam on it."
+  },
+  {
+   "name": "Eric Schulman",
+   "alt": [
+    "Schulman",
+    "Eric"
+   ],
+   "kind": "seen",
+   "role": "Political consultant who has joined Connor's campaign team.",
+   "clues": [
+    "Shiv calls him and his colleague 'serious guys'.",
+    "Connor introduces him in his penthouse, blender running.",
+    "One of two consultants Connor has hired; the other is Bud Henley."
+   ],
+   "ev": "You know Eric Schulman and Bud Henley"
+  },
+  {
+   "name": "Bud Henley",
+   "alt": [
+    "Henley",
+    "Bud"
+   ],
+   "kind": "seen",
+   "role": "Political consultant who has joined Connor's campaign team.",
+   "clues": [
+    "Shiv warns Willa that consultants like him will 'suck ten million' from Connor.",
+    "Introduced to Shiv in Connor's penthouse.",
+    "One of two consultants Connor has hired; the other is Eric Schulman."
+   ],
+   "ev": "Eric Schulman and Bud Henley"
+  },
+  {
+   "name": "Chris",
+   "alt": [],
+   "kind": "seen",
+   "role": "Actor in Willa's play cast whom Shiv meets at the bar and goes home with.",
+   "clues": [
+    "He gets his news from comedians and has no screens.",
+    "He offers Shiv the resin left in the downpipe.",
+    "Shiv tells him her relationship is open."
+   ],
+   "ev": "Hi. Chris. Shiv."
+  },
+  {
+   "name": "Ray Kennedy",
+   "alt": [
+    "Ray",
+    "Kennedy"
+   ],
+   "kind": "seen",
+   "role": "Senior Waystar executive at the lodge dinner.",
+   "clues": [
+    "Kendall tells Logan he's lying about backing the deal.",
+    "He can't price a gallon of milk without asking which kind.",
+    "Told to piss in a bucket, he picks the bucket up."
+   ],
+   "ev": "Ray, where you going?"
+  },
+  {
+   "name": "Cyd Peach",
+   "alt": [
+    "Cyd",
+    "Peach"
+   ],
+   "kind": "seen",
+   "role": "Head of ATN, at the Hungary retreat.",
+   "clues": [
+    "At breakfast she offers to eat Tom's sausage.",
+    "She is the first person Logan asks whether they're a rat.",
+    "She runs the family's news network."
+   ],
+   "ev": "Cyd? Are you a rat?"
+  },
+  {
+   "name": "Ewan Roy",
+   "alt": [
+    "Ewan",
+    "Uncle Ewan",
+    "the Conscience of the Prairies"
+   ],
+   "kind": "mentioned",
+   "role": "Logan's brother; mentioned as a loyal viewer of PGM and as the source of Greg's supposed 'orders'.",
+   "clues": [
+    "Logan calls him the Conscience of the Prairies.",
+    "PGM is said to be his favourite news.",
+    "Greg's grandfather."
+   ],
+   "ev": "Uncle Ewan watches it"
+  },
+  {
+   "name": "Frank Vernon",
+   "alt": [
+    "Frank",
+    "Old Bore Vidal",
+    "Shakespeare Frank"
+   ],
+   "kind": "seen",
+   "role": "Logan's former vice-chairman, brought back as guest of honour at the retreat to approach the Pierces.",
+   "clues": [
+    "Nicknamed with a pun on Gore Vidal.",
+    "Logan tells the dinner his girlfriend is with a waiter in Palermo.",
+    "Kendall's near-godfather, welcomed back with an engraved gift."
+   ],
+   "ev": "Frank! How ya been?"
+  }
+ ],
+ "beats": [
+  {
+   "t": "Greg has what he insists is only a 'pre-meet' with the writer of an unauthorised Logan biography, and flees.",
+   "w": 2
+  },
+  {
+   "t": "On new medication and told to rest, Logan revives his plan to buy PGM from the Pierce family, a 20-billion-dollar deal.",
+   "w": 3
+  },
+  {
+   "t": "Connor's homemade campaign video, vowing jail rather than paying income tax, alarms the family, and Logan sends Shiv to stop him.",
+   "w": 2
+  },
+  {
+   "t": "Roman gets Naomi Pierce's address from Tabitha, planning to land the deal himself.",
+   "w": 2
+  },
+  {
+   "t": "Logan brings Frank back from exile as guest of honour at the corporate retreat in Hungary.",
+   "w": 2
+  },
+  {
+   "t": "Connor offers Shiv the job of running his campaign; she says it would take a lobotomy.",
+   "w": 1
+  },
+  {
+   "t": "Greg confesses to Tom that he talked to the biographer, and Tom keeps the secret as capital.",
+   "w": 2
+  },
+  {
+   "t": "Shiv drinks with Willa's cast and tells an actor named Chris that her relationship is open.",
+   "w": 1
+  },
+  {
+   "t": "Karl and Gerri flatter Tom into agreeing to raise their doubts about the Pierce deal with Logan.",
+   "w": 1
+  },
+  {
+   "t": "After the Pierce family bank takes fright, Logan turns the retreat dinner into 'Boar on the floor', making executives oink and scramble for sausages.",
+   "w": 3
+  },
+  {
+   "t": "Kendall exposes Roman's call with Naomi Pierce, and Logan humiliates Roman over the price of a gallon of milk.",
+   "w": 2
+  },
+  {
+   "t": "Logan learns the biographer's source was Mo, who died overnight; Rhea Jarrell offers to help, and Logan tells Shiv it's time to bring her in.",
+   "w": 2
+  }
+ ],
+ "quotes": [
+  {
+   "q": "I'm a time-pressed executive, so before we even get to the ethical considerations",
+   "by": "Greg",
+   "to": "Michelle Pantsil",
+   "ctx": "The cold open, at his not-a-meeting with the biographer."
+  },
+  {
+   "q": "Well, it's just, historically speaking, when I'm betrayed, it's usually you.",
+   "by": "Logan",
+   "to": "Kendall",
+   "ctx": "On the jet, after asking Kendall whether he's the one who talked to the biographer."
+  },
+  {
+   "q": "No one is gonna wanna tackle a big angry puffer fish bristling with dick.",
+   "by": "Tom",
+   "to": "Shiv",
+   "ctx": "Defending the Pierce bid on the phone."
+  },
+  {
+   "q": "Is this the replicant department? Yeah, my meat-puppet has stopped working.",
+   "by": "Shiv",
+   "to": "Tom",
+   "ctx": "When Tom refuses to confront Logan for her."
+  },
+  {
+   "q": "You're asking about the moral character of a man named Rat-fucker Sam?",
+   "by": "Tom",
+   "to": "Greg",
+   "ctx": "Walking out on the estate, when Greg asks whether Sam is nice."
+  },
+  {
+   "q": "In fact, I'm so flattered, I'll just fucking walk right into the machine gun nest.",
+   "by": "Tom",
+   "to": "Karl and Gerri",
+   "ctx": "As they try to flatter him into confronting Logan over Pierce."
+  },
+  {
+   "q": "If by regular decanting you mean pouring into my open mouth, yeah.",
+   "by": "Shiv",
+   "to": "Connor",
+   "ctx": "In Connor's penthouse, as he blends his Burgundy."
+  },
+  {
+   "q": "Do you know something, Greg? There are no fucking rules.",
+   "by": "Logan",
+   "to": "Greg",
+   "ctx": "Boar on the floor, after Greg says the truth-tellers are supposed to be spared."
+  },
+  {
+   "q": "What the fuck is his obsession with milk? You know who drinks milk? Kittens and perverts.",
+   "by": "Roman",
+   "to": "Gerri",
+   "ctx": "The morning after, while Gerri does up his buttons."
+  },
+  {
+   "q": "I can bring you her head attached to the rest of her body.",
+   "by": "Frank",
+   "to": "Logan",
+   "ctx": "On Rhea Jarrell's email offering to help."
+  }
+ ],
+ "oddities": [
+  {
+   "t": "A presidential hopeful puts Burgundy through a blender, calls it hyper-decanting, and says it ages wine five years in ten seconds.",
+   "ev": "What's in the smoothie? Burgundy."
+  },
+  {
+   "t": "A 20-billion-dollar takeover bid is traced partly to a tabloid saying the bidder served warm white wine.",
+   "ev": "They said he served warm white wine"
+  },
+  {
+   "t": "A CEO tells an executive to piss in a bucket at dinner; the executive picks up the bucket.",
+   "ev": "Put that bucket down, you disgusting bastard."
+  },
+  {
+   "t": "Senior executives are told the mole will be whoever is last to eat a sausage off the floor.",
+   "ev": "the last piggy to eat a sausage is the mole"
+  },
+  {
+   "t": "The eldest son of a media mogul announces he'd rather go to prison than pay federal income tax at the current rate.",
+   "ev": "announced his intention to go to prison"
+  },
+  {
+   "t": "A man fired for backing a coup is welcomed back with a gift engraved with Tennyson.",
+   "ev": "not unbecoming men who strove with gods"
+  },
+  {
+   "t": "Told a dying colleague has a week or two to live, the boss asks to be reminded in a week or two.",
+   "ev": "Nah, remind me in a week or two."
+  },
+  {
+   "t": "When that colleague dies, the boss's first instruction is to crack his email.",
+   "ev": "Let's crack his email."
+  },
+  {
+   "t": "Greg asks for the way he stands up and leaves to be off the record.",
+   "ev": "how I'm getting up and everything, is off the record"
+  },
+  {
+   "t": "Frank says he's thinking of taking his old job back so he can pay someone to kill a man in Palermo.",
+   "ev": "pay someone to kill a guy in Palermo"
+  },
+  {
+   "t": "The CEO offers to put a CFO's wife on speakerphone to ask whether she knows about the local whorehouse.",
+   "ev": "Should we get her on the speaker phone and ask her"
+  },
+  {
+   "t": "The company's investigator background-checked Tom before he was allowed to date Shiv.",
+   "ev": "he background-checked me before I started dating Shiv"
+  }
+ ],
+ "poorly": [
+  {
+   "text": "Rancher who ages wine five years in ten seconds offers his sister a job. Her first condition is a lobotomy.",
+   "why": "Rancher = Connor ('I ranch, I ride'); ages wine five years in ten seconds = his hyper-decanted Burgundy in a blender; offers his sister a job = 'Shiv, come and work for me... You'd run the whole shebang'; first condition a lobotomy = 'A lobotomy. And a total realignment of modern politics.'",
+   "target": "episode"
+  },
+  {
+   "text": "Leak inquiry at a company retreat conducted as a sausage-eating contest among senior staff. The actual source was in a hospice and died that night.",
+   "why": "Leak inquiry = Logan hunting whoever talked to Michelle Pantsil; sausage-eating contest = Boar on the floor, 'the last piggy to eat a sausage is the mole'; source in a hospice = Mo, whom Maria said had a week or two; died that night = 'Mo passed away last night.'",
+   "target": "episode"
+  },
+  {
+   "text": "Young man insists his meeting with a writer was not a meeting, then asks that the way he stands up be off the record.",
+   "why": "Young man = Greg; meeting with a writer = the biographer, 'this isn't a meeting... a precursor to see if I might be willing to meet'; stands up off the record = 'how I look, and how I'm getting up and everything, is off the record'.",
+   "target": "episode"
+  },
+  {
+   "text": "Jobless man told at dinner that his girlfriend is with a waiter abroad says next morning he may return to work to fund a killing.",
+   "why": "Jobless man = Frank ('you went for three jobs, you didn't get any of them'); told at dinner = Logan's toast to old friends; girlfriend with a waiter = 'sucking some waiter's dick in Palermo'; may return to work = considering his job back; fund a killing = 'I need money to pay someone to kill a guy in Palermo.'",
+   "target": "episode"
+  }
+ ]
+}

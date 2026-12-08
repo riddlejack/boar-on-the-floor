@@ -1,0 +1,1585 @@
+{
+ "ep": "s01e02",
+ "title": "Shit Show at the Fuck Factory",
+ "body": {
+  "start": 25,
+  "end": 838
+ },
+ "facts": [
+  {
+   "id": "s01e02-f01",
+   "scene": "The ICU",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Kendall keeps asking a doctor whether this is the best part of the hospital. When the doctor asks for space, he's told to worry about the medicine, not the what?",
+   "oblique": "As the patriarch is worked on in intensive care, a doctor asking the family for space is told to worry about the medicine, not the what?",
+   "cryptic": "The night after an 80th birthday ends in intensive care, a doctor is told to worry about the medicine rather than which ancient art of arranging space?",
+   "answers": [
+    {
+     "a": "Feng shui",
+     "alt": [
+      "the feng shui",
+      "fengshui"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Is this where you would take your father?\" \"Can the team have some space?\" Then the feng shui jibe, and Connor: \"Let's let the gentleman do his job.\"",
+   "ev": "not the fucking feng shui"
+  },
+  {
+   "id": "s01e02-f02",
+   "scene": "The ICU corridor",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Demanding information from hospital staff, Kendall says the socio-economic health of what depends on his father's well-being?",
+   "oblique": "Demanding information in the ICU corridor, the heir apparent says the socio-economic health of what depends on his father's recovery?",
+   "cryptic": "In the episode after \"Celebration\", a son tells hospital staff that the socio-economic health of what depends on his father, and a sibling repeats it back in disbelief?",
+   "answers": [
+    {
+     "a": "Multiple continents",
+     "alt": [
+      "continents",
+      "several continents"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"The socio-economic health of multiple continents is dependent on his well-being.\" Someone echoes it, then says simply: \"Kendall.\" Staff move the family to a separate area.",
+   "ev": "The socio-economic health of multiple continents is dependent"
+  },
+  {
+   "id": "s01e02-f03",
+   "scene": "The family waiting room",
+   "cat": "deed",
+   "niche": 3,
+   "plain": "While the siblings wait for news, Connor asks whether Dad ever talked to any of them about what?",
+   "oblique": "As the family waits for news, the eldest son asks if their father ever discussed which subject with them?",
+   "cryptic": "As the patriarch lies in intensive care, the eldest son frets that other billionaires will be strolling around in new bodies but not Dad. What subject does he raise?",
+   "answers": [
+    {
+     "a": "Cryogenics",
+     "alt": [
+      "cryonics",
+      "being frozen",
+      "freezing"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Wouldn't that just be typical? All the other billionaires are strolling around in new bodies, but not Dad.\" Kendall: \"You talked to him about cryogenics because you're obsessed with cryogenics.\"",
+   "ev": "Did Dad ever talk to any of you guys about cryogenics"
+  },
+  {
+   "id": "s01e02-f04",
+   "scene": "The family waiting room",
+   "cat": "insult",
+   "niche": 5,
+   "plain": "Kendall says he won't be given the runaround by \"Doctor-fucking-\" which medical school?",
+   "oblique": "Frustrated with the attending physician, the heir apparent sneers about the doctor's medical school. Which?",
+   "cryptic": "A son who wants \"the top dog in this hospital\" refuses to be given the runaround by a doctor he names after which school?",
+   "answers": [
+    {
+     "a": "SUNY Purchase",
+     "alt": [
+      "SUNY Purchase Medical School",
+      "Purchase",
+      "SUNY"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Who's the top dog in this hospital?\" Shiv: \"Kendall, stop acting like the king of the hospital.\"",
+   "ev": "Doctor-fucking-SUNY Purchase Medical School"
+  },
+  {
+   "id": "s01e02-f05",
+   "scene": "The family waiting room",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "When one sibling reads off a phone that it might be an acute subdural hematoma, what are they mockingly called as they're told to get in there and operate?",
+   "oblique": "A sibling looking up their father's symptoms online suggests an acute subdural hematoma. What mock title are they given?",
+   "cryptic": "A sibling researching on a phone in a hospital waiting room is told to go in and operate. Under what mock title?",
+   "answers": [
+    {
+     "a": "Doctor Google",
+     "alt": [
+      "Dr Google",
+      "Dr. Google"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"According to this, it sounds like a stroke, but it could be an acute subdural hematoma.\" \"Great. Get in there and operate, Doctor Google.\" The speakers are not labelled.",
+   "ev": "Get in there and operate, Doctor Google"
+  },
+  {
+   "id": "s01e02-f06",
+   "scene": "Greg on the phone to his mother",
+   "cat": "deed",
+   "niche": 3,
+   "plain": "Greg tells his mother he has about twenty bucks left. Moments later, who does he say has just mugged him?",
+   "oblique": "Down to his last twenty dollars, the cousin hands it over to a relative at the hospital and reports he's just been mugged. By whom?",
+   "cryptic": "A young man is told by his mother \"I am not sending you any more money\". Who takes his last twenty dollars minutes later?",
+   "answers": [
+    {
+     "a": "Shiv",
+     "alt": [
+      "Siobhan",
+      "Siobhan Roy"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Hey, do you have cash?\" \"Uh no, just my last twenty.\" \"That's fine. Thanks.\" Later she's at a vending machine asking \"Was there any change at all?\"",
+   "ev": "I just got mugged by Shiv"
+  },
+  {
+   "id": "s01e02-f07",
+   "scene": "Watching the obituary",
+   "cat": "org",
+   "niche": 3,
+   "plain": "The family is asked to approve an obituary of Logan in case it has to run. Which of his own outlets made it?",
+   "oblique": "The family is asked to sign off on a pre-prepared obituary of the patriarch. Which of his own networks made it?",
+   "cryptic": "While the patriarch is still alive, his own news division sends the family his obituary to approve. Which network made it?",
+   "answers": [
+    {
+     "a": "ATN",
+     "alt": [
+      "American Television Network"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"They want us to OK it in case they have to run it.\" \"Is it nice?\" \"It's made by his own news division. Doesn't say he was a prick.\" Kendall tells Jess it leaves out their mother, and Connor's.",
+   "ev": "It's an ATN obituary"
+  },
+  {
+   "id": "s01e02-f08",
+   "scene": "Watching the obituary",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "The ATN obituary says Logan was born in Dundee shortly before the outbreak of what?",
+   "oblique": "The pre-prepared obituary says the patriarch was born in humble circumstances in Scotland shortly before the outbreak of what?",
+   "cryptic": "An obituary of a man who isn't dead yet says he was born in humble circumstances in Scotland shortly before which event began?",
+   "answers": [
+    {
+     "a": "The Second World War",
+     "alt": [
+      "Second World War",
+      "World War II",
+      "World War 2",
+      "WWII",
+      "WW2",
+      "the war"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"...Logan Roy grew up in poverty, but died one of the richest and most powerful men in America. His widowed mother took the decision...\" The family switch it off before the rest.",
+   "ev": "shortly before the outbreak of the Second World War"
+  },
+  {
+   "id": "s01e02-f09",
+   "scene": "Which neurologist?",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Two names are put forward as the best specialist for Logan. Which doctor at the Mayo Clinic does PJ recommend?",
+   "oblique": "As the family hunts for the top specialist, one contact's recommendation is a doctor at the Mayo Clinic. Name him.",
+   "cryptic": "In the episode after \"Celebration\", the family trades recommendations for the best brain specialist. Who is the Mayo Clinic name?",
+   "answers": [
+    {
+     "a": "Aziz Kahn",
+     "alt": [
+      "Kahn",
+      "Aziz Khan",
+      "Khan",
+      "Aziz"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"PJ says Aziz Kahn at Mayo Clinic is the best there is.\" \"Sarah says Ann Wieman at NYU.\" Kendall's people go with NYU.",
+   "ev": "PJ says Aziz Kahn at Mayo Clinic"
+  },
+  {
+   "id": "s01e02-f10",
+   "scene": "The scan results",
+   "cat": "name",
+   "niche": 5,
+   "plain": "After the doctors decide not to operate, Kendall says his assistant has been in touch with which specialist at NYU?",
+   "oblique": "Unhappy with the decision not to operate, the heir apparent says his assistant has contacted a specialist at a rival hospital, and he might move his father there. Name her.",
+   "cryptic": "The heir apparent threatens to move his father to NYU, citing a specialist his assistant has called. The patriarch's wife overrules him. Name the specialist.",
+   "answers": [
+    {
+     "a": "Ann Wieman",
+     "alt": [
+      "Wieman",
+      "Ann Weiman",
+      "Weiman",
+      "Anne Wieman"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Earlier, \"Sarah says Ann Wieman at NYU.\" Marcia shuts the idea down: \"He stays here. He gets better here.\"",
+   "ev": "been in touch with Ann Wieman at NYU"
+  },
+  {
+   "id": "s01e02-f11",
+   "scene": "Flowers arrive",
+   "cat": "name",
+   "niche": 4,
+   "plain": "The first gift to arrive at the hospital is from the Vaulter founder. What is his surname?",
+   "oblique": "The first gift to arrive at the hospital is from the founder of the website Kendall has just bought. What is his surname?",
+   "cryptic": "A get-well gift reaches the hospital from the founder of a newly acquired website, and is not appreciated. What is the sender's surname?",
+   "answers": [
+    {
+     "a": "Yee",
+     "alt": [
+      "Lawrence Yee"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"People are sending shit already?\" \"It's from Lawrence Yee at Vaulter.\" \"Call him and tell him that is not fucking appreciated.\" His surname is never spoken in the first episode.",
+   "ev": "It's from Lawrence Yee at Vaulter"
+  },
+  {
+   "id": "s01e02-f12",
+   "scene": "Gerri briefs Kendall",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Gerri says they need to announce a plan before the markets open, to avoid a lot of what?",
+   "oblique": "The company's general counsel says a succession plan must be announced before the markets open to avoid a lot of what?",
+   "cryptic": "In the second episode, a lawyer warns that a plan must be out before the markets open to avoid a lot of something that sounds like soup. What?",
+   "answers": [
+    {
+     "a": "Funky chowder",
+     "alt": [
+      "funky chowder"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Kendall: \"Did you say funky chowder?\" She has set up a room downstairs: \"It's not a war room yet, but... if we need one, it's available.\"",
+   "ev": "avoid a lot of funky chowder"
+  },
+  {
+   "id": "s01e02-f13",
+   "scene": "Gerri briefs Kendall",
+   "cat": "number",
+   "niche": 4,
+   "plain": "By what time in the morning does Gerri say they need to announce a plan, before the markets open?",
+   "oblique": "By what time does the general counsel say the company must announce a plan if the patriarch stays unconscious?",
+   "cryptic": "The night after the patriarch's collapse, what is the deadline for a statement, before the markets open?",
+   "answers": [
+    {
+     "a": "6:30",
+     "alt": [
+      "6.30",
+      "6:30 am",
+      "6:30 a.m.",
+      "half six",
+      "six thirty",
+      "half past six"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"...we're gonna need to announce a plan by around 6:30, before the markets open.\" Kendall repeats the deadline to his siblings later: \"We need a statement by 6:30.\"",
+   "ev": "announce a plan by around 6:30"
+  },
+  {
+   "id": "s01e02-f14",
+   "scene": "The nominating committee call",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Which two members of the nominating committee are on the speakerphone when Kendall is told the standing plan?",
+   "oblique": "When the heir apparent is told the board's standing plan by speakerphone, which two nominating committee members are on the line?",
+   "cryptic": "In the episode after \"Celebration\", two members of a board committee offer condolences over a speakerphone before laying out the plan. Name both.",
+   "answers": [
+    {
+     "a": "Dewi",
+     "alt": [
+      "Dewi Swann",
+      "Swann"
+     ]
+    },
+    {
+     "a": "Asha",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Dewi: \"So sorry to hear about the news.\" Asha: \"Likewise.\" The plan: split the CEO and chairman roles, Kendall acting CEO, Frank staying on as COO.",
+   "ev": "So I have Dewi and Asha from the nominating committee"
+  },
+  {
+   "id": "s01e02-f15",
+   "scene": "The nominating committee call",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Which executive on the call tells Kendall that Logan fired Frank and promoted Roman?",
+   "oblique": "On the board call, who points out that the patriarch fired his COO and promoted the youngest son?",
+   "answers": [
+    {
+     "a": "Eva",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "The caption label names her: \"EVA: Logan fired him and promoted Roman.\" Later the siblings dismiss her as a stopgap with one crude word.",
+   "ev": "Logan fired him and promoted Roman"
+  },
+  {
+   "id": "s01e02-f16",
+   "scene": "The nominating committee call",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Arguing that nothing his father did at lunch counts, Kendall says words are just nothing. What phrase does he use for them?",
+   "oblique": "To erase his father's last decisions, the heir apparent says there's no paper and words are just what?",
+   "cryptic": "A son argues his stricken father's decisions don't count because there's no paperwork, and words are only what?",
+   "answers": [
+    {
+     "a": "Complicated air flow",
+     "alt": [
+      "complicated airflow",
+      "air flow",
+      "airflow"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Yeah, it was words. Words are just, what? Nothing. Complicated air flow.\" Gerri: \"Well, that certainly makes things simpler from our point of view.\"",
+   "ev": "Words are just, what? Nothing. Complicated air flow"
+  },
+  {
+   "id": "s01e02-f17",
+   "scene": "Tom and the trust change",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "When Tom asks whether, \"for the record\", they are declining to sign the trust change, a sibling asks if this is what?",
+   "oblique": "Pushed by the daughter's partner to sign the trust change, and asked whether they're declining \"for the record\", a sibling compares it to which period of American history?",
+   "cryptic": "In a hospital side room, a future in-law asks a sibling to confirm \"for the record\" that they won't sign. What witch-hunt does the sibling compare it to?",
+   "answers": [
+    {
+     "a": "McCarthyism",
+     "alt": [
+      "McCarthy",
+      "the McCarthy era",
+      "McCarthy hearings"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Tom's pitch was that it would be \"a nice gesture\" for Logan to wake up and find them all signed. The sibling's reply: \"I'm not declining, I'm just not I'm not 'clining.'\"",
+   "ev": "What the fuck is this, McCarthyism"
+  },
+  {
+   "id": "s01e02-f18",
+   "scene": "Tom and the trust change",
+   "cat": "line",
+   "niche": 5,
+   "plain": "Asked if they're declining to sign the trust change, a sibling says they're not declining, they're just not doing what non-word?",
+   "oblique": "Refusing to be pinned down about signing the trust change, a sibling says they are not declining, merely not what?",
+   "cryptic": "Pressed to admit to declining, a sibling insists on a different, made-up verb. What is it?",
+   "answers": [
+    {
+     "a": "Clining",
+     "alt": [
+      "not clining",
+      "cline"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I'm not declining, I'm just not I'm not 'clining.'\" Moments later Tom says \"you did make her husband's brain explode\" and a scuffle breaks out.",
+   "ev": "I'm just not I'm not clining"
+  },
+  {
+   "id": "s01e02-f19",
+   "scene": "Marcia sends Greg",
+   "cat": "object",
+   "niche": 4,
+   "plain": "Marcia sends Greg to the apartment for Logan's bed things and slippers. Which slippers?",
+   "oblique": "The patriarch's wife sends the cousin to fetch her husband's slippers. How does she specify which pair?",
+   "cryptic": "A young man offers to help at a hospital and is sent to an apartment for slippers. How is the pair described?",
+   "answers": [
+    {
+     "a": "The ones with the dark checks",
+     "alt": [
+      "dark checks",
+      "dark checked",
+      "the dark checked ones",
+      "dark check"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Greg is \"respectfully, uh, somberly willing.\" As he leaves, Marcia whispers that she doesn't need him buzzing in her face. He mutters \"Slippers, slippers, slippers\" as he goes.",
+   "ev": "The ones with the dark checks"
+  },
+  {
+   "id": "s01e02-f20",
+   "scene": "Marcia sends Greg",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Packing Greg off for the slippers, Marcia whispers that she doesn't need this what buzzing in her face?",
+   "oblique": "Sending the cousin off on an errand, the patriarch's wife whispers that she doesn't need him buzzing in her face like what?",
+   "cryptic": "The patriarch's wife sends an eager young relative across town and whispers that she doesn't need which insect in her face?",
+   "answers": [
+    {
+     "a": "Fly",
+     "alt": [
+      "a fly",
+      "this fly"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Someone suggests Colin or the driver could fetch the things instead. Marcia whispers: \"I don't need this fly buzzing in my face.\"",
+   "ev": "I don't need this fly buzzing in my face"
+  },
+  {
+   "id": "s01e02-f21",
+   "scene": "The scan",
+   "cat": "line",
+   "niche": 5,
+   "plain": "As Logan goes in for a scan, what does a doctor joke he doesn't want Logan Roy's newspapers going through?",
+   "oblique": "As the patriarch is wheeled in for a scan, a doctor jokes about the media mogul's newspapers rooting through what of his?",
+   "cryptic": "A doctor tells a colleague they had better not mess this one up, because he doesn't want the patient's newspapers going through what?",
+   "answers": [
+    {
+     "a": "His trash cans",
+     "alt": [
+      "trash cans",
+      "trash",
+      "my trash cans",
+      "his trash",
+      "bins",
+      "garbage"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Better not fuck this one up. I don't want Logan Roy's newspapers goin' through my trash cans.\" Then the scanner whirs.",
+   "ev": "Logan Roy's newspapers goin' through my trash cans"
+  },
+  {
+   "id": "s01e02-f22",
+   "scene": "Greg's cab",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Greg can't pay for his cab at Logan's building and the doorman won't cover it. How much is the fare?",
+   "oblique": "The cousin arrives at the patriarch's building with no money for the taxi. How much does the driver say someone owes?",
+   "cryptic": "A young man sent on an errand to a billionaire's building can't pay his taxi, and the doorman doesn't know who he is. How much is the fare?",
+   "answers": [
+    {
+     "a": "$14",
+     "alt": [
+      "14",
+      "fourteen",
+      "14 dollars",
+      "fourteen dollars"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Greg tells the doorman \"I got assaulted a little in there\" (Colin, the day before). The driver: \"one of you guys hasn't got $14, OK?\" The doorman then rings Mrs. Roy.",
+   "ev": "one of you guys hasn't got $14"
+  },
+  {
+   "id": "s01e02-f23",
+   "scene": "Tom at Logan's bedside",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Visiting Logan's room, Tom says he actually likes hospitals, though lots of people don't. Why?",
+   "oblique": "At the patriarch's bedside, the daughter's partner confesses he actually likes hospitals. What reason does he give?",
+   "cryptic": "In the second episode, a man at a hospital bedside says lots of people don't like hospitals but he does. Why?",
+   "answers": [
+    {
+     "a": "They're safe",
+     "alt": [
+      "safe",
+      "because they're safe"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"It's so weird. I actually like hospitals. Lots of people don't. But they're safe.\" He goes on to his plan to propose to Shiv.",
+   "ev": "Lots of people don't. But they're safe"
+  },
+  {
+   "id": "s01e02-f24",
+   "scene": "Tom at Logan's bedside",
+   "cat": "deed",
+   "niche": 4,
+   "plain": "Tom had meant to ask Logan's blessing to propose to Shiv. In the worst case, he wonders, would it have been nice to have asked what?",
+   "oblique": "The daughter's partner had meant to ask the patriarch for her hand. In the worst case, he muses, would it have been nice to ask what instead?",
+   "cryptic": "A would-be son-in-law, too late to ask the father's blessing, wonders whether in the worst case he should have asked what?",
+   "answers": [
+    {
+     "a": "His body",
+     "alt": [
+      "the body",
+      "Logan's body"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I know he can't reply, but would he appreciate the gesture if he was told about it later? Or even in the case of the worst case, would it have been nice to have asked his body?\"",
+   "ev": "would it have been nice to have asked his body"
+  },
+  {
+   "id": "s01e02-f25",
+   "scene": "Waiting for the results",
+   "cat": "food",
+   "niche": 4,
+   "plain": "As the doctors come with the scan results, a sibling predicts Logan is in there eating what and yelling at someone?",
+   "oblique": "Waiting for the results, one of the patriarch's children jokes that he's in there eating what and yelling at someone?",
+   "cryptic": "Waiting for scan results, a child of the patriarch insists he'll be fine, probably eating which takeaway and yelling at someone?",
+   "answers": [
+    {
+     "a": "A chicken bucket",
+     "alt": [
+      "chicken bucket",
+      "bucket of chicken",
+      "a bucket of chicken",
+      "fried chicken"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"He'll be fine. He's probably in there eating a fucking chicken bucket and yelling at someone.\" The result: a hemorrhagic stroke, a deep bleed they won't operate on.",
+   "ev": "eating a fucking chicken bucket and yelling at someone"
+  },
+  {
+   "id": "s01e02-f26",
+   "scene": "The scan results",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Told the hospital won't operate on a deep bleed, the family turns to which doctor by name?",
+   "oblique": "When the family hears there will be no operation, which doctor is appealed to by name before the move to NYU is floated?",
+   "cryptic": "In the episode after \"Celebration\", a doctor is addressed by her first name as the family pushes back on the decision not to operate. What is it?",
+   "answers": [
+    {
+     "a": "Judith",
+     "alt": [
+      "Dr. Judith",
+      "Dr Judith"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"That's not good enough. Right, Dr. Judith?\" \"It's an excellent department.\" Kendall then mentions NYU.",
+   "ev": "Right, Dr. Judith"
+  },
+  {
+   "id": "s01e02-f27",
+   "scene": "The scan results",
+   "cat": "place",
+   "niche": 5,
+   "plain": "After Marcia declares herself in charge, the doctor says Logan will be moved to a suite in which wing?",
+   "oblique": "Once the patriarch's wife asserts her authority, the doctor says he'll be moved to a suite in which part of the hospital?",
+   "cryptic": "Once the patriarch's wife declares herself his proxy, he is moved to a suite in a named wing. Which?",
+   "answers": [
+    {
+     "a": "Greenberg",
+     "alt": [
+      "the Greenberg wing",
+      "Greenberg wing"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I am his next of kin. I am his proxy. I am in charge.\" \"Good. Well we'll move Logan to a suite in Greenberg. I'll show you the way.\"",
+   "ev": "we'll move Logan to a suite in Greenberg"
+  },
+  {
+   "id": "s01e02-f28",
+   "scene": "Frank in the car",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Turning down Kendall's offer to make him acting chairman, Frank quotes poetry: he is \"just an\" what, \"here to swell a scene or two\"?",
+   "oblique": "Declining the acting chairmanship, the fired COO quotes T. S. Eliot to describe himself as just a what?",
+   "cryptic": "An executive fired the day before declines the chairmanship by quoting Prufrock. What does he call himself?",
+   "answers": [
+    {
+     "a": "An attendant lord",
+     "alt": [
+      "attendant lord"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I am just an attendant lord, here to swell a scene or two.\" Kendall: \"What the fuck does that mean?\" The line is from T. S. Eliot's \"The Love Song of J. Alfred Prufrock\".",
+   "ev": "I am just an attendant lord, here to swell"
+  },
+  {
+   "id": "s01e02-f29",
+   "scene": "Frank in the car",
+   "cat": "line",
+   "niche": 4,
+   "plain": "When Kendall asks what he needs, Frank laughs and asks for a jazillion dollars in what?",
+   "oblique": "Asked what it would take, the fired COO jokes that he wants a jazillion dollars in what?",
+   "cryptic": "Asked his price, the fired lieutenant laughs and names an absurd sum in which untraceable form?",
+   "answers": [
+    {
+     "a": "Unmarked Bitcoin",
+     "alt": [
+      "Bitcoin",
+      "unmarked bitcoins"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"A jazillion dollars in unmarked Bitcoin. I don't have a price, Ken.\" He leaves with \"good luck, Kenny.\"",
+   "ev": "A jazillion dollars in unmarked Bitcoin"
+  },
+  {
+   "id": "s01e02-f30",
+   "scene": "The siblings argue",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Kendall says that if Logan making Roman COO wasn't a sign he was what, he doesn't know what is?",
+   "oblique": "Mocking his brother's promotion, the heir apparent says it is proof their father was what, in a rhyming phrase?",
+   "cryptic": "The heir apparent says his younger brother's surprise promotion is the surest sign their father had gone what, in a rhyming phrase?",
+   "answers": [
+    {
+     "a": "Loco in the coco",
+     "alt": [
+      "loco",
+      "loco in the cocoa"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"You? The chief operating officer?\" \"Yup.\" Then: \"I love you, man, but you're not a serious person.\"",
+   "ev": "if that wasn't a sign he was loco in the coco"
+  },
+  {
+   "id": "s01e02-f31",
+   "scene": "The siblings argue",
+   "cat": "place",
+   "niche": 5,
+   "plain": "Arguing for keeping quiet, someone points at the orchids and says it feels like they're being held hostage where?",
+   "oblique": "Gesturing at the orchids in the waiting room, someone says it's like being held hostage in which airport?",
+   "cryptic": "A sibling looks at the orchids filling a hospital room and compares the scene to being held hostage at which airport?",
+   "answers": [
+    {
+     "a": "Honolulu airport",
+     "alt": [
+      "Honolulu",
+      "Honolulu International"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Look at the fuckin' orchids. This is out there. It's like we're being held hostage in the Honolulu airport.\" Kendall: \"It's called a lie, Shiv.\"",
+   "ev": "being held hostage in the Honolulu airport"
+  },
+  {
+   "id": "s01e02-f32",
+   "scene": "The siblings argue",
+   "cat": "org",
+   "niche": 4,
+   "plain": "Asked whether a CEO has ever been out of action without people being told, Karolina starts to name which company?",
+   "oblique": "Asked whether a sick CEO has ever been kept secret, the head of PR starts to name which company?",
+   "cryptic": "Asked for a precedent of a chief executive's illness being kept quiet, the company's PR chief begins to name which firm?",
+   "answers": [
+    {
+     "a": "Apple",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Um, not that I can think of. There was Apple, but that\" Later someone else picks it up: \"when Jobs was dying, Apple didn't say anything.\"",
+   "ev": "There was Apple, but that"
+  },
+  {
+   "id": "s01e02-f33",
+   "scene": "Kendall calls Lawrence",
+   "cat": "line",
+   "niche": 4,
+   "plain": "When Kendall calls Lawrence late at night, Lawrence asks whether Kendall has mixed him up with whom?",
+   "oblique": "When the heir apparent rings the founder of the website he's bought, the founder asks whether he's dialled the wrong number, mixing him up with whom?",
+   "cryptic": "A newly bought-out founder answers a late call from the buyer by asking if he has mixed him up with someone from recovery. Who?",
+   "answers": [
+    {
+     "a": "His sponsor",
+     "alt": [
+      "sponsor",
+      "your sponsor"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"What's up, Kendall? You mix me up with your sponsor?\" Kendall: \"I'm just calling to issue a reminder.\"",
+   "ev": "You mix me up with your sponsor"
+  },
+  {
+   "id": "s01e02-f34",
+   "scene": "Kendall calls Lawrence",
+   "cat": "insult",
+   "niche": 5,
+   "plain": "Reminding Lawrence whose pocket his pecker is in, what does Kendall call him?",
+   "oblique": "Telling the founder of the website to keep quiet about the family's turmoil, Kendall reminds him whose pocket his pecker is in and calls him what?",
+   "cryptic": "In the second episode, the heir apparent reminds a defiant founder that his pecker is in the heir's pocket, and calls him what?",
+   "answers": [
+    {
+     "a": "Dickless Dickleby",
+     "alt": [
+      "Dickleby"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"You do what I say.\" Lawrence cites the editorial independence in the deal. Kendall: \"You know what that piece of paper is to me? Nothing.\"",
+   "ev": "Your pecker's in my pocket, OK, Dickless Dickleby"
+  },
+  {
+   "id": "s01e02-f35",
+   "scene": "Kendall calls Lawrence",
+   "cat": "object",
+   "niche": 4,
+   "plain": "Kendall tells Lawrence he would jerk off on the editorial-independence agreement and send it to him as what?",
+   "oblique": "The heir apparent tells the website founder what he'd do with their editorial-independence agreement, and send it back to him as what?",
+   "cryptic": "Told that a signed agreement guarantees editorial independence, the buyer says he'd soil it and mail it back as what?",
+   "answers": [
+    {
+     "a": "A greeting card",
+     "alt": [
+      "greeting card",
+      "a card"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "He signs off: \"'Mum's the word,' motherfucker.\" Lawrence hangs up and immediately commissions a piece about \"the Roy family shitshow\".",
+   "ev": "send it to you as a greeting card"
+  },
+  {
+   "id": "s01e02-f36",
+   "scene": "Roman and Gerri",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Gerri tells Roman this is the hospital where they brought her husband. What was his name?",
+   "oblique": "The general counsel tells the youngest son this is the hospital where her late husband, Shiv's godfather, was brought. What was his name?",
+   "cryptic": "The family lawyer finds the hospital hard because her late husband, the only daughter's godfather, was brought there. Name him.",
+   "answers": [
+    {
+     "a": "Baird",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Baird? Yeah, Baird. My husband.\" Roman: \"Shiv's godfather?\" \"How is he?\" \"He's dead.\" \"I know. I know.\"",
+   "ev": "This is where they brought Baird"
+  },
+  {
+   "id": "s01e02-f37",
+   "scene": "Roman and Gerri",
+   "cat": "object",
+   "niche": 5,
+   "plain": "How does Roman remember Gerri's late husband, his sister's godfather?",
+   "oblique": "The youngest son remembers the general counsel's late husband by one detail. What was he \"with\"?",
+   "cryptic": "Told that his sister's godfather was brought to this hospital, the youngest son recalls him by which animal?",
+   "answers": [
+    {
+     "a": "The tortoise",
+     "alt": [
+      "tortoise",
+      "a tortoise",
+      "with the tortoise"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Shiv's godfather? Oh, does he, um With the tortoise?\" Then: \"How is he?\" \"He's dead.\"",
+   "ev": "Shiv's godfather? Oh, does he, um With the tortoise"
+  },
+  {
+   "id": "s01e02-f38",
+   "scene": "Roman and Gerri",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Thanking Gerri for captaining them through the shitstorm, Roman calls her a real good what?",
+   "oblique": "Buttering up the general counsel before offering her the top job, the youngest son calls her a real good what?",
+   "cryptic": "Thanking a lawyer for steering the company through a crisis, the youngest son praises her with a clumsy compound noun. What?",
+   "answers": [
+    {
+     "a": "Job-doer",
+     "alt": [
+      "job doer",
+      "a real good job-doer"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"You do a good job, Gerri, you, uh, you're a real good job-doer. I suck at the whole corporate flirt thing.\" It ends with \"stone-cold killer bitch\".",
+   "ev": "you're a real good job-doer"
+  },
+  {
+   "id": "s01e02-f39",
+   "scene": "The family meeting",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Kendall says they can't prop Logan up and wave his hand, as was done in the Politburo or in which film?",
+   "oblique": "Arguing that the patriarch's illness can't be hidden, the heir apparent cites the Politburo and which comedy film?",
+   "cryptic": "A son says the family cannot prop up their stricken father and wave his hand, as the Politburo did, or as in which 1980s comedy?",
+   "answers": [
+    {
+     "a": "Weekend at Bernie's",
+     "alt": [
+      "Weekend at Bernies"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"We're in a hospital, Shiv. Everyone knows.\" Shiv had argued \"when Jobs was dying, Apple didn't say anything.\"",
+   "ev": "Politburo or Weekend at fuckin' Bernie's"
+  },
+  {
+   "id": "s01e02-f40",
+   "scene": "The family meeting",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Tom offers to get sandwiches or coffee, or to step up from Regional Parks and run what?",
+   "oblique": "The daughter's partner offers to fetch sandwiches, or to step up from his parks job and run what?",
+   "cryptic": "Amid a family row over the succession, a man from regional parks offers to fetch sandwiches or run a whole continent's operations. Which?",
+   "answers": [
+    {
+     "a": "North America",
+     "alt": [
+      "North American parks"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"And that's just an offer on the table\" \"Fuck off, Tom.\" \"Fuck you, Kendall.\"",
+   "ev": "step up from Regional Parks and run North America"
+  },
+  {
+   "id": "s01e02-f41",
+   "scene": "The family meeting",
+   "cat": "object",
+   "niche": 4,
+   "plain": "Roman says what Logan really meant was that he wished Mom had given birth to what, because at least it would be useful?",
+   "oblique": "The youngest son tells his older brother their father wished their mother had given birth to which kitchen object instead?",
+   "cryptic": "A younger brother tells his elder their father would rather their mother had given birth to which utensil, \"because at least then it would be useful\"?",
+   "answers": [
+    {
+     "a": "A can opener",
+     "alt": [
+      "can opener",
+      "can-opener",
+      "tin opener"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Kendall: \"You're a dick.\" Roman: \"Too far?\" Just before, Kendall was told he'd be last on a list of 7 billion people.",
+   "ev": "Mom gave birth to a can opener"
+  },
+  {
+   "id": "s01e02-f42",
+   "scene": "The family meeting",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Saying he's not getting involved and just observes, Connor calls himself a what?",
+   "oblique": "Declaring his neutrality in the succession row, the eldest son compares himself to which kind of humanitarian volunteer?",
+   "cryptic": "The eldest son says he just observes, likening himself to which neutral rescue worker, before backing his sister anyway?",
+   "answers": [
+    {
+     "a": "A UN white helmet",
+     "alt": [
+      "UN white helmet",
+      "white helmet",
+      "a white helmet"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "He then says \"I think Shiv would be great.\" Later, when he votes no, Kendall: \"I thought you were a fucking white helmet.\" Connor: \"Sometimes a peacekeeper has to go shoot a maniac on the perimeter.\"",
+   "ev": "I just observe. I'm a UN white helmet"
+  },
+  {
+   "id": "s01e02-f43",
+   "scene": "The family meeting",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "When Connor chips in, Kendall tells him to go help Willa with what?",
+   "oblique": "When the eldest son chips in, the heir apparent dismisses him by telling him to go help his much younger girlfriend with what?",
+   "cryptic": "A younger brother dismisses his elder by telling him to go and help his girlfriend with what, a dig at her age?",
+   "answers": [
+    {
+     "a": "Her homework",
+     "alt": [
+      "homework"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Hey, pal, why don't you go help Willa with her homework?\" \"Ouch. Asshole.\"",
+   "ev": "why don't you go help Willa with her homework"
+  },
+  {
+   "id": "s01e02-f44",
+   "scene": "Kendall calls Greg",
+   "cat": "object",
+   "niche": 4,
+   "plain": "Kendall asks Greg to bring something from the apartment as well, something his dad has worn and that smells like him. What?",
+   "oblique": "The heir apparent asks the cousin to bring him one unwashed item of his father's clothing, chosen by smell. What?",
+   "cryptic": "A son tells a cousin to bring an unwashed item of his father's clothing, to sniff it to be sure, and threatens him if he tells anyone. What item?",
+   "answers": [
+    {
+     "a": "A sweater",
+     "alt": [
+      "sweater",
+      "jumper",
+      "a jumper"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Not something washed... Just smell it.\" Then: \"if you tell anyone about this, I will cut your dick off.\" Greg answered the call \"Hello, this is Greg on Greg's phone.\"",
+   "ev": "just grab a sweater, maybe, also"
+  },
+  {
+   "id": "s01e02-f45",
+   "scene": "Rava at the hospital",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Rava arrives at the hospital because she couldn't sleep. What time is it?",
+   "oblique": "Kendall's ex-wife turns up at the hospital after putting the children to bed because she couldn't sleep. At what hour?",
+   "cryptic": "The heir apparent's ex-wife turns up at the hospital in the small hours because she couldn't sleep. What time is it?",
+   "answers": [
+    {
+     "a": "4 a.m.",
+     "alt": [
+      "4am",
+      "4",
+      "4:00",
+      "four",
+      "4:00 am",
+      "four in the morning"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"It's like 4:00 a.m.\" Kendall tells her the committee wants him as boss; she laughs: \"Ah, your family is so fucked.\"",
+   "ev": "It's like 4:00 a.m."
+  },
+  {
+   "id": "s01e02-f46",
+   "scene": "Tom and Greg",
+   "cat": "culture",
+   "niche": 3,
+   "plain": "When Greg finally brings the slippers, Tom says that makes him who?",
+   "oblique": "When the cousin finally delivers the patriarch's slippers, the daughter's partner says that makes him which fairy-tale figure?",
+   "cryptic": "In the second episode, a young man returns with a pair of slippers and is told that makes him which fairy-tale hero?",
+   "answers": [
+    {
+     "a": "Prince Charming",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Tom then twists it: \"You saying you want to fuck Marcia?\" Before leaving he offers: \"come in and see me... I'll look after you.\"",
+   "ev": "I guess that makes you Prince Charming"
+  },
+  {
+   "id": "s01e02-f47",
+   "scene": "Kendall recruits Roman",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Offering Roman the COO job, Kendall calls their partnership \"me and my\" what?",
+   "oblique": "Pitching his younger brother a CEO-and-COO double act, the heir apparent calls him by what rhyming nickname?",
+   "cryptic": "An older brother pitches a CEO-and-COO double act and gives his younger brother a rhyming nickname. What is it?",
+   "answers": [
+    {
+     "a": "Homey Romey",
+     "alt": [
+      "my homey Romey",
+      "homie Romey",
+      "homie Romie"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Me and you. CEO and COO. Me and my homey Romey.\" Roman: \"I thought I was a fuckhead.\" Kendall on Shiv: \"Ultimately she's a daddy's girl.\"",
+   "ev": "Me and my homey Romey"
+  },
+  {
+   "id": "s01e02-f48",
+   "scene": "The vote",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Listing neutral stopgap candidates, someone suggests \"Eva or\" which film title, and Roman and Connor both supply Karl's name?",
+   "oblique": "Proposing a neutral temporary boss, someone names a female executive or a man referred to by which film title?",
+   "cryptic": "A stopgap boss is floated by way of a 2000 film title; two brothers translate it into the man's real name. What is the title?",
+   "answers": [
+    {
+     "a": "American Psycho",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Eva or American Psycho, what\" \"Karl.\" \"Karl.\" Connor defends him: \"He's nice! He brought coffee.\"",
+   "ev": "Eva or American Psycho"
+  },
+  {
+   "id": "s01e02-f49",
+   "scene": "The debt",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Gerri tells Kendall Logan took out a secret loan through the family holding company to pay for the expansion into parks. In what year?",
+   "oblique": "The general counsel tells the new acting CEO that his father took out a hidden loan for the expansion into parks. In what year?",
+   "cryptic": "Minutes after becoming acting CEO, a son learns his father secretly borrowed for a theme-park expansion. In what year?",
+   "answers": [
+    {
+     "a": "1985",
+     "alt": [
+      "'85",
+      "85",
+      "nineteen eighty-five"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"In 1985, Logan needed cash badly for the expansion into parks.\" Only Gerri and Frank know; the debt is three billion and secured against the stock.",
+   "ev": "In 1985, Logan needed cash badly"
+  },
+  {
+   "id": "s01e02-f50",
+   "scene": "The debt",
+   "cat": "number",
+   "niche": 4,
+   "plain": "The secret loan is secured against Waystar's stock. At what share price can the lenders pursue repayment in full?",
+   "oblique": "The patriarch's hidden debt is secured against the company's stock. At what share price can the banks call it in?",
+   "cryptic": "The new acting CEO learns of a loan that can be called in full if the share price falls to what level?",
+   "answers": [
+    {
+     "a": "130",
+     "alt": [
+      "$130",
+      "one thirty",
+      "one hundred thirty",
+      "one hundred and thirty"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"...when the stock hits 130, they can pursue repayment in full. Which... would eviscerate us.\" To the banks, Gerri says, Kendall is \"just some kid with nice hair.\"",
+   "ev": "when the stock hits 130"
+  }
+ ],
+ "lists": [
+  {
+   "id": "s01e02-l01",
+   "title": "Greg's errands",
+   "prompt": "Greg is sent to Logan's apartment on behalf of three different relatives. Name the four things he is asked to bring back.",
+   "oblique": "The cousin is sent to the patriarch's apartment by three different relatives. Name the four things he's asked to bring.",
+   "items": [
+    {
+     "a": "Slippers",
+     "alt": [
+      "the slippers"
+     ],
+     "clue": "Marcia: the ones with the dark checks"
+    },
+    {
+     "a": "Bed things",
+     "alt": [
+      "PJs",
+      "pyjamas",
+      "pajamas",
+      "bed clothes"
+     ],
+     "clue": "Marcia, again; Kendall calls them PJs"
+    },
+    {
+     "a": "Papers",
+     "alt": [
+      "the papers",
+      "the trust papers",
+      "envelopes",
+      "contracts",
+      "change of trust"
+     ],
+     "clue": "Roman: in envelopes, somewhere in the house"
+    },
+    {
+     "a": "Sweater",
+     "alt": [
+      "a sweater",
+      "jumper"
+     ],
+     "clue": "Kendall: something worn, not washed"
+    }
+   ],
+   "ordered": false,
+   "note": "Spread across the night. Shiv then tells him not to bring the papers, and he forgets them anyway.",
+   "ev": "get his bed things and slippers"
+  },
+  {
+   "id": "s01e02-l02",
+   "title": "Checked",
+   "prompt": "Sent for Logan's slippers \"with the dark checks\", Greg frets to his mother about four patterns. Name them.",
+   "oblique": "Told to fetch slippers with dark checks, the cousin worries aloud about four overlapping patterns. Name them.",
+   "items": [
+    {
+     "a": "Checked",
+     "alt": [
+      "checks",
+      "check"
+     ],
+     "clue": "Marcia's word"
+    },
+    {
+     "a": "Plaid",
+     "alt": [],
+     "clue": "What they all look like"
+    },
+    {
+     "a": "Gingham",
+     "alt": [],
+     "clue": "Picnic cloth"
+    },
+    {
+     "a": "Tartan",
+     "alt": [],
+     "clue": "Scottish"
+    }
+   ],
+   "ordered": false,
+   "note": "Greg on the phone to his mother from the apartment: \"It's like a crisscross fuckin' minefield.\" She replies: \"Oh, fuck the slippers, Greg.\"",
+   "ev": "there's gingham, there's tartan"
+  },
+  {
+   "id": "s01e02-l03",
+   "title": "Doing Dad's voice",
+   "prompt": "Asked what she has against Kendall, Shiv lists his failings \"in Dad's voice\". Name all six.",
+   "oblique": "The only daughter tells the heir apparent what their father thinks of him. Name all six charges.",
+   "items": [
+    {
+     "a": "Lacks killer instinct",
+     "alt": [
+      "killer instinct",
+      "no killer instinct"
+     ],
+     "clue": "Lacks it"
+    },
+    {
+     "a": "Wet",
+     "alt": [],
+     "clue": "Damp"
+    },
+    {
+     "a": "Green",
+     "alt": [],
+     "clue": "A colour"
+    },
+    {
+     "a": "Intellectually insecure",
+     "alt": [
+      "insecure"
+     ],
+     "clue": "About his mind"
+    },
+    {
+     "a": "Not emotionally strong enough",
+     "alt": [
+      "emotionally weak",
+      "not emotionally strong"
+     ],
+     "clue": "About his feelings"
+    },
+    {
+     "a": "Addiction issues",
+     "alt": [
+      "addiction",
+      "addict"
+     ],
+     "clue": "Cut off with \"That's enough!\""
+    }
+   ],
+   "ordered": false,
+   "note": "The family meeting before dawn. Shiv: \"I don't think all that, I'm just trying to be Dad's voice.\" Kendall: \"Bravo. It was an excellent impression.\"",
+   "ev": "You lack killer instinct, you're wet, you're green"
+  },
+  {
+   "id": "s01e02-l04",
+   "title": "Who else, then?",
+   "prompt": "Before Roman offers the job to Gerri, he and Shiv run through four stopgap names other than Kendall. Name them.",
+   "oblique": "The youngest son and the only daughter run through four possible stopgap bosses before choosing whom to approach. Name all four.",
+   "items": [
+    {
+     "a": "Tom",
+     "alt": [
+      "Tom Wambsgans"
+     ],
+     "clue": "Floated first, to laughter"
+    },
+    {
+     "a": "Karl",
+     "alt": [
+      "Karl Muller"
+     ],
+     "clue": "\"Bleahh.\" \"Prick.\""
+    },
+    {
+     "a": "Eva",
+     "alt": [],
+     "clue": "Dismissed with one crude word"
+    },
+    {
+     "a": "Gerri",
+     "alt": [
+      "Gerri Kellman"
+     ],
+     "clue": "Not loved, not hated"
+    }
+   ],
+   "ordered": false,
+   "note": "Mid-episode, after Kendall says he'll take temporary charge. Roman adds that Dad trusts only Frank, \"and he fired Frank for shits and giggles.\"",
+   "ev": "I don't love Gerri. But I don't hate Gerri"
+  }
+ ],
+ "people": [
+  {
+   "name": "Lawrence Yee",
+   "alt": [
+    "Lawrence",
+    "Yee"
+   ],
+   "kind": "seen",
+   "role": "Vaulter founder, now bought out; sends flowers to the hospital and commissions a story on the Roys' turmoil after Kendall tells him to stay quiet.",
+   "clues": [
+    "My get-well gift was \"not fucking appreciated\".",
+    "I was called Dickless Dickleby and told to stay dark, so I ordered up a story.",
+    "Kendall bought my website; this episode finally gives my surname."
+   ],
+   "ev": "It's from Lawrence Yee at Vaulter"
+  },
+  {
+   "name": "Marianne Roy Hirsch",
+   "alt": [
+    "Marianne",
+    "Marianne Hirsch"
+   ],
+   "kind": "seen",
+   "role": "Greg's mother, on the phone; refuses to send him more money and tells him to forget the slippers and strategize.",
+   "clues": [
+    "I told my son to step up because I wasn't sending more money.",
+    "I said \"fuck the slippers\" and told him to strategize.",
+    "Greg's mum."
+   ],
+   "ev": "I'm trying to strategize, Mom"
+  },
+  {
+   "name": "Aziz Kahn",
+   "alt": [
+    "Kahn",
+    "Aziz Khan"
+   ],
+   "kind": "mentioned",
+   "role": "Specialist at the Mayo Clinic recommended by PJ as \"the best there is\".",
+   "clues": [
+    "PJ thinks I'm the best there is.",
+    "I work in Minnesota, not New York.",
+    "The Mayo Clinic name on the family's list."
+   ],
+   "ev": "PJ says Aziz Kahn at Mayo Clinic"
+  },
+  {
+   "name": "Ann Wieman",
+   "alt": [
+    "Wieman",
+    "Ann Weiman"
+   ],
+   "kind": "mentioned",
+   "role": "NYU specialist recommended by Sarah; Kendall's assistant contacts her about moving Logan.",
+   "clues": [
+    "Sarah recommended me.",
+    "Kendall wanted to move his father to my hospital, and Marcia said no.",
+    "The NYU specialist."
+   ],
+   "ev": "Sarah says Ann Wieman at NYU"
+  },
+  {
+   "name": "PJ",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "Contact of the family who recommends Aziz Kahn at the Mayo Clinic.",
+   "clues": [
+    "I'm known only by two initials.",
+    "My pick for the best doctor was in Minnesota.",
+    "I recommended Aziz Kahn."
+   ],
+   "ev": "PJ says Aziz Kahn at Mayo Clinic"
+  },
+  {
+   "name": "Sarah",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "Contact who recommends Ann Wieman at NYU and is asked to call her.",
+   "clues": [
+    "I was asked to make a phone call to a doctor.",
+    "My recommendation was in Manhattan.",
+    "I suggested Ann Wieman."
+   ],
+   "ev": "Can you tell Sarah to give her a call"
+  },
+  {
+   "name": "Dewi Swann",
+   "alt": [
+    "Dewi",
+    "Swann"
+   ],
+   "kind": "seen",
+   "role": "Nominating committee member on the speakerphone, explaining the plan to split the CEO and chairman roles.",
+   "clues": [
+    "I said I was so sorry to hear the news, then raised the optics problem.",
+    "I told Kendall he'd become acting CEO with Frank staying as COO.",
+    "I sat on the nominating committee with Asha."
+   ],
+   "ev": "So I have Dewi and Asha from the nominating committee"
+  },
+  {
+   "name": "Asha",
+   "alt": [],
+   "kind": "seen",
+   "role": "Nominating committee member on the speakerphone.",
+   "clues": [
+    "My entire contribution to the condolences was \"Likewise.\"",
+    "I was on the line with Kendall from the board's nominating committee.",
+    "I joined the call alongside Dewi."
+   ],
+   "ev": "So I have Dewi and Asha from the nominating committee"
+  },
+  {
+   "name": "Eva",
+   "alt": [],
+   "kind": "seen",
+   "role": "Waystar executive on the board call; points out Logan fired Frank and promoted Roman, and is floated as a stopgap CEO.",
+   "clues": [
+    "I called the final arrangement \"all very exciting\".",
+    "I was floated as a neutral stopgap and dismissed with one obscene word.",
+    "I told the board call that Frank had been fired and Roman promoted."
+   ],
+   "ev": "Logan fired him and promoted Roman"
+  },
+  {
+   "name": "Dr. Judith",
+   "alt": [
+    "Judith"
+   ],
+   "kind": "seen",
+   "role": "Doctor at the hospital, appealed to when the family pushes back on the no-surgery plan.",
+   "clues": [
+    "The family asked me to back them up.",
+    "I said it was an excellent department.",
+    "A doctor at Logan's hospital, known by my first name."
+   ],
+   "ev": "Right, Dr. Judith"
+  },
+  {
+   "name": "Baird",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "Gerri's late husband and Shiv's godfather, who was brought to the same hospital.",
+   "clues": [
+    "Roman remembers me by an animal.",
+    "My goddaughter is Shiv.",
+    "Gerri's husband."
+   ],
+   "ev": "This is where they brought Baird"
+  }
+ ],
+ "beats": [
+  {
+   "t": "Kendall races through traffic to the hospital where Logan lies unconscious, and argues with the doctors over whether this is the best part of the hospital.",
+   "w": 2
+  },
+  {
+   "t": "Connor asks his siblings whether their father ever talked to them about cryogenics.",
+   "w": 1
+  },
+  {
+   "t": "Shiv takes Greg's last twenty dollars for the vending machine.",
+   "w": 1
+  },
+  {
+   "t": "The family is sent ATN's pre-prepared obituary of Logan to approve.",
+   "w": 2
+  },
+  {
+   "t": "The nominating committee tells Kendall he will be acting CEO, and he claims nothing Logan decided that day counts.",
+   "w": 2
+  },
+  {
+   "t": "Greg is sent to Logan's apartment for slippers by Marcia and for the trust papers by Roman, then told by Shiv not to bring them.",
+   "w": 2
+  },
+  {
+   "t": "Frank turns down Kendall's offer to come back as COO and acting chairman.",
+   "w": 2
+  },
+  {
+   "t": "Kendall orders Lawrence to keep Vaulter quiet, and Lawrence immediately commissions a story on the Roy family's turmoil.",
+   "w": 1
+  },
+  {
+   "t": "Roman offers Gerri the top job, and she turns it down.",
+   "w": 2
+  },
+  {
+   "t": "Tom proposes to Shiv in the hospital at night; she tells him to do it again properly, and says yes for when he does.",
+   "w": 2
+  },
+  {
+   "t": "Kendall wins Roman over with the COO job, and the family backs Kendall as acting CEO.",
+   "w": 3
+  },
+  {
+   "t": "Gerri tells Kendall about a secret three-billion-dollar debt that can be called in if the stock falls to 130.",
+   "w": 3
+  }
+ ],
+ "quotes": [
+  {
+   "q": "Sticks and stones, Kenny.",
+   "by": "Connor",
+   "to": "Kendall",
+   "ctx": "After Kendall calls him an idiot for bringing up cryogenics."
+  },
+  {
+   "q": "I am just an attendant lord, here to swell a scene or two.",
+   "by": "Frank",
+   "to": "Kendall",
+   "ctx": "Turning down the acting chairmanship."
+  },
+  {
+   "q": "There's a lot of mess to be cleaned up, Kendall, but you can do it, son.",
+   "by": "Frank",
+   "to": "Kendall",
+   "ctx": "Before driving off."
+  },
+  {
+   "q": "I love you, man, but you're not a serious person.",
+   "by": "Kendall",
+   "to": "Roman",
+   "ctx": "Laughing off Roman's claim to the COO job."
+  },
+  {
+   "q": "I'd jerk off on that paper and send it to you as a greeting card.",
+   "by": "Kendall",
+   "to": "Lawrence",
+   "ctx": "On the phone, about Vaulter's editorial independence."
+  },
+  {
+   "q": "And I mean this in the best possible way As a stone-cold killer bitch.",
+   "by": "Roman",
+   "to": "Gerri",
+   "ctx": "After she turns down the top job."
+  },
+  {
+   "q": "Who says you don't know how to flirt?",
+   "by": "Gerri",
+   "to": "Roman",
+   "ctx": "Her reply to being called a stone-cold killer bitch."
+  },
+  {
+   "q": "What is it about my dad dying in a sterile environment that screams big romantic gesture to you?",
+   "by": "Shiv",
+   "to": "Tom",
+   "ctx": "Responding to his proposal at the hospital."
+  },
+  {
+   "q": "Sometimes a peacekeeper has to go shoot a maniac on the perimeter, OK?",
+   "by": "Connor",
+   "to": "Kendall",
+   "ctx": "Voting against Kendall after calling himself a UN white helmet."
+  },
+  {
+   "q": "You're making it quite fucking difficult to savor this moment, Gerri.",
+   "by": "Kendall",
+   "to": "Gerri",
+   "ctx": "As she explains the secret debt."
+  }
+ ],
+ "oddities": [
+  {
+   "t": "A son asks an ICU doctor whether this is the best part of the hospital, and whether he would bring his own father there.",
+   "ev": "Doctor, is this the best part of the hospital"
+  },
+  {
+   "t": "Connor worries that other billionaires will be strolling around in new bodies while his father misses out because nobody discussed cryogenics.",
+   "ev": "All the other billionaires are strolling around in new bodies"
+  },
+  {
+   "t": "An heiress takes her cousin's last twenty dollars for a vending machine.",
+   "ev": "I just got mugged by Shiv"
+  },
+  {
+   "t": "The patriarch's own news channel sends his family an obituary to approve while he is still alive.",
+   "ev": "They want us to OK it in case"
+  },
+  {
+   "t": "A doctor's first concern before a scan is the patient's newspapers going through his bins.",
+   "ev": "Logan Roy's newspapers goin' through my trash cans"
+  },
+  {
+   "t": "A young man arriving at a billionaire's building cannot pay a fourteen-dollar cab fare.",
+   "ev": "one of you guys hasn't got $14"
+  },
+  {
+   "t": "Tom wonders aloud whether he should have asked an unconscious man's body for his daughter's hand.",
+   "ev": "would it have been nice to have asked his body"
+  },
+  {
+   "t": "Greg rings his mother because he can't work out whether 'checked' slippers means plaid, gingham or tartan.",
+   "ev": "Does checked mean plaid"
+  },
+  {
+   "t": "Kendall tells Greg to pick out his father's sweater by smell, and threatens to cut his dick off if he tells anyone.",
+   "ev": "if it's worn? Just smell it"
+  },
+  {
+   "t": "Roman tells the general counsel he sucks at corporate flirting and prefers to 'lube up and fuck'.",
+   "ev": "I suck at the whole corporate flirt thing"
+  },
+  {
+   "t": "A man who was fired the day before turns down the chairmanship by quoting T. S. Eliot.",
+   "ev": "I am just an attendant lord"
+  },
+  {
+   "t": "Gerri remembers her late husband was brought to the same hospital, and Roman remembers him only for his tortoise.",
+   "ev": "Oh, does he, um With the tortoise"
+  }
+ ],
+ "poorly": [
+  {
+   "text": "Young man sent to fetch slippers phones his mother to ask whether 'checked' covers tartan.",
+   "why": "Young man = Greg; sent to fetch slippers = Marcia's errand for 'the ones with the dark checks'; phones his mother = Marianne on the line; whether 'checked' covers tartan = 'Does \"checked\" mean plaid? Cause then there's gingham, there's tartan' (she replies 'fuck the slippers, Greg').",
+   "target": "episode"
+  },
+  {
+   "text": "Prospective son-in-law wonders whether it would have been polite to ask the father's unconscious body for permission.",
+   "why": "Prospective son-in-law = Tom, who has been meaning to propose to Shiv; the father's unconscious body = Logan after the stroke; ask permission = 'would it have been nice to have asked his body?'",
+   "target": "episode"
+  },
+  {
+   "text": "Executive declines a promotion by quoting poetry; asked his price, he requests a jazillion dollars in unmarked cryptocurrency.",
+   "why": "Executive = Frank, fired the day before; declines a promotion = Kendall's offer of COO plus acting chairman; quoting poetry = 'I am just an attendant lord, here to swell a scene or two' (Eliot's Prufrock); a jazillion dollars in unmarked cryptocurrency = 'A jazillion dollars in unmarked Bitcoin'.",
+   "target": "episode"
+  },
+  {
+   "text": "Widow remembered by her visitor chiefly for her late husband's tortoise is offered her employer's top job and declines.",
+   "why": "Widow = Gerri, whose husband Baird was brought to the same hospital; her visitor = Roman, who remembers Baird as Shiv's godfather 'with the tortoise'; offered her employer's top job and declines = Roman and Shiv's offer to make her stopgap CEO, which she turns down.",
+   "target": "episode"
+  }
+ ]
+}

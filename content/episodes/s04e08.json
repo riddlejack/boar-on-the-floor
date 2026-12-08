@@ -1,0 +1,1646 @@
+{
+ "ep": "s04e08",
+ "title": "America Decides",
+ "body": {
+  "start": 1,
+  "end": 2435
+ },
+ "facts": [
+  {
+   "id": "s04e08-f01",
+   "scene": "Cold open: Tom and Greg",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "On his first post-Logan election night, Tom complains to Greg that Cyd is running around town spitting poison like what?",
+   "oblique": "On his first election night without the patriarch, the ATN chief complains that his ousted predecessor is running around town spitting poison like what?",
+   "cryptic": "In the cold open of the episode after 'Tailgate Party', a network chief says his predecessor is spitting poison around town like which snake, armed with a gadget?",
+   "answers": [
+    {
+     "a": "A king cobra with an iPhone",
+     "alt": [
+      "king cobra",
+      "a king cobra",
+      "cobra",
+      "king cobra with an iPhone"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"...spitting poison like a fucking king cobra with an iPhone.\" He adds that his bosses 'wanna rip my heart out as a peace offering to all comers. So, no, Greg.'",
+   "ev": "king cobra with an iPhone"
+  },
+  {
+   "id": "s04e08-f02",
+   "scene": "Cold open: Tom and Greg",
+   "cat": "org",
+   "niche": 4,
+   "plain": "Tom tells Greg he has PGN to the left of him. Which network does he have to the right?",
+   "oblique": "The ATN chief, feeling squeezed on election night, says the liberal rival is on his left. Which network is on his right?",
+   "cryptic": "On election night a network chief, sounding like a 1970s pop song about being stuck in the middle, names one rival to his left. Which is to his right?",
+   "answers": [
+    {
+     "a": "FVA",
+     "alt": [
+      "Freedom Voice America"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I have, uh, PGN to the left of me, I have FVA to the right.\" Later the same network calls Wisconsin before ATN: 'Freedom Voice America and VeraNews are calling it.'",
+   "ev": "I have FVA to the right."
+  },
+  {
+   "id": "s04e08-f03",
+   "scene": "The ATN newsroom",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Pam mentions a viral story about a woman who supposedly voted for Jimenez under her dead mother's name. How many times?",
+   "oblique": "An ATN producer mentions a viral story about a woman who allegedly voted repeatedly for the Democrat under her dead mother's name. How many times?",
+   "cryptic": "On election night a news producer warns that a viral voter-fraud woman is 'not a well person'; her boss says to put her on air anyway. How many times did she supposedly vote?",
+   "answers": [
+    {
+     "a": "40",
+     "alt": [
+      "forty",
+      "40 times",
+      "forty times"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Pam: \"We tracked her down. Not super reliable.\" Tom: \"Well, you're not a doctor, Pam. Until you qualify, why don't you get her on the air?\"",
+   "ev": "40 times for Jimenez"
+  },
+  {
+   "id": "s04e08-f04",
+   "scene": "The ATN newsroom",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Pam notes that Cyd used to wear slip-ons with a padded sock on long nights. What does Tom say Cyd couldn't otherwise fit into regular shoes?",
+   "oblique": "Told that his predecessor wore padded slip-ons on election nights, the ATN chief explains she couldn't fit what into regular shoes?",
+   "cryptic": "Told that his predecessor wore padded slip-ons on long election nights, a network chief says she couldn't fit what into regular shoes?",
+   "answers": [
+    {
+     "a": "Cloven hooves",
+     "alt": [
+      "her cloven hooves",
+      "hooves",
+      "cloven hoofs"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Pam had opened with \"Long night in dress shoes?\" Tom: \"I'm perfectly comfortable, Pam. I've got good arches. They've been remarked upon.\"",
+   "ev": "couldn't get her cloven hooves"
+  },
+  {
+   "id": "s04e08-f05",
+   "scene": "The ATN newsroom",
+   "cat": "object",
+   "niche": 4,
+   "plain": "Tom quietly asks Darwin whether he does anything special for the long night, because somebody was talking about what?",
+   "oblique": "The ATN chief quietly asks his decision-desk head whether he takes a particular precaution for the long night. What?",
+   "cryptic": "Before the exit polls, a network chief quietly asks his chief statistician whether he wears a certain undergarment for the long night. What?",
+   "answers": [
+    {
+     "a": "Adult diapers",
+     "alt": [
+      "diapers",
+      "adult nappies",
+      "nappies"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Darwin: \"Oh, no, I think there's always time for the bathroom.\" He then reads out the 'terms and conditions' and asks the room for a 'Got it'.",
+   "ev": "Just somebody was talking about adult diapers?"
+  },
+  {
+   "id": "s04e08-f06",
+   "scene": "The ATN newsroom",
+   "cat": "deed",
+   "niche": 4,
+   "plain": "Recounting his night out with Matsson's crew, what does Greg say they made him do with an old man?",
+   "oblique": "After a night with the Swedish founder's crew at 'unseemly venues', what does the gangly cousin say he was made to do with a confused old man?",
+   "cryptic": "After a night at 'unseemly venues' with a tech billionaire's crew, a gangly cousin says he was made to do what with a very confused old man?",
+   "answers": [
+    {
+     "a": "Dance",
+     "alt": [
+      "danced",
+      "dance with him",
+      "danced with him",
+      "danced with an old man"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"He didn't want to dance, but they made us dance. He was so confused. I drank things that aren't normally drinks.\"",
+   "ev": "I danced with an old man."
+  },
+  {
+   "id": "s04e08-f07",
+   "scene": "The ATN newsroom",
+   "cat": "line",
+   "niche": 3,
+   "plain": "Greg hints he knows about Shiv's alliance with Matsson. Tom tells him information is like what: you store it, hoard it, save it for a special occasion, then smash someone's face in with it?",
+   "oblique": "When his assistant hints at the wife's secret pact with the Swedish buyer, the ATN chief says information is like what, saved for a special occasion and then used to smash a face in?",
+   "cryptic": "On election night a husband tells his assistant that information about his wife is like which collectible, hoarded for a special occasion and then used as a weapon?",
+   "answers": [
+    {
+     "a": "A bottle of fine wine",
+     "alt": [
+      "fine wine",
+      "a bottle of wine",
+      "wine",
+      "bottle of fine wine"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Greg had asked about Matsson and Shiv's 'business alliance agreement'. Tom: \"Well, I'm sure I don't know what you're talking about.\"",
+   "ev": "It's like a bottle of fine wine."
+  },
+  {
+   "id": "s04e08-f08",
+   "scene": "Darwin's 5 p.m. exit polls",
+   "cat": "org",
+   "niche": 5,
+   "plain": "Darwin warns the room that leaks of the exit polls could get ATN ejected from what?",
+   "oblique": "Briefing the newsroom on the early exit polls, the decision-desk chief warns leaks could get the network thrown out of which body?",
+   "cryptic": "Briefing a newsroom on 5 p.m. exit polls, a decision-desk chief warns that leaks could get the network thrown out of which body?",
+   "answers": [
+    {
+     "a": "The National Election Pool",
+     "alt": [
+      "National Election Pool",
+      "the election pool",
+      "NEP"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "His read: Mencken 'may be over-performing in Georgia and Arizona', but 'Jimenez likely edging'. Tom's version upstairs: \"exit polls say looks like Jimenez. No leaks.\"",
+   "ev": "from the National Election Pool, okay?"
+  },
+  {
+   "id": "s04e08-f09",
+   "scene": "The siblings upstairs, early evening",
+   "cat": "object",
+   "niche": 4,
+   "plain": "One camp texts four smileys on election night. What three-emoji message comes from Mencken?",
+   "oblique": "As the exit polls come in, the Democratic campaign sends the siblings four smileys. What three-emoji message comes from the Republican?",
+   "cryptic": "On election night the Democratic campaign texts four smileys. What three-emoji message does the Republican candidate send?",
+   "answers": [
+    {
+     "a": "Eggplant, eggplant, flag",
+     "alt": [
+      "two eggplants and a flag",
+      "eggplant eggplant flag",
+      "aubergine, aubergine, flag",
+      "eggplants and a flag"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Then a mock-pundit reading: four smileys 'is symptomatic of the complacency' while eggplant, eggplant, flag 'reeks of the misogynistic bravado that has so repelled the median voter'.",
+   "ev": "I have got eggplant, eggplant, flag from Mencken."
+  },
+  {
+   "id": "s04e08-f10",
+   "scene": "The siblings upstairs, early evening",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Shiv says Mencken's 'fun vans' picked people up, said they were taking them to vote, and left a kid by the highway. In which state?",
+   "oblique": "The daughter accuses the Republican's 'fun vans' of kidnapping: they promised rides to the polls and left a kid by the highway. Where?",
+   "cryptic": "A daughter accuses a Republican campaign's vans of kidnapping after a kid was left by a highway on election day. In which state?",
+   "answers": [
+    {
+     "a": "Florida",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"It's fucking kidnapping, Rome.\" Roman: \"False flag. Nice try.\" Earlier he described the race as 'My team is playing your team... if my team wins, they're gonna shoot your team.'",
+   "ev": "Yeah, in Florida, they picked people up"
+  },
+  {
+   "id": "s04e08-f11",
+   "scene": "Matsson calls Shiv",
+   "cat": "name",
+   "niche": 4,
+   "plain": "Matsson tells Shiv he discussed releasing his 'funky numbers' last night with Oskar and Greg. What rhyming name does he use for Greg?",
+   "oblique": "The Swedish founder admits he discussed his inflated subscriber figures on a night out with his deputy and the gangly cousin. What rhyming name does he give the cousin?",
+   "cryptic": "A Swedish founder admits he discussed his inflated numbers on a night out with his deputy and a gangly American, whom he calls by a rhyming nickname. What?",
+   "answers": [
+    {
+     "a": "Gregory Peggory",
+     "alt": [
+      "Peggory"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "He says Greg was there 'just as a normalist', then suggests 'maybe we keep my terrible secret a secret'.",
+   "ev": "and Gregory Peggory about that."
+  },
+  {
+   "id": "s04e08-f12",
+   "scene": "Shiv calls Nate",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Shiv greets Nate by asking how things are at 'Mission Control' in which city?",
+   "oblique": "On election night the daughter phones the Democratic aide and asks how things are at the campaign's 'Mission Control' in which city?",
+   "cryptic": "On election night a media heiress phones a Democratic aide and asks how things are at his campaign's 'Mission Control' in which city?",
+   "answers": [
+    {
+     "a": "Denver",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Nate is 'just watching the weather': storm clouds in Nevada, a disturbance in Wisconsin, and Pennsylvania and Arizona 'could be tough'.",
+   "ev": "How's things in Mission Control Denver?"
+  },
+  {
+   "id": "s04e08-f13",
+   "scene": "Shiv calls Nate",
+   "cat": "line",
+   "niche": 4,
+   "plain": "When Nate complains ATN should be covering the intimidation and asks 'Who watches the watchmen?', what is Shiv's reply?",
+   "oblique": "The Democratic aide grumbles that the network is ignoring voter intimidation and asks who watches the watchmen. What's the daughter's answer?",
+   "cryptic": "A Democratic aide asks a media heiress 'Who watches the watchmen?' What is her three-word answer?",
+   "answers": [
+    {
+     "a": "I fucking do",
+     "alt": [
+      "I do",
+      "I f***ing do"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Shiv says she's staying upstairs: 'Leave it to them, Dad's rules.' She asks Nate to keep the channel open on 'Matsson and me, and the new ATN'.",
+   "ev": "Who watches the watchmen? I fucking do."
+  },
+  {
+   "id": "s04e08-f14",
+   "scene": "Rava calls Kendall",
+   "cat": "name",
+   "niche": 4,
+   "plain": "Kendall admits the SUV following Rava is his own security, 'just an extra layer of bubble wrap' for Sophie and whom?",
+   "oblique": "The eldest son admits that the SUV tailing his ex-wife is his own surveillance, extra bubble wrap for his daughter and which other child?",
+   "cryptic": "A father admits the SUV frightening his ex-wife is his own security detail, extra bubble wrap for his daughter and which younger child, by pet name?",
+   "answers": [
+    {
+     "a": "Ivey",
+     "alt": [
+      "Iverson",
+      "Ivy"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Rava: \"You're having me followed with this covert surveillance to show you care?\" Kendall then tells Sophie on the phone: \"I won't let the world push you, okay, sweetie?\"",
+   "ev": "bubble wrap for her and Ivey."
+  },
+  {
+   "id": "s04e08-f15",
+   "scene": "Roman visits Mencken",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Summoning Roman on election night, Mencken says he's too busy to run around town like some fucking what?",
+   "oblique": "The Republican candidate, having summoned the youngest Roy to his suite, says he doesn't run around town like what kind of worker?",
+   "cryptic": "A Republican candidate who has summoned a media heir to his suite says he's too busy to run around town like which kind of delivery worker?",
+   "answers": [
+    {
+     "a": "Food-bike guy",
+     "alt": [
+      "food bike guy",
+      "a food-bike guy",
+      "food-bike"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman greets him with \"Losing it, like a massive fucking loser.\" Mencken: \"Yeah. Well, I blame you. Couldn't deliver Connor, huh?\"",
+   "ev": "some fucking food-bike guy"
+  },
+  {
+   "id": "s04e08-f16",
+   "scene": "Roman visits Mencken",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Mencken wants his possible loss framed. Roman offers a narrative: an 'insurgent campaign, unfairly maligned as extremist' by whom?",
+   "oblique": "Helping the Republican plan how a defeat would be framed, the youngest Roy says he was 'unfairly maligned as extremist' by what coastal institutions?",
+   "cryptic": "A candidate who is 'very focused on losing' is offered a defeat narrative in which he was unfairly maligned as extremist by which coastal institutions?",
+   "answers": [
+    {
+     "a": "The coastal masturbation factories",
+     "alt": [
+      "coastal masturbation factories",
+      "masturbation factories"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Mencken: \"If I lose, I want it correctly characterized as a huge victory.\" Roman: \"Over-performed, huh?\"",
+   "ev": "by the coastal masturbation factories."
+  },
+  {
+   "id": "s04e08-f17",
+   "scene": "Roman visits Mencken",
+   "cat": "line",
+   "niche": 3,
+   "plain": "When Mencken tells Roman 'You, me, we'll go far,' what rhyming line does Roman reply with?",
+   "oblique": "The Republican candidate tells the youngest Roy 'You, me, we'll go far.' What rhyming line comes straight back, and again in the victory phone call?",
+   "cryptic": "A candidate tells a media heir 'You, me, we'll go far.' What rhyming reply does he get, twice in one night?",
+   "answers": [
+    {
+     "a": "Over the road and into the bar",
+     "alt": [
+      "over the road and into the bar"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The exchange is repeated word for word when Mencken calls as president-elect: 'You and me, man. We'll go far.' Roman answers his phone with 'Yo, Hocus-POTUS.'",
+   "ev": "Over the road and into the bar."
+  },
+  {
+   "id": "s04e08-f18",
+   "scene": "Tom and Greg: coffee and coke",
+   "cat": "place",
+   "niche": 5,
+   "plain": "Demanding a double shot, Tom explains that if he gets drowsy and miscalls which state, China invades Taiwan?",
+   "oblique": "The ATN chief tells his assistant that one drowsy miscall of which state would lead, via instability and Taiwan, to tactical nukes?",
+   "cryptic": "A sleep-deprived network chief explains that one miscalled state would lead via China and Taiwan to tactical nukes and humanity's return to pond life. Which state?",
+   "answers": [
+    {
+     "a": "Colorado",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Tactical nukes. Fucking shit goes kablooey and we're back to amoeba. It's a long way back from pond life, 'cause you failed to get me a double shot, okay?\"",
+   "ev": "If I get drowsy, and I miscall Colorado"
+  },
+  {
+   "id": "s04e08-f19",
+   "scene": "Tom and Greg: coffee and coke",
+   "cat": "culture",
+   "niche": 5,
+   "plain": "Pressing cocaine on a reluctant Greg as 'medically good for your brain', Tom asks whether Greg is saying all of which people are stupid?",
+   "oblique": "Insisting his assistant join him in a line on election night, the ATN chief asks if he's saying which ancient people were all stupid?",
+   "cryptic": "Pressing a line of cocaine on his reluctant assistant, a network chief invokes which ancient civilisation's intelligence?",
+   "answers": [
+    {
+     "a": "The Aztecs",
+     "alt": [
+      "Aztecs",
+      "Aztec"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Don't be a racist, little bitch about it.\" Greg tries to fake it; Tom: \"Are you pretending to do coke?\" Tom's own condition: \"It's not going in a book.\"",
+   "ev": "What are you saying, all Aztecs are stupid?"
+  },
+  {
+   "id": "s04e08-f20",
+   "scene": "Tom and Greg: coffee and coke",
+   "cat": "food",
+   "niche": 3,
+   "plain": "What has Greg had ordered in for Tom, which Tom greets with 'Are you insane?'",
+   "oblique": "What takeaway, ordered in by the assistant's own subordinate, horrifies the ATN chief on election night?",
+   "cryptic": "A network chief whose digestive system is 'part of the constitution' tonight is horrified by what corner-shop takeaway?",
+   "answers": [
+    {
+     "a": "Bodega sushi",
+     "alt": [
+      "sushi",
+      "sushi from a bodega"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Its wasabi later ends up in Darwin's eyes at the worst possible moment.",
+   "ev": "Bodega sushi? Are you insane?"
+  },
+  {
+   "id": "s04e08-f21",
+   "scene": "Tom and Greg: coffee and coke",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Blamed for the food order, Greg passes the buck to whom?",
+   "oblique": "Blamed for an unwise takeaway order, the gangly cousin says it was his own subordinate. Who?",
+   "cryptic": "A newly important assistant blames a takeaway order on his own subordinate and is told he's 'busted back down' for the night. Name the subordinate.",
+   "answers": [
+    {
+     "a": "Samson",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Tom: \"No, not Samson, Greg! I want you Gregging for me. You're busted back down to Greg tonight.\"",
+   "ev": "That's not me, that's Samson."
+  },
+  {
+   "id": "s04e08-f22",
+   "scene": "Connor calls Tom",
+   "cat": "culture",
+   "niche": 3,
+   "plain": "Connor argues that until the boxes are opened he's as much president as the other two. Which thought experiment does Willa cite?",
+   "oblique": "The fringe candidate argues that, since nobody knows, maybe everyone voted for him. Which physics thought experiment does his wife invoke?",
+   "cryptic": "A fringe candidate argues that until the ballot boxes are opened he's as much president as his rivals. Which thought experiment does his wife invoke?",
+   "answers": [
+    {
+     "a": "Schrödinger's cat",
+     "alt": [
+      "Schrodinger's cat",
+      "Schroedinger's cat",
+      "Schrödinger",
+      "Schrodinger"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Connor is calling because his documentary crew's footage isn't making the air: 'Is there any film in these cameras?' He expected to be frozen out 'by all those other mooks, but you guys?'",
+   "ev": "Schrödinger's cat, Tom."
+  },
+  {
+   "id": "s04e08-f23",
+   "scene": "Connor calls Tom",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Getting Connor off the phone, Tom tells him that if it's gonna happen anywhere, it's gonna happen where?",
+   "oblique": "Brushing off the fringe candidate, the ATN chief names one state where an upset could happen. Which, moments before it is called for the Republican?",
+   "cryptic": "A network chief humours a fringe candidate that if his upset happens anywhere, it'll be in which state, which is then promptly called for the Republican?",
+   "answers": [
+    {
+     "a": "Kentucky",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Sampino calls Kentucky and Indiana for Mencken at 7 p.m. Someone says \"Hey, fuck Kentucky, Con\"; Connor: \"I shan't become that, no... Alas, Kentucky, Willa.\"",
+   "ev": "it's gonna happen in Kentucky."
+  },
+  {
+   "id": "s04e08-f24",
+   "scene": "The touchscreen crisis",
+   "cat": "name",
+   "niche": 4,
+   "plain": "As the on-air touchscreen malfunctions, which staff member does Tom beg not to lose it tonight?",
+   "oblique": "When the graphics generator 'shat the bed' on air, which control-room man does the ATN chief beg not to lose it?",
+   "cryptic": "As a network's touchscreen fails live on election night, the chief pleads with one staff member not to 'lose it'. Who?",
+   "answers": [
+    {
+     "a": "Dave",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Dave: \"Where is my touchscreen?... Find me a desk.\" Tom's meltdown: \"No one will notice? I noticed. Am I no one?\"",
+   "ev": "lose it tonight, Dave!"
+  },
+  {
+   "id": "s04e08-f25",
+   "scene": "The touchscreen crisis",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Keeping Roman off the newsroom floor, Tom says 'no brass on the battlefield' is one of Logan's what?",
+   "oblique": "The ATN chief bars the owner's sons from the newsroom floor with 'no brass on the battlefield', calling it one of the dead patriarch's what?",
+   "cryptic": "A network chief bars the owner's sons from the newsroom floor with 'no brass on the battlefield', calling it one of the late patriarch's what?",
+   "answers": [
+    {
+     "a": "Geneva conventions",
+     "alt": [
+      "Geneva convention",
+      "Logan's Geneva conventions"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman: \"Tom just thinks that China's hacking his tech.\" Tom asks Greg to take 'the VIPs' to an upstairs setting, and tells him: \"Stop saying wrangle.\"",
+   "ev": "That's one of Logan's Geneva conventions."
+  },
+  {
+   "id": "s04e08-f26",
+   "scene": "Connor asks again",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Told the ambassadorship was 'kind of a yesterday offer', how much does Connor say he spent on his campaign?",
+   "oblique": "Told by the youngest brother that the Republican's embassy offer has lapsed, how much does the fringe candidate say he spent?",
+   "cryptic": "Told his diplomatic offer was 'a yesterday offer', a fringe candidate pleads that he spent how much on his run?",
+   "answers": [
+    {
+     "a": "A hundred million",
+     "alt": [
+      "100 million",
+      "$100 million",
+      "100 mil",
+      "a hundred mil",
+      "hundred million",
+      "100"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman: \"if he doesn't make this, you're gonna be partially fucking responsible.\" Connor asks for 'a sniff of even a little guy'.",
+   "ev": "I spent like a hundred mil here."
+  },
+  {
+   "id": "s04e08-f27",
+   "scene": "Connor asks again",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Connor pitches Roman in rhyme for a lesser ambassadorship. Name the three countries he rhymes on.",
+   "oblique": "Begging the youngest brother for any posting at all, the fringe candidate offers a coup, a van and a fun guy, each rhymed with a country. Name the three.",
+   "cryptic": "A fringe candidate begs for any diplomatic posting in rhyming couplets involving a coup, a van and a fun guy. Name the three countries.",
+   "answers": [
+    {
+     "a": "Peru",
+     "alt": []
+    },
+    {
+     "a": "Tajikistan",
+     "alt": []
+    },
+    {
+     "a": "Uruguay",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Organize a little coup, down in old Peru? Put me in a van to Tajikistan? Couldn't I just be our fun guy in Uruguay?\" Roman: \"Your rhymes are compelling.\"",
+   "ev": "Put me in a van to Tajikistan?"
+  },
+  {
+   "id": "s04e08-f28",
+   "scene": "The Milwaukee fire",
+   "cat": "number",
+   "niche": 3,
+   "plain": "How many absentee Milwaukee ballots does Shiv say are missing after the fire?",
+   "oblique": "After the fire at the vote-counting centre in Wisconsin's biggest city, roughly how many absentee ballots does the daughter say are missing?",
+   "cryptic": "After a fire at a vote-counting centre on election night, a daughter insists the Republican's lead is artificial because roughly how many absentee ballots are missing?",
+   "answers": [
+    {
+     "a": "100,000",
+     "alt": [
+      "100000",
+      "a hundred thousand",
+      "one hundred thousand",
+      "100k",
+      "hundred thousand"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Under Wisconsin law, she says, the vote can't be certified until the absentee ballots are counted. Roman: \"Every vote must be counted.\" \"Eh.\"",
+   "ev": "There's like 100,000 absentee Milwaukee ballots missing."
+  },
+  {
+   "id": "s04e08-f29",
+   "scene": "The siblings argue",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "When Kendall shrugs that he's a realist, Shiv calls him the man who'd cut his son's throat and then eat him where?",
+   "oblique": "Mocking her eldest brother's 'realism', the daughter says he'd cut his son's throat and eat him in what mountain location?",
+   "cryptic": "A sister mocks her brother's 'realism' by imagining him as a survivalist who'd cut his own son's throat and eat him where?",
+   "answers": [
+    {
+     "a": "On the high pass",
+     "alt": [
+      "the high pass",
+      "high pass",
+      "a high pass"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Jesus fucking Christ.\" \"We can all say nasty shit, Shiv.\" Moments later the news comes in that FVA and VeraNews are calling Wisconsin.",
+   "ev": "and then eat him on the high pass."
+  },
+  {
+   "id": "s04e08-f30",
+   "scene": "Darwin in the war room",
+   "cat": "line",
+   "niche": 4,
+   "plain": "When the argument turns to how Milwaukee has historically voted, what does Roman say people historically used to do?",
+   "oblique": "Told that historically the lost ballots would overwhelmingly have been Democratic, what does the youngest brother say people used to do historically?",
+   "cryptic": "Told that the burned ballots would historically have been overwhelmingly Democratic, a brother replies that historically people used to do what?",
+   "answers": [
+    {
+     "a": "Burn witches",
+     "alt": [
+      "burned witches",
+      "burn witches at the stake"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Are you saying we should do that?\" He then recasts the argument as \"'Fire favors GOP,' claims mad witch?\" Darwin keeps repeating: \"We do know.\"",
+   "ev": "people used to burn witches."
+  },
+  {
+   "id": "s04e08-f31",
+   "scene": "Ravenhead on air",
+   "cat": "insult",
+   "niche": 5,
+   "plain": "In his on-air monologue, Ravenhead voices the elites telling ordinary folk to shut up. What do they call them?",
+   "oblique": "Riffing on Roman's talking points, ATN's star host imitates the elites dismissing the public as what two-word Latinate insult?",
+   "cryptic": "On election night a right-wing host, working from the owner's son's talking points, imitates elites calling ordinary voters what two-word insult?",
+   "answers": [
+    {
+     "a": "Innumerate residuum",
+     "alt": [
+      "the innumerate residuum"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Shut up! Innumerate residuum! We'll figure it out...\" The captions do not label the line, but it sits inside Ravenhead's monologue. Kendall: \"Is he down there?\"",
+   "ev": "Shut up! Innumerate residuum!"
+  },
+  {
+   "id": "s04e08-f32",
+   "scene": "Ravenhead on air",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Mocking the Democrats' claim that the Milwaukee fire only burnt their votes, Ravenhead calls it one of those what kind of fires?",
+   "oblique": "ATN's star host laughs off the claim that the ballot fire was biased, calling it one of those what kind of fires?",
+   "cryptic": "A right-wing host mocks the claim that an election-night fire only burnt Democratic votes, calling it one of those what kind of fires?",
+   "answers": [
+    {
+     "a": "Picky",
+     "alt": [
+      "picky fires",
+      "a picky fire"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"And now, apparently, the Democrats are accusing this fire of being biased... 'It only burnt Democratic votes.'\"",
+   "ev": "it's one of those picky fires."
+  },
+  {
+   "id": "s04e08-f33",
+   "scene": "Matsson calls Shiv again",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Ringing Shiv as the night turns, Matsson asks whether he needs to get ready to be cozy with whom, using what nickname for Mencken?",
+   "oblique": "The Swedish founder asks the daughter whether he should start getting cozy with the Republican, whom he calls what?",
+   "cryptic": "A foreign founder asks his secret ally whether he should get cozy with the likely president-elect, whom he calls what?",
+   "answers": [
+    {
+     "a": "Mr. Scary",
+     "alt": [
+      "Mister Scary",
+      "Mr Scary"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Don't let them break my toy, Shiv, okay?\" Greg, he says, told him 'it's getting kinda hairy in there'.",
+   "ev": "with this fucking Mr. Scary?"
+  },
+  {
+   "id": "s04e08-f34",
+   "scene": "Shiv and Greg",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Asking Greg whether he finds her attractive, Shiv recalls that he called himself what kind of 'brother'?",
+   "oblique": "Interrogating the gangly cousin about his night with the Swede, the daughter throws back the two-word title he shared with her husband. What was the adjective?",
+   "cryptic": "A woman asks her husband's assistant whether he finds her attractive, recalling the self-description he and her husband used. Which adjective, before 'brother'?",
+   "answers": [
+    {
+     "a": "Disgusting",
+     "alt": [
+      "disgusting brother",
+      "a disgusting brother",
+      "disgusting brothers"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"...if you try to fuck me I'll kill you.\" When Greg floats that 'silence is golden', she offers to let him keep his internal organs on his insides.",
+   "ev": "I thought you were a disgusting brother."
+  },
+  {
+   "id": "s04e08-f35",
+   "scene": "Mencken's offer",
+   "cat": "org",
+   "niche": 4,
+   "plain": "Mencken promises that if he wins and gets ATN's support tonight, he'll kill the GoJo deal by referring it to which agency?",
+   "oblique": "In exchange for the network's support, the Republican promises to kill the Swedish takeover by referring it to which agency?",
+   "cryptic": "A candidate promises two media heirs that if he wins, he'll kill a foreign takeover of their company by referring it to which agency?",
+   "answers": [
+    {
+     "a": "FTC",
+     "alt": [
+      "Federal Trade Commission",
+      "the FTC"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Whatever, new law, foreign ownership tightening. Whatever, he'll screw it up. In exchange for our support tonight.\" \"In, like in so many words?\" \"In those words.\"",
+   "ev": "he'll refer it to FTC."
+  },
+  {
+   "id": "s04e08-f36",
+   "scene": "Roman leans on Darwin",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Asked by what authority ATN can call Wisconsin, Roman says it's him, the CEO of Waystar, telling you what to put on the what?",
+   "oblique": "Challenged on what precedent or authority he can call a state, the youngest Roy says it's the CEO telling you what to put on whom?",
+   "cryptic": "Asked by what authority a network can call a disputed state, the company's co-CEO cites himself telling staff what to put on which coinage for news anchors?",
+   "answers": [
+    {
+     "a": "The telly-box mouth-people",
+     "alt": [
+      "telly-box mouth-people",
+      "telly box mouth people",
+      "mouth-people",
+      "mouth people"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Darwin: \"I don't think we can do that, guys.\" The compromise is to call Wisconsin 'pending', with a graphic making clear the call isn't a 'call' call. Roman: \"Satisfied, fucky fucks?\"",
+   "ev": "the telly-box mouth-people."
+  },
+  {
+   "id": "s04e08-f37",
+   "scene": "The Wisconsin call",
+   "cat": "food",
+   "niche": 3,
+   "plain": "What gets into Darwin's eyes just after he agrees to the Wisconsin call?",
+   "oblique": "Moments after the decision-desk chief agrees to a 'pending' call, what condiment gets into his eyes?",
+   "cryptic": "Moments after a decision-desk chief agrees to call a disputed state, what condiment gets into his eyes?",
+   "answers": [
+    {
+     "a": "Wasabi",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "From the bodega sushi. Darwin: \"Holy mother! Mother of God. Fuck me slowly, this smarts.\" Shiv: \"He can't fucking call it, Rome.\" Roman: \"We're calling it, Shiv.\"",
+   "ev": "There's wasabi in my eyes?"
+  },
+  {
+   "id": "s04e08-f38",
+   "scene": "The Wisconsin call",
+   "cat": "org",
+   "niche": 4,
+   "plain": "What does Greg use to wash out Darwin's eyes, to Tom's fury that it's lemon?",
+   "oblique": "What branded drink does the gangly cousin pour into the stinging eyes of the decision-desk chief?",
+   "cryptic": "An assistant rinses a statistician's stinging eyes with which brand of sparkling water, which turns out to be lemon-flavoured?",
+   "answers": [
+    {
+     "a": "La Croix",
+     "alt": [
+      "LaCroix",
+      "lemon La Croix"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Tom: \"That's lemon! It's lemon, Greg!\" Greg: \"No, it's natural! Like, medical!... It's just a hint of lemon.\" Tom: \"Greg, do not put any more lemon water, or wasabi, in his eyes.\"",
+   "ev": "That's clear. It's La Croix!"
+  },
+  {
+   "id": "s04e08-f39",
+   "scene": "Connor's concession deal",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Connor offers to concede in Mencken's direction: 'I scratch his balls, he scratches mine?' What is Roman's noncommittal reply?",
+   "oblique": "The fringe candidate offers to concede in the Republican's favour in exchange for a favour. What hyphenated non-answer does the youngest brother give?",
+   "cryptic": "A fringe candidate offers a mutual-scratching concession deal to the Republican. What hyphenated non-answer does he get?",
+   "answers": [
+    {
+     "a": "Perhaps-ish",
+     "alt": [
+      "perhapsish",
+      "perhaps ish"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Connor: \"'Perhaps-ish'?\" Word comes back after a phone call (\"There's something there. Sordid backseat fuck job.\"), and the posting on offer turns out to be Slovenia.",
+   "ev": "That's interesting. Uh, perhaps-ish."
+  },
+  {
+   "id": "s04e08-f40",
+   "scene": "Connor and Willa weigh Slovenia",
+   "cat": "place",
+   "niche": 5,
+   "plain": "Weighing Slovenia, the Connor camp dreams of Vienna for lunch and Venice for dinner. Where for breakfast?",
+   "oblique": "Torn over a posting in a small Alpine republic, the fringe candidate's household dreams of lunch in Vienna and dinner in Venice. Breakfast where?",
+   "cryptic": "A couple torn over an ambassadorship from a very right-wing president dream of lunch in Vienna, dinner in Venice and breakfast in which Adriatic city?",
+   "answers": [
+    {
+     "a": "Dubrovnik",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I mean, I am torn, and he's very, uh, right-wing. But Vienna for lunch, Venice for dinner.\" The captions don't label who says which line.",
+   "ev": "And Dubrovnik for breakfast."
+  },
+  {
+   "id": "s04e08-f41",
+   "scene": "Connor concedes",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "In his televised concession, what does Connor call the two running mates who let him down?",
+   "oblique": "Conceding on air, the fringe candidate refuses to name-check the woman who dropped out or her replacement, but calls them both what?",
+   "cryptic": "Conceding on television, a billionaire candidate blames his two failed running mates, whom he calls by which animal?",
+   "answers": [
+    {
+     "a": "Jackrabbits",
+     "alt": [
+      "two jackrabbits",
+      "those two jackrabbits",
+      "jackrabbit"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Also in the speech: 'I happen to be a billionaire. Sorry,' 'America, you flunked it,' and 'for the Conheads are coming.' Watching on TV, someone asks: \"Connor was running for president?\"",
+   "ev": "by those two jackrabbits,"
+  },
+  {
+   "id": "s04e08-f42",
+   "scene": "The count",
+   "cat": "number",
+   "niche": 4,
+   "plain": "After Michigan is called for Jimenez, the race is a dead heat. What is each candidate's electoral vote total?",
+   "oblique": "When the Democrat takes Michigan, the presidential race is tied. At what electoral vote total?",
+   "cryptic": "Late on election night, a Midwestern state's 15 votes leave the race in a dead heat. At what total each?",
+   "answers": [
+    {
+     "a": "262",
+     "alt": [
+      "262-262",
+      "two hundred sixty-two",
+      "two hundred and sixty-two"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Earlier, Wisconsin's ten votes took Mencken to 246. Only Alaska and Arizona, with its 11 votes, remain to be called.",
+   "ev": "and 262 for Daniel Jimenez."
+  },
+  {
+   "id": "s04e08-f43",
+   "scene": "Kendall and Roman alone",
+   "cat": "food",
+   "niche": 3,
+   "plain": "As Kendall wavers on calling the election, Roman drags up a childhood dinner dispute in which one boy wanted steak. What did they 'always' end up eating?",
+   "oblique": "Arguing over whether to hand the presidency to the Republican, the brothers relive childhood dinners where one wanted steak. What was always served instead?",
+   "cryptic": "Two brothers deciding whether to call a presidential election relitigate childhood dinners where one wanted steak. What did they always get?",
+   "answers": [
+    {
+     "a": "Roast chicken",
+     "alt": [
+      "chicken"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"It was always fucking chicken.\" \"So, because we had so much chicken when we were kids, I have to like the fascist?\" \"Yeah.\"",
+   "ev": "It was always fucking chicken."
+  },
+  {
+   "id": "s04e08-f44",
+   "scene": "The brothers overrule Shiv",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Arguing Logan did whatever he wanted, Roman says that with one fax he took out a government: he did the 'Fuck ___!' send. Whose name?",
+   "oblique": "To prove their father never respected the process, the youngest brother recalls a single fax that brought down Canada's government. Whose name followed 'Fuck'?",
+   "cryptic": "To prove the patriarch never respected the process, a son recalls a one-fax takedown of the Canadian government. Whose name was in the expletive?",
+   "answers": [
+    {
+     "a": "Lyle",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"And that was it. That's all it took. Fucking Canada, here.\" Shiv: \"He ended wars that he started.\"",
+   "ev": "He did the Fuck Lyle! Send."
+  },
+  {
+   "id": "s04e08-f45",
+   "scene": "The brothers overrule Shiv",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Exposing Shiv's invented call to Nate, one of her brothers says she looked like what animal trying to shit a house brick?",
+   "oblique": "Catching their sister out over her fake call to the Democrats, one brother says she looked like which bird trying to shit a house brick?",
+   "cryptic": "A brother catches his sister lying about a phone call and says she looked like which bird trying to pass a house brick?",
+   "answers": [
+    {
+     "a": "A goose",
+     "alt": [
+      "goose"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"...you piece of dirt.\" Kendall has just mocked her stammer (\"I I I I I\"); the captions leave the goose line unlabelled, so it may be Kendall or Roman.",
+   "ev": "I wondered why you looked like a goose"
+  },
+  {
+   "id": "s04e08-f46",
+   "scene": "Calling the election",
+   "cat": "culture",
+   "niche": 3,
+   "plain": "When Tom says 'If you say so, I say so' and leaves the call to the brothers, what does Shiv call him?",
+   "oblique": "The ATN chief washes his hands of the presidential call, leaving it to the brothers. Which biblical figure does his wife call him?",
+   "cryptic": "A network chief leaves the call on a presidential election to his bosses with 'If you say so, I say so'. Which prefect of Judea does his wife call him?",
+   "answers": [
+    {
+     "a": "Pontius Pilate",
+     "alt": [
+      "Pilate"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman: \"No one cares. No one no one cares.\" Shiv had just threatened to go to the papers; Roman told her it was 'because you broke up with your boyfriend'.",
+   "ev": "Fucking Pontius Pilate."
+  },
+  {
+   "id": "s04e08-f47",
+   "scene": "Greg and Jess",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Greg tells Jess he's not even pressing the button, just asking them to prepare to press it. What does Jess say all that does?",
+   "oblique": "The gangly cousin tells Kendall's assistant he's only passing on the order to call the election. What does she say that button does?",
+   "cryptic": "An assistant sent to pass on a presidential call says he's only asking them to prepare to press the button. What does a colleague say the button does?",
+   "answers": [
+    {
+     "a": "Launch a nuclear attack",
+     "alt": [
+      "a nuclear attack",
+      "nuclear attack",
+      "launches a nuclear attack"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Greg: \"It's not gonna change anything if I don't go.\" Then: \"So, Tom just told me. Everybody, calling it for Mencken.\"",
+   "ev": "launch a nuclear attack."
+  },
+  {
+   "id": "s04e08-f48",
+   "scene": "Calling the election",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Calling the election, which staff member does Tom tell to get him 'Mencken wins'?",
+   "oblique": "Giving the order that hands the presidency to the Republican, the ATN chief tells which staffer to get him the 'wins' graphic?",
+   "cryptic": "Giving the order that calls a presidential race, a network chief tells which staffer to get him the winner's graphic?",
+   "answers": [
+    {
+     "a": "Lydia",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "He also orders the ticker going on 'ATN Citizens': 'Let the people know, two mins, and ATN is gonna call it.'",
+   "ev": "Lydia, get me Mencken wins."
+  },
+  {
+   "id": "s04e08-f49",
+   "scene": "Mencken's victory speech",
+   "cat": "line",
+   "niche": 4,
+   "plain": "In his victory speech, Mencken says the election has been called for him 'by an authority of' what?",
+   "oblique": "Declaring victory, the Republican says the call came from an authority of what, after a network chief has just washed his hands of it?",
+   "cryptic": "A president-elect insists his race was called by an authority of which quality, on a night when the call was made under pressure from the network's owners?",
+   "answers": [
+    {
+     "a": "Known integrity",
+     "alt": [
+      "integrity"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "He opens: \"And I find the responsibility awesome!\" Tom's reaction: \"Maybe we should get, um, like, a history guy?\"",
+   "ev": "me by an authority of known integrity."
+  },
+  {
+   "id": "s04e08-f50",
+   "scene": "The aftermath",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "How does Roman greet Mencken when the president-elect phones?",
+   "oblique": "When the new president-elect rings to say thanks, how does the youngest Roy answer?",
+   "cryptic": "A president-elect phones to thank a media heir, who answers with which punning greeting?",
+   "answers": [
+    {
+     "a": "Hocus-POTUS",
+     "alt": [
+      "Yo, Hocus-POTUS",
+      "Hocus POTUS",
+      "hocus potus"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Sitting in the POTUS position. What's up?\" Roman had just said \"We just made a night of good TV... Nothing happens.\" Kendall: \"Things do happen, Rome.\"",
+   "ev": "Yo, Hocus-POTUS."
+  }
+ ],
+ "lists": [
+  {
+   "id": "s04e08-l01",
+   "title": "Tom's election-night diet",
+   "prompt": "Tom declares that tonight his digestive system is part of the constitution. Name the five things he'll consume.",
+   "oblique": "A network chief lists his permitted election-night intake after banning sushi. Name the five items.",
+   "items": [
+    {
+     "a": "Microwaved milk",
+     "alt": [
+      "milk",
+      "warm milk"
+     ],
+     "clue": "Heated dairy"
+    },
+    {
+     "a": "Ginger shots",
+     "alt": [
+      "ginger shot",
+      "ginger"
+     ],
+     "clue": "Spicy shot"
+    },
+    {
+     "a": "American bottled water",
+     "alt": [
+      "bottled water",
+      "water"
+     ],
+     "clue": "Patriotic hydration"
+    },
+    {
+     "a": "Spaghetti",
+     "alt": [
+      "pasta"
+     ],
+     "clue": "Plain carbs"
+    },
+    {
+     "a": "Olive oil",
+     "alt": [],
+     "clue": "To go on the carbs"
+    }
+   ],
+   "ordered": false,
+   "note": "Just after he rejects the bodega sushi and busts Greg 'back down to Greg tonight'.",
+   "ev": "Microwaved milk and ginger shots. American bottled water."
+  },
+  {
+   "id": "s04e08-l02",
+   "title": "Called on air",
+   "prompt": "Name the six states the networks are shown projecting during the night (not counting the final call of the presidency itself).",
+   "oblique": "On the night the Republican takes the presidency, six states are projected on screen. Name them.",
+   "items": [
+    {
+     "a": "Kentucky",
+     "alt": [],
+     "clue": "7 p.m., Republican"
+    },
+    {
+     "a": "Indiana",
+     "alt": [],
+     "clue": "7 p.m., Republican"
+    },
+    {
+     "a": "Vermont",
+     "alt": [],
+     "clue": "'No big surprises there'"
+    },
+    {
+     "a": "Wisconsin",
+     "alt": [],
+     "clue": "Called 'pending'"
+    },
+    {
+     "a": "Michigan",
+     "alt": [],
+     "clue": "Makes it a dead heat"
+    },
+    {
+     "a": "Arizona",
+     "alt": [],
+     "clue": "11 votes; PGN first, then ATN"
+    }
+   ],
+   "ordered": false,
+   "note": "Spread across the night from the 7 p.m. poll close to ATN's final call.",
+   "ev": "in the Commonwealth of Kentucky"
+  },
+  {
+   "id": "s04e08-l03",
+   "title": "A handful of states",
+   "prompt": "Craig Hamilton says on air that the election will probably come down to a handful of states. Name the five he lists.",
+   "oblique": "A TV analyst predicts a dog fight in five swing states. Name them.",
+   "items": [
+    {
+     "a": "Wisconsin",
+     "alt": [],
+     "clue": "Where the ballots burn"
+    },
+    {
+     "a": "Ohio",
+     "alt": [],
+     "clue": "Buckeye State"
+    },
+    {
+     "a": "Pennsylvania",
+     "alt": [],
+     "clue": "Nate thinks it could be tough"
+    },
+    {
+     "a": "Georgia",
+     "alt": [],
+     "clue": "16 electoral votes"
+    },
+    {
+     "a": "Arizona",
+     "alt": [],
+     "clue": "The last to fall"
+    }
+   ],
+   "ordered": false,
+   "note": "Hamilton's on-air analysis while Connor begs Roman for a posting.",
+   "ev": "like Wisconsin, Ohio, Pennsylvania, Georgia, and Arizona."
+  },
+  {
+   "id": "s04e08-l04",
+   "title": "The networks",
+   "prompt": "Name the four TV news networks named over the course of election night.",
+   "oblique": "Four networks are named over the night of the stolen call. Name them.",
+   "items": [
+    {
+     "a": "ATN",
+     "alt": [
+      "American Television News"
+     ],
+     "clue": "The family's own"
+    },
+    {
+     "a": "PGN",
+     "alt": [],
+     "clue": "To Tom's left; calls Arizona first"
+    },
+    {
+     "a": "FVA",
+     "alt": [
+      "Freedom Voice America"
+     ],
+     "clue": "To Tom's right"
+    },
+    {
+     "a": "VeraNews",
+     "alt": [
+      "Vera News",
+      "Vera"
+     ],
+     "clue": "Calls Wisconsin alongside FVA"
+    }
+   ],
+   "ordered": false,
+   "note": "Tom names PGN and FVA in the cold open; VeraNews arrives with the early Wisconsin call.",
+   "ev": "So, Freedom Voice America and VeraNews are calling it."
+  }
+ ],
+ "people": [
+  {
+   "name": "Cyd Peach",
+   "alt": [
+    "Cyd"
+   ],
+   "kind": "mentioned",
+   "role": "Tom's ousted predecessor at ATN, now 'spitting poison' around town.",
+   "clues": [
+    "Wore slip-ons with a padded sock on long nights.",
+    "Allegedly has cloven hooves.",
+    "Ran ATN before Tom."
+   ],
+   "ev": "Cyd used to go for these sort"
+  },
+  {
+   "name": "Pam Thompson",
+   "alt": [
+    "Pam"
+   ],
+   "kind": "seen",
+   "role": "ATN producer running the election-night floor with Tom.",
+   "clues": [
+    "Tracked down the woman who voted 40 times.",
+    "'You're not a doctor.'",
+    "Asks Tom about his dress shoes."
+   ],
+   "ev": "Hey, Pam. How's it looking?"
+  },
+  {
+   "name": "Darwin Perry",
+   "alt": [
+    "Darwin",
+    "Dar",
+    "Decision Desk Darwin"
+   ],
+   "kind": "seen",
+   "role": "Head of ATN's decision desk, pressured into calling Wisconsin.",
+   "clues": [
+    "Gets wasabi in his eyes.",
+    "Says 'We do know' about the burnt ballots.",
+    "Reads out the 5 p.m. exit polls."
+   ],
+   "ev": "Hey, Darwin."
+  },
+  {
+   "name": "Daniel Jimenez",
+   "alt": [
+    "Jimenez",
+    "Dan",
+    "Daniel"
+   ],
+   "kind": "seen",
+   "role": "Democratic presidential nominee; takes a call from Kendall.",
+   "clues": [
+    "Wants 'a big conversation about tech'.",
+    "'Confident, but terrified.'",
+    "Ties the race at 262."
+   ],
+   "ev": "Hey, Dan. Hey, man."
+  },
+  {
+   "name": "Sophie Roy",
+   "alt": [
+    "Sophie",
+    "Soph"
+   ],
+   "kind": "mentioned",
+   "role": "Kendall's daughter, frightened by the SUV following her mother.",
+   "clues": [
+    "Told 'I won't let the world push you'.",
+    "Protected by extra 'bubble wrap'.",
+    "Kendall's daughter."
+   ],
+   "ev": "Okay, Soph?"
+  },
+  {
+   "name": "Iverson Roy",
+   "alt": [
+    "Ivey",
+    "Iverson",
+    "Ivy"
+   ],
+   "kind": "mentioned",
+   "role": "Kendall and Rava's son, named in Kendall's excuse for the tailing SUV.",
+   "clues": [
+    "Covered by his father's covert security.",
+    "Named only by a pet name.",
+    "Sophie's brother."
+   ],
+   "ev": "her and Ivey."
+  },
+  {
+   "name": "Samson",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "Greg's own assistant, blamed for ordering bodega sushi.",
+   "clues": [
+    "Tom says 'not' him.",
+    "Ordered food 'for folks'.",
+    "Greg's Greg."
+   ],
+   "ev": "That's not me, that's Samson."
+  },
+  {
+   "name": "Dave",
+   "alt": [],
+   "kind": "seen",
+   "role": "ATN control-room staffer during the touchscreen failure.",
+   "clues": [
+    "'Find me a desk.'",
+    "Told five out from calling Wisconsin.",
+    "'Don't lose it tonight.'"
+   ],
+   "ev": "Don't lose it, Dave."
+  },
+  {
+   "name": "Peter Sampino",
+   "alt": [
+    "Sampino"
+   ],
+   "kind": "seen",
+   "role": "ATN anchor who calls the states and finally the election.",
+   "clues": [
+    "Announces Kentucky and Indiana at 7 p.m.",
+    "Says 'there goes the blue wall'.",
+    "Declares Arizona and the presidency."
+   ],
+   "ev": "But our decision desk can announce, at this hour,"
+  },
+  {
+   "name": "Tracy Levings",
+   "alt": [
+    "Levings"
+   ],
+   "kind": "seen",
+   "role": "ATN anchor alongside Sampino.",
+   "clues": [
+    "Calls Vermont: 'no big surprises there'.",
+    "Suggests harassing the decision desk over Arizona.",
+    "Co-anchor."
+   ],
+   "ev": "Let's maybe go harass the decision desk"
+  },
+  {
+   "name": "Craig Hamilton",
+   "alt": [
+    "Hamilton"
+   ],
+   "kind": "seen",
+   "role": "On-air analyst.",
+   "clues": [
+    "Predicts 'a dog fight'.",
+    "Calls the tie 'A dead heat'.",
+    "Lists five swing states."
+   ],
+   "ev": "for a late night in those"
+  },
+  {
+   "name": "Mark Ravenhead",
+   "alt": [
+    "Ravenhead",
+    "Mark"
+   ],
+   "kind": "seen",
+   "role": "ATN host who delivers Roman's talking points on air.",
+   "clues": [
+    "'Innumerate residuum!'",
+    "Calls it one of those 'picky fires'.",
+    "Shiv tries to get onto the floor during his segment."
+   ],
+   "ev": "And Mark Ravenhead has some thoughts"
+  },
+  {
+   "name": "Lydia",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "ATN staffer told to get the 'Mencken wins' graphic.",
+   "clues": [
+    "Receives the final order.",
+    "Graphics.",
+    "'Get me Mencken wins.'"
+   ],
+   "ev": "Lydia, get me"
+  },
+  {
+   "name": "Billy",
+   "alt": [],
+   "kind": "seen",
+   "role": "Newsroom staffer Greg tells to hand something to him.",
+   "clues": [
+    "Addressed by Greg on the floor.",
+    "Told 'you can give it to me'.",
+    "Unseen otherwise."
+   ],
+   "ev": "you can give it to me, Billy."
+  },
+  {
+   "name": "Lyle",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "Canadian politician brought down by Logan's one-fax 'Fuck Lyle!' send, per Roman.",
+   "clues": [
+    "Taken out by a fax.",
+    "Roman's proof that Logan did what he wanted.",
+    "Canada."
+   ],
+   "ev": "Fuck Lyle!"
+  },
+  {
+   "name": "Oskar Guðjohnsen",
+   "alt": [
+    "Oskar",
+    "Oskar Gudjohnsen"
+   ],
+   "kind": "mentioned",
+   "role": "Matsson's deputy, part of the night out with Greg.",
+   "clues": [
+    "Discussed the funky numbers over drinks.",
+    "Part of a crew that knows unseemly venues.",
+    "Matsson's number two."
+   ],
+   "ev": "talking last night to Oskar"
+  },
+  {
+   "name": "Greg Hirsch",
+   "alt": [
+    "Greg",
+    "Gregory",
+    "Gregory Peggory"
+   ],
+   "kind": "seen",
+   "role": "Tom's assistant; Matsson calls him Gregory Peggory.",
+   "clues": [
+    "Danced with an old man.",
+    "Rinses eyes with La Croix.",
+    "A 'normalist'."
+   ],
+   "ev": "and Gregory Peggory about that."
+  }
+ ],
+ "beats": [
+  {
+   "t": "Tom starts his first election night running ATN without Logan, complaining to Greg about his bosses and his predecessor.",
+   "w": 1
+  },
+  {
+   "t": "Darwin's 5 p.m. exit polls point to Jimenez, and Matsson asks Shiv to keep his inflated numbers secret.",
+   "w": 2
+  },
+  {
+   "t": "Rava calls Kendall in a panic about an SUV following her, and he admits it is his own security.",
+   "w": 1
+  },
+  {
+   "t": "Roman visits Mencken, who wants a possible defeat framed as a huge victory.",
+   "w": 2
+  },
+  {
+   "t": "Tom does cocaine with Greg and bans the bodega sushi Greg's assistant ordered.",
+   "w": 1
+  },
+  {
+   "t": "A fire at a Milwaukee vote-counting centre destroys absentee ballots while ATN's touchscreen breaks down on air.",
+   "w": 3
+  },
+  {
+   "t": "Shiv tries to apologise to Tom, who says she sort of killed her father, and she tells him she is pregnant.",
+   "w": 3
+  },
+  {
+   "t": "Mencken promises to block the GoJo deal in exchange for ATN's support, and Roman pushes Darwin into a 'pending' call on Wisconsin.",
+   "w": 3
+  },
+  {
+   "t": "Greg gets wasabi in Darwin's eyes and rinses them with lemon La Croix, and Wisconsin is called for Mencken.",
+   "w": 1
+  },
+  {
+   "t": "Connor concedes on air in exchange for the promise of an ambassadorship.",
+   "w": 2
+  },
+  {
+   "t": "The brothers find out Shiv invented her call to Nate and is allied with Matsson, and they overrule her.",
+   "w": 3
+  },
+  {
+   "t": "ATN calls Arizona and the presidency for Mencken, and Kendall phones Rava from the car to be told the children are asleep.",
+   "w": 2
+  }
+ ],
+ "quotes": [
+  {
+   "q": "It's like a bottle of fine wine. You store it, you hoard it, you save it for a special occasion.",
+   "by": "Tom",
+   "to": "Greg",
+   "ctx": "On what to do with what Greg knows about Shiv and Matsson."
+  },
+  {
+   "q": "But I am very focused on losing.",
+   "by": "Mencken",
+   "to": "Roman",
+   "ctx": "Summoning Roman to plan how a defeat would be framed."
+  },
+  {
+   "q": "If I lose, I want it correctly characterized as a huge victory.",
+   "by": "Mencken",
+   "to": "Roman",
+   "ctx": "Same meeting."
+  },
+  {
+   "q": "Tonight, my digestive system is basically, part of the constitution, okay?",
+   "by": "Tom",
+   "to": "Greg",
+   "ctx": "Banning the bodega sushi."
+  },
+  {
+   "q": "Like, is that even true, or is that like a new position or a tactic?",
+   "by": "Tom",
+   "to": "Shiv",
+   "ctx": "His response to her pregnancy announcement."
+  },
+  {
+   "q": "Historically, people used to burn witches.",
+   "by": "Roman",
+   "to": "Shiv and Darwin",
+   "ctx": "Arguing about how the burnt ballots would have broken."
+  },
+  {
+   "q": "Fuck me slowly, this smarts.",
+   "by": "Darwin",
+   "to": "The room",
+   "ctx": "Wasabi in his eyes."
+  },
+  {
+   "q": "Let's just jam our fuckin' heads in the bosom of history",
+   "by": "Roman",
+   "to": "Kendall",
+   "ctx": "Persuading Kendall to call the election for Mencken."
+  },
+  {
+   "q": "I happen to be a billionaire. Sorry.",
+   "by": "Connor",
+   "to": "America",
+   "ctx": "His televised concession speech."
+  },
+  {
+   "q": "We just made a night of good TV. That's what we've done. Nothing happens.",
+   "by": "Roman",
+   "to": "Kendall",
+   "ctx": "As Mencken finishes his victory speech."
+  }
+ ],
+ "oddities": [
+  {
+   "t": "A network chief refuses to cut back on coffee on the grounds that drowsiness could cause China to invade Taiwan.",
+   "ev": "China spots an opportunity and invades Taiwan."
+  },
+  {
+   "t": "The head of a news network asks his decision-desk chief whether he wears adult diapers.",
+   "ev": "somebody was talking about adult diapers?"
+  },
+  {
+   "t": "A tech billionaire's crew made a gangly American dance with a confused old man.",
+   "ev": "I danced with an old man."
+  },
+  {
+   "t": "A Republican presidential candidate's election-night text is eggplant, eggplant, flag.",
+   "ev": "eggplant, eggplant, flag from Mencken"
+  },
+  {
+   "t": "An executive is caught pretending to do cocaine.",
+   "ev": "Are you pretending to do coke?"
+  },
+  {
+   "t": "A woman said to have voted 40 times is recommended for air because the producer is not a doctor.",
+   "ev": "Well, you're not a doctor, Pam."
+  },
+  {
+   "t": "A network chief's permitted diet on election night is microwaved milk and ginger shots.",
+   "ev": "Microwaved milk and ginger shots."
+  },
+  {
+   "t": "The state that tips the presidency is called minutes after the statistician's eyes are rinsed with lemon sparkling water.",
+   "ev": "It's just a hint of lemon."
+  },
+  {
+   "t": "Corporate executives watching a concession speech learn for the first time that the candidate was running.",
+   "ev": "Connor was running for president?"
+  },
+  {
+   "t": "A candidate offers to concede in exchange for a favour, in so many words: 'I scratch his balls, he scratches mine.'",
+   "ev": "I scratch his balls, he scratches mine?"
+  },
+  {
+   "t": "Whether to back a far-right candidate is argued in part over whether the family had chicken or steak for dinner in the 1980s.",
+   "ev": "I have to like the fascist?"
+  },
+  {
+   "t": "Mid-crisis, someone offers to livestream their trip to the bathroom.",
+   "ev": "Would you like me to livestream it?"
+  }
+ ],
+ "poorly": [
+  {
+   "text": "Statistician gets a sushi condiment in his eyes, is rinsed with lemon sparkling water, and a state's result is announced shortly afterwards.",
+   "why": "Statistician = Darwin, head of ATN's decision desk; sushi condiment = wasabi from Greg's bodega sushi; lemon sparkling water = Greg's La Croix ('It's just a hint of lemon'); a state's result = Wisconsin called for Mencken minutes later.",
+   "target": "episode"
+  },
+  {
+   "text": "Two brothers deciding whether to declare a national election winner revisit a childhood dispute over roast chicken and steak.",
+   "why": "Two brothers = Roman and Kendall alone in the war room; declare a national election winner = whether ATN calls Arizona and the presidency for Mencken; childhood dispute = 'if you want roast chicken and I wanted steak, we always had chicken'.",
+   "target": "episode"
+  },
+  {
+   "text": "Fringe candidate concedes on television, blames two jackrabbits, and apologises for being a billionaire.",
+   "why": "Fringe candidate = Connor, conceding after Roman hints at an ambassadorship; two jackrabbits = his two failed running mates; apologises = 'I happen to be a billionaire. Sorry.'",
+   "target": "episode"
+  },
+  {
+   "text": "News executive warns that drowsiness could end in a war over Taiwan, then bans his assistant's sushi and insists he share the cocaine.",
+   "why": "News executive = Tom, demanding a double shot because a miscalled Colorado means China invades Taiwan; bans the sushi = 'Bodega sushi? Are you insane?'; insists he share = pushing a reluctant Greg to do a line ('all Aztecs are stupid?').",
+   "target": "episode"
+  }
+ ]
+}

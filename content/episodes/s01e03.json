@@ -1,0 +1,1619 @@
+{
+ "ep": "s01e03",
+ "title": "Lifeboats",
+ "body": {
+  "start": 25,
+  "end": 889
+ },
+ "facts": [
+  {
+   "id": "s01e03-f01",
+   "scene": "Cold open: Kendall's morning",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Coming in from his early-morning boxing session, Kendall asks someone for Waystar's closing share price from the night before. Whom does he ask, by name?",
+   "oblique": "On his first full week as acting chief, Kendall pushes through a turnstile after his workout and asks someone for the company's closing price from the night before. What name does he use?",
+   "cryptic": "A week after the patriarch's stroke, the acting chief executive's day begins with punches, a turnstile and a request for last night's closing price. Who is asked?",
+   "answers": [
+    {
+     "a": "Richard",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "The first spoken line of the episode proper: \"Richard, can you get me the price of the Waystar stock? At close last night, please.\" The price matters because of the secret loan's covenant.",
+   "ev": "Richard, can you get me the price of the Waystar stock"
+  },
+  {
+   "id": "s01e03-f02",
+   "scene": "Shiv and Tom's apartment",
+   "cat": "name",
+   "niche": 4,
+   "plain": "Leaving for his first day at corporate, Tom asks a member of the household he calls 'buddy' to wish him luck. What name does he greet it by?",
+   "oblique": "Leaving for his first morning among the senior executives, Shiv's fiancé asks his 'buddy' at home to wish him luck. What is the buddy called?",
+   "cryptic": "On his first day as a senior executive, a future son-in-law asks his 'buddy' at home to wish him luck, then answers on its behalf. The name he uses also belonged to Jimmy Carter's vice president. What is it?",
+   "answers": [
+    {
+     "a": "Mondale",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Tom supplies the replies himself in a squeaky voice: \"Good luck, Tom!\" \"Hope it goes well!\" A Democratic name for a household run by a political strategist.",
+   "ev": "Hey, Mondale. Wish me luck, buddy."
+  },
+  {
+   "id": "s01e03-f03",
+   "scene": "Shiv and Tom's apartment",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Checking the numbers before Tom leaves for work, someone in Shiv and Tom's apartment says 'poor Ken' is like which illness for the stock price?",
+   "oblique": "Over breakfast in his sister's apartment, the acting CEO is compared to an illness, as far as the share price is concerned. Which illness?",
+   "cryptic": "In the episode after \"Shit Show at the Fuck Factory\", an engaged couple check the numbers over breakfast and the acting chief executive is compared to an illness 'for the stock price'. Which one?",
+   "answers": [
+    {
+     "a": "Dysentery",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Man, poor Ken. He's like dysentery for the stock price.\" Tom is then told he is \"walking into a burning barn\"; he is \"still rarin' to go\".",
+   "ev": "He's like dysentery for the stock price"
+  },
+  {
+   "id": "s01e03-f04",
+   "scene": "Shiv and Tom's apartment",
+   "cat": "line",
+   "niche": 5,
+   "plain": "Shiv asks Tom to come with her to see Logan. What made-up word does Tom use for how big his first morning is?",
+   "oblique": "Asked by his fiancée to come and see her bedridden father, Tom says he has to 'stay in front on this one'. What made-up word does he use for the occasion?",
+   "cryptic": "Begged to come along to a convalescent father's apartment, a newly promoted man declares it 'a man's right not to choose', having already sized up his first morning with an invented word. What word?",
+   "answers": [
+    {
+     "a": "A hugie",
+     "alt": [
+      "hugie",
+      "hugey",
+      "huge-y",
+      "a hugey"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Uh, I gotta stay in front on this one, baby. It's a hugie. My first morning stepping up.\" His advice to Shiv: \"Just say you went to see the big boss.\"",
+   "ev": "It's a hugie."
+  },
+  {
+   "id": "s01e03-f05",
+   "scene": "Kendall calls Rava",
+   "cat": "org",
+   "niche": 5,
+   "plain": "Calling Rava for advice, which bank does Kendall say has apparently been bankrolling Logan for years?",
+   "oblique": "Calling his estranged wife for advice, which bank does Kendall say has apparently bankrolled his father for years?",
+   "cryptic": "On the school run, a woman asks whether her husband's 'bank call' concerns their old joint account. No, he says, and names the lender that has secretly bankrolled his father for years. Which?",
+   "answers": [
+    {
+     "a": "ICBC",
+     "alt": [
+      "I.C.B.C."
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Rava's first thought is \"Our old joint account?\" Kendall: \"No, no, Rava, the bank.\" The name is as the captions give it; the bank's voice on the phone is Mr. Polk.",
+   "ev": "ICBC, who have apparently bankrolled the old man for years"
+  },
+  {
+   "id": "s01e03-f06",
+   "scene": "Kendall calls Rava",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Before the bank call, Kendall asks Rava whether he should go in as Bruce Banner or as whom?",
+   "oblique": "Before calling his father's secret lender, Kendall asks his estranged wife whether to play it as the mild-mannered Marvel scientist or as his alter ego. Which alter ego?",
+   "cryptic": "Two minutes before the school run, a separated husband asks his wife whether to face a creditor as a Marvel scientist or as that scientist's other self. Which other self?",
+   "answers": [
+    {
+     "a": "The Hulk",
+     "alt": [
+      "Hulk",
+      "The Incredible Hulk",
+      "Incredible Hulk"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "He answers his own question: \"The Hulk is the incredible one, right? The Hulk.\" Rava, leaving: \"Why don't you ask Roman?\"",
+   "ev": "Hulk, or Bruce Banner"
+  },
+  {
+   "id": "s01e03-f07",
+   "scene": "Kendall calls Rava",
+   "cat": "name",
+   "niche": 5,
+   "plain": "While Kendall begs Rava for two minutes on the phone, whom does she call on to help get the kids ready?",
+   "oblique": "While her estranged husband begs for two minutes of advice, whom does Kendall's wife call on to help get the children out of the door?",
+   "cryptic": "On the morning of a crucial bank call, the acting chief's estranged wife cuts him short to get the children ready, calling to someone off to the side for help. Name that someone.",
+   "answers": [
+    {
+     "a": "Luanne",
+     "alt": [
+      "Luann",
+      "Luane",
+      "Lou Anne"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Sorry, I'm just getting the kids ready. Oh, Luanne, can you get... Yeah? OK.\" The call ends with the kids shouting \"Bye!\"",
+   "ev": "Oh, Luanne, can you get"
+  },
+  {
+   "id": "s01e03-f08",
+   "scene": "Roman's first session with the trainer",
+   "cat": "name",
+   "niche": 5,
+   "plain": "On whose recommendation has Roman hired his new personal trainer?",
+   "oblique": "The new chief operating officer says he hired his personal trainer on whose word?",
+   "cryptic": "The youngest son starts a 5:30 a.m. training regime because a friend says this trainer is 'the best'. Name the friend.",
+   "answers": [
+    {
+     "a": "Pax",
+     "alt": [
+      "Packs"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Well, I trust Pax, and Pax says you're the best.\" The trainer rates him \"decent shape... a little sloppy\" and promises to get him \"tight as a drum\".",
+   "ev": "I trust Pax, and Pax says you're the best"
+  },
+  {
+   "id": "s01e03-f09",
+   "scene": "Roman's first session with the trainer",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Lying face-down on his trainer's table, how does Roman sum up what being Chief Operating Officer at Waystar Royco covers?",
+   "oblique": "Lying face-down on a training table, how does the newly minted COO sum up the scope of his job?",
+   "cryptic": "Explaining his new three-letter title to a personal trainer, a freshly promoted son defines its scope by turning a noun into a verb. What does he say?",
+   "answers": [
+    {
+     "a": "If it operates, I chief it",
+     "alt": [
+      "if it operates I chief it",
+      "so if it operates, I chief it"
+     ]
+    }
+   ],
+   "grade": "open",
+   "note": "\"That's Chief Operating Officer. It's Waystar Royco, so if it operates, I chief it.\" Then: the other 5:30 he'll be \"an agent of change and fuckin' firing people\".",
+   "ev": "so if it operates, I chief it"
+  },
+  {
+   "id": "s01e03-f10",
+   "scene": "Roman's first session with the trainer",
+   "cat": "line",
+   "niche": 5,
+   "plain": "Roman assures his new trainer he is 'serious as cancer'. What does he escalate that to?",
+   "oblique": "The new COO assures his trainer he is as serious as a disease, then 'more serious'. What does he finally say?",
+   "cryptic": "A new training client promises to be as serious as a disease, then names a richer strain of it. Which strain?",
+   "answers": [
+    {
+     "a": "Money cancer",
+     "alt": [
+      "fuckin' money cancer",
+      "fucking money cancer"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I'm serious as cancer. Fuckin' more serious. Fuckin' money cancer.\" The sessions are at 5:30 every day.",
+   "ev": "Fuckin' more serious. Fuckin' money cancer."
+  },
+  {
+   "id": "s01e03-f11",
+   "scene": "Marcia turns Shiv away",
+   "cat": "food",
+   "niche": 4,
+   "plain": "Telling Marcia she can handle her father being grumpy, what does Shiv say she has watched him do?",
+   "oblique": "Telling her stepmother she can cope with her father grouchy, what regime does Shiv say she has watched him go through?",
+   "cryptic": "Turned away from her father's sickroom, a daughter insists she can handle him grouchy: she has watched him go through a famous liquid regime. Which?",
+   "answers": [
+    {
+     "a": "The Master Cleanse",
+     "alt": [
+      "Master Cleanse",
+      "the lemonade diet",
+      "lemonade diet"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Marcia, I've seen my dad do the Master Cleanse. I can take him a little bit grouchy.\" Marcia: \"I'm afraid that is out of the question.\"",
+   "ev": "I've seen my dad do the Master Cleanse"
+  },
+  {
+   "id": "s01e03-f12",
+   "scene": "The first bank call",
+   "cat": "line",
+   "niche": 3,
+   "plain": "Just before the first call with the bank, what does Kendall give Roman as the working title of his new strategy?",
+   "oblique": "Minutes before a call with his father's secret lender, what working title does Kendall give his new approach?",
+   "cryptic": "Minutes before ringing the patriarch's secret lender, the acting chief announces that the working title of his new approach is a three-word obscenity. Which?",
+   "answers": [
+    {
+     "a": "Go Fuck Yourself",
+     "alt": [
+      "go f yourself",
+      "go fuck yourself"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "His reasoning: \"My dad's a bastard, they need to know I'm a bastard, too.\" It goes about as well as the title suggests.",
+   "ev": "the working title is \"Go Fuck Yourself"
+  },
+  {
+   "id": "s01e03-f13",
+   "scene": "The first bank call",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Kendall tells the banker the family owes '3.2 billion'. To what figure does the banker correct it?",
+   "oblique": "Kendall tells his father's secret lender the family owes 3.2 billion. To what figure is he corrected?",
+   "cryptic": "'I was rounding down.' 'We round up.' To what figure has a banker just rounded a secret family debt?",
+   "answers": [
+    {
+     "a": "$3.25 billion",
+     "alt": [
+      "3.25 billion",
+      "3.25bn",
+      "$3.25bn",
+      "3.25",
+      "3,250,000,000",
+      "three point two five billion"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Kendall: \"Hey, I was rounding down.\" The banker: \"We round up.\" It is \"secured against Waystar stock\", which is undergoing \"temporary turbulence due to sector-wide factors\".",
+   "ev": "Hey, I was rounding down. We round up."
+  },
+  {
+   "id": "s01e03-f14",
+   "scene": "The first bank call",
+   "cat": "number",
+   "niche": 3,
+   "plain": "Below what share price does the bank say Waystar breaches its debt covenant and must repay?",
+   "oblique": "Below what share price does the patriarch's secret lender say the company is in breach and must repay?",
+   "cryptic": "In the week after the patriarch's stroke, a share price slides through a line set in a secret lender's covenant. What is the number?",
+   "answers": [
+    {
+     "a": "130",
+     "alt": [
+      "$130",
+      "130 dollars",
+      "one hundred thirty",
+      "one thirty"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"If the stock drops below 130, you're in breach and we want our money back.\" Later that day: \"Stock's gone below 130.\"",
+   "ev": "If the stock drops below 130, you're in breach"
+  },
+  {
+   "id": "s01e03-f15",
+   "scene": "The first bank call",
+   "cat": "deed",
+   "niche": 4,
+   "plain": "After Kendall tells him to fuck off, what does the banker suggest they go through from now on?",
+   "oblique": "Sworn at by the acting CEO, what does his father's lender suggest they talk through in future?",
+   "cryptic": "A banker who is 'not a particular fan of foul language' tells a sweary new chief executive that future talks should go through whom?",
+   "answers": [
+    {
+     "a": "An intermediary",
+     "alt": [
+      "intermediary",
+      "a go-between",
+      "go-between"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I'm not a particular fan of foul language, and I don't like to be insulted. Thank you, good morning.\" Roman, who listened in, calls it \"a fucking shitshow\".",
+   "ev": "maybe it's better if we go through an intermediary"
+  },
+  {
+   "id": "s01e03-f16",
+   "scene": "The bank calls",
+   "cat": "name",
+   "niche": 3,
+   "plain": "What is the name of the banker Kendall swears at over the speakerphone, twice?",
+   "oblique": "Name the banker who calls the acting CEO 'son', refuses to restructure the patriarch's secret loan, and is finally told 'And fuck you.'",
+   "cryptic": "A banker calls the acting chief executive 'son', objects to his language, and in their second call hears that the family will repay and that he can go fuck himself. What is the banker's surname?",
+   "answers": [
+    {
+     "a": "Mr. Polk",
+     "alt": [
+      "Polk",
+      "Mr Polk"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Announced by the receptionist as \"Mr. Polk\"; he greets Kendall with \"good to connect\". The second call ends \"And fuck you.\"",
+   "ev": "Thanks for making time for us, Mr. Polk"
+  },
+  {
+   "id": "s01e03-f17",
+   "scene": "Kendall's office",
+   "cat": "org",
+   "niche": 5,
+   "plain": "After Kendall says the company is on the brink of total corporate collapse, he is asked to make a call if Waystar goes the way of which failed bank?",
+   "oblique": "Told the company is 'on the brink of total corporate collapse', someone near Kendall asks to be called if it goes the way of which bank, because they'd like the furniture?",
+   "cryptic": "Having hung up on his sister, the acting chief admits the company is near collapse. The reply: call me if you go the way of which failed investment bank, because I might want some of these chairs?",
+   "answers": [
+    {
+     "a": "Lehman",
+     "alt": [
+      "Lehman Brothers",
+      "Lehman Bros"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Oh, yeah. Well, that figures. Well, call me if you go Lehman, will you? Might want some of these chairs.\" The speaker is not labelled in the captions.",
+   "ev": "call me if you go Lehman, will you"
+  },
+  {
+   "id": "s01e03-f18",
+   "scene": "Kendall's all-hands meeting",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Kendall warns his executives that without a new strategy they'll be like the biggest horse trader in which city, in which year?",
+   "oblique": "In his first address to the senior team, Kendall warns that without reinvention the firm will be like the biggest horse trader in which city, in which year?",
+   "cryptic": "Rallying his staff against 'monopolistic disruptors', a new chief warns they could become the biggest horse trader in a particular city in a particular year. Name both.",
+   "answers": [
+    {
+     "a": "Detroit",
+     "alt": []
+    },
+    {
+     "a": "1909",
+     "alt": [
+      "nineteen-oh-nine",
+      "nineteen oh nine"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"But if we don't, we're gonna be like the biggest fuckin' horse trader in Detroit, 1909.\" The enemy: \"Alphabet, Facebook\" and, Roman adds, \"Internet.\"",
+   "ev": "the biggest fuckin' horse trader in Detroit, 1909"
+  },
+  {
+   "id": "s01e03-f19",
+   "scene": "Kendall's all-hands meeting",
+   "cat": "org",
+   "niche": 5,
+   "plain": "Welcoming Tom to the senior team, Kendall says Tom used to manage which part of the business?",
+   "oblique": "Welcoming his sister's fiancé to the top floor, Kendall says what had he been managing before?",
+   "cryptic": "A new arrival is welcomed as 'now sitting up with the grownups', and his previous job is announced: managing which regional division?",
+   "answers": [
+    {
+     "a": "Resorts South and Central",
+     "alt": [
+      "Resorts South & Central",
+      "South and Central",
+      "Resorts, South and Central"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"And welcome to Tom Wamsgans, who was managing Resorts South and Central and is now sitting up with the grownups.\" The captions misspell the surname.",
+   "ev": "who was managing Resorts South and Central"
+  },
+  {
+   "id": "s01e03-f20",
+   "scene": "After the all-hands meeting",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Tom offers Kendall 'a friendly ear' after the speech. Which Star Wars character does Kendall call him while telling him to shake up Parks?",
+   "oblique": "After his future brother-in-law calls him 'Lord Vader', which Star Wars character does the acting CEO call him back?",
+   "cryptic": "A new executive calls his future brother-in-law a Sith lord and gets a different Star Wars character in return, along with an order to shake the tree. Which character?",
+   "answers": [
+    {
+     "a": "C-3PO",
+     "alt": [
+      "C3PO",
+      "C3P0",
+      "C-3P0",
+      "See-Threepio",
+      "Threepio"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"It's stagnant, so shake that fuckin' tree, C3PO.\" Tom obliges in a robot voice: \"Shakin' it big time.\"",
+   "ev": "shake that fuckin' tree, C3PO"
+  },
+  {
+   "id": "s01e03-f21",
+   "scene": "Kendall walks with Fiona",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Besides 'a couple of TED talks', what ancient story does Kendall want a documentary about on the company's internal channel?",
+   "oblique": "Besides some TED talks, what does the acting CEO want a documentary about on the in-house channel, because 'what are we if not storytellers'?",
+   "cryptic": "A newly installed chief wants the in-house channel to carry a documentary on 'the first story, archetypal quest shit'. Which story?",
+   "answers": [
+    {
+     "a": "The Epic of Gilgamesh",
+     "alt": [
+      "Gilgamesh",
+      "Epic of Gilgamesh"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Maybe a documentary on the Epic of Gilgamesh, I'm thinking? You know, it's the first story, archetypal quest shit. Because what are we if not storytellers?\"",
+   "ev": "a documentary on the Epic of Gilgamesh"
+  },
+  {
+   "id": "s01e03-f22",
+   "scene": "After the all-hands meeting",
+   "cat": "line",
+   "niche": 3,
+   "plain": "According to the AP headline after Kendall's speech, what did he tell staff Waystar was headed for?",
+   "oblique": "According to the wire-service headline after the acting CEO's pep talk, what did he tell staff the company was headed for?",
+   "cryptic": "A new boss's nautical pep talk is reported by a wire service as a warning that the company is headed for what?",
+   "answers": [
+    {
+     "a": "Iceberg",
+     "alt": [
+      "an iceberg",
+      "the iceberg"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Down three points, and there's an AP headline.\" Kendall: \"Not iceberg, lifeboats. I said lifeboats, not iceberg!\" His speech had ended \"steady as she goes hits the iceberg\".",
+   "ev": "CEO tells staff Waystar headed for iceberg."
+  },
+  {
+   "id": "s01e03-f23",
+   "scene": "Gerri's options",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Gerri tries to show Kendall options she has been working on for a long time. What crude phrase does he dismiss them with?",
+   "oblique": "The company's general counsel offers the acting CEO options she has 'modeled and thought through'. What crude phrase does he dismiss them with?",
+   "cryptic": "The firm's top lawyer offers a crisis plan she has long been modelling; the acting chief waves it off with a crude two-word phrase and goes to 'think big'. What phrase?",
+   "answers": [
+    {
+     "a": "Sloppy seconds",
+     "alt": [
+      "the sloppy seconds"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I'm taking five to think big... I need to get some altitude on this.\" He leaves with \"Cha-cha-cha-cha-cha-cha-cha.\"",
+   "ev": "I don't want the sloppy seconds, Gerri."
+  },
+  {
+   "id": "s01e03-f24",
+   "scene": "Burgers with Stewy",
+   "cat": "name",
+   "niche": 5,
+   "plain": "When Stewy asks on behalf of 'a mutual friend' whether Kendall minds about Rava, whom does Kendall guess is asking?",
+   "oblique": "When his old school friend asks for 'a pal' whether Kendall minds someone dating his estranged wife, whom does Kendall guess the pal is?",
+   "cryptic": "A financier asks, for 'a pal', whether a newly separated husband is 'still hankerin' for a wankerin''. Whom does the husband guess the pal is?",
+   "answers": [
+    {
+     "a": "Paul",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Like who, fuckin' Paul? Well, if you're asking, I'm assuming it's a fucking issue.\" Stewy won't say who is asking.",
+   "ev": "Like who, fuckin' Paul?"
+  },
+  {
+   "id": "s01e03-f25",
+   "scene": "Burgers with Stewy",
+   "cat": "place",
+   "niche": 4,
+   "plain": "When Kendall won't say the bank's name out loud, Stewy reminds him they are no longer at which school?",
+   "oblique": "When Kendall will only pass the lender's name across the table rather than say it, his private-equity friend reminds him they are no longer at which school?",
+   "cryptic": "At a burger chain 'on a stretch of nothing', a secretive acting chief won't say his lender's name aloud; his old friend reminds him they're not at which Manhattan school any more?",
+   "answers": [
+    {
+     "a": "Buckley",
+     "alt": [
+      "the Buckley School",
+      "Buckley School"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Who's the bank?\" \"I'm just gonna do this.\" \"Dude we're not at Buckley anymore.\" Stewy's verdict on refinancing: \"Not great.\"",
+   "ev": "Dude we're not at Buckley anymore."
+  },
+  {
+   "id": "s01e03-f26",
+   "scene": "Greg's shoes",
+   "cat": "org",
+   "niche": 5,
+   "plain": "Appalled by Greg's deck shoes, which shoemaker's cap-toe Oxfords does Tom order for him?",
+   "oblique": "Appalled by the cousin's deck shoes, which English shoemaker's cap-toe Oxfords does Tom order for him, ASAP?",
+   "cryptic": "Mocked for wearing deck shoes on what is not the poop deck of a majestic schooner, a lanky new hire is promised cap-toe Oxfords from which maker?",
+   "answers": [
+    {
+     "a": "Crockett & Jones",
+     "alt": [
+      "Crockett and Jones",
+      "Crockett"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"A pair of cap-toe Oxfords, Crockett & Jones, ASAP.\" Tom's charge sheet: \"Is the salty brine stinging my weather-beaten face? No? Then why the fuck are you wearing a pair of deck shoes, man?\"",
+   "ev": "A pair of cap-toe Oxfords, Crockett & Jones, ASAP."
+  },
+  {
+   "id": "s01e03-f27",
+   "scene": "Greg's shoes",
+   "cat": "number",
+   "niche": 4,
+   "plain": "With his credit card maxed out, Greg is living in a youth hostel on how much a day?",
+   "oblique": "With his credit card maxed out, the Roy cousin is living in a youth hostel on how much a day?",
+   "cryptic": "A new arrival at head office, credit card maxed out, says he is staying in a youth hostel on how many dollars a day?",
+   "answers": [
+    {
+     "a": "$80",
+     "alt": [
+      "80",
+      "80 dollars",
+      "eighty",
+      "eighty dollars"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"My credit card got maxed out, I'm staying in a youth hostel on, like, $80 a day.\" Tom: \"Jesus. How squalid.\"",
+   "ev": "on, like, $80 a day"
+  },
+  {
+   "id": "s01e03-f28",
+   "scene": "Greg's shoes",
+   "cat": "object",
+   "niche": 3,
+   "plain": "What is Greg carrying the free office food around in?",
+   "oblique": "What is the patriarch's great-nephew carrying his free food around in, to Tom's disgust?",
+   "cryptic": "Claiming his body is 'growing weak due to a lack of sustenance', a new hire carries free food in something he brought a bunch of 'from back home'. What?",
+   "answers": [
+    {
+     "a": "Dog poop bags",
+     "alt": [
+      "dog poop bag",
+      "dog poop baggie",
+      "dog poop baggies",
+      "poop bags",
+      "poop bag",
+      "dog waste bags",
+      "dog bags",
+      "dog poo bags"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Greg's defence: \"It's not like they pre-poop them or something... They're just bags, really. It's just a mental barrier.\"",
+   "ev": "But in a dog poop baggie?"
+  },
+  {
+   "id": "s01e03-f29",
+   "scene": "Greg's shoes",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Whom does Tom ask to figure out where to put 'the talented Mr. Greg'?",
+   "oblique": "Whom does Tom ask to find a spot for his new protégé, the cousin he dubs 'talented' like Patricia Highsmith's Mr. Ripley?",
+   "cryptic": "Having ordered better shoes for a lanky new hire, a newly promoted executive asks someone where to put 'the talented Mr.' new hire. Whom does he ask?",
+   "answers": [
+    {
+     "a": "Lucinda",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Lucinda, can we figure out where we might put the talented Mr. Greg?\" Greg had arrived that morning not knowing his job title or Tom's surname.",
+   "ev": "Lucinda, can we figure out where we might put"
+  },
+  {
+   "id": "s01e03-f30",
+   "scene": "Shiv and Nate at the hotel",
+   "cat": "name",
+   "niche": 4,
+   "plain": "Opening the hotel-room door, Shiv greets Nate by his full first name. What is it?",
+   "oblique": "Opening a hotel-room door to the ex-boyfriend now working for a rival senator, Shiv greets him by his full first name. What is it?",
+   "cryptic": "A daughter calls on her ex in a four-star hotel; each greets the other by full formal first name. What is his?",
+   "answers": [
+    {
+     "a": "Nathaniel",
+     "alt": [
+      "Nathanial",
+      "Nathanael"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Nathaniel.\" \"Siobhan.\" Then a \"little work meeting on the bed of a four-star hotel.\"",
+   "ev": "Hey. Nathaniel. Siobhan."
+  },
+  {
+   "id": "s01e03-f31",
+   "scene": "Shiv and Nate at the hotel",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Nate calls Joyce, the politician Shiv works with, a tall glass of tepid water from where?",
+   "oblique": "Shiv's ex sums up the candidate she works for as a tall glass of tepid water from which city?",
+   "cryptic": "On a hotel bed, a political operative dismisses the candidate his ex works for as a tall glass of tepid water from which state capital?",
+   "answers": [
+    {
+     "a": "Albany",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"How's it goin' workin' with Joyce? That tall glass of tepid water from Albany.\" Shiv: \"It's great.\"",
+   "ev": "That tall glass of tepid water from Albany."
+  },
+  {
+   "id": "s01e03-f32",
+   "scene": "Shiv and Nate at the hotel",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Shiv hits back by calling the senator Nate works for a 'poor man's' version of which political figure?",
+   "oblique": "Shiv mocks her ex's boss, an ageing left-wing senator, as a 'poor man's' version of which revolutionary?",
+   "cryptic": "On a four-star hotel bed, a political strategist calls her ex's left-wing senator a poor man's version of which head of state?",
+   "answers": [
+    {
+     "a": "Fidel Castro",
+     "alt": [
+      "Castro",
+      "Fidel"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"How's the, uh, poor man's Fidel Castro? Senior senator from the state of 1975.\" Nate: \"Better.\" Shiv: \"Zing!\"",
+   "ev": "How's the, uh, poor man's Fidel Castro?"
+  },
+  {
+   "id": "s01e03-f33",
+   "scene": "Sandy drops in",
+   "cat": "place",
+   "niche": 5,
+   "plain": "When Sandy Furness turns up unannounced, where does Kendall want him put so that no one can see him?",
+   "oblique": "When his father's oldest rival turns up unannounced, where does Kendall order him stashed out of sight?",
+   "cryptic": "A rival mogul drops in on a stricken company and the acting chief wants him hidden, naming a meeting room. Which?",
+   "answers": [
+    {
+     "a": "South tank",
+     "alt": [
+      "the south tank"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Put him where no one can see him. South tank.\" Sandy: \"I'm right here.\" Then: \"Sharks are circling.\"",
+   "ev": "Put him where no one can see him. South tank."
+  },
+  {
+   "id": "s01e03-f34",
+   "scene": "Sandy drops in",
+   "cat": "org",
+   "niche": 4,
+   "plain": "Kendall protests Sandy's surprise visit with a soft-drink comparison. Which brand does he cast Waystar as?",
+   "oblique": "Kendall protests the rival mogul's surprise visit with a comparison between two colas. Which brand does he cast his own company as?",
+   "cryptic": "A rival mogul turns up unannounced; the acting chief protests with an analogy from the soda industry. Which brand does he cast his own company as?",
+   "answers": [
+    {
+     "a": "Coke",
+     "alt": [
+      "Coca-Cola",
+      "Coca Cola"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"He can't do that. Fucking Pepsi doesn't just drop in to see Coke.\" Gerri: \"Your father would shoot him on sight.\"",
+   "ev": "Fucking Pepsi doesn't just drop in to see Coke."
+  },
+  {
+   "id": "s01e03-f35",
+   "scene": "Sandy drops in",
+   "cat": "culture",
+   "niche": 5,
+   "plain": "Offering himself to Kendall as a mentor, Sandy describes his semi-retirement with the title of a John Lennon song. Which?",
+   "oblique": "Offering himself to the acting CEO as 'an honest broker', the rival mogul describes his semi-retirement with the title of a 1980 John Lennon song. Which?",
+   "cryptic": "An ageing rival offers to be a stricken heir's mentor, describing his semi-retirement in the words of a John Lennon song from 'Double Fantasy'. Which song?",
+   "answers": [
+    {
+     "a": "Watching the Wheels",
+     "alt": [
+      "watchin the wheels",
+      "watching the wheels go round"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I'm just watching the wheels nowadays, so if you want to run anything by me as an honest broker, use me. A mentor.\" Kendall later reports he \"tried to finger-bang me\".",
+   "ev": "I'm just watching the wheels nowadays"
+  },
+  {
+   "id": "s01e03-f36",
+   "scene": "The shirts-off meeting",
+   "cat": "deed",
+   "niche": 3,
+   "plain": "Roman proposes everyone take their shirts off to brainstorm. What does he take off instead, by way of compromise?",
+   "oblique": "In the crisis meeting about the covenant, the new COO proposes everyone strip to the waist to 'disrupt'. What is he talked into removing instead?",
+   "cryptic": "In a crisis meeting about a debt covenant, the youngest son proposes a shirts-off brainstorm. Which garment is he persuaded to settle for?",
+   "answers": [
+    {
+     "a": "His jacket",
+     "alt": [
+      "jacket",
+      "jacket off",
+      "his jacket off",
+      "suit jacket"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Gerri: \"Ken, make him put his shirt on.\" Then: \"How about your jacket off? Come on, man.\" Roman, later, at the mention of layoffs: \"Yum-yum. Blood! Yes! See? Shirts-off shit.\"",
+   "ev": "How about your jacket off?"
+  },
+  {
+   "id": "s01e03-f37",
+   "scene": "The shirts-off meeting",
+   "cat": "line",
+   "niche": 4,
+   "plain": "When layoffs and sell-offs are bundled into a package, what two-word name does Gerri give it?",
+   "oblique": "When layoffs and sell-offs are bundled into a package 'with a philosophy', what two-word name does the general counsel give it?",
+   "cryptic": "When job cuts and disposals are bundled 'with a philosophy', the company's chief lawyer names the package in two words. What are they?",
+   "answers": [
+    {
+     "a": "Structured retreat",
+     "alt": [
+      "a structured retreat"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Structured retreat?\" \"Well, yeah, but with a philosophy.\" Kendall later passes it on to Marcia as \"we're retreating, tactically.\"",
+   "ev": "Structured retreat? Well, yeah, but with a philosophy."
+  },
+  {
+   "id": "s01e03-f38",
+   "scene": "Kendall at Logan's apartment",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Turned away by Marcia, Kendall mentions his assistant's call. Marcia says his assistant spoke not with her but with whom?",
+   "oblique": "Turned away from his father's sickroom, Kendall is told his assistant's call was taken not by his stepmother but by whom?",
+   "cryptic": "Turned away from the sickroom, the acting chief is told his assistant's call was taken not by his stepmother but by someone else in the household. Name her.",
+   "answers": [
+    {
+     "a": "Joan",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"She spoke with Joan, not me.\" When Shiv later forces her way in and Logan struggles, she says: \"I'm gonna go get Joan.\"",
+   "ev": "She spoke with Joan, not me."
+  },
+  {
+   "id": "s01e03-f39",
+   "scene": "Pitching Stewy",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Pitching Stewy, the brothers say the stock is undervalued because of 'unfounded concerns about its leadership'. By what nickname is the leadership in question then identified?",
+   "oblique": "Pitching a private-equity friend on a minority stake, the brothers blame 'unfounded concerns about its leadership'. What nickname is the leader given?",
+   "cryptic": "Pitching a minority stake to a buyout man, two brothers say the stock is cheap because of concerns about its leadership, 'i.e.' whom? Give the nickname used.",
+   "answers": [
+    {
+     "a": "Little Lord Fuckleroy",
+     "alt": [
+      "Lord Fuckleroy",
+      "Fuckleroy"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"...because of some unfounded concerns about its leadership, i.e., Little Lord Fuckleroy here, the story twists happy ending for all.\" Stewy: \"Oh ho ho!\"",
+   "ev": "Little Lord Fuckleroy here"
+  },
+  {
+   "id": "s01e03-f40",
+   "scene": "Shiv tells Tom about Marcia",
+   "cat": "place",
+   "niche": 4,
+   "plain": "According to the background check Shiv describes to Tom, from which city did Marcia come 'from kind of nowhere'?",
+   "oblique": "According to the off-the-record check on Shiv's stepmother, from which city did she come before turning up in Paris?",
+   "cryptic": "A daughter's off-the-record check on her stepmother finds no leads before she turns up in Paris and marries a businessman. From which city had she come?",
+   "answers": [
+    {
+     "a": "Tripoli",
+     "alt": [
+      "Tripoli, Lebanon"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "First husband a Lebanese businessman; \"the high life in Paris\" with pols, writers, arms dealers and oil guys. The alternative to nowhere: \"cleanup job.\"",
+   "ev": "she came from kind of nowhere, Tripoli, Lebanon"
+  },
+  {
+   "id": "s01e03-f41",
+   "scene": "Shiv tells Tom about Marcia",
+   "cat": "number",
+   "niche": 5,
+   "plain": "According to the background check, how old was Marcia when she turned up in Paris as a publishing assistant?",
+   "oblique": "According to the off-the-record check on Shiv's stepmother, at what age did she turn up in Paris?",
+   "cryptic": "A stepmother's past can be traced only back to her arrival in Paris as a publishing assistant. At what age did she arrive?",
+   "answers": [
+    {
+     "a": "31",
+     "alt": [
+      "thirty-one",
+      "thirty one"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"...turns up in Paris, age 31, a publishing assistant, and then just marries this guy.\" The check came via Nate's \"really horrible guy who's incredibly expensive\".",
+   "ev": "turns up in Paris, age 31, a publishing assistant"
+  },
+  {
+   "id": "s01e03-f42",
+   "scene": "Shiv forces her way in",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "When Marcia appears the moment the lift doors open, she is complimented on a great impression of what?",
+   "oblique": "When Shiv's stepmother appears the moment the lift doors open, she is complimented on her impression of what?",
+   "cryptic": "A stepmother materialises the instant the elevator doors part, and is congratulated on her impression of what?",
+   "answers": [
+    {
+     "a": "A cuckoo",
+     "alt": [
+      "cuckoo",
+      "cuckoo clock",
+      "a cuckoo clock"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Great impression of a cuckoo. Door opens, and there you are.\" Shiv has brought Connor and Tom: \"together they're over 12 feet of We Would Like To See Him, Please.\"",
+   "ev": "Great impression of a cuckoo."
+  },
+  {
+   "id": "s01e03-f43",
+   "scene": "Shiv at Logan's bedside",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Finally at Logan's bedside, Shiv says she and Tom will move to New York and spend less time where?",
+   "oblique": "Finally at her father's bedside, Shiv announces she and her fiancé will spend less time in which city?",
+   "cryptic": "Finally admitted to her father's sickroom, a daughter announces her engagement and that she will spend less time in which city?",
+   "answers": [
+    {
+     "a": "D.C.",
+     "alt": [
+      "DC",
+      "Washington",
+      "Washington DC",
+      "Washington, D.C."
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"So, hey, Tom and I are gonna move here, we think. More permanently. Less time in D.C. Oh, and we're engaged.\" Logan can only grunt.",
+   "ev": "Less time in D. C."
+  },
+  {
+   "id": "s01e03-f44",
+   "scene": "The second bank call",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Ringing the bank back, Kendall concedes that 'extortion' is an ugly word. What other ugly phrase does he set beside it?",
+   "oblique": "Ringing his father's secret lender back, Kendall concedes 'extortion' is an ugly word. What other ugly phrase does he add?",
+   "cryptic": "Calling a lender back to say the family will repay, the acting chief likens its terms to a procedure involving a power tool. What does he call it?",
+   "answers": [
+    {
+     "a": "Buzz saw castration",
+     "alt": [
+      "buzzsaw castration",
+      "buzz-saw castration"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"'Extortion' is an ugly word, but, you know, so is 'buzz saw castration.'\" He signs off: \"I'll be looking elsewhere for a banking partner as we go supersonic. Good-bye. And fuck you.\"",
+   "ev": "but, you know, so is \"buzz saw castration"
+  },
+  {
+   "id": "s01e03-f45",
+   "scene": "Dinner with Rava",
+   "cat": "food",
+   "niche": 4,
+   "plain": "At the celebration dinner with Rava, which French dish is under discussion, prompting the question of whether it means all of the animal?",
+   "oblique": "Celebrating the private-equity rescue over dinner with his estranged wife, which French menu item does Kendall's table puzzle over?",
+   "cryptic": "Over a celebration dinner with his estranged wife, a man wonders whether a French dish really means the whole animal. Name the dish.",
+   "answers": [
+    {
+     "a": "Tout le lapin",
+     "alt": [
+      "all of the rabbit",
+      "the whole rabbit",
+      "rabbit",
+      "tout lapin"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I'm thinking tout le lapin, 'all of the rabbit.'\" \"Well, that's my question... do they mean, like, all of the rabbit?\"",
+   "ev": "I'm thinking tout le lapin"
+  },
+  {
+   "id": "s01e03-f46",
+   "scene": "Roman and Brex",
+   "cat": "number",
+   "niche": 4,
+   "plain": "How many white-shoe lawyers does Roman threaten to throw at his trainer over his bad back?",
+   "oblique": "Blaming his new trainer for his back, how many white-shoe lawyers does the COO threaten to throw at him as 'a test case'?",
+   "cryptic": "A client blames his personal trainer for his bad back and threatens a test case with how many white-shoe lawyers?",
+   "answers": [
+    {
+     "a": "Three or four dozen",
+     "alt": [
+      "3 or 4 dozen",
+      "three to four dozen",
+      "3-4 dozen",
+      "36 to 48"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"...I throw three or four dozen white-shoe lawyers at you and see what it would be like to actually physically destroy someone.\" Losing \"a quarter of a percent\" of his capacity has \"million dollar implications\".",
+   "ev": "I throw three or four dozen white-shoe lawyers at you"
+  },
+  {
+   "id": "s01e03-f47",
+   "scene": "The morning after",
+   "cat": "name",
+   "niche": 5,
+   "plain": "The morning after, Kendall suggests someone else could help out; Rava says no, Iverson will freak out. Whom did Kendall suggest?",
+   "oblique": "The morning after their night together, Kendall suggests someone else could help; his wife says their son will freak out. Whom did he suggest?",
+   "cryptic": "The morning after a reconciliation that wasn't, a husband suggests someone else could step in; his wife says their son will freak out. Whom did he suggest?",
+   "answers": [
+    {
+     "a": "Malaya",
+     "alt": [
+      "Malaia"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"What about Malaya, can't she?\" \"No. Iverson will freak out.\" Rava then tells him: \"I got a lawyer. He's nice.\"",
+   "ev": "What about Malaya, can't she?"
+  },
+  {
+   "id": "s01e03-f48",
+   "scene": "Logan's verdict",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Reporting the Stewy deal to Logan, at what percentage does Kendall say the family now stands, 'with effective control'?",
+   "oblique": "Reporting the private-equity rescue to his bedridden father, what stake does Kendall say the family now has, 'with effective control'?",
+   "cryptic": "Reporting a private-equity rescue to his bedridden father, a son says the family is now at what percentage, plus a war chest?",
+   "answers": [
+    {
+     "a": "36%",
+     "alt": [
+      "36",
+      "36 percent",
+      "thirty-six percent",
+      "thirty six percent"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"We are at 36%, with effective control, plus a war chest to make some moves.\" Also: \"Karolina says there's positive analyst noise.\" Logan's reply: \"Fuginidiot.\"",
+   "ev": "We are at 36%, with effective control"
+  },
+  {
+   "id": "s01e03-f49",
+   "scene": "Greg's onboarding",
+   "cat": "line",
+   "niche": 5,
+   "plain": "At the end of the Waystar diversity and harassment training video, what do the new recruits shout in unison?",
+   "oblique": "At the end of the company's onboarding video on harassment policy, what do the new hires chant together?",
+   "cryptic": "An onboarding video welcomes recruits to their 'new future'. What two-word chant do they shout back?",
+   "answers": [
+    {
+     "a": "Feel it!",
+     "alt": [
+      "feel it"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The narrator: \"Welcome to your new future at Waystar Royco.\" All: \"Feel it!\" It comes straight after Shiv and Nate's hotel meeting.",
+   "ev": "new future at Waystar Royco. Feel it!"
+  },
+  {
+   "id": "s01e03-f50",
+   "scene": "Logan's recovery bulletins",
+   "cat": "object",
+   "niche": 2,
+   "plain": "What item of clothing did Logan reportedly try to put on, the progress report everyone keeps repeating?",
+   "oblique": "The family's only bulletin on the patriarch's recovery concerns an item of clothing he tried to put on. Which item?",
+   "cryptic": "In the week after the patriarch's stroke, his progress is reported to staff, siblings and the acting chief's ex-wife in terms of one item of clothing. Which?",
+   "answers": [
+    {
+     "a": "A sock",
+     "alt": [
+      "sock",
+      "socks"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "It begins as Kendall's update (\"He tried to put on a sock\"), becomes Shiv's grievance (\"accepting this woman's word that he put on a fucking sock\") and ends in the all-hands speech, corrected mid-sentence.",
+   "ev": "this morning he tried to put on a sock"
+  }
+ ],
+ "lists": [
+  {
+   "id": "s01e03-l01",
+   "title": "Possible lifeboats",
+   "prompt": "Kendall unveils his 'Strategy of a Thousand Lifeboats'. Name the four things put forward in the meeting as possible lifeboats.",
+   "oblique": "The acting CEO's new strategy says there are no bad ideas. Name the four ventures floated in the meeting, including the one ruled out at once.",
+   "items": [
+    {
+     "a": "Vaulter",
+     "alt": [],
+     "clue": "The digital outfit Kendall bought"
+    },
+    {
+     "a": "ATN Citizens",
+     "alt": [
+      "ATN Citizen",
+      "Citizens"
+     ],
+     "clue": "A news brand"
+    },
+    {
+     "a": "VR",
+     "alt": [
+      "virtual reality"
+     ],
+     "clue": "Roman: 'a bubble, but yeah'"
+    },
+    {
+     "a": "Porn",
+     "alt": [
+      "pornography"
+     ],
+     "clue": "'Except that. That's a bad lifeboat.'"
+    }
+   ],
+   "ordered": false,
+   "note": "Early in the episode, at Kendall's first all-hands with the senior team.",
+   "ev": "Vaulter is a lifeboat, ATN Citizens is a lifeboat."
+  },
+  {
+   "id": "s01e03-l02",
+   "title": "Star Wars at Waystar",
+   "prompt": "Name the four Star Wars references made around Kendall's first all-hands meeting and the stock slide that follows.",
+   "oblique": "The acting CEO's first week is narrated in Star Wars terms. Name the four references.",
+   "items": [
+    {
+     "a": "Death Star",
+     "alt": [
+      "the Death Star"
+     ],
+     "clue": "Someone arrives 'to help fix' it"
+    },
+    {
+     "a": "Darth Vader",
+     "alt": [
+      "Lord Vader",
+      "Vader"
+     ],
+     "clue": "Tom offers him a friendly ear"
+    },
+    {
+     "a": "C-3PO",
+     "alt": [
+      "C3PO",
+      "C3P0",
+      "Threepio"
+     ],
+     "clue": "Told to shake the tree"
+    },
+    {
+     "a": "Han Solo",
+     "alt": [
+      "young Han Solo",
+      "Solo"
+     ],
+     "clue": "What people supposedly say after you leave the party"
+    }
+   ],
+   "ordered": false,
+   "note": "The first three come before and after the all-hands; the last comes as the stock falls below 130.",
+   "ev": "Here to help fix the Death Star."
+  },
+  {
+   "id": "s01e03-l03",
+   "title": "What Waystar does",
+   "prompt": "In his all-hands speech Kendall lists the company's businesses: five before 'But at the heart, media', then four kinds of media. Name all nine.",
+   "oblique": "Name the nine businesses the acting CEO lists in his first speech to the senior team.",
+   "items": [
+    {
+     "a": "Parks",
+     "alt": [
+      "theme parks"
+     ],
+     "clue": ""
+    },
+    {
+     "a": "Cruises",
+     "alt": [
+      "cruise"
+     ],
+     "clue": ""
+    },
+    {
+     "a": "Telecom",
+     "alt": [
+      "telecoms"
+     ],
+     "clue": ""
+    },
+    {
+     "a": "Live entertainment",
+     "alt": [
+      "live"
+     ],
+     "clue": ""
+    },
+    {
+     "a": "Sports",
+     "alt": [
+      "sport"
+     ],
+     "clue": ""
+    },
+    {
+     "a": "TV",
+     "alt": [
+      "television"
+     ],
+     "clue": "Media"
+    },
+    {
+     "a": "Movies",
+     "alt": [
+      "film",
+      "films"
+     ],
+     "clue": "Media"
+    },
+    {
+     "a": "Books",
+     "alt": [
+      "publishing"
+     ],
+     "clue": "Media"
+    },
+    {
+     "a": "Newspapers",
+     "alt": [
+      "papers"
+     ],
+     "clue": "Media"
+    }
+   ],
+   "ordered": false,
+   "note": "\"We have a great firm here. Multifaceted.\" Early in the episode, at the all-hands.",
+   "ev": "Parks, cruises, telecom, live entertainment, sports"
+  },
+  {
+   "id": "s01e03-l04",
+   "title": "The Stewy deal",
+   "prompt": "Name the four terms set out when Kendall and Roman pitch Stewy on a minority stake: the sum, two things Stewy needs, and the family's condition.",
+   "oblique": "Name the four terms of the private-equity rescue pitched over a hangover: the sum, the investor's two demands, and the family's condition.",
+   "items": [
+    {
+     "a": "$4 billion",
+     "alt": [
+      "4 billion",
+      "four billion",
+      "$4bn"
+     ],
+     "clue": "The sum"
+    },
+    {
+     "a": "Voting stock",
+     "alt": [
+      "voting shares"
+     ],
+     "clue": "Stewy needs it to sell the deal"
+    },
+    {
+     "a": "A board seat",
+     "alt": [
+      "board seat",
+      "seat on the board"
+     ],
+     "clue": "'I'd force it on you, dude. For the optics.'"
+    },
+    {
+     "a": "Effective control",
+     "alt": [
+      "family control",
+      "the family keeps control",
+      "control"
+     ],
+     "clue": "Kendall's condition"
+    }
+   ],
+   "ordered": false,
+   "note": "Late in the episode; Stewy has a hangover and helps himself to a little something.",
+   "ev": "I'm gonna need voting stock."
+  }
+ ],
+ "people": [
+  {
+   "name": "Richard",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "Man Kendall asks for Waystar's closing share price as he comes in from his morning workout.",
+   "clues": [
+    "My name is the first thing spoken in the episode proper.",
+    "The acting CEO addressed me just after a turnstile beeped.",
+    "I was asked for the price of the Waystar stock at close last night."
+   ],
+   "ev": "Richard, can you get me the price"
+  },
+  {
+   "name": "Luanne",
+   "alt": [
+    "Luann"
+   ],
+   "kind": "mentioned",
+   "role": "Helper in Rava's household, called on while Rava gets the children ready.",
+   "clues": [
+    "I was summoned mid-sentence while a husband begged for two minutes.",
+    "I was asked to help get the kids out of the door.",
+    "Rava called on me while Kendall tried to talk about the bank."
+   ],
+   "ev": "Oh, Luanne"
+  },
+  {
+   "name": "Pax",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "Friend of Roman's who recommended his new personal trainer.",
+   "clues": [
+    "My word is the reason someone now gets up for 5:30 sessions.",
+    "I said this trainer was the best.",
+    "Roman hired Brex because he trusts me."
+   ],
+   "ev": "I trust Pax"
+  },
+  {
+   "name": "Brex",
+   "alt": [],
+   "kind": "seen",
+   "role": "Roman's new personal trainer.",
+   "clues": [
+    "I offered to drive my client to the park so we could parkour it.",
+    "I was threatened with three or four dozen white-shoe lawyers over a sore back.",
+    "I promised to get Roman tight as a drum, every day at 5:30."
+   ],
+   "ev": "Well, here's the thing, Brex."
+  },
+  {
+   "name": "Mr. Polk",
+   "alt": [
+    "Polk"
+   ],
+   "kind": "seen",
+   "role": "Banker at the lender behind Logan's secret $3.25 billion loan; heard on the speakerphone.",
+   "clues": [
+    "I don't like foul language, and I round up.",
+    "I told the acting CEO that if the stock dropped below 130 we wanted our money back.",
+    "Kendall told me to fuck off, and later, after promising to repay, 'And fuck you.'"
+   ],
+   "ev": "Hey, Mr. Polk."
+  },
+  {
+   "name": "Fiona",
+   "alt": [
+    "Fi"
+   ],
+   "kind": "seen",
+   "role": "Kendall's assistant.",
+   "clues": [
+    "I was told flowers should smell like flowers, not desperation.",
+    "I was to talk to Jess about a documentary on Gilgamesh.",
+    "Kendall's assistant, told to 'walk with me' after his all-hands."
+   ],
+   "ev": "Uh, Fiona. Walk with me."
+  },
+  {
+   "name": "Paul",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "Man Kendall guesses is the 'mutual friend' interested in Rava.",
+   "clues": [
+    "My name came up over a second burger.",
+    "A husband guessed I was the one asking whether he still had feelings for his wife.",
+    "Kendall's first guess when Stewy asks about Rava on behalf of 'a pal'."
+   ],
+   "ev": "Like who, fuckin' Paul?"
+  },
+  {
+   "name": "Lucinda",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "Member of Tom's staff asked to find a place for Greg.",
+   "clues": [
+    "I was handed a problem straight after an order for cap-toe Oxfords.",
+    "I had to find somewhere to put a new arrival.",
+    "Tom asked me where to put 'the talented Mr. Greg'."
+   ],
+   "ev": "Lucinda, can we figure out"
+  },
+  {
+   "name": "Joyce Miller",
+   "alt": [
+    "Joyce",
+    "Miller"
+   ],
+   "kind": "mentioned",
+   "role": "Politician Shiv is working with, mocked by Nate.",
+   "clues": [
+    "I'm from the state capital, apparently.",
+    "My rival's man called me a tall glass of tepid water.",
+    "Shiv's candidate, who might one day mud-wrestle Nate's guy for the Democratic nomination."
+   ],
+   "ev": "How's it goin' workin' with Joyce?"
+  },
+  {
+   "name": "Joan",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "Member of the household at Logan's apartment, probably his nurse; she took Kendall's assistant's call.",
+   "clues": [
+    "A daughter went to fetch me when her father couldn't speak.",
+    "I took a call meant for the lady of the house.",
+    "Marcia says Kendall's assistant spoke to me, not her."
+   ],
+   "ev": "She spoke with Joan, not me."
+  },
+  {
+   "name": "Malaya",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "Someone Kendall suggests could step in with the children; Rava refuses.",
+   "clues": [
+    "I was suggested the morning after a night that didn't fix a marriage.",
+    "A boy would freak out if it were me.",
+    "Kendall's suggestion for the morning, vetoed by Rava because Iverson would freak out."
+   ],
+   "ev": "What about Malaya"
+  },
+  {
+   "name": "Iverson Roy",
+   "alt": [
+    "Iverson"
+   ],
+   "kind": "mentioned",
+   "role": "Kendall and Rava's son, who will 'freak out' at a change of arrangements.",
+   "clues": [
+    "My mother turned down a helper on my behalf, the morning after my parents' dinner.",
+    "My mother says I'll freak out if a particular person looks after me.",
+    "Kendall and Rava's son."
+   ],
+   "ev": "Iverson will freak out."
+  },
+  {
+   "name": "Nate Sofrelli",
+   "alt": [
+    "Nathaniel",
+    "Nate",
+    "Nathaniel Sofrelli"
+   ],
+   "kind": "seen",
+   "role": "Shiv's ex, working for a rival senator; his full first name is used here, and he arranges the background check on Marcia.",
+   "clues": [
+    "I know a really horrible guy who's incredibly expensive.",
+    "I called my ex's candidate a tall glass of tepid water from Albany.",
+    "Shiv's ex, who meets her in a four-star hotel and calls her 'milady'."
+   ],
+   "ev": "Nathaniel"
+  }
+ ],
+ "beats": [
+  {
+   "t": "Acting CEO Kendall negotiates over the billions his father secretly borrowed against the family's stake, and the banker will not budge if the share price falls below 130.",
+   "w": 3
+  },
+  {
+   "t": "Tom starts his first day among the senior executives while Shiv is turned away from her father's apartment by Marcia.",
+   "w": 2
+  },
+  {
+   "t": "Greg turns up at Waystar with no job title and ends up as Tom's protégé, with an order for new shoes.",
+   "w": 1
+  },
+  {
+   "t": "Kendall unveils a sweeping digital strategy to his executives, and a wire headline reports him warning staff the company is headed for an iceberg.",
+   "w": 2
+  },
+  {
+   "t": "Shiv asks her ex Nate, now working for a rival senator, for an off-the-record background check on Marcia.",
+   "w": 2
+  },
+  {
+   "t": "Sandy Furness drops in unannounced to offer himself as a mentor, and the stock falls through the covenant level.",
+   "w": 2
+  },
+  {
+   "t": "Kendall and Roman pitch Stewy a $4 billion minority investment, and Kendall then tells the bank the family will repay.",
+   "w": 3
+  },
+  {
+   "t": "Shiv brings Connor and Tom to get past Marcia and tells her bedridden father she and Tom are engaged.",
+   "w": 2
+  },
+  {
+   "t": "After a celebration dinner, Kendall and Rava sleep together.",
+   "w": 2
+  },
+  {
+   "t": "Roman threatens his trainer Brex with lawyers over his bad back, then laughs it off.",
+   "w": 1
+  },
+  {
+   "t": "The next morning Rava tells Kendall she has hired a lawyer.",
+   "w": 1
+  },
+  {
+   "t": "Logan, sitting up watching the news, hears Kendall's private-equity rescue and calls him a fucking idiot.",
+   "w": 3
+  }
+ ],
+ "quotes": [
+  {
+   "q": "They should smell like flowers, not desperation.",
+   "by": "Kendall",
+   "to": "Fiona",
+   "ctx": "Ordering flowers for Rava after the all-hands."
+  },
+  {
+   "q": "It's Waystar Royco, so if it operates, I chief it.",
+   "by": "Roman",
+   "to": "Brex",
+   "ctx": "His first training session."
+  },
+  {
+   "q": "I'm not a particular fan of foul language, and I don't like to be insulted.",
+   "by": "Mr. Polk",
+   "to": "Kendall",
+   "ctx": "Ending the first bank call."
+  },
+  {
+   "q": "Senior senator from the state of 1975.",
+   "by": "Shiv",
+   "to": "Nate",
+   "ctx": "On the senator Nate works for, at the hotel."
+  },
+  {
+   "q": "Then why the fuck are you wearing a pair of deck shoes, man?",
+   "by": "Tom",
+   "to": "Greg",
+   "ctx": "Greg's first day at Waystar."
+  },
+  {
+   "q": "It's not like they pre-poop them or something",
+   "by": "Greg",
+   "to": "Tom",
+   "ctx": "Defending carrying food in dog bags."
+  },
+  {
+   "q": "Tell you what's smart: Vaulter. I don't care what the wise apples say.",
+   "by": "Sandy",
+   "to": "Kendall",
+   "ctx": "His unannounced visit to Waystar."
+  },
+  {
+   "q": "Because steady as she goes hits the iceberg.",
+   "by": "Kendall",
+   "to": "the senior team",
+   "ctx": "Closing his all-hands strategy speech."
+  },
+  {
+   "q": "Not all of us are born into good ease.",
+   "by": "Marcia",
+   "to": "Shiv",
+   "ctx": "After Shiv has forced her way in to see Logan."
+  }
+ ],
+ "oddities": [
+  {
+   "t": "A new hire at a multinational carries the free office food around in dog-poop bags he brought from home.",
+   "ev": "But in a dog poop baggie?"
+  },
+  {
+   "t": "The chairman's great-nephew starts work at the family company while living in a youth hostel.",
+   "ev": "I'm staying in a youth hostel"
+  },
+  {
+   "t": "The new CEO's first programming idea for the staff intranet is a documentary on the Epic of Gilgamesh.",
+   "ev": "a documentary on the Epic of Gilgamesh"
+  },
+  {
+   "t": "Faced with a $3.25 billion debt crisis, the chief operating officer proposes the meeting take their shirts off.",
+   "ev": "Can I suggest we all take our shirts off?"
+  },
+  {
+   "t": "A man threatens his personal trainer with lawyers to see what it would be like to physically destroy someone.",
+   "ev": "see what it would be like to actually physically destroy someone"
+  },
+  {
+   "t": "A new divisional boss reads employees' emails and volunteers, unprompted, that it is legal.",
+   "ev": "which, by the way, is totally legal"
+  },
+  {
+   "t": "A financier claims that eating a burger fast enough burns off the calories, calling it a loophole.",
+   "ev": "if you eat it fast enough it actually burns off the calories"
+  },
+  {
+   "t": "A media conglomerate's chairman's recovery is reported to its senior staff in terms of a sock.",
+   "ev": "This morning he put on a sock"
+  },
+  {
+   "t": "A company's harassment-policy video ends with the new hires chanting.",
+   "ev": "new future at Waystar Royco. Feel it!"
+  },
+  {
+   "t": "A man about to start a senior job voices his own good-luck messages on behalf of someone in the apartment.",
+   "ev": "\"Good luck, Tom!\" \"Hope it goes well!\""
+  },
+  {
+   "t": "A rival chairman's condolence visit is reported back as an attempted finger-bang.",
+   "ev": "tried to finger-bang me"
+  }
+ ],
+ "poorly": [
+  {
+   "text": "Hostel resident carries free food in dog-waste bags; his new manager responds by ordering him English shoes.",
+   "why": "Hostel resident = Greg, staying in a youth hostel on $80 a day; free food in dog-waste bags = the 'dog poop baggie' from back home; new manager = Tom; English shoes = cap-toe Oxfords from Crockett & Jones, ordered because of Greg's deck shoes.",
+   "target": "episode"
+  },
+  {
+   "text": "Fitness client threatens his personal trainer with three or four dozen lawyers over a sore back, then tells him to take it more seriously.",
+   "why": "Fitness client = Roman; personal trainer = Brex, recommended by Pax; three or four dozen lawyers = 'three or four dozen white-shoe lawyers' as a test case; sore back = 'fucked since Monday'; take it more seriously = 'you need to take this more seriously', echoing Brex's own speech at their first session.",
+   "target": "episode"
+  },
+  {
+   "text": "Woman's ex-boyfriend arranges a check on her stepmother that finds no trace before age 31; she then announces her engagement to a stroke patient.",
+   "why": "Woman = Shiv; ex-boyfriend = Nate, who knows 'a really horrible guy'; no trace before age 31 = Marcia turns up in Paris at 31 from 'kind of nowhere'; announces her engagement to a stroke patient = Shiv tells the barely speaking Logan 'Oh, and we're engaged.'",
+   "target": "episode"
+  },
+  {
+   "text": "Man tells his lender to fuck off; the debt is later covered by an old school friend who snorts something during the meeting.",
+   "why": "Man = Kendall, who tells Mr. Polk 'Fuck off' on the first call; old school friend = Stewy ('we're not at Buckley anymore'); snorts something during the meeting = Stewy's hangover cure at the pitch with Roman; debt covered = the private-equity money that lets Kendall tell the bank 'we're going to repay'.",
+   "target": "episode"
+  }
+ ]
+}

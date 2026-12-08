@@ -1,0 +1,1634 @@
+{
+  "ep": "s02e08",
+  "title": "Dundee",
+  "body": {
+    "start": 12,
+    "end": 1015
+  },
+  "facts": [
+    {
+      "id": "s02e08-f01",
+      "scene": "Cold open: the first preview of Willa's play",
+      "cat": "number",
+      "niche": 5,
+      "plain": "Willa explains the placeholder lines in her play by saying she had a virus. How much improvement does she forecast once she gets to full power?",
+      "oblique": "A first-time playwright, apologising for a preview still full of placeholder lines, blames a virus. What improvement does she forecast once she is back at full power?",
+      "cryptic": "In the episode after \"Return\", a first-time playwright blames a virus for her placeholder lines and puts a rough figure on how much better the play will get. What figure?",
+      "answers": [
+        {
+          "a": "30-40 percent",
+          "alt": [
+            "30 to 40 percent",
+            "30, 40 percent",
+            "30-40%",
+            "30 40 percent",
+            "thirty to forty percent",
+            "30-40",
+            "30 to 40"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Connor, hosting, has just reminded the audience that \"a lot of the lines you heard were placeholders\" and that it isn't easy to give birth \"in front of a thousand people\".",
+      "ev": "maybe 30, 40 percent improvement"
+    },
+    {
+      "id": "s02e08-f02",
+      "scene": "Cold open: the first preview of Willa's play",
+      "cat": "culture",
+      "niche": 3,
+      "plain": "What is the title of Willa's play?",
+      "oblique": "What is the name of the play the eldest Roy son is bankrolling for his girlfriend?",
+      "cryptic": "In the episode after \"Return\", a former call girl's first play goes into previews with nine metric tons of stage dressing. What is the play called?",
+      "answers": [
+        {
+          "a": "Sands",
+          "alt": []
+        }
+      ],
+      "grade": "exact",
+      "note": "Greg names it while asking Connor about the set: \"Do you know the sand that's in Sands?\"",
+      "ev": "Do you know the sand that's in Sands?"
+    },
+    {
+      "id": "s02e08-f03",
+      "scene": "Cold open: Greg and Connor at the preview",
+      "cat": "number",
+      "niche": 5,
+      "plain": "Connor says he paid for nine metric tons of sand for Willa's set. How much was he gouged per bag?",
+      "oblique": "The eldest son says he was gouged for nine metric tons of stage sand for his girlfriend's play. What was the price per bag?",
+      "cryptic": "A theatrical backer can quote exactly what he paid for nine metric tons of stage sand. How much per bag?",
+      "answers": [
+        {
+          "a": "$5.29",
+          "alt": [
+            "5.29",
+            "5.29 a bag",
+            "$5.29 a bag",
+            "five twenty-nine",
+            "5 dollars 29"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"You mean the nine metric tons of Gypsum white they gouged me for 5.29 a bag?\" Someone on the play had already complained it was construction sand when it was supposed to be desert sand.",
+      "ev": "they gouged me for 5. 29 a bag"
+    },
+    {
+      "id": "s02e08-f04",
+      "scene": "Cold open: Greg and Connor at the preview",
+      "cat": "object",
+      "niche": 4,
+      "plain": "Greg sat close to the stage at Willa's preview. What does he suspect is living in the sand?",
+      "oblique": "Having sat near the stage at the preview, Logan's great-nephew suspects something is thriving in the desert set. What?",
+      "cryptic": "A front-row theatregoer suspects the stage sand is inhabited and is told to take it up with the supplier. Days later in Scotland he complains that the creatures are being bitten by midges. What are they?",
+      "answers": [
+        {
+          "a": "Sand mites",
+          "alt": [
+            "mites",
+            "sand mite"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Connor: \"I know nothing about that and bear no legal responsibility. You'll have to talk to the sand supplier, like everyone else.\" At Logan's childhood house Greg moans: \"My sand mites are getting bitten by midges.\"",
+      "ev": "like sand mites, maybe?"
+    },
+    {
+      "id": "s02e08-f05",
+      "scene": "Cold open: Kendall spots an actress",
+      "cat": "name",
+      "niche": 3,
+      "plain": "Kendall asks Connor who the actress talking to Willa after the preview is. What is her name?",
+      "oblique": "At his half-brother's preview, Kendall asks who the cast member chatting to the playwright is. Who is she?",
+      "cryptic": "In the episode before \"DC\", the second son picks up a cast member from a preview and has her flown to Scotland by private jet. What is her name?",
+      "answers": [
+        {
+          "a": "Jennifer",
+          "alt": [
+            "Jen"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Connor: \"She's one of the wackjobs, the actors\" with \"this unbelievable gift for pretending\". One caption stage direction calls her \"Jessica\".",
+      "ev": "Oh, Jennifer? Yeah, she's one of 'em."
+    },
+    {
+      "id": "s02e08-f06",
+      "scene": "Cold open: Shiv and Kendall after the preview",
+      "cat": "name",
+      "niche": 5,
+      "plain": "Shiv warns Kendall that Rhea is already lunching two Waystar executives. Which two does she name?",
+      "oblique": "Shiv warns Kendall that the woman their father is courting is already taking two of his executives to lunch. Name them.",
+      "cryptic": "In the episode after \"Return\", a daughter warns her brother that their father's new favourite has started lunching two of the company's executives. Name both.",
+      "answers": [
+        {
+          "a": "Cyd",
+          "alt": [
+            "Sid",
+            "Cyd Peach",
+            "Peach"
+          ]
+        },
+        {
+          "a": "Laird",
+          "alt": [
+            "Jamie Laird",
+            "Jamie"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "The captions spell her \"Sid\"; the credits give Cyd Peach. Kendall, newly serene, answers \"It's all changing all the time\", and Shiv asks whether he's stockpiling lentils.",
+      "ev": "she's lunching Sid and Laird"
+    },
+    {
+      "id": "s02e08-f07",
+      "scene": "Cold open: Shiv and Kendall after the preview",
+      "cat": "food",
+      "niche": 5,
+      "plain": "When Kendall shrugs off Rhea's rise, Shiv asks whether he's out of the game and hoarding antibiotics. What does she say he's stockpiling?",
+      "oblique": "When her suddenly serene brother shrugs off their father's new favourite, Shiv accuses him of going full prepper and hoarding antibiotics. What food is he stockpiling?",
+      "cryptic": "A sister accuses her calm brother of turning survivalist: hoarding antibiotics and stockpiling what?",
+      "answers": [
+        {
+          "a": "Lentils",
+          "alt": []
+        }
+      ],
+      "grade": "exact",
+      "note": "Kendall's answer: \"It's like there's nothing new under the sun.\" He then excuses himself.",
+      "ev": "stockpiling lentils and - and hoarding antibiotics"
+    },
+    {
+      "id": "s02e08-f08",
+      "scene": "Recording the tribute videos",
+      "cat": "insult",
+      "niche": 4,
+      "plain": "Asked for one more take of his tribute message to Logan, Roman switches to a cartoon voice. Who does he introduce himself as?",
+      "oblique": "Pressed to really sell his feelings in his anniversary video, the youngest son does take four in a cartoon voice. Under what name does he introduce himself?",
+      "cryptic": "Asked to put more feeling into a filmed tribute to his father, a son does take four in a cartoon voice and introduces himself under what name?",
+      "answers": [
+        {
+          "a": "Dr. Moron",
+          "alt": [
+            "Doctor Moron",
+            "Dr Moron",
+            "Moron"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"What up, prick licks? It's me, Dr. Moron. I'm a ding-dong, doodle-bug dipshit... and my dad hates all of you. Fucky-go-bye-bye.\" Then, normal voice: \"How was that?\"",
+      "ev": "It's me, Dr. Moron."
+    },
+    {
+      "id": "s02e08-f09",
+      "scene": "Recording the tribute videos",
+      "cat": "line",
+      "niche": 4,
+      "plain": "Connor's tribute video calls Logan his superhero who always beats the bad guys. What name does he sign off with?",
+      "oblique": "The eldest son's anniversary video casts their father as a superhero who fights the bad guys. What does he call him in the last line?",
+      "cryptic": "In a filmed anniversary message, a son introduces himself by his full name as if his father might not know it, then signs off with a hyphenated title. What is it?",
+      "answers": [
+        {
+          "a": "Super-Dad",
+          "alt": [
+            "Super Dad",
+            "Superdad"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "He opens \"Hey, Dad. It's me, Connor Roy, your son\" and closes \"I super love you, Super-Dad.\"",
+      "ev": "I super love you, Super-Dad."
+    },
+    {
+      "id": "s02e08-f10",
+      "scene": "Recording the tribute videos",
+      "cat": "number",
+      "niche": 4,
+      "plain": "After recording his tribute takes, one of the Roy sons reckons he has just doubled his lifetime count of saying 'I love you, Dad'. How many times in a row did he say it?",
+      "oblique": "Fresh from the camera, one of the brothers reckons he has just doubled his lifetime count of a four-word phrase to his father. How many times in a row did he say it?",
+      "cryptic": "A son recording an anniversary message claims that one session has doubled the number of times he has ever told his father he loves him. How many times did he say it?",
+      "answers": [
+        {
+          "a": "Ten",
+          "alt": [
+            "10"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "The captions do not label the speaker; it comes straight after the cartoon-voice take. Connor follows with his musing that he'll never understand Dad until he shits outside.",
+      "ev": "like ten times in a row. I think that doubles"
+    },
+    {
+      "id": "s02e08-f11",
+      "scene": "Greg and the sand; the flight to Scotland",
+      "cat": "number",
+      "niche": 5,
+      "plain": "On the way to Scotland, Logan grumbles that he's travelling how far just to pose with signage?",
+      "oblique": "Flying to his birthplace to be honoured, the patriarch grumbles about the distance he's going just to pose with signage. How far?",
+      "cryptic": "In the episode before \"DC\", a mogul flying home to be honoured complains about the distance he's travelling just 'to pose with signage'. How far?",
+      "answers": [
+        {
+          "a": "3,000 miles",
+          "alt": [
+            "3000",
+            "3,000",
+            "three thousand",
+            "three thousand miles",
+            "3000 miles"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Thank fuck I'm not busy.\" Told he could still cancel, he says Rhea is smart on this: a little dinner to push 50 years of experience.",
+      "ev": "Three thousand miles to pose with signage."
+    },
+    {
+      "id": "s02e08-f12",
+      "scene": "On the flight: the cruise whistleblower",
+      "cat": "name",
+      "niche": 3,
+      "plain": "What is the name of the former cruise accountant who has been spooked by a lawsuit and might be about to talk?",
+      "oblique": "Name the former accounting man from the cruise division, 'quite inside the payments', who looks ready to go public.",
+      "cryptic": "In the episode after \"Return\", the patriarch learns that a former cruise employee from accounting knows about the shadow logs and may talk. Name him.",
+      "answers": [
+        {
+          "a": "James Weissel",
+          "alt": [
+            "Weissel",
+            "Mr. Weissel",
+            "Weisel",
+            "James Weisel"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "He was across \"the Caribbean '90s situation, the payouts\" and knows about the shadow logs. Logan: \"I thought we had this all sewn up.\"",
+      "ev": "James Weissel in accounting"
+    },
+    {
+      "id": "s02e08-f13",
+      "scene": "On the flight: the cruise whistleblower",
+      "cat": "line",
+      "niche": 5,
+      "plain": "Logan is told Weissel knows about the shadow logs and supervised a number of what?",
+      "oblique": "Logan is told the spooked cruise accountant knows about the shadow logs and supervised several clean-ups named after a predatory executive. What are they called?",
+      "cryptic": "A former cruise accountant is said to have supervised several clean-up operations named after a predatory executive. What were they called?",
+      "answers": [
+        {
+          "a": "Mo aftermaths",
+          "alt": [
+            "Mo aftermath",
+            "aftermaths"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "The captions put the phrase in quotation marks. Logan's response is to send a \"storm warning\".",
+      "ev": "He supervised a number of \"Mo aftermaths\"."
+    },
+    {
+      "id": "s02e08-f14",
+      "scene": "On the flight: the cruise whistleblower",
+      "cat": "name",
+      "niche": 5,
+      "plain": "Logan wants Weissel given 'the storm warning'. Who does he want to give him the talk?",
+      "oblique": "Told a cruise accountant may talk, Logan orders the threat delivered by a particular fixer, whom he names with an unflattering prefix. Who?",
+      "cryptic": "A patriarch wants a whistleblower told: 'We have endless resources. We will destroy your life.' He names the man to deliver it, with a colourful prefix. Who?",
+      "answers": [
+        {
+          "a": "Sam",
+          "alt": [
+            "rat-fucker Sam",
+            "ratfucker Sam"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Logan then checks who knows: \"Kendall, Karl.\" Not Rhea, and he wants it kept that way: \"I really don't want this shit in my ears.\"",
+      "ev": "Get rat-fucker Sam to give him the talk"
+    },
+    {
+      "id": "s02e08-f15",
+      "scene": "Shiv sounds out Marcia",
+      "cat": "line",
+      "niche": 4,
+      "plain": "When Shiv suggests Rhea's party planning must be tough on her, Marcia says she's not a child. What doesn't she do every time it thunders?",
+      "oblique": "Shiv sympathises with her stepmother about the new woman in her father's orbit. Her stepmother says she isn't a child and doesn't do what every time it thunders?",
+      "cryptic": "A third wife tells her stepdaughter that she is not a child, nor does she react to thunder the way a nervous puppy might. What doesn't she do?",
+      "answers": [
+        {
+          "a": "Piss on the carpet",
+          "alt": [
+            "pee on the carpet",
+            "piss the carpet",
+            "piss on the rug"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "She adds: \"If she wants to throw him a big surprise party, who am I to spoil it?\" That evening she asks Rhea about STD tests.",
+      "ev": "I don't piss on the carpet every time it thunders."
+    },
+    {
+      "id": "s02e08-f16",
+      "scene": "Driving through Logan's home town",
+      "cat": "culture",
+      "niche": 4,
+      "plain": "Asked for a story from back in the day, Logan offers a bit about 'old fucking Rosebud'. What does he say his Rosebud is?",
+      "oblique": "Driving past the bandstand of his childhood, Logan borrows Citizen Kane's dying word. What does he say his Rosebud is?",
+      "cryptic": "Asked by his children for a story from his boyhood, a mogul borrows the last word of a famous film and redefines it as 'whatever it took to get me the fuck out of here'. As what?",
+      "answers": [
+        {
+          "a": "A dollar bill",
+          "alt": [
+            "dollar bill",
+            "the dollar bill",
+            "a dollar"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Connor's verdict: \"Good story, Dad.\" Earlier Logan had said of the town: \"It wasn't what they say, you know?\"",
+      "ev": "Rosebud is a dollar bill."
+    },
+    {
+      "id": "s02e08-f17",
+      "scene": "Driving through Logan's home town",
+      "cat": "place",
+      "niche": 4,
+      "plain": "On the drive past the bandstand, Logan is told he and Ewan were lucky to make it out to which country?",
+      "oblique": "On the drive past the old bandstand, one of his children tells the patriarch that he and his brother were lucky to get out to where?",
+      "cryptic": "Two brothers got out of Scotland as boys, and one of them now says it wasn't 'such a fucking hootenanny there either'. Where were they sent?",
+      "answers": [
+        {
+          "a": "Canada",
+          "alt": []
+        }
+      ],
+      "grade": "exact",
+      "note": "Logan: \"We came back for, um when my mother died, but it was all so complicated.\"",
+      "ev": "You and Ewan were lucky to make it out to Canada."
+    },
+    {
+      "id": "s02e08-f18",
+      "scene": "The hotel: Shiv confronts Rhea",
+      "cat": "line",
+      "niche": 4,
+      "plain": "Shiv asks Rhea whether she outsources her fuckery: left brain for her killings, and right brain for what?",
+      "oblique": "Confronting the woman who floated her name to the Pierces and then took the job for herself, Shiv asks if her left brain handles the killings and her right brain handles what?",
+      "cryptic": "A betrayed would-be CEO asks the woman who stabbed her in the back whether her left brain does the killings while her right brain does what?",
+      "answers": [
+        {
+          "a": "TED Talks",
+          "alt": [
+            "TED talk",
+            "Ted Talks",
+            "TED"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Rhea: \"I acted in good faith.\" Shiv then learns Rhea is putting names together for the CEO search, possibly including herself: \"the pool is small\".",
+      "ev": "right brain for your TED Talks"
+    },
+    {
+      "id": "s02e08-f19",
+      "scene": "Gerri and Roman in the hotel corridor",
+      "cat": "object",
+      "niche": 5,
+      "plain": "Playing down Logan's infatuation with Rhea, Roman reminds Gerri of a present Logan once bought a girlfriend. What was it?",
+      "oblique": "Downplaying his father's new infatuation, the youngest son recalls an extravagant present Logan once bought a girlfriend who didn't know how to use it. What was it?",
+      "cryptic": "A son, unworried by his father's new crush, recalls a past girlfriend who was given a musical instrument she couldn't play. Which instrument?",
+      "answers": [
+        {
+          "a": "A harp",
+          "alt": [
+            "harp"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Gerri: \"Oh, Sally Anne? She didn't even know how to play it.\" But Frank is concerned: \"This is something else.\"",
+      "ev": "remember when he bought that chick a harp?"
+    },
+    {
+      "id": "s02e08-f20",
+      "scene": "Gerri and Roman in the hotel corridor",
+      "cat": "number",
+      "niche": 5,
+      "plain": "Gerri tells Roman that Logan is losing focus over Rhea. How many nights a week does she say he's out to dinner?",
+      "oblique": "The general counsel tells the youngest son his father is losing focus over his new favourite. How many nights a week is he dining out?",
+      "cryptic": "A general counsel warns that her boss is 'losing focus' over a new woman: he's out to dinner how many nights a week?",
+      "answers": [
+        {
+          "a": "Four",
+          "alt": [
+            "4",
+            "four nights"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "She has made sure Eduard is invited, and asks Roman whether he could seduce him into taking Waystar private.",
+      "ev": "Out to dinner four nights a week."
+    },
+    {
+      "id": "s02e08-f21",
+      "scene": "Gerri and Roman in the hotel corridor",
+      "cat": "place",
+      "niche": 5,
+      "plain": "Asking Gerri whether they should 'get married, or an equivalent', Roman suggests they could eat each other, like they do where?",
+      "oblique": "Proposing a deranged pact to the general counsel, the youngest son suggests mutual cannibalism, as practised in which country?",
+      "cryptic": "A man proposes to his older confidante something 'equivalent' to marriage: abduction, mutilation or eating each other, which he attributes to which country?",
+      "answers": [
+        {
+          "a": "Germany",
+          "alt": []
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Anyway, lot to think about, I get it.\" Earlier in the scene he offered to give Eduard \"a rim\" and \"rim with vim\".",
+      "ev": "You eat me, I eat you, like they do in Germany."
+    },
+    {
+      "id": "s02e08-f22",
+      "scene": "Kendall phones Jennifer",
+      "cat": "culture",
+      "niche": 4,
+      "plain": "Persuading Jennifer to miss two nights of Willa's play and fly to Scotland, Kendall says the play is not the work of which playwright?",
+      "oblique": "Luring the actress away from his half-brother's girlfriend's play, Kendall shrugs that it's no masterpiece by which American dramatist?",
+      "cryptic": "To lure an actress away from a preview run, a man assures her the play is not by a great American dramatist, and adds that he 'kinda owns a movie studio'. Which dramatist?",
+      "answers": [
+        {
+          "a": "Arthur Miller",
+          "alt": [
+            "Miller"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "He calls their night \"a century-defining fuck\" and tells her to look Dundee up on her phone on the way to the airfield.",
+      "ev": "It's not Arthur Miller, right?"
+    },
+    {
+      "id": "s02e08-f23",
+      "scene": "Marcia and Rhea before drinks",
+      "cat": "line",
+      "niche": 4,
+      "plain": "After asking Rhea whether she's regularly tested for STDs, Marcia warns that when she loses a fight, the other woman generally loses two things. What are they?",
+      "oblique": "The third Mrs Roy warns her husband's new favourite that when she has fought and lost, the other woman generally loses two things. What?",
+      "cryptic": "A wife confronts her husband's new confidante before drinks: when she has fought and lost, her opponent generally loses two things. Name them.",
+      "answers": [
+        {
+          "a": "An eye",
+          "alt": [
+            "eye"
+          ]
+        },
+        {
+          "a": "A soul",
+          "alt": [
+            "soul"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"He and I still sleep together. I don't know what he tells you.\" Logan arrives and asks Marcia to \"give us five, just before drinks\". The featurette version of the line has it as \"an eye or so\".",
+      "ev": "will generally lose an eye or a soul"
+    },
+    {
+      "id": "s02e08-f24",
+      "scene": "Logan and Rhea before drinks",
+      "cat": "food",
+      "niche": 4,
+      "plain": "Telling Logan that a few noses are out of joint and there are 'strong French feelings', Rhea says she's worried she might be blinded with what?",
+      "oblique": "Hinting to Logan about his wife's reaction, his new favourite says she fears being blinded with what?",
+      "cryptic": "A newcomer warns her host that his French-speaking wife has strong feelings about her, and fears being blinded with something. What?",
+      "answers": [
+        {
+          "a": "A baguette",
+          "alt": [
+            "baguette"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Logan had just told her Shiv \"runs hot\" and \"makes boogie men out of the clothes she dumps on her bedroom floor\".",
+      "ev": "I'm worried I might get blinded with a baguette."
+    },
+    {
+      "id": "s02e08-f25",
+      "scene": "The welcome dinner",
+      "cat": "name",
+      "niche": 3,
+      "plain": "Rhea asks Kendall whether she might make a toast. Which two absent members of Logan's family does he suggest she mention?",
+      "oblique": "Kendall steers his father's new favourite into toasting two absent women of the family. Name them.",
+      "cryptic": "In the episode before \"DC\", a son advises his father's new confidante to toast two dead women of the family, knowing one of them is a sore point. Name both.",
+      "answers": [
+        {
+          "a": "Helen",
+          "alt": [
+            "Helen Roy",
+            "Helen Elspeth Roy"
+          ]
+        },
+        {
+          "a": "Rose",
+          "alt": [
+            "Rose Roy"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Shiv's plan: \"Let's try Rose out on her. See if she gets a clip on the ears.\" Rhea toasts \"those who are with us tonight in absentia\", and the next day confronts Kendall: \"Rose. We both know what that was.\"",
+      "ev": "You could toast his mother, Helen."
+    },
+    {
+      "id": "s02e08-f26",
+      "scene": "The welcome dinner",
+      "cat": "line",
+      "niche": 3,
+      "plain": "Connor gives a shout out to Rhea for planning a wonderful what, before correcting himself twice?",
+      "oblique": "Thanking his father's new favourite for organising the weekend, the eldest son makes a slip about what she has planned. What did he say?",
+      "cryptic": "A son thanks the organiser of his father's anniversary weekend for planning something, then corrects himself to 'memorial', then to 'evening'. What did he say first?",
+      "answers": [
+        {
+          "a": "Funeral",
+          "alt": [
+            "a funeral",
+            "a wonderful funeral"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Rhea recovers: \"It's my honor to salute a man who will one day bury us all, no doubt.\" Roman adds \"Cheerio, Dad.\"",
+      "ev": "Shout out to Rhea for planning a wonderful funeral."
+    },
+    {
+      "id": "s02e08-f27",
+      "scene": "The welcome dinner",
+      "cat": "culture",
+      "niche": 5,
+      "plain": "Roman congratulates Rhea on fitting right in, 'like a camp counselor in my butt when I was 12'. Which poet does Rhea ask if he's quoting?",
+      "oblique": "The youngest son praises the newcomer's assimilation with a line about a camp counselor. Which Romantic poet does she ask whether he's quoting?",
+      "cryptic": "A crude simile about a summer-camp counselor prompts the question of whether it comes from an English Romantic poet. Which poet is suggested?",
+      "answers": [
+        {
+          "a": "Keats",
+          "alt": [
+            "John Keats"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "His answer: \"Anonymous.\" He goes on to call himself \"a sort of butterfly in the ointment: colorful but wriggly\".",
+      "ev": "Is that Keats? Anonymous."
+    },
+    {
+      "id": "s02e08-f28",
+      "scene": "The welcome dinner",
+      "cat": "org",
+      "niche": 5,
+      "plain": "At dinner, Rhea is asked whether her mother volunteers for which political group?",
+      "oblique": "Over dinner in Scotland, the newcomer is asked whether her mother volunteers for which left-wing organisation, provoking a crack about a libtard in the punch bowl?",
+      "cryptic": "A guest at a dinner in Scotland is outed as the daughter of a volunteer for a left-wing group, and the head of the news network shouts about a 'libtard in the punch bowl'. Which group?",
+      "answers": [
+        {
+          "a": "The Democratic Socialists",
+          "alt": [
+            "Democratic Socialists",
+            "DSA",
+            "Democratic Socialists of America"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Tom: \"Quick, hide your pay stubs before she takes more federal.\" Then someone stops her glass being filled: \"She doesn't drink.\" The captions do not say who asks about her mother.",
+      "ev": "she volunteers for the Democratic Socialists?"
+    },
+    {
+      "id": "s02e08-f29",
+      "scene": "Logan's childhood home",
+      "cat": "insult",
+      "niche": 5,
+      "plain": "Outside Logan's childhood home, Tabitha says Roman told her Logan lived in an open sewer and was raised by what?",
+      "oblique": "Outside the old house, the youngest son's girlfriend recalls being told his father lived in an open sewer and was raised by what?",
+      "cryptic": "A girlfriend visits her boyfriend's father's childhood home and finds it far nicer than the open sewer she was promised. What had she been told raised him?",
+      "answers": [
+        {
+          "a": "Rats",
+          "alt": []
+        }
+      ],
+      "grade": "exact",
+      "note": "Roman had priced the house at \"five mil, easy\" if it were in Brooklyn, and decides: \"There's no way Dad shat in a bucket.\"",
+      "ev": "lived in an open sewer and was raised by rats"
+    },
+    {
+      "id": "s02e08-f30",
+      "scene": "Logan's childhood home",
+      "cat": "line",
+      "niche": 5,
+      "plain": "Outside Logan's old house, Greg says the word on the lone protester's sign is less offensive over here. What does he say it's like calling someone?",
+      "oblique": "Logan's great-nephew insists the slur on a lone demonstrator's placard is milder in Scotland. What does he say it's like calling someone?",
+      "cryptic": "A visiting American explains that the crude word on a lone demonstrator's sign is, in Scotland, practically a term of endearment. Like calling someone what?",
+      "answers": [
+        {
+          "a": "A buddy",
+          "alt": [
+            "buddy"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Tom: \"Well, he really went with the first draft on that one.\" Someone else finds it weirder with only one protester.",
+      "ev": "It's like calling someone a buddy."
+    },
+    {
+      "id": "s02e08-f31",
+      "scene": "Gerri and Karl update Shiv",
+      "cat": "insult",
+      "niche": 4,
+      "plain": "Updating Shiv on the cruise whistleblower, what does Gerri's side call James Weissel?",
+      "oblique": "Reporting that the spooked cruise accountant has turned down 'five rising to ten', the lawyers call him by a mangled surname. What?",
+      "cryptic": "Lawyers report that a whistleblower has refused 'five rising to ten', calling him by a name that turns his surname into an animal. What name?",
+      "answers": [
+        {
+          "a": "Mr. Weaselman",
+          "alt": [
+            "Weaselman",
+            "Weasel man",
+            "Mr Weaselman"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"We don't really want to bother your dad.\" Later the committee shortens it: \"The weasel is negotiating to go on TV.\"",
+      "ev": "threat/offer to Mr. Weaselman"
+    },
+    {
+      "id": "s02e08-f32",
+      "scene": "The committee at the surprise party",
+      "cat": "number",
+      "niche": 4,
+      "plain": "On the second approach, how much do Logan's people offer Weissel before he 'didn't flinch'?",
+      "oblique": "The second threat-slash-offer to the cruise whistleblower doubles the first. How much does it reach?",
+      "cryptic": "A whistleblower turns down five, then ten, then a doubled offer, and it emerges that there is 'no number'. What was the doubled figure?",
+      "answers": [
+        {
+          "a": "$20 million",
+          "alt": [
+            "20 million",
+            "twenty million",
+            "20m",
+            "$20m",
+            "20 million dollars"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Apparently, this is no number.\" They suspect a backer, and learn he is negotiating to go on TV. Shiv decides to give her father the night off.",
+      "ev": "We offered 20 million dollars."
+    },
+    {
+      "id": "s02e08-f33",
+      "scene": "The journalism school tour",
+      "cat": "object",
+      "niche": 5,
+      "plain": "Touring the journalism school he paid for, Logan is shown the inking and what kind of press?",
+      "oblique": "At the new journalism school, a guide boasts that its printing set-up beats most UK papers. What kind of press is it?",
+      "cryptic": "A donor tours the journalism facility his money bought and is shown the inking and a press that supposedly beats most UK papers. What kind of press?",
+      "answers": [
+        {
+          "a": "Web-offset press",
+          "alt": [
+            "web-offset",
+            "web offset",
+            "web offset press",
+            "a web-offset press"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Logan arrives with \"Well, let's see what my money bought, shall we?\" and later turns down lunch: \"Fuck, no.\"",
+      "ev": "Inking, web-offset press."
+    },
+    {
+      "id": "s02e08-f34",
+      "scene": "The journalism school: Kendall and Rhea",
+      "cat": "insult",
+      "niche": 5,
+      "plain": "Rhea tells Kendall he's good but not ready. Where does she say he still is?",
+      "oblique": "Having called out Kendall for setting her up with the toast to his dead aunt, the newcomer tells him he's good but still where?",
+      "cryptic": "A woman about to be named CEO tells a recovering heir he's good but not ready yet, comparing him to a stone still being polished. Where is he?",
+      "answers": [
+        {
+          "a": "In the rock tumbler",
+          "alt": [
+            "rock tumbler",
+            "the rock tumbler",
+            "a rock tumbler"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Kendall insists he's \"over my shit\" and has met someone new. Rhea: \"But when we're out on the other side of this all it's you.\"",
+      "ev": "you're still in the rock tumbler right now"
+    },
+    {
+      "id": "s02e08-f35",
+      "scene": "Ewan arrives",
+      "cat": "culture",
+      "niche": 4,
+      "plain": "Ewan mocks the Logan Roy School of Journalism by asking what's next: a women's health clinic named after whom?",
+      "oblique": "Logan's estranged brother mocks the journalism school bearing his brother's name by proposing a women's health clinic named after whom?",
+      "cryptic": "An elderly man arrives at a journalism school named for his brother and suggests the next naming opportunity: a women's health clinic named for a Victorian killer. Which one?",
+      "answers": [
+        {
+          "a": "Jack the Ripper",
+          "alt": [
+            "the Jack the Ripper Women's Health Clinic",
+            "Jack the Ripper Women's Health Clinic"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "He also asks whether Logan will rename the airport, and accuses him of \"spreading your name all over this place like it was graffiti\".",
+      "ev": "The Jack the Ripper Women's Health Clinic?"
+    },
+    {
+      "id": "s02e08-f36",
+      "scene": "Ewan arrives",
+      "cat": "object",
+      "niche": 5,
+      "plain": "Which bird does Logan tell Ewan he saw at the bandstand?",
+      "oblique": "Greeting his sceptical brother, Logan claims to have spotted which bird at the town's old bandstand?",
+      "cryptic": "A returning mogul claims a bird sighting at his childhood bandstand, and his brother answers 'Sure, you did.' Which bird?",
+      "answers": [
+        {
+          "a": "A mistle thrush",
+          "alt": [
+            "mistle thrush",
+            "missel thrush",
+            "thrush"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Logan tells Greg he used to keep a log of the birds he saw, and that his brother would scrub out the ones he didn't believe. Ewan: \"You were always fairly generous with your sightings.\"",
+      "ev": "I saw a mistle thrush at the bandstand."
+    },
+    {
+      "id": "s02e08-f37",
+      "scene": "Ewan arrives",
+      "cat": "deed",
+      "niche": 4,
+      "plain": "As a boy, Logan kept a log of the birds he'd seen. Who went through it and scrubbed out the sightings he didn't believe?",
+      "oblique": "Logan tells his great-nephew that he kept a childhood bird log. Which relative audited it, scrubbing out the sightings he doubted?",
+      "cryptic": "A boy's birdwatching log was audited by a sceptical relative who crossed out the sightings he thought implausible. The boy grew up to own a media empire. Who did the crossing out?",
+      "answers": [
+        {
+          "a": "Ewan",
+          "alt": [
+            "Ewan Roy",
+            "his brother",
+            "Greg's grandfather",
+            "Greg's grandpa"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Logan says it to Greg: \"Your grandpa would go through it and scrub out the ones he didn't believe I'd seen.\" A shareholder robocall interrupts.",
+      "ev": "scrub out the ones he didn't believe I'd seen"
+    },
+    {
+      "id": "s02e08-f38",
+      "scene": "Ewan and Greg",
+      "cat": "org",
+      "niche": 5,
+      "plain": "Defending Logan to Ewan, Greg points out that he also makes which film franchise, 'solid, mediocre entertainment'?",
+      "oblique": "Pleading his employer's case to his grandfather, Greg cites which Waystar movie franchise?",
+      "cryptic": "A grandson defends his billionaire employer against the charge of destroying the planet by citing a film franchise he calls 'solid, mediocre entertainment'. Which franchise?",
+      "answers": [
+        {
+          "a": "Kalispitron",
+          "alt": [
+            "the Kalispitron franchise",
+            "Kalispatron"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Ewan had called Logan \"a nothing man\" possibly more responsible for the death of the planet than any other human, and \"worse than Hitler\".",
+      "ev": "He also makes the Kalispitron franchise"
+    },
+    {
+      "id": "s02e08-f39",
+      "scene": "Ewan and Greg",
+      "cat": "org",
+      "niche": 4,
+      "plain": "Ewan threatens to remove Greg from his will unless he stops working for Logan. Who does he say would be very much obliged for the money?",
+      "oblique": "Logan's brother threatens to disinherit his grandson unless he quits. Which campaign group would happily take the money instead?",
+      "cryptic": "An elderly Canadian threatens to divert his grandson's inheritance to an environmental group unless the boy stops working for his great-uncle. Which group?",
+      "answers": [
+        {
+          "a": "Greenpeace",
+          "alt": []
+        }
+      ],
+      "grade": "exact",
+      "note": "The sum is \"around 250 mil\". Greg: \"No, definitely, that is quite a pickle.\"",
+      "ev": "And I'm sure Greenpeace would be very much obliged."
+    },
+    {
+      "id": "s02e08-f40",
+      "scene": "Ewan and Greg",
+      "cat": "number",
+      "niche": 3,
+      "plain": "Roughly how much does Ewan say Greg stands to inherit?",
+      "oblique": "How much does Greg's grandfather say the boy will forfeit if he keeps working for the patriarch?",
+      "cryptic": "A grandson calls his prospective inheritance 'quite a pretty penny', and his grandfather puts a round figure on it. What figure?",
+      "answers": [
+        {
+          "a": "$250 million",
+          "alt": [
+            "250 million",
+            "250 mil",
+            "250m",
+            "two hundred and fifty million",
+            "250"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Greg's plan had been to \"work it from the inside\". He later tells Logan he needs \"a bit of a Grexit\".",
+      "ev": "Around 250 mil."
+    },
+    {
+      "id": "s02e08-f41",
+      "scene": "Roman and Eduard",
+      "cat": "insult",
+      "niche": 4,
+      "plain": "Shown a Scottish football match, Roman says it looks like two eunuchs trying to fuck what?",
+      "oblique": "Shown Scottish football by the Azeri heir, the youngest son says it looks like two eunuchs trying to have sex with what?",
+      "cryptic": "Shown a Scottish football match, a mogul's son says it looks like two eunuchs attempting to have sex with a household object. Which object?",
+      "answers": [
+        {
+          "a": "A letterbox",
+          "alt": [
+            "letterbox",
+            "letter box",
+            "a mailbox",
+            "mailbox"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "He calls it \"Scottish kicky-ball\". Eduard is \"liking the look of Hibs. Or Hearts.\"",
+      "ev": "like two eunuchs trying to fuck a letterbox"
+    },
+    {
+      "id": "s02e08-f42",
+      "scene": "Roman and Eduard",
+      "cat": "number",
+      "niche": 5,
+      "plain": "Pitching Eduard on taking Waystar private, Roman claims he has total latitude of how many degrees to work on his father's behalf?",
+      "oblique": "Pitching a take-private deal to the Azeri heir, the youngest son claims total latitude of how many degrees to act for his father?",
+      "cryptic": "Two heirs each claim full authority to act for their fathers, and one of them puts a number on his latitude. What number?",
+      "answers": [
+        {
+          "a": "360",
+          "alt": [
+            "360 degrees",
+            "three sixty",
+            "three hundred and sixty"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Eduard: \"Same with me, with my dad, yeah.\" Roman wants to talk \"like two fucking auctioneers on coke\".",
+      "ev": "I have total 360 latitude to work on my father's behalf."
+    },
+    {
+      "id": "s02e08-f43",
+      "scene": "The tributes: the football club",
+      "cat": "org",
+      "niche": 3,
+      "plain": "Roman and Eduard buy Logan Hearts as a present. Which team does Logan say he actually supports?",
+      "oblique": "His son and the Azeri heir buy the patriarch what they think is his childhood club. Which club does he say he really follows?",
+      "cryptic": "Two heirs buy a Scottish football club as an anniversary gift for a man who, it turns out, supports another club. Which one?",
+      "answers": [
+        {
+          "a": "Hibs",
+          "alt": [
+            "Hibernian"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Roman: \"I thought you were Hearts.\" Logan: \"Maybe I support Kilmarnock. Or Fucklechester Rangers?\" Eduard admits he is \"horrible at gift buying\".",
+      "ev": "I'm Hibs. - You're Hibs?"
+    },
+    {
+      "id": "s02e08-f44",
+      "scene": "Kendall and Jennifer in the hotel",
+      "cat": "culture",
+      "niche": 4,
+      "plain": "Refusing Connor's request to send Jennifer back to the play, Kendall says the two of them are like which explorers 'of fucking'?",
+      "oblique": "When the eldest son begs for his cast member back, Kendall says she's on a psychosexual expedition with him, like which pair of explorers?",
+      "cryptic": "Asked to return a cast member to her play, a man calls their affair an all-time great psychosexual expedition and compares the couple to which explorers?",
+      "answers": [
+        {
+          "a": "Lewis and Clark",
+          "alt": [
+            "Lewis and Clarke",
+            "Lewis & Clark",
+            "Lewis & Clarke"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Connor: \"I'm bleeding out. I can't afford this.\" Kendall: \"I'm sorry, dude, but, uh, that's showbiz.\" The captions spell it \"Clarke\".",
+      "ev": "We're like the Lewis and Clarke of fucking."
+    },
+    {
+      "id": "s02e08-f45",
+      "scene": "The siblings' meeting about Rhea",
+      "cat": "insult",
+      "niche": 4,
+      "plain": "When Roman claims he knows more about the business than any of them, what does Shiv call his management training?",
+      "oblique": "When the youngest son boasts of knowing the business better than his siblings, Shiv dismisses his training programme as what?",
+      "cryptic": "A sister tells her brother that nobody cares about his management training, calling it a kind of childcare. What exactly?",
+      "answers": [
+        {
+          "a": "Corporate daycare",
+          "alt": [
+            "daycare",
+            "corporate day care"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Roman: \"Dad does. Gerri does.\" His reply to \"corporate daycare\" is childish babble and a fart noise, which Connor laughs at.",
+      "ev": "It's corporate daycare."
+    },
+    {
+      "id": "s02e08-f46",
+      "scene": "The siblings' meeting about Rhea",
+      "cat": "insult",
+      "niche": 4,
+      "plain": "After Connor says he's starting to like Rhea, Shiv says this is why you don't hatch a plan with him. What does she call him?",
+      "oblique": "When the eldest son admits he's warming to the newcomer, Shiv explains why you don't hatch a plan with him, using the name for the one you throw away. What?",
+      "cryptic": "A sister explains why you never plot with the eldest child: he's the one you're supposed to throw away. What does she call him?",
+      "answers": [
+        {
+          "a": "The first pancake",
+          "alt": [
+            "first pancake",
+            "the first fucking pancake",
+            "pancake"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Roman repeats it: \"First pancake.\" Connor calls Shiv a brat; Roman mocks him about his mother being \"sent to the booby hatch\".",
+      "ev": "Connor, the first fucking pancake."
+    },
+    {
+      "id": "s02e08-f47",
+      "scene": "Logan and Marcia before the dinner",
+      "cat": "line",
+      "niche": 4,
+      "plain": "Logan runs through the Lord Provost, the Chamber of Commerce and the Leader of the Council, and asks Marcia how many faces to expect. What does she tell him, in French, that she isn't?",
+      "oblique": "Asked to confirm the list of local dignitaries for the dedication, the third Mrs Roy replies in French. What does she say she is not?",
+      "cryptic": "A husband runs through a list of civic dignitaries with his wife, and she replies in French that she isn't something. What?",
+      "answers": [
+        {
+          "a": "His secretary",
+          "alt": [
+            "secretary",
+            "your secretary",
+            "ta secretaire",
+            "je suis pas ta secretaire",
+            "Je suis pas ta secrétaire",
+            "secrétaire"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "\"Je suis pas ta secretaire.\" Logan plans to \"bolt after the soup, say I have calls\", not knowing the dinner is a surprise party.",
+      "ev": "Je suis pas ta secretaire."
+    },
+    {
+      "id": "s02e08-f48",
+      "scene": "Ewan and Greg at the dinner",
+      "cat": "culture",
+      "niche": 4,
+      "plain": "Watching the town fete his brother, Ewan says which historian comes to mind?",
+      "oblique": "Watching his brother being celebrated, Greg's grandfather quotes which ancient historian on making a wasteland?",
+      "cryptic": "An old man watching his brother being feted quotes an ancient historian: 'He's made a wasteland and calls it an empire.' Which historian?",
+      "answers": [
+        {
+          "a": "Tacitus",
+          "alt": []
+        }
+      ],
+      "grade": "exact",
+      "note": "Greg flounders: \"All killer, no filler with him. Did he ever have a bad quote?\" Ewan asks whether he has tendered his resignation.",
+      "ev": "Feting the king. Tacitus comes to mind."
+    },
+    {
+      "id": "s02e08-f49",
+      "scene": "Greg and Logan in the bathroom",
+      "cat": "line",
+      "niche": 4,
+      "plain": "Logan tells Greg the choice between his job and his inheritance is up to him: Uncle Fun or who?",
+      "oblique": "Logan frames his great-nephew's choice between the company and a fortune as 'Uncle Fun' against whom?",
+      "cryptic": "In a bathroom, a great-uncle tells a young man it's up to him, framing the choice as himself, 'Uncle Fun', against whom?",
+      "answers": [
+        {
+          "a": "Grandpa Grumps",
+          "alt": []
+        }
+      ],
+      "grade": "exact",
+      "note": "Greg had greeted him as \"Uncle Logs\" to wish him \"Happy Night\". Logan: \"He won't do that. He's too much of a fucking coward.\"",
+      "ev": "Uncle Fun or Grandpa Grumps."
+    },
+    {
+      "id": "s02e08-f50",
+      "scene": "The plaque unveiling",
+      "cat": "name",
+      "niche": 5,
+      "plain": "The college unveiled at the end of the night bears Logan's mother's full name. What is her middle name?",
+      "oblique": "The institution unveiled in Logan's home town honours his mother by her full three-part name. What is the middle one?",
+      "cryptic": "In the episode before \"DC\", a plaque in Scotland honours a mogul's mother by her full name. What is her middle name?",
+      "answers": [
+        {
+          "a": "Elspeth",
+          "alt": []
+        }
+      ],
+      "grade": "exact",
+      "note": "The MC announces \"The Helen Elspeth Roy College!\" just after Ewan tells Logan \"This empire of shit. Time to pay up.\" Earlier, Ewan had called it the Logan Roy School of Journalism.",
+      "ev": "The Helen Elspeth Roy College!"
+    }
+  ],
+  "lists": [
+    {
+      "id": "s02e08-l01",
+      "title": "What Rhea gets called",
+      "prompt": "Over the weekend in Scotland, Rhea is called six things behind her back or to her face. Name them.",
+      "oblique": "Name the six things the incoming CEO is called by the family, its son-in-law and its patriarch during the anniversary weekend.",
+      "items": [
+        {
+          "a": "Knotweed",
+          "alt": [
+            "Japanese knotweed"
+          ],
+          "clue": "Shiv to Tom at the preview"
+        },
+        {
+          "a": "Traitorous viper",
+          "alt": [
+            "viper"
+          ],
+          "clue": "Tom's suggestion for what Shiv should tell her dad"
+        },
+        {
+          "a": "Little blonde goblin",
+          "alt": [
+            "goblin",
+            "blonde goblin"
+          ],
+          "clue": "Roman to Gerri"
+        },
+        {
+          "a": "Two-faced snowflake",
+          "alt": [
+            "snowflake"
+          ],
+          "clue": "Proposed as the siblings' line of attack"
+        },
+        {
+          "a": "Libtard",
+          "alt": [
+            "libtard in the punch bowl"
+          ],
+          "clue": "Tom at dinner"
+        },
+        {
+          "a": "Prick tease",
+          "alt": [],
+          "clue": "Logan to Shiv, after learning she doesn't drink"
+        }
+      ],
+      "ordered": false,
+      "note": "Spread across the episode, from the theatre in New York to Logan's chat with Shiv at the surprise party.",
+      "ev": "She's like fucking knotweed."
+    },
+    {
+      "id": "s02e08-l02",
+      "title": "Scottish football",
+      "prompt": "Name the four Scottish football clubs mentioned, real or invented, in the football storyline.",
+      "oblique": "Name the four Scottish clubs that come up between the Azeri heir's investment pitch and the patriarch's furious reaction to his gift.",
+      "items": [
+        {
+          "a": "Hearts",
+          "alt": [
+            "Heart of Midlothian"
+          ],
+          "clue": "The club Roman and Eduard buy"
+        },
+        {
+          "a": "Hibs",
+          "alt": [
+            "Hibernian"
+          ],
+          "clue": "Logan's actual team"
+        },
+        {
+          "a": "Kilmarnock",
+          "alt": [],
+          "clue": "Logan's sarcastic suggestion"
+        },
+        {
+          "a": "Fucklechester Rangers",
+          "alt": [
+            "Fucklechester"
+          ],
+          "clue": "Logan's invented club"
+        }
+      ],
+      "ordered": false,
+      "note": "Eduard pitches at the casino; Logan rejects the gift during the tributes at the surprise party.",
+      "ev": "Maybe I support Kilmarnock."
+    },
+    {
+      "id": "s02e08-l03",
+      "title": "Faces at the dinner",
+      "prompt": "Name the six people or office-holders Logan mentions as expected guests or spots at his surprise party.",
+      "oblique": "Name the three dignitaries a man expects at his civic dinner, and the three old faces he actually spots when the lights go up.",
+      "items": [
+        {
+          "a": "Lord Provost",
+          "alt": [
+            "the Lord Provost"
+          ],
+          "clue": "Expected, per Logan's list to Marcia"
+        },
+        {
+          "a": "Chamber of Commerce",
+          "alt": [
+            "the Chamber of Commerce"
+          ],
+          "clue": "Expected"
+        },
+        {
+          "a": "Leader of the Council",
+          "alt": [
+            "the Leader of the Council",
+            "council leader"
+          ],
+          "clue": "Expected"
+        },
+        {
+          "a": "Peter Magillan",
+          "alt": [
+            "Magillan",
+            "Peter McGillan"
+          ],
+          "clue": "Spotted, with a profanity in the middle"
+        },
+        {
+          "a": "Cyd",
+          "alt": [
+            "Cyd Peach"
+          ],
+          "clue": "Spotted"
+        },
+        {
+          "a": "Jeff Greenway",
+          "alt": [
+            "Greenway"
+          ],
+          "clue": "Spotted"
+        }
+      ],
+      "ordered": false,
+      "note": "Logan lists the dignitaries to Marcia before the dinner; he spots the old faces right after the 'Surprise!'.",
+      "ev": "I saw Peter fucking Magillan."
+    }
+  ],
+  "people": [
+    {
+      "name": "Jennifer",
+      "alt": [
+        "Jen",
+        "Jessica"
+      ],
+      "kind": "seen",
+      "role": "Actress in Willa's play Sands whom Kendall picks up after the preview and flies to Scotland.",
+      "clues": [
+        "I interrupted the meeting of a media patriarch to say 'awesome' quite a lot.",
+        "I skipped two nights of a play in previews to fly on a private jet to a city I had to look up on my phone.",
+        "Kendall took me home after his half-brother's girlfriend's preview and then put me on the first flight out."
+      ],
+      "ev": "Oh, Jennifer? Yeah, she's one of 'em."
+    },
+    {
+      "name": "James Weissel",
+      "alt": [
+        "Weissel",
+        "Mr. Weaselman",
+        "the weasel"
+      ],
+      "kind": "mentioned",
+      "role": "Former cruise-division accountant who refuses every offer, has 'no number' and negotiates to go on TV.",
+      "clues": [
+        "I supervised a number of aftermaths named after a predator, and I know about the shadow logs.",
+        "I turned down five, ten and then twenty million dollars without flinching.",
+        "Lawyers mangle my surname into an animal; I'm the cruise accountant threatening to talk."
+      ],
+      "ev": "James Weissel in accounting"
+    },
+    {
+      "name": "Sam",
+      "alt": [
+        "rat-fucker Sam"
+      ],
+      "kind": "mentioned",
+      "role": "Fixer Logan wants to deliver the 'storm warning' threat to Weissel.",
+      "clues": [
+        "My boss's script for me: 'We have endless resources. We will destroy your life.'",
+        "Logan names me with a rodent-themed prefix.",
+        "I'm the one sent to give the spooked cruise accountant 'the talk'."
+      ],
+      "ev": "Get rat-fucker Sam to give him the talk"
+    },
+    {
+      "name": "Lester McClintock",
+      "alt": [
+        "Mo",
+        "Mo Lester",
+        "Uncle Mo",
+        "McClintock"
+      ],
+      "kind": "mentioned",
+      "role": "Disgraced former cruise boss, known only as 'Mo' here, whose nickname is attached to the 'aftermaths' Weissel supervised.",
+      "clues": [
+        "A former accountant supervised several clean-ups that bear my nickname.",
+        "My nickname appears in quotation marks in the captions, followed by 'aftermaths'.",
+        "I'm the cruise-division predator whose behaviour the company paid to bury."
+      ],
+      "ev": "He supervised a number of \"Mo aftermaths\"."
+    },
+    {
+      "name": "Sally-Anne Cordell",
+      "alt": [
+        "Sally Anne",
+        "Sally-Anne"
+      ],
+      "kind": "mentioned",
+      "role": "A past girlfriend of Logan's, remembered by Gerri as the recipient of a harp she couldn't play.",
+      "clues": [
+        "Gerri cites me as proof that the boss's new crushes pass.",
+        "I was given a musical instrument I didn't know how to play.",
+        "Roman calls me 'that chick' Logan bought a harp for."
+      ],
+      "ev": "Oh, Sally Anne? She didn't even know"
+    },
+    {
+      "name": "Helen Elspeth Roy",
+      "alt": [
+        "Helen",
+        "Helen Roy"
+      ],
+      "kind": "mentioned",
+      "role": "Logan and Ewan's late mother, toasted by Rhea and honoured in the name of the college unveiled at the end.",
+      "clues": [
+        "My sons last saw me when they were small boys.",
+        "Rhea raises a glass to me 'in absentia' on Kendall's advice.",
+        "The college unveiled in Dundee carries my full name."
+      ],
+      "ev": "You could toast his mother, Helen."
+    },
+    {
+      "name": "Rose",
+      "alt": [
+        "Rose Roy"
+      ],
+      "kind": "mentioned",
+      "role": "Logan's late sister, whose name Shiv and Kendall feed into Rhea's toast to unsettle Logan.",
+      "clues": [
+        "Ewan tells my brother that all those years blaming himself for me were misplaced.",
+        "Shiv wants to 'try me out' on her rival to see if she gets a clip round the ears.",
+        "I'm Logan's sister, toasted at dinner as one 'no longer with us'."
+      ],
+      "ev": "And his sister Rose."
+    },
+    {
+      "name": "Peter Magillan",
+      "alt": [
+        "Magillan"
+      ],
+      "kind": "mentioned",
+      "role": "Old acquaintance Logan is startled to spot among the surprise-party guests.",
+      "clues": [
+        "My name is the first Logan sputters when the lights come up.",
+        "He gets an expletive dropped between my first and last names.",
+        "Logan spots me at the party alongside Cyd and Jeff Greenway."
+      ],
+      "ev": "I saw Peter fucking Magillan."
+    },
+    {
+      "name": "Jeff Greenway",
+      "alt": [
+        "Greenway"
+      ],
+      "kind": "mentioned",
+      "role": "Guest Logan spots at the surprise party.",
+      "clues": [
+        "I'm the third name in a list of shocked recognitions.",
+        "I was there for what the guest of honour thought would be 'a steak and a chat'.",
+        "Logan spots me right after Peter Magillan and Cyd."
+      ],
+      "ev": "Jeff Greenway."
+    },
+    {
+      "name": "Cyd Peach",
+      "alt": [
+        "Cyd",
+        "Sid"
+      ],
+      "kind": "mentioned",
+      "role": "ATN executive Rhea is said to be lunching; later spotted by Logan at the surprise party.",
+      "clues": [
+        "The captions spell my name like a boy's.",
+        "Shiv warns that the incoming CEO is already having lunch with me and Laird.",
+        "Logan spots me among the guests, with an expletive in front of my name."
+      ],
+      "ev": "she's lunching Sid and Laird"
+    },
+    {
+      "name": "Jamie Laird",
+      "alt": [
+        "Laird"
+      ],
+      "kind": "mentioned",
+      "role": "Waystar executive Rhea is said to be lunching.",
+      "clues": [
+        "I'm referred to only by my surname.",
+        "Shiv frets about who the newcomer is courting, and my name comes second.",
+        "Rhea is lunching me and Cyd."
+      ],
+      "ev": "she's lunching Sid and Laird"
+    },
+    {
+      "name": "Squiggle",
+      "alt": [],
+      "kind": "mentioned",
+      "role": "Kendall's friend who 'cooked up' the beat for his rap tribute.",
+      "clues": [
+        "My work was played to a room in Scotland that included a Lord Provost.",
+        "Kendall calls me 'my boy'.",
+        "I made the beat for 'L to the OG'."
+      ],
+      "ev": "My boy Squiggle cooked up this beat for me."
+    },
+    {
+      "name": "Eduard Asgarov",
+      "alt": [
+        "Eduard"
+      ],
+      "kind": "seen",
+      "role": "Azeri heir Gerri invites to the weekend; he and Roman buy Hearts as a gift for Logan.",
+      "clues": [
+        "My plan: an agent in Spain loans me nine players, we climb, UEFA goes super-league, I flip it.",
+        "I have the same 360 latitude with my father that Roman claims with his.",
+        "I'm the investor who bought the wrong Edinburgh club as a present."
+      ],
+      "ev": "You remember Eduard?"
+    },
+    {
+      "name": "Tabitha Hayes",
+      "alt": [
+        "Tabitha"
+      ],
+      "kind": "seen",
+      "role": "Roman's girlfriend, on the visit to Logan's childhood home and at the rap.",
+      "clues": [
+        "I'd been told the boy grew up in an open sewer, raised by rats.",
+        "I suggest someone peek in a window at what is 'for sure a bathroom'.",
+        "Roman's girlfriend, laughing during Kendall's rap."
+      ],
+      "ev": "you told me he lived in an open sewer"
+    },
+    {
+      "name": "Ewan Roy",
+      "alt": [
+        "Ewan",
+        "Grandpa Grumps"
+      ],
+      "kind": "seen",
+      "role": "Logan's brother and Greg's grandfather; Logan nicknames him 'Grandpa Grumps' when telling Greg to choose.",
+      "clues": [
+        "As a boy I scrubbed sightings out of my brother's bird log.",
+        "I threaten to leave about 250 million to Greenpeace.",
+        "My brother sets me against 'Uncle Fun' in a choice he offers my grandson."
+      ],
+      "ev": "Uncle Fun or Grandpa Grumps."
+    }
+  ],
+  "beats": [
+    {
+      "t": "Connor and Willa host the first preview of her play, which she admits is still full of placeholder lines.",
+      "w": 1
+    },
+    {
+      "t": "The Roy children record tribute videos for Logan's 50 years in business, and Shiv tries to rally them against Rhea.",
+      "w": 2
+    },
+    {
+      "t": "Logan learns that former cruise accountant James Weissel may talk and orders him threatened.",
+      "w": 2
+    },
+    {
+      "t": "Logan takes his children past the bandstand of his home town and says his Rosebud is a dollar bill.",
+      "w": 1
+    },
+    {
+      "t": "Marcia asks Rhea whether she is regularly tested for sexually transmitted diseases.",
+      "w": 2
+    },
+    {
+      "t": "Shiv sets Kendall on Rhea, and he gets her to toast Logan's dead sister Rose at dinner.",
+      "w": 2
+    },
+    {
+      "t": "Ewan arrives at the new journalism school and later threatens to cut Greg out of his will unless he quits.",
+      "w": 2
+    },
+    {
+      "t": "Roman asks Eduard to buy Hearts with him and they give it to Logan, only for Logan to say he supports Hibs.",
+      "w": 1
+    },
+    {
+      "t": "The siblings' meeting to stop Rhea collapses when Connor, Kendall and Roman will not join Shiv.",
+      "w": 2
+    },
+    {
+      "t": "Weissel refuses 20 million dollars and is negotiating to go on TV, and Shiv decides to hold the news until morning.",
+      "w": 2
+    },
+    {
+      "t": "Kendall performs the rap 'L to the OG' at his father's surprise party.",
+      "w": 3
+    },
+    {
+      "t": "Logan announces Rhea as his next CEO, Marcia walks out, and Ewan tells him his empire is his fault.",
+      "w": 3
+    }
+  ],
+  "quotes": [
+    {
+      "q": "She makes boogie men out of the clothes she dumps on her bedroom floor.",
+      "by": "Logan",
+      "to": "Rhea",
+      "ctx": "Before drinks at the hotel, explaining Shiv's hostility."
+    },
+    {
+      "q": "I'm a sort of butterfly in the ointment: colorful but wriggly.",
+      "by": "Roman",
+      "to": "Rhea",
+      "ctx": "Sizing her up at the welcome dinner."
+    },
+    {
+      "q": "I'm not a child. I don't piss on the carpet every time it thunders.",
+      "by": "Marcia",
+      "to": "Shiv",
+      "ctx": "Shiv fishing for an ally against Rhea."
+    },
+    {
+      "q": "Rosebud is a dollar bill. It's whatever it took to get me the fuck out of here.",
+      "by": "Logan",
+      "to": "his children",
+      "ctx": "Driving past the bandstand of his home town."
+    },
+    {
+      "q": "We're like the Lewis and Clarke of fucking.",
+      "by": "Kendall",
+      "to": "Connor",
+      "ctx": "Refusing to send Jennifer back to Willa's play."
+    },
+    {
+      "q": "It looks like two eunuchs trying to fuck a letterbox.",
+      "by": "Roman",
+      "to": "Eduard",
+      "ctx": "Watching Scottish football while Eduard pitches buying a club."
+    },
+    {
+      "q": "Not dirty flirty. Just hurty flirty.",
+      "by": "Shiv",
+      "to": "Tom",
+      "ctx": "Asking him to charm Rhea where Logan can see."
+    },
+    {
+      "q": "I'm worried I might get blinded with a baguette.",
+      "by": "Rhea",
+      "to": "Logan",
+      "ctx": "Hinting at Marcia's hostility before drinks."
+    },
+    {
+      "q": "How would I know what team I supported all my fucking life?",
+      "by": "Logan",
+      "to": "Roman and Eduard",
+      "ctx": "Receiving Hearts as a gift."
+    },
+    {
+      "q": "Some people say that I'm wedded to my work. Just ask any of my wives.",
+      "by": "Logan",
+      "to": "the party guests",
+      "ctx": "His speech before naming Rhea as CEO."
+    }
+  ],
+  "oddities": [
+    {
+      "t": "A new play's set is filled with construction sand when it was supposed to be desert sand.",
+      "ev": "It's construction sand, and it's supposed to be desert sand."
+    },
+    {
+      "t": "A man complains that the mites he picked up from a stage set are being bitten by Scottish midges.",
+      "ev": "My sand mites are getting bitten by midges."
+    },
+    {
+      "t": "Two heirs buy a football club as a present for a man who supports a different club.",
+      "ev": "We bought the Hearts."
+    },
+    {
+      "t": "A wife greets her husband's new colleague by asking whether she is regularly tested for sexually transmitted diseases.",
+      "ev": "Are you regularly tested for sexually transmitted diseases?"
+    },
+    {
+      "t": "A media billionaire is robocalled about the shareholder vote on his own company.",
+      "ev": "Hello, valued shareholder, you will soon have a critical"
+    },
+    {
+      "t": "As a boy, a future media mogul had his birdwatching log audited by his brother, who crossed out the sightings he didn't believe.",
+      "ev": "scrub out the ones he didn't believe I'd seen"
+    },
+    {
+      "t": "A grandfather offers Greenpeace about 250 million dollars of his grandson's inheritance.",
+      "ev": "I'm sure Greenpeace would be very much obliged"
+    },
+    {
+      "t": "A son reckons one tribute-video session has doubled the number of times he has ever told his father he loves him.",
+      "ev": "I think that doubles my lifetime count."
+    },
+    {
+      "t": "A slur on a protester's sign is defended as roughly equivalent to 'buddy'.",
+      "ev": "It's like calling someone a buddy."
+    },
+    {
+      "t": "A whistleblower refuses 20 million dollars and turns out to have no number at all.",
+      "ev": "Apparently, this is no number."
+    },
+    {
+      "t": "An actress flown in by private jet is put on the first flight home the same night.",
+      "ev": "can we get Jennifer on the first flight outta here?"
+    },
+    {
+      "t": "A son thanks the organiser of his father's anniversary party for planning a wonderful funeral.",
+      "ev": "Shout out to Rhea for planning a wonderful funeral."
+    }
+  ],
+  "poorly": [
+    {
+      "text": "A play in previews loses an actress to a private jet; a front-row complaint about possible mites in the stage sand is referred to the supplier.",
+      "why": "Play in previews = Willa's Sands, whose first preview opens the episode; loses an actress to a private jet = Kendall has Jennifer flown to Dundee, costing the show two nights; front-row complaint about mites = Greg, who 'had great seats', suspects sand mites; referred to the supplier = Connor: 'You'll have to talk to the sand supplier, like everyone else.'",
+      "target": "episode"
+    },
+    {
+      "text": "Two heirs buy a Scottish football club as an anniversary present for a man who supports a different Scottish football club.",
+      "why": "Two heirs = Roman and Eduard, son of the Azeri investor; buy a Scottish football club = 'We bought the Hearts'; anniversary present = for Logan's 50 years in business; supports a different club = 'I'm Hibs.'",
+      "target": "episode"
+    },
+    {
+      "text": "Woman planning a surprise party for her boss toasts his dead sister on the advice of his son, who was acting for his daughter.",
+      "why": "Woman planning a surprise party = Rhea, who turned the Dundee dinner into a 'Logan-athon'; toasts his dead sister = 'And his sister Rose'; advice of his son = Kendall suggests mentioning Rose; acting for his daughter = Shiv's plan, 'Let's try Rose out on her.'",
+      "target": "episode"
+    },
+    {
+      "text": "Elderly man threatens to leave a grandson's 250-million-dollar inheritance to an environmental charity; the grandson discusses it with his employer in a bathroom.",
+      "why": "Elderly man = Ewan; 250-million-dollar inheritance = 'Around 250 mil'; environmental charity = Greenpeace; grandson = Greg; employer in a bathroom = Greg corners Logan at the venue toilets ('Uncle Logs') to discuss a 'Grexit', and Logan answers 'Uncle Fun or Grandpa Grumps.'",
+      "target": "episode"
+    }
+  ]
+}

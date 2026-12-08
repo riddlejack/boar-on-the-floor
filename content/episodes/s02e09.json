@@ -1,0 +1,976 @@
+{
+  "ep": "s02e09",
+  "title": "DC",
+  "body": {"start": 20, "end": 1003},
+  "facts": [
+    {
+      "id": "s02e09-f01",
+      "scene": "Cold open: the Weissel interview",
+      "cat": "name",
+      "niche": 4,
+      "plain": "Who conducts the exclusive TV interview with James Weissel?",
+      "oblique": "Which television host gets the exclusive with the spooked cruise-division accountant?",
+      "cryptic": "In the episode after \"Dundee\", a former cruise accountant blows the whistle in an exclusive television interview. Who is the host?",
+      "answers": [{"a": "Susan Vardy", "alt": ["Vardy", "Susan"]}],
+      "grade": "exact",
+      "note": "\"Good evening. I'm Susan Vardy, and in focus tonight...\" The Roys and their executives watch it together and heckle throughout.",
+      "ev": "I'm Susan Vardy, and in focus tonight"
+    },
+    {
+      "id": "s02e09-f02",
+      "scene": "Cold open: the Weissel interview",
+      "cat": "org",
+      "niche": 4,
+      "plain": "What is the name of the Waystar cruise line at the centre of Weissel's allegations?",
+      "oblique": "What is the cruise brand the whistleblower says was for decades 'a cesspool of mismanagement'?",
+      "cryptic": "A television host introduces a whistleblower's former employer as America's second-largest cruise line operator. What is it called?",
+      "answers": [{"a": "Brightstar", "alt": ["Brightstar Cruises", "Bright Star"]}],
+      "grade": "exact",
+      "note": "Susan Vardy calls it \"America's second-largest cruise line operator\". The hearing is formally on \"corporate abuses in the Brightstar cruise lines\".",
+      "ev": "inside Brightstar, America's second-largest cruise line operator"
+    },
+    {
+      "id": "s02e09-f03",
+      "scene": "Cold open: the Weissel interview",
+      "cat": "name",
+      "niche": 3,
+      "plain": "What is the real name of the cruise boss everyone called Mo?",
+      "oblique": "What is the full name of the man in charge of the cruise line, whose nickname turns out to be a grim pun?",
+      "cryptic": "In the episode after \"Dundee\", a whistleblower names the man in charge of the cruise line, and the room watching shouts 'Who could forget our Mo?' What is the man's real name?",
+      "answers": [{"a": "Lester McClintock", "alt": ["McClintock", "Lester"]}],
+      "grade": "exact",
+      "note": "The room responds \"Uncle Mo\" and \"Mo McClintock\". At the hearing Gil Eavis spells the joke out: \"Mo Lester. Molester.\"",
+      "ev": "the man in charge, Lester McClintock"
+    },
+    {
+      "id": "s02e09-f04",
+      "scene": "Cold open: the Weissel interview",
+      "cat": "line",
+      "niche": 4,
+      "plain": "As Susan Vardy lists the crimes Weissel alleges, what two-word chant goes up from the room watching?",
+      "oblique": "As the TV host lists the crimes the cruise accountant alleges, the executives watching start a two-word chant about his motive. What is it?",
+      "cryptic": "Watching a whistleblower on television, a roomful of executives cries 'Cha-ching' and then chants two words about what he's really after. What?",
+      "answers": [{"a": "Book deal", "alt": ["book deal, book deal", "a book deal"]}],
+      "grade": "exact",
+      "note": "Logan's talking points later say Weissel \"spies a book deal\", and Shiv offers Kira a book deal too.",
+      "ev": "Book deal, book deal!"
+    },
+    {
+      "id": "s02e09-f05",
+      "scene": "Cold open: the Weissel interview",
+      "cat": "line",
+      "niche": 3,
+      "plain": "In the shadow logs, what does the incident code NRPI stand for?",
+      "oblique": "In the cruise division's secret incident records, what does the recurring four-letter code stand for?",
+      "cryptic": "A whistleblower explains a four-letter code in secret cruise records, used when the victim was a sex worker or a migrant worker at a foreign port. What does it stand for?",
+      "answers": [{"a": "No Real Person Involved", "alt": ["no real person involved", "no real person"]}],
+      "grade": "exact",
+      "note": "It meant \"not involving a guest or a permanent member of staff\". Kira later quotes it about a woman who went overboard and was never searched for.",
+      "ev": "Incident: No Real Person Involved."
+    },
+    {
+      "id": "s02e09-f06",
+      "scene": "Cold open: the Weissel interview",
+      "cat": "number",
+      "niche": 5,
+      "plain": "Logan decides Sandy must be backing Weissel, with his buddy and how many shell companies?",
+      "oblique": "The patriarch decides his old rival is funding the whistleblower, with his buddy and how many shell companies?",
+      "cryptic": "Refusing to watch a whistleblower's interview, a patriarch decides an old rival is behind it, 'with his buddy' and a precise number of shell companies. How many?",
+      "answers": [{"a": "Six", "alt": ["6"]}],
+      "grade": "exact",
+      "note": "Asked whether they should watch so they can respond: \"I've got 50 fucking people paid to watch this shit.\"",
+      "ev": "his six fucking shell companies"
+    },
+    {
+      "id": "s02e09-f07",
+      "scene": "The war room after the interview",
+      "cat": "insult",
+      "niche": 4,
+      "plain": "Laying out the line the company will take, what does Logan call Weissel as he brands him a bad apple?",
+      "oblique": "Deciding to throw the cruise boss overboard, the patriarch brands the TV whistleblower a bad apple too, under what nickname?",
+      "cryptic": "A patriarch decides to throw a predator overboard and brand two men 'bad apples': the predator and a whistleblower, whom he calls by a disparaging nickname. What nickname?",
+      "answers": [{"a": "Jim Weasel", "alt": ["Weasel", "the weasel"]}],
+      "grade": "exact",
+      "note": "\"So we throw Mo overboard. Mo, bad apple. Jim Weasel, bad apple. Spies a book deal.\" The captions don't label the speaker; context makes it Logan, who then decides \"we give up Bill\".",
+      "ev": "Jim Weasel, bad apple."
+    },
+    {
+      "id": "s02e09-f08",
+      "scene": "Greg turns down the inheritance",
+      "cat": "number",
+      "niche": 4,
+      "plain": "Having turned down a quarter of a billion dollars, Greg says his mom told him his grandfather will leave him how much anyway?",
+      "oblique": "Having refused his grandfather's quarter-billion, Greg consoles himself that his mother says he'll still get how much?",
+      "cryptic": "A young man who has just turned down a quarter of a billion dollars says his mother assures him he'll still inherit a smaller sum. How much?",
+      "answers": [{"a": "$5 million", "alt": ["5 million", "five million", "5m", "$5m", "five"]}],
+      "grade": "exact",
+      "note": "\"So I'm golden, baby.\" Connor disagrees: \"You can't do anything with five, Greg. Five's a nightmare.\"",
+      "ev": "he'll leave me five million anyway"
+    },
+    {
+      "id": "s02e09-f09",
+      "scene": "Greg turns down the inheritance",
+      "cat": "line",
+      "niche": 5,
+      "plain": "Connor warns Greg that five million will drive him what, 'my fine feathered friend'?",
+      "oblique": "Explaining why five million is a nightmare, the eldest Roy son says it will drive his cousin something, in Spanish. What?",
+      "cryptic": "A would-be president warns a younger relative that five million is a nightmare which will drive him something in Spanish, 'my fine feathered friend'. What?",
+      "answers": [{"a": "Un poco loco", "alt": ["poco loco"]}],
+      "grade": "exact",
+      "note": "\"Can't retire, not worth it to work.\" Then the comparisons: poorest rich person in America, world's tallest dwarf, weakest strongman at the circus.",
+      "ev": "Five will drive you un poco loco"
+    },
+    {
+      "id": "s02e09-f10",
+      "scene": "The war room: hearings announced",
+      "cat": "name",
+      "niche": 4,
+      "plain": "Shiv reports that either Gil or which other senator is going to call for hearings?",
+      "oblique": "Shiv learns that either her old candidate or another Democratic senator will call for hearings. Name the other senator.",
+      "cryptic": "In the episode after \"Dundee\", a daughter reports that one of two senators will call for hearings; she used to work for one of them. Name the other.",
+      "answers": [{"a": "Gilliard", "alt": ["Senator Gilliard", "Katherine Gilliard"]}],
+      "grade": "exact",
+      "note": "\"Senate Commerce. Probably House, too.\" Later Hugo learns the committee found its surprise witness through Senator Gilliard, \"who you know, right, Rhea?\"",
+      "ev": "Either Gil or Gilliard are going to call for hearings."
+    },
+    {
+      "id": "s02e09-f11",
+      "scene": "The war room: hearings announced",
+      "cat": "culture",
+      "niche": 4,
+      "plain": "When Senate hearings are confirmed, someone riffs on a Frank Capra title: which 'Mr.' is going to Washington?",
+      "oblique": "News of Senate hearings prompts a parody of a 1939 film about an idealist on Capitol Hill. Which Mister is going to Washington?",
+      "cryptic": "Learning of Senate hearings, someone in the war room adapts a 1939 Capra title. Which 'Mr.' is going to Washington?",
+      "answers": [{"a": "Mr. Fuck", "alt": ["Mr Fuck", "Fuck"]}],
+      "grade": "exact",
+      "note": "Just before, the same voice calls the hearing \"the great national latrine. See who wants to take a public dump.\" Logan responds by screaming \"No! I can't have this now!\"",
+      "ev": "Mr. Fuck is going to Washington."
+    },
+    {
+      "id": "s02e09-f12",
+      "scene": "The war room: who testifies",
+      "cat": "deed",
+      "niche": 3,
+      "plain": "Hugo and Karolina suggest that two people testify instead of Logan. Who?",
+      "oblique": "Logan's comms team propose that the general counsel and the man who ran parks and cruises take the stand. Name them.",
+      "cryptic": "When the senators want the patriarch, his PR people propose two others: one 'very compelling' because she knows where the buck stops, one who 'got quite heavy play' in the TV interview. Name both.",
+      "answers": [{"a": "Gerri", "alt": ["Gerri Kellman", "Kellman"]}, {"a": "Tom", "alt": ["Tom Wambsgans", "Wambsgans"]}],
+      "grade": "exact",
+      "note": "Gerri: \"You want to explain your thinking, Hugo?... you're positing in my direction.\" Logan does testify later, with Kendall.",
+      "ev": "We suggest Gerri and Tom?"
+    },
+    {
+      "id": "s02e09-f13",
+      "scene": "The war room: who testifies",
+      "cat": "line",
+      "niche": 4,
+      "plain": "Frank says they're unusually subject to the vicissitudes of public opinion. How does Roman translate that?",
+      "oblique": "Logan's veteran lieutenant frets about 'the vicissitudes of public opinion' with the shareholder meeting two and a half weeks off. What does the youngest son say he means?",
+      "cryptic": "A veteran executive frets about 'the vicissitudes of public opinion', and a son offers a two-word translation. What is it?",
+      "answers": [{"a": "We're fucked", "alt": ["we are fucked"]}],
+      "grade": "exact",
+      "note": "\"Uh I can translate. That's Frank for 'We're fucked.'\" It follows his \"Fuck Congress, Roman? Yes, Shiv. Fuck Congress.\"",
+      "ev": "That's Frank for \"We're fucked."
+    },
+    {
+      "id": "s02e09-f14",
+      "scene": "Logan sends Roman east",
+      "cat": "line",
+      "niche": 5,
+      "plain": "Sending Roman after Central Asian sovereign wealth money, how does Logan describe it — 'no strings, fuckable' what?",
+      "oblique": "Sending his youngest son to chase sovereign wealth money, the patriarch calls it a 'lifeline' and 'no strings, fuckable' what?",
+      "cryptic": "A father sends his son to chase Central Asian money, describing it with an investor's term for cash ready to deploy, prefixed by 'fuckable'. What term?",
+      "answers": [{"a": "Dry powder", "alt": ["fuckable dry powder"]}],
+      "grade": "exact",
+      "note": "\"Time out from the responsibilities of being a public company. That's a fucking lifeline.\" He tells Roman to take Laird and Karl for the details.",
+      "ev": "no strings, fuckable dry powder"
+    },
+    {
+      "id": "s02e09-f15",
+      "scene": "Logan sends Roman east",
+      "cat": "insult",
+      "niche": 4,
+      "plain": "When Roman doubts he can land the sovereign wealth deal, Logan says he may act the what, but people like him?",
+      "oblique": "When his youngest son hedges like 'a fireman in a movie', the patriarch tells him he may act a certain kind of idiot, but people like him. What kind?",
+      "cryptic": "A father tells his doubtful son he can land a deal: he may act like a certain kind of idiot, but people like him. What kind?",
+      "answers": [{"a": "Fucknuckle", "alt": ["the fucknuckle", "a fucknuckle"]}],
+      "grade": "exact",
+      "note": "Logan: \"Getting your dick in there is easy. Getting them into bed, that's hard.\" Roman: \"For some.\" On the way out Roman asks whether Logan has someone to speak to.",
+      "ev": "You act the fucknuckle, but you know, people like you."
+    },
+    {
+      "id": "s02e09-f16",
+      "scene": "Rhea and Logan after the interview",
+      "cat": "line",
+      "niche": 4,
+      "plain": "After the Weissel interview, what does Rhea tell Logan she worries she's agreed to be CEO of?",
+      "oblique": "After the whistleblower's interview, Logan's chosen successor says she worries she has agreed to run what?",
+      "cryptic": "An incoming chief executive worries she has agreed to run a vessel she describes in four colourful words. What?",
+      "answers": [{"a": "A dumpster fire pirate death ship", "alt": ["dumpster fire pirate death ship", "a pirate death ship", "pirate death ship"]}],
+      "grade": "exact",
+      "note": "Logan: \"Not worried.\" Roman passes on his way out: \"Off to Asia to get ten billion. Don't wait up, bye!\"",
+      "ev": "CEO of a dumpster fire pirate death ship"
+    },
+    {
+      "id": "s02e09-f17",
+      "scene": "Rhea and Logan after the interview",
+      "cat": "object",
+      "niche": 4,
+      "plain": "Rhea complains that Logan is using her as protection. What does she say she feels like?",
+      "oblique": "The incoming CEO complains that Logan has put her in front of the scandal to shield him. What does she call herself?",
+      "cryptic": "A successor complains that her boss is using her as protection, comparing herself to a contraceptive. Which formal word does she use?",
+      "answers": [{"a": "His prophylactic", "alt": ["prophylactic", "a prophylactic", "a rubber", "rubber", "condom"]}],
+      "grade": "exact",
+      "note": "\"A rubber you've slipped on so I can protect you.\" Logan's answer: \"Rhea, that was not the idea.\"",
+      "ev": "I feel like I'm your prophylactic."
+    },
+    {
+      "id": "s02e09-f18",
+      "scene": "Rhea and Logan after the interview",
+      "cat": "culture",
+      "niche": 4,
+      "plain": "Rhea compares herself to a new bride who might find a corpse in the freezer. Which fairy-tale husband does she name?",
+      "oblique": "Logan's successor compares herself to a new bride putting out flowers in a bachelor's apartment who might find a corpse in the freezer. Which fairy-tale husband does she invoke?",
+      "cryptic": "A woman hired to run a scandal-hit company likens herself to a new bride rearranging a bachelor's flat who might find a corpse in the freezer. Which fairy-tale husband does she name?",
+      "answers": [{"a": "Bluebeard", "alt": ["Blue Beard"]}],
+      "grade": "exact",
+      "note": "Logan calls her \"a new broom\" and insists the cruise abuser was \"a rogue sicko\". She then tells staff it's \"C-SPAN filler\" and leaves with \"Toodle-pip!\"",
+      "ev": "corpse in the freezer, you know, Bluebeard?"
+    },
+    {
+      "id": "s02e09-f19",
+      "scene": "Roman and Eduard",
+      "cat": "place",
+      "niche": 4,
+      "plain": "Eduard invites Roman and his 'bum-boys' to pitch at an Azeri investment conference in which Turkish city?",
+      "oblique": "The Azeri heir invites the youngest son and his colleagues to pitch the take-private deal to his father at a conference in which Turkish city?",
+      "cryptic": "In the episode after \"Dundee\", a son is invited to pitch a take-private deal to an investor and his father at a conference in Turkey. Which city?",
+      "answers": [{"a": "Bursa", "alt": []}],
+      "grade": "exact",
+      "note": "\"Could you and your, uh your bum-boys here come to Turkey, like, tomorrow?\" Roman: \"I'll pitch the fuck out of it.\"",
+      "ev": "Azeri investment conference in Bursa."
+    },
+    {
+      "id": "s02e09-f20",
+      "scene": "Hearts training session",
+      "cat": "name",
+      "niche": 5,
+      "plain": "At the Hearts training session, which player gets a 'Nice!' from the sideline before the owners speak?",
+      "oblique": "At a training session for the football club the youngest son now part-owns, which player is praised by name from the sideline?",
+      "cryptic": "A Scottish football training session ends with an American co-owner's pep talk. Which player is praised by name just before it?",
+      "answers": [{"a": "Paddy", "alt": []}],
+      "grade": "exact",
+      "note": "The coach then warns the squad to \"watch that press doesn't leave you exposed on the turnover\" before handing over: \"Rome?\"",
+      "ev": "Nice, Paddy! Nice!"
+    },
+    {
+      "id": "s02e09-f21",
+      "scene": "Hearts training session",
+      "cat": "line",
+      "niche": 4,
+      "plain": "How does Roman end his pep talk to the Hearts squad?",
+      "oblique": "How does the youngest son end his team talk to the squad of the football club he co-owns?",
+      "cryptic": "A new co-owner tells a professional squad that a team can't physically be beaten, then sends them off with an exhortation. What does he say?",
+      "answers": [{"a": "Go, you lovely bastards", "alt": ["go you lovely bastards", "you lovely bastards", "lovely bastards"]}],
+      "grade": "exact",
+      "note": "Asked afterwards about the line, he says: \"I don't fucking know. What the fuck am I supposed to say?\" Karl: \"I have no idea.\"",
+      "ev": "go, you lovely bastards."
+    },
+    {
+      "id": "s02e09-f22",
+      "scene": "Roman on the phone to Shiv",
+      "cat": "insult",
+      "niche": 5,
+      "plain": "Roman describes his delegation to Turkey as a dipshit, a sex pest and what?",
+      "oblique": "Asked how his trip is going, the youngest son describes himself and his colleagues as a dipshit, a sex pest and what, on a Central Asian vacation?",
+      "cryptic": "A son describes his delegation to a Central Asian deal as a dipshit, a sex pest and a nursery-rhyme aristocrat. Which one, exactly?",
+      "answers": [{"a": "A Grand Old Duke of Dork", "alt": ["Grand Old Duke of Dork", "Duke of Dork"]}],
+      "grade": "exact",
+      "note": "Just before, Laird has offered \"20 of my best minutes on Turko-Azerbaijani relations\".",
+      "ev": "a Grand Old Duke of Dork on a Central Asian vacation"
+    },
+    {
+      "id": "s02e09-f23",
+      "scene": "Roman on the phone to Shiv",
+      "cat": "culture",
+      "niche": 4,
+      "plain": "Shiv asks Roman how he's getting on selling what for magic beans?",
+      "oblique": "Phoning her brother in Turkey, Shiv asks how the fairy-tale trade is going. What is he selling for magic beans?",
+      "cryptic": "A sister phones her brother abroad and asks how his fairy-tale transaction is going. What is he trading for magic beans?",
+      "answers": [{"a": "The family cow", "alt": ["family cow", "the cow", "cow"]}],
+      "grade": "exact",
+      "note": "She has just told him they got the committee to take Gerri and Tom first, then Logan with Kendall.",
+      "ev": "How's selling the family cow for magic beans?"
+    },
+    {
+      "id": "s02e09-f24",
+      "scene": "Washington: Bill turns up",
+      "cat": "culture",
+      "niche": 4,
+      "plain": "Turning up to support the team at the hearing, Bill says he's still one of them, just as which basketball player is still a Laker?",
+      "oblique": "The former head of parks and cruises, about to be scapegoated, drops in to support his old colleagues, comparing himself to which retired Laker?",
+      "cryptic": "A man his old colleagues have just agreed to sacrifice turns up in Washington to cheer them on, likening himself to a retired basketball great who's still part of the team. Which one?",
+      "answers": [{"a": "Magic Johnson", "alt": ["Magic"]}],
+      "grade": "exact",
+      "note": "\"Ah, I live in Maryland. Just thought I'd come in, support the old gang.\" Tom, earlier: \"Gerri, if we're gonna kill Bill, I don't want to see Bill.\"",
+      "ev": "Magic Johnson's still a Laker"
+    },
+    {
+      "id": "s02e09-f25",
+      "scene": "Washington: hearing prep",
+      "cat": "line",
+      "niche": 4,
+      "plain": "In the prep room, someone parodies the McCarthy question: are you now, or have you ever been, a member of which party?",
+      "oblique": "Before the Senate hearing, someone does an impression of a McCarthy-era inquisitor. Membership of which party is the question?",
+      "cryptic": "Before a Senate hearing, someone does a McCarthy-era impression, asking whether one is now or has ever been a member of a certain party. Which party?",
+      "answers": [{"a": "The Cruise Dirty Sex Fuck Cover-up Party", "alt": ["Cruise Dirty Sex Fuck Cover-up Party"]}],
+      "grade": "open",
+      "note": "Rhea is on a video link. Gerri tells Tom he is \"murder-boarded to death\" and asks him to stop angsting.",
+      "ev": "Cruise Dirty Sex Fuck Cover-up Party"
+    },
+    {
+      "id": "s02e09-f26",
+      "scene": "Washington: hearing prep",
+      "cat": "line",
+      "niche": 4,
+      "plain": "Hugo reminds Tom and Gerri that the hearing is not a courthouse. What is it?",
+      "oblique": "Logan's PR man tells the two first witnesses that the hearing is not a courthouse. What is it, he says?",
+      "cryptic": "A PR man tells two witnesses to filibuster and 'eat those dangerous fucking minutes', because the hearing room is not a courthouse. What is it?",
+      "answers": [{"a": "A stage", "alt": ["stage"]}],
+      "grade": "exact",
+      "note": "\"Every minute you're speaking, you're stealing from them and their horseshit.\" Greg's contribution: \"maybe just try to enjoy it?\"",
+      "ev": "It is not a courthouse. It is a stage."
+    },
+    {
+      "id": "s02e09-f27",
+      "scene": "Turkey: the pitch is interrupted",
+      "cat": "name",
+      "niche": 3,
+      "plain": "What is the name of Roman's security man, who walks out just before armed men escort the Americans away?",
+      "oblique": "Which member of the youngest son's entourage disappears just before armed men take the delegation to a 'party'?",
+      "cryptic": "A take-private pitch in Turkey is interrupted by a man with a gun under his vest, and the American delegation's bodyguard walks out. What is the bodyguard's name?",
+      "answers": [{"a": "Dave", "alt": []}],
+      "grade": "exact",
+      "note": "\"Can I ask where Dave went?\" \"Dave's not coming.\" Eduard: \"There's a concern about Dave.\" Roman's phone is taken under \"protocol\".",
+      "ev": "Dave just walked out."
+    },
+    {
+      "id": "s02e09-f28",
+      "scene": "Washington: Gil Eavis questions Tom",
+      "cat": "number",
+      "niche": 5,
+      "plain": "Eavis cites item 34: a run of boxes of cruise records, full back in August, now empty. Which box numbers?",
+      "oblique": "The senator questioning the ATN chief cites item 34: a numbered run of boxes, full in August, empty when subpoenaed. Which numbers?",
+      "cryptic": "A senator tells a witness that boxes of cruise records, full in August, were signed out and emptied before a subpoena. Give the first and last box numbers.",
+      "answers": [{"a": "2918", "alt": []}, {"a": "3125", "alt": []}],
+      "grade": "exact",
+      "note": "\"Boxes 2918 to boxes 3125 are now empty.\" The ledger, packet 15B, shows they were signed out by a Gregory Hirsch.",
+      "ev": "boxes 2918 to boxes 3125 are now empty"
+    },
+    {
+      "id": "s02e09-f29",
+      "scene": "Washington: Gil Eavis questions Tom",
+      "cat": "line",
+      "niche": 3,
+      "plain": "What is the subject line of the email Tom sent Greg 67 times in one evening?",
+      "oblique": "A senator reads out the subject line of an email the head of ATN sent his junior colleague dozens of times in one night. What is it?",
+      "cryptic": "A senator establishes that a witness sent a junior colleague the same breakfast-themed pun all night, except between 3 and 5 a.m. on March 12th. What was the pun?",
+      "answers": [{"a": "You Can't Make a Tomlette Without Breaking Some Greggs", "alt": ["you can't make a tomlette without breaking some greggs", "Tomlette", "Tomlette without breaking some Greggs"]}],
+      "grade": "exact",
+      "note": "The only two-hour gap was 3:00 to 5:00 a.m. on March 12th. Tom: \"I guess it was a joke.\"",
+      "ev": "You Can't Make a Tomlette Without Breaking Some Greggs"
+    },
+    {
+      "id": "s02e09-f30",
+      "scene": "Washington: Gil Eavis questions Tom",
+      "cat": "line",
+      "niche": 3,
+      "plain": "Eavis asks Tom whether 'human furniture' or which other term means anything to him?",
+      "oblique": "The senator asks the ATN chief whether two terms mean anything to him. One is 'human furniture'. What is the other?",
+      "cryptic": "A senator asks a media executive whether he has ever used another person as furniture, offering two terms. One is 'human furniture'. What's the other?",
+      "answers": [{"a": "Footstooling", "alt": ["footstool", "foot-stooling"]}],
+      "grade": "exact",
+      "note": "Tom: \"Senator, I use a variety of, um, target-oriented, um, incentives to enhance optimal performance.\" Eavis yields the balance of his time.",
+      "ev": "\"human furniture\" or \"footstooling\""
+    },
+    {
+      "id": "s02e09-f31",
+      "scene": "Turkey: the hotel",
+      "cat": "line",
+      "niche": 4,
+      "plain": "Held in the hotel, Roman starts a game of I spy with 'something that begins with H'. What is Laird's answer?",
+      "oblique": "Confined in a Turkish hotel, the youngest son starts a game of I spy. What one-word answer ends it?",
+      "cryptic": "Detained in a hotel, a group of American businessmen play a game that lasts about 30 seconds: something beginning with H. What's the answer?",
+      "answers": [{"a": "Hostages", "alt": ["hostage"]}],
+      "grade": "exact",
+      "note": "Roman: \"You are smart, aren't you? Well, that game didn't take us too far. That was like 30 seconds.\" Next: marry, fuck, kill.",
+      "ev": "begins with H. - LAIRD: Hostages."
+    },
+    {
+      "id": "s02e09-f32",
+      "scene": "Turkey: the hotel",
+      "cat": "name",
+      "niche": 5,
+      "plain": "Playing marry, fuck, kill with the executive floor, Laird would kill Ray and marry Gerri. Whom would he fuck?",
+      "oblique": "Playing marry, fuck, kill with the executive floor while held at a Turkish hotel, the leverage specialist chooses to kill one colleague and marry the general counsel. Whom would he fuck?",
+      "cryptic": "Held in a hotel, an American leverage specialist plays marry, fuck, kill with his company's executive floor and chooses to marry the general counsel. Whom would he fuck?",
+      "answers": [{"a": "Elsa", "alt": []}],
+      "grade": "exact",
+      "note": "\"I'd kill Ray.\" \"Of course.\" Roman is appalled by the marriage choice: \"You sick fuck.\" Karl passes: \"I am, um, currently having a panic attack.\"",
+      "ev": "- Of course. - Fuck Elsa."
+    },
+    {
+      "id": "s02e09-f33",
+      "scene": "Turkey: the hotel",
+      "cat": "deed",
+      "niche": 5,
+      "plain": "Eduard explains the hotel raid: it's anti-corruption but a bit of a power grab, requested of his president by which relative?",
+      "oblique": "The Azeri heir explains that the armed men are there because a relative of his president asked for closer control of key assets. Which relative?",
+      "cryptic": "An heir explains that an 'anti-corruption' raid on a hotel full of investors is really a power grab requested by a particular relative of his president. Which relative?",
+      "answers": [{"a": "The president's son-in-law", "alt": ["son-in-law", "his son-in-law", "the president's daughter's husband", "daughter's husband"]}],
+      "grade": "exact",
+      "note": "\"Some Turkish acquiescence, but it's all in play.\" With Zeynal there, there is still interest in the deal. Roman: \"Are they going to shoot us at any point?\"",
+      "ev": "my president's daughter's husband"
+    },
+    {
+      "id": "s02e09-f34",
+      "scene": "Washington: the recess",
+      "cat": "insult",
+      "niche": 4,
+      "plain": "During the recess, Tom complains he's the patsy and the meat in the sandwich. What does he call Gerri?",
+      "oblique": "After his grilling, the ATN chief complains that he was the patsy while his fellow witness got off lightly. What does he call her?",
+      "cryptic": "After a bruising session in Washington, a witness complains he's the meat in the sandwich, while his fellow witness is, he says, a 2003 film title. Which one?",
+      "answers": [{"a": "The bulletproof monk", "alt": ["bulletproof monk", "a bulletproof monk"]}],
+      "grade": "exact",
+      "note": "\"Kendall and Logan in reserve. I'm the meat in the fucking sandwich.\" Moments later Greg wails about going \"to jail forever\" and Tom drags him outside.",
+      "ev": "Gerri is the bulletproof monk."
+    },
+    {
+      "id": "s02e09-f35",
+      "scene": "Shiv meets Nate",
+      "cat": "food",
+      "niche": 4,
+      "plain": "Nate needles Shiv that The Atlantic has just called her husband 'a smirking block of' what?",
+      "oblique": "Gil Eavis's strategist needles Shiv that a magazine has just described her husband as a smirking block of what?",
+      "cryptic": "A political strategist tells a former colleague that a magazine has just described her husband as a smirking block of a kind of cheese. Which, precisely?",
+      "answers": [{"a": "Domestic feta", "alt": ["feta"]}],
+      "grade": "exact",
+      "note": "It's The Atlantic. Shiv had just said she'd hate for Gil's side to \"make fools of yourselves\". The captions don't name Nate; it's clear from context.",
+      "ev": "\"A smirking block of domestic feta\""
+    },
+    {
+      "id": "s02e09-f36",
+      "scene": "Shiv meets Nate",
+      "cat": "insult",
+      "niche": 4,
+      "plain": "Offering dirt on Weissel, Shiv says he's not exactly Snow White. What is he?",
+      "oblique": "Trying to dirty the whistleblower to Gil's strategist, Shiv cites custody, substances and prostitutes, and says he's not Snow White but what?",
+      "cryptic": "A daughter offers a political strategist dirt on a whistleblower (custody, substances, prostitutes) and sums him up with a twist on a Disney princess. What?",
+      "answers": [{"a": "Blow White", "alt": ["your Blow White"]}],
+      "grade": "exact",
+      "note": "\"Lost joint custody of his kids, substance abuse issues, done for soliciting prostitutes.\" Nate isn't interested: they have something that \"rhymes very precisely with 'You're fucked'\".",
+      "ev": "he's your Blow White."
+    },
+    {
+      "id": "s02e09-f37",
+      "scene": "Washington: the surprise witness",
+      "cat": "deed",
+      "niche": 4,
+      "plain": "What was Kira's job under Lester McClintock?",
+      "oblique": "What role did the committee's surprise witness hold under the cruise division's predator?",
+      "cryptic": "A committee's secret witness, who knows several victims and feels personally responsible, used to work for a predator in which job?",
+      "answers": [{"a": "Entertainment manager", "alt": ["ex-entertainment manager", "entertainment"]}],
+      "grade": "exact",
+      "note": "Shiv: \"They're prepping her. If she comes out, and the NDAs domino... I think that's it.\" Rhea: \"We got an incoming bogey.\"",
+      "ev": "ex-entertainment manager, Kira someone?"
+    },
+    {
+      "id": "s02e09-f38",
+      "scene": "Washington: prepping Logan",
+      "cat": "food",
+      "niche": 4,
+      "plain": "When Logan refuses to answer whether he witnessed or took part in assaults, someone suggests his low blood sugar needs a chocolate suppository. Which chocolate bar?",
+      "oblique": "The patriarch refuses to dignify the 'super-direct' question in prep; someone diagnoses low blood sugar and proposes a chocolate bar, administered rectally. Which bar?",
+      "cryptic": "A patriarch refuses to say whether he witnessed or took part in assaults; someone diagnoses low blood sugar and proposes a chocolate bar administered rectally. Which bar?",
+      "answers": [{"a": "Snickers", "alt": ["a Snickers", "Snickers bar", "a Snickers bar"]}],
+      "grade": "exact",
+      "note": "Logan: \"You can both fuck off.\" The captions do not label who makes the suggestion.",
+      "ev": "slip a Snickers bar up there?"
+    },
+    {
+      "id": "s02e09-f39",
+      "scene": "Washington: Connor's admirer",
+      "cat": "line",
+      "niche": 4,
+      "plain": "What does Don Grundham call Connor's supporters?",
+      "oblique": "A man from the Institute for a Competitive America greets the eldest son outside the hearing. What does he call his fans?",
+      "cryptic": "A man from a free-market institute greets a would-be president outside a Senate hearing and coins a name for his supporters, which the candidate asks to use. What name?",
+      "answers": [{"a": "Con-heads", "alt": ["Conheads", "Con heads"]}],
+      "grade": "exact",
+      "note": "\"Keep fighting the good fight.\" Connor: \"That's fantastic. May I use that?\"",
+      "ev": "You got a lot of Con-heads out here"
+    },
+    {
+      "id": "s02e09-f40",
+      "scene": "Washington: Logan testifies",
+      "cat": "culture",
+      "niche": 3,
+      "plain": "Eavis opens his questioning of Logan with a quotation: 'Every institution is the shadow of a single man.' Whom is he quoting?",
+      "oblique": "The senator whose campaign Shiv once worked for opens by quoting an American essayist on institutions and single men. Which essayist?",
+      "cryptic": "A senator questioning a media patriarch quotes an American essayist: 'Every institution is the shadow of a single man.' Which essayist?",
+      "answers": [{"a": "Emerson", "alt": ["Ralph Waldo Emerson", "Waldo Emerson"]}],
+      "grade": "exact",
+      "note": "Logan: \"I'm certainly not gonna argue with Mr. Emerson.\" He later says that for state media \"you'd have to go to China or Russia\".",
+      "ev": "Emerson said, \"Every institution is the shadow"
+    },
+    {
+      "id": "s02e09-f41",
+      "scene": "Washington: Logan testifies",
+      "cat": "insult",
+      "niche": 4,
+      "plain": "After Logan's state-media comeback, what nickname for Gil is passed along, 'because he so rarely delivers'?",
+      "oblique": "Watching Logan land a blow on his Democratic questioner, someone in the gallery passes on a festive nickname for him 'because he so rarely delivers'. What?",
+      "cryptic": "A presidential hopeful on a Senate committee is mocked by the other side as a festive figure 'because he so rarely delivers'. What's the nickname?",
+      "answers": [{"a": "Meth-Head Santa", "alt": ["Methhead Santa", "Meth Head Santa"]}],
+      "grade": "exact",
+      "note": "It follows \"Ooh, snap! Snap on Gil!\" and \"Let's get the surrogates prepped with that line.\" Unlabelled in the captions.",
+      "ev": "They call Gil \"Meth-Head Santa\" because he so rarely delivers."
+    },
+    {
+      "id": "s02e09-f42",
+      "scene": "Washington: Kendall's speech",
+      "cat": "number",
+      "niche": 4,
+      "plain": "Kendall tells Eavis he has appeared on ATN how many times in the last four months?",
+      "oblique": "Turning the hearing on his questioner, the second son says the senator has appeared on the family's news channel how many times in four months?",
+      "cryptic": "A son defending his father accuses a senator of ideological hatred of a news channel on which that senator has appeared repeatedly in four months. How many times?",
+      "answers": [{"a": "14", "alt": ["fourteen"]}],
+      "grade": "exact",
+      "note": "\"So, I say go ahead. Hit us as hard as you can. We can take it.\" ATN later says he served the committee \"a healthy portion of reality pie\".",
+      "ev": "14 times in the last four months, Senator"
+    },
+    {
+      "id": "s02e09-f43",
+      "scene": "Washington: the friendly senator",
+      "cat": "name",
+      "niche": 4,
+      "plain": "Which senator tells Logan and Kendall that he has taken one of their cruises with his wife and found it delightful?",
+      "oblique": "After the grilling, which friendly senator offers the father and son 'a warm bath', saying he'd like to have a drink with them?",
+      "cryptic": "After a hostile grilling, a friendly senator tells a father and son he'd like to have a drink with them, and that a cruise he took with his wife was delightful. Name him.",
+      "answers": [{"a": "Roberts", "alt": ["Senator Roberts", "Ed Roberts", "Mr. Roberts"]}],
+      "grade": "exact",
+      "note": "The chair hands over with \"Ah, Mr. Roberts.\" Logan or Kendall mutters, \"A warm bath. I already feel better.\" The credits give him as Senator Ed Roberts.",
+      "ev": "Ah, Mr. Roberts."
+    },
+    {
+      "id": "s02e09-f44",
+      "scene": "Shiv visits Kira",
+      "cat": "name",
+      "niche": 5,
+      "plain": "Kira says she wants whose story told: the woman who went overboard with no rescue attempt because she was taken for a stowaway?",
+      "oblique": "The former cruise entertainment manager tells Shiv she wants the story of a woman who went overboard told. What is the woman's name?",
+      "cryptic": "A potential witness wants the story told of a woman who went overboard and wasn't searched for because she was assumed to be a stowaway. What was the woman's surname?",
+      "answers": [{"a": "Hewson", "alt": []}],
+      "grade": "exact",
+      "note": "Kira adds: \"No real person involved.\" Shiv's pitch includes \"Book deal. Interview appearances.\" and \"First line of your obituary. Last line.\"",
+      "ev": "I want the Hewson story to come out."
+    },
+    {
+      "id": "s02e09-f45",
+      "scene": "In the car to Kira's",
+      "cat": "line",
+      "niche": 4,
+      "plain": "On the way to see Kira, the job Logan has given Shiv and Rhea is summed up as soft skills and what?",
+      "oblique": "Driving to the victim's house, the two women Logan sent sum up their errand as soft skills and a hyphenated kind of shit-work. What kind?",
+      "cryptic": "Two women sent by their boss to see a victim sum up the errand as 'soft skills' and a hyphenated sort of shit-work. What sort?",
+      "answers": [{"a": "Lady-duty shit-work", "alt": ["lady-duty", "lady duty", "lady duty shit work"]}],
+      "grade": "exact",
+      "note": "Rhea then refuses to go in: \"Siobhan, you don't have to do this.\" Shiv: \"If she speaks and she's compelling then that's it for my family's company.\"",
+      "ev": "soft skills, lady-duty shit-work."
+    },
+    {
+      "id": "s02e09-f46",
+      "scene": "Washington: after the hearing",
+      "cat": "object",
+      "niche": 4,
+      "plain": "After the hearing, Bill muses that he should write a book. What does he say he's got?",
+      "oblique": "The former parks and cruises chief, about to be made the scapegoat, muses about writing a book. What does he say he has?",
+      "cryptic": "A former executive his employer plans to sacrifice says he could write a book, and has the raw material, but 'no time'. What raw material?",
+      "answers": [{"a": "The diaries", "alt": ["diaries", "his diaries"]}],
+      "grade": "exact",
+      "note": "\"So many memories, huh? I should write a book.\" Later Shiv warns: \"Bill's on maneuvers. He won't go quietly.\"",
+      "ev": "I've got the diaries."
+    },
+    {
+      "id": "s02e09-f47",
+      "scene": "Logan and Rhea",
+      "cat": "object",
+      "niche": 5,
+      "plain": "Rhea asks Logan whether he ever had an editor who put a hand up what?",
+      "oblique": "Pressing Logan about what went on in the old days, his successor asks if he ever had an editor who put a hand somewhere. Up what?",
+      "cryptic": "A chief executive designate asks her boss whether he ever had an editor who put a hand up a garment. Which garment?",
+      "answers": [{"a": "A sweater", "alt": ["sweater", "a jumper", "jumper"]}],
+      "grade": "exact",
+      "note": "Logan: \"Well, things were done differently in those days.\" She catches him lying about whether Lester McClintock was a close friend.",
+      "ev": "an editor who put a hand up a sweater?"
+    },
+    {
+      "id": "s02e09-f48",
+      "scene": "Logan and Rhea",
+      "cat": "insult",
+      "niche": 4,
+      "plain": "When Rhea says she's out, what does Logan call her?",
+      "oblique": "When his chosen successor says she no longer wants the job, what prissy name does the patriarch call her?",
+      "cryptic": "A patriarch tells his departing successor that she knew who he was all along, calling her by a prissy name. What?",
+      "answers": [{"a": "Little Miss Prim", "alt": ["Miss Prim"]}],
+      "grade": "exact",
+      "note": "Then: \"You're as fungible as fuck.\" Rhea: \"Fine. Then funge me. Go ahead. Try.\"",
+      "ev": "Little Miss Prim."
+    },
+    {
+      "id": "s02e09-f49",
+      "scene": "Logan watches ATN",
+      "cat": "food",
+      "niche": 5,
+      "plain": "The ATN anchor says Kendall served the self-satisfied hypocrites of the committee a healthy portion of what?",
+      "oblique": "The family's news network says the second son's takedown served the Senate committee a healthy portion of what?",
+      "cryptic": "A friendly news anchor says a witness delivered 'a takedown for the ages', serving the Senate a healthy portion of a dessert. Which?",
+      "answers": [{"a": "Reality pie", "alt": ["a healthy portion of reality pie"]}],
+      "grade": "exact",
+      "note": "The anchor adds that the Democrats \"made a fatal miscalculation\". Logan is told the shareholders are \"a little more fucking vegetarian\".",
+      "ev": "a healthy portion of reality pie"
+    },
+    {
+      "id": "s02e09-f50",
+      "scene": "Logan watches ATN",
+      "cat": "org",
+      "niche": 4,
+      "plain": "After Rhea quits, Logan says she can enjoy her 'lily-white, chicken-flesh conscience' working for what?",
+      "oblique": "After his chosen successor walks out, the patriarch predicts where she'll take her lily-white conscience. To what kind of company?",
+      "cryptic": "A patriarch dismisses his departed successor's 'lily-white, chicken-flesh conscience', predicting she'll take it to which kind of company?",
+      "answers": [{"a": "A phone company", "alt": ["phone company", "a fucking phone company", "a telephone company"]}],
+      "grade": "exact",
+      "note": "\"She can't hack the hate.\" Logan then rules Bill out: \"We need something big. Time for a blood sacrifice.\"",
+      "ev": "working for a fucking phone company"
+    }
+  ],
+  "lists": [
+    {
+      "id": "s02e09-l01",
+      "title": "Named on TV",
+      "prompt": "Name the five people James Weissel names in his TV interview, each greeted by the room watching with a jeer or a cheer.",
+      "oblique": "Name the five people the cruise-division whistleblower names on television.",
+      "items": [
+        {"a": "Lester McClintock", "alt": ["McClintock", "Mo", "Mo McClintock"], "clue": "'Who could forget our Mo?'"},
+        {"a": "Gerri Kellman", "alt": ["Gerri", "Kellman"], "clue": "'Gerri alert!'"},
+        {"a": "Bill Lockhart", "alt": ["Bill Lockheart", "Lockhart", "Bill"], "clue": "'Wow! Old Bill!'"},
+        {"a": "Kendall Roy", "alt": ["Kendall", "Ken"], "clue": "'Ken!'"},
+        {"a": "Tom Wambsgans", "alt": ["Tom", "Wambsgans"], "clue": "'Bangin' on the Tom-Tom!'"}
+      ],
+      "ordered": false,
+      "note": "The cold open: Susan Vardy's interview, watched by the family and executives.",
+      "ev": "And that went on until Bill Lockheart changed things up."
+    },
+    {
+      "id": "s02e09-l02",
+      "title": "What five million is",
+      "prompt": "Connor tells Greg that five million is four things. Name them.",
+      "oblique": "After Greg turns down a quarter of a billion, the eldest Roy son explains what an inheritance of five million really is. Name the four descriptions.",
+      "items": [
+        {"a": "A nightmare", "alt": ["nightmare"], "clue": "'Five's a ...'"},
+        {"a": "Poorest rich person in America", "alt": ["poorest rich person", "the poorest rich person in America"], "clue": "Wealth ranking"},
+        {"a": "World's tallest dwarf", "alt": ["tallest dwarf", "the world's tallest dwarf"], "clue": "Height"},
+        {"a": "Weakest strongman at the circus", "alt": ["weakest strongman", "the weakest strongman at the circus"], "clue": "Big top"}
+      ],
+      "ordered": false,
+      "note": "Early in the episode, after the Weissel interview, as Greg tries to work out whether he can drink 'these drinks'.",
+      "ev": "The world's tallest dwarf."
+    },
+    {
+      "id": "s02e09-l03",
+      "title": "Gil's numbers",
+      "prompt": "Senator Eavis buries Tom in figures. Name the eight numbers he cites.",
+      "oblique": "The Democratic senator questioning the ATN chief cites eight numbers: counts, document references and box numbers. Name them.",
+      "items": [
+        {"a": "30", "alt": ["over 30", "thirty"], "clue": "Times Tom wrote 'Mo' in emails"},
+        {"a": "16", "alt": ["document 16", "sixteen"], "clue": "Document in the blue-tabbed packet"},
+        {"a": "40,000", "alt": ["forty thousand", "40000"], "clue": "Records unavailable to the committee"},
+        {"a": "34", "alt": ["item 34", "thirty-four"], "clue": "Item on the boxes"},
+        {"a": "2918", "alt": [], "clue": "First empty box"},
+        {"a": "3125", "alt": [], "clue": "Last empty box"},
+        {"a": "15B", "alt": ["packet 15B"], "clue": "The ledger"},
+        {"a": "67", "alt": ["sixty-seven"], "clue": "Identical emails in one evening"}
+      ],
+      "ordered": false,
+      "note": "Gil Eavis's five minutes of questions to Tom, intercut with the hostage scenes in Turkey.",
+      "ev": "document 16 of the blue-tabbed packet"
+    }
+  ],
+  "people": [
+    {
+      "name": "Susan Vardy",
+      "alt": ["Vardy", "Susan"],
+      "kind": "seen",
+      "role": "TV interviewer who hosts James Weissel's exclusive whistleblower interview.",
+      "clues": [
+        "My guest alleged crimes hidden 'to avoid damaging headlines' as viewers in a Waystar office booed.",
+        "I asked my guest what disturbed him most, and someone in the room answered in a mocking voice for him.",
+        "I host the exclusive with the Brightstar whistleblower."
+      ],
+      "ev": "I'm Susan Vardy"
+    },
+    {
+      "name": "James Weissel",
+      "alt": ["Weissel", "Jim Weasel", "the weasel", "James Wiesel"],
+      "kind": "seen",
+      "role": "Former Brightstar accountant turned TV whistleblower.",
+      "clues": [
+        "I explained what 'No Real Person Involved' meant on television.",
+        "The patriarch says I 'spy a book deal' and suspects his rivals are backing me.",
+        "I'm the cruise accountant they call a weasel."
+      ],
+      "ev": "whistleblower James Weissel"
+    },
+    {
+      "name": "Lester McClintock",
+      "alt": ["Mo", "Mo Lester", "Uncle Mo", "Mo McClintock", "McClintock"],
+      "kind": "mentioned",
+      "role": "Former head of the cruise line, a predator whose nickname was a pun on what he was.",
+      "clues": [
+        "A senator noted that I was called by my nickname over 30 times in emails, but never to my face, not even during my illness.",
+        "I offered jobs to young women who would sleep with me.",
+        "My nickname plus my first name spells what I was."
+      ],
+      "ev": "the man in charge, Lester McClintock"
+    },
+    {
+      "name": "Bill Lockhart",
+      "alt": ["Bill Lockheart", "Lockhart", "Bill", "Billy boy"],
+      "kind": "seen",
+      "role": "Former head of parks and cruises, chosen as scapegoat, who turns up in Washington to cheer the team on.",
+      "clues": [
+        "I live in Maryland and have the diaries.",
+        "The family decided to 'kill' me, and I showed up to root for them anyway.",
+        "I'm the parks and cruises chief who cleaned up and reported to Kendall."
+      ],
+      "ev": "Bill Lockheart changed things up"
+    },
+    {
+      "name": "Katherine Gilliard",
+      "alt": ["Gilliard", "Senator Gilliard"],
+      "kind": "mentioned",
+      "role": "Senator who, with Gil Eavis, may call the hearings, and through whom the committee finds Kira.",
+      "clues": [
+        "Hugo asks Rhea whether she knows me.",
+        "The surprise witness came to the committee through me.",
+        "Shiv says either Gil or I will call for hearings."
+      ],
+      "ev": "Either Gil or Gilliard"
+    },
+    {
+      "name": "Ed Roberts",
+      "alt": ["Roberts", "Senator Roberts", "Mr. Roberts"],
+      "kind": "seen",
+      "role": "Friendly senator on the committee who praises a cruise he took with his wife.",
+      "clues": [
+        "The witnesses compared my turn to slipping into a warm bath.",
+        "I'd like to have a drink with both of the witnesses.",
+        "I took one of the company's cruises with my wife and found it delightful."
+      ],
+      "ev": "Ah, Mr. Roberts."
+    },
+    {
+      "name": "Kira Mason",
+      "alt": ["Kira", "Mason"],
+      "kind": "seen",
+      "role": "Former cruise entertainment manager and victim whom Shiv talks out of testifying.",
+      "clues": [
+        "I wanted the Hewson story told.",
+        "I expected an unofficial chat with the incoming CEO and got the chairman's daughter instead.",
+        "I dropped out of the hearings for 'personal reasons'."
+      ],
+      "ev": "Kira, you're in a shitstorm"
+    },
+    {
+      "name": "Hewson",
+      "alt": [],
+      "kind": "mentioned",
+      "role": "Woman who went overboard from a cruise ship with no rescue attempt because she was taken for a stowaway.",
+      "clues": [
+        "My case is summed up by the phrase 'No real person involved.'",
+        "Nobody tried to rescue me because they thought I was a stowaway.",
+        "Kira wants my story to come out."
+      ],
+      "ev": "I want the Hewson story to come out."
+    },
+    {
+      "name": "Dave",
+      "alt": [],
+      "kind": "seen",
+      "role": "Roman's security man in Turkey, who walks out just before the delegation is taken at gunpoint.",
+      "clues": [
+        "Eduard says there's 'a concern' about me.",
+        "I'm downstairs while my client is escorted to a 'party'.",
+        "Roman's security guy who just walked out."
+      ],
+      "ev": "Dave just walked out."
+    },
+    {
+      "name": "Kadir",
+      "alt": [],
+      "kind": "seen",
+      "role": "Turkish associate who tells Roman's party to go with the armed men; named only in a caption speaker label.",
+      "clues": [
+        "I speak in another language to the men with guns.",
+        "I tell the Americans, 'We'll go with them, it's fine.'",
+        "I'm at the Bursa meeting where Roman's pitch is interrupted."
+      ],
+      "ev": "We'll go with them, it's fine."
+    },
+    {
+      "name": "Zeynal",
+      "alt": [],
+      "kind": "mentioned",
+      "role": "Figure on the Azeri side whose presence keeps interest in the deal alive during the raid.",
+      "clues": [
+        "Because of me there is 'some interest in the deal' during a raid.",
+        "Eduard mentions me while explaining that it's complicated.",
+        "I am 'here' when the hostages are told nobody will be shot."
+      ],
+      "ev": "with Zeynal here"
+    },
+    {
+      "name": "Ray Kennedy",
+      "alt": ["Ray"],
+      "kind": "mentioned",
+      "role": "Waystar executive Laird would 'kill' in marry, fuck, kill.",
+      "clues": [
+        "I'm on the executive floor.",
+        "My name prompts the response 'Of course.'",
+        "Laird would kill me in marry, fuck, kill."
+      ],
+      "ev": "I'd kill Ray."
+    },
+    {
+      "name": "Elsa",
+      "alt": [],
+      "kind": "mentioned",
+      "role": "Member of the Waystar executive floor whom Laird would 'fuck' in marry, fuck, kill.",
+      "clues": [
+        "I work on the executive floor in New York.",
+        "I come between a colleague who'd be killed and Gerri.",
+        "Laird picks me for the middle option in a hostage parlour game."
+      ],
+      "ev": "Fuck Elsa."
+    },
+    {
+      "name": "Paddy",
+      "alt": [],
+      "kind": "seen",
+      "role": "Hearts player praised at the training session Roman addresses.",
+      "clues": [
+        "I heard an American owner say a team can't physically be beaten.",
+        "I trained in Edinburgh the day the new owners came to speak.",
+        "The sideline shouts 'Nice!' at me."
+      ],
+      "ev": "Nice, Paddy!"
+    },
+    {
+      "name": "Don Grundham",
+      "alt": ["Grundham"],
+      "kind": "seen",
+      "role": "Man from the Institute for a Competitive America who greets Connor in Washington.",
+      "clues": [
+        "God bless you, sir.",
+        "I work for the Institute for a Competitive America.",
+        "I coined 'Con-heads'."
+      ],
+      "ev": "Don Grundham."
+    },
+    {
+      "name": "Jamie Laird",
+      "alt": ["Laird", "Jaime Laird", "Jamie", "Jaime"],
+      "kind": "seen",
+      "role": "Waystar dealmaker Roman takes to Turkey; held hostage with Roman and Karl.",
+      "clues": [
+        "I offered 20 of my best minutes on Turko-Azerbaijani relations.",
+        "In marry, fuck, kill I'd marry the general counsel.",
+        "Roman calls me 'the fucking master of leverage'."
+      ],
+      "ev": "Jaime here is the fucking master of leverage."
+    },
+    {
+      "name": "Eduard Asgarov",
+      "alt": ["Eduard"],
+      "kind": "seen",
+      "role": "Azeri heir who invites Roman to pitch in Turkey and explains the raid; named only in caption speaker labels here.",
+      "clues": [
+        "My advice to hostages: don't look at anything, and you're not a witness.",
+        "I called Roman's colleagues his 'bum-boys'.",
+        "I co-own Hearts with Roman."
+      ],
+      "ev": "your bum-boys here come to Turkey"
+    }
+  ],
+  "beats": [
+    {"t": "The Roys and their executives watch James Weissel's TV interview, heckling every name he mentions.", "w": 2},
+    {"t": "Logan's team decides to blame Mo and Weissel and give up Bill Lockhart for the historic cover-up.", "w": 2},
+    {"t": "Greg reveals he has turned down his grandfather's quarter of a billion, and Connor tells him five million is a nightmare.", "w": 1},
+    {"t": "Shiv learns the Senate will hold hearings, and Hugo proposes that Gerri and Tom testify first.", "w": 2},
+    {"t": "Logan sends Roman, with Laird and Karl, after Central Asian sovereign wealth money to take the company private.", "w": 2},
+    {"t": "Roman gives a pep talk to the Hearts squad.", "w": 1},
+    {"t": "Gil Eavis grills Tom about Mo's nickname, boxes signed out by Greg, an email sent 67 times and footstooling.", "w": 3},
+    {"t": "In Turkey, armed men confine Roman, Karl and Laird to a hotel during a power grab, but they still pitch the deal.", "w": 3},
+    {"t": "Shiv offers Nate dirt on Weissel and learns the committee has a stronger witness.", "w": 1},
+    {"t": "Logan hands the shadow-logs question to Kendall, who attacks Eavis for bias.", "w": 2},
+    {"t": "Shiv visits the victim, Kira, and persuades her not to testify.", "w": 3},
+    {"t": "Rhea quits after catching Logan lying about Lester McClintock, and Logan decides he needs a blood sacrifice.", "w": 3}
+  ],
+  "quotes": [
+    {"q": "Worried I've agreed to be CEO of a dumpster fire pirate death ship.", "by": "Rhea", "to": "Logan", "ctx": "After the Weissel interview."},
+    {"q": "It's just not nice to think you might find a corpse in the freezer, you know, Bluebeard?", "by": "Rhea", "to": "Logan", "ctx": "Comparing herself to a new bride."},
+    {"q": "Hey, Magic Johnson's still a Laker even if he's not on the team, right?", "by": "Bill Lockhart", "to": "Tom and Gerri", "ctx": "Turning up at the hearing to support his old colleagues."},
+    {"q": "'Cause you guys are a team, and, uh, when a team is a team it can't actually physically be beaten.", "by": "Roman", "to": "the Hearts squad", "ctx": "His pep talk at training."},
+    {"q": "You can't do anything with five, Greg. Five's a nightmare.", "by": "Connor", "to": "Greg", "ctx": "After Greg turns down the inheritance."},
+    {"q": "I'm the patsy, I'm the meat in the sandwich.", "by": "Tom", "to": "Shiv", "ctx": "In the recess after Eavis's questions."},
+    {"q": "He's not exactly your Snow White, he's your Blow White.", "by": "Shiv", "to": "Nate", "ctx": "Offering dirt on Weissel."},
+    {"q": "You don't walk over details. I can't see the bottom of the pool.", "by": "Rhea", "to": "Logan", "ctx": "Telling him she is out."},
+    {"q": "You're as fungible as fuck.", "by": "Logan", "to": "Rhea", "ctx": "After she says she doesn't want the job."},
+    {"q": "I spy with my little eye something that begins with H.", "by": "Roman", "to": "Laird and Karl", "ctx": "Held in the hotel in Turkey."}
+  ],
+  "oddities": [
+    {"t": "Executives watch a whistleblower's interview about their company like a sports match, cheering each colleague he names.", "ev": "Hey, bangin' on the Tom-Tom!"},
+    {"t": "A senator asks a media executive under oath whether he has ever used another human being as a footstool.", "ev": "used another human being as a footstool"},
+    {"t": "An executive sent a junior colleague the same pun email 67 times in one evening.", "ev": "You sent the same email to him 67 times"},
+    {"t": "A businessman's bodyguard walks out of a meeting just before armed men escort his client to a 'party'.", "ev": "Dave just walked out."},
+    {"t": "Men held at gunpoint in a hotel play marry, fuck, kill with their company's executive floor.", "ev": "Marry, fuck, kill the executive floor."},
+    {"t": "A man detained in a hotel during a power grab suggests cutting deals with the other hostages.", "ev": "if any of the other hostages want to cut a deal?"},
+    {"t": "The man his former employer has just decided to scapegoat turns up in person to cheer them on.", "ev": "I'm rootin' for ya out there!"},
+    {"t": "An American with no interest in football tells a professional squad that a team cannot physically be beaten.", "ev": "it can't actually physically be beaten"},
+    {"t": "A presidential hopeful is told his supporters are called Con-heads, and asks permission to use it.", "ev": "You got a lot of Con-heads out here"},
+    {"t": "Low blood sugar is proposed to be treated with a chocolate bar inserted rectally.", "ev": "slip a Snickers bar up there?"},
+    {"t": "A man calculates that an inheritance of five million makes you the world's tallest dwarf.", "ev": "The world's tallest dwarf."}
+  ],
+  "poorly": [
+    {
+      "text": "American delegation to a Turkish investment conference loses its bodyguard, is confined at gunpoint, plays I Spy, then pitches a leveraged buyout.",
+      "why": "American delegation = Roman, Karl and Laird; Turkish investment conference = the 'Azeri investment conference in Bursa'; loses its bodyguard = 'Dave just walked out'; confined at gunpoint = the 'administrative action function'; plays I Spy = 'something that begins with H' / 'Hostages'; pitches a leveraged buyout = the take-private pitch to Eduard's side, with Laird as 'master of leverage'.",
+      "target": "episode"
+    },
+    {
+      "text": "Senate committee establishes that a media executive emailed a junior colleague the same breakfast pun 67 times in one night, pausing only between 3 and 5 a.m.",
+      "why": "Senate committee = Commerce, Science and Transportation; media executive = Tom; junior colleague = Greg; breakfast pun = 'You Can't Make a Tomlette Without Breaking Some Greggs'; 67 times; pausing only between 3 and 5 a.m. on March 12th, per Gil Eavis.",
+      "target": "episode"
+    },
+    {
+      "text": "Man who declined a quarter-billion-dollar inheritance is told by a presidential hopeful that five million would make him the world's tallest dwarf.",
+      "why": "Man = Greg, who turned down Ewan's money; presidential hopeful = Connor; five million = what Greg's mom says he'll get anyway; world's tallest dwarf = one of Connor's comparisons, alongside poorest rich person in America and weakest strongman at the circus.",
+      "target": "episode"
+    },
+    {
+      "text": "Executives watch a former colleague's television interview like a ballgame, cheering each time one of them is named.",
+      "why": "Executives = the Roys, Gerri, Tom, Greg and others in the cold open; former colleague = ex-Brightstar accountant James Weissel; television interview = Susan Vardy's exclusive; cheering each name = 'Gerri alert!', 'Wow! Old Bill!', 'Ken!', 'Wambsgans!', 'bangin' on the Tom-Tom'.",
+      "target": "episode"
+    }
+  ]
+}

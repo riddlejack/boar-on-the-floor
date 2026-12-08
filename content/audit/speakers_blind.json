@@ -1,0 +1,3117 @@
+{
+"what": "A second, blind attribution of every Who Said It line (2026-12-02): four readers given the captions around each line and not the stored speaker. Disagreements were settled by hand; see patches.json for the corrections and cuts.",
+"rows": [
+{
+"id": "s01e01-q01",
+"by": "Lawrence Yee",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Vaulter meeting; Lawrence rejects Waystar, Kendall's 'I'm sorry?' precedes"
+},
+{
+"id": "s01e01-q02",
+"by": "Roman",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Roman visits Kendall's office, says he quit Waystar ('so over it')"
+},
+{
+"id": "s01e01-q03",
+"by": "Roman",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Same Roman speech: glad to be out of Waystar"
+},
+{
+"id": "s01e01-q04",
+"by": "Logan",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Logan urging Shiv inside; she defends politics, he mocks it"
+},
+{
+"id": "s01e01-q05",
+"by": "Logan",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Logan's studio/Network rant during birthday row with Kendall"
+},
+{
+"id": "s01e01-q06",
+"by": "Kendall",
+"to": "Logan",
+"conf": "high",
+"alt": null,
+"why": "Logan says 'nuthouse'; Kendall corrects him"
+},
+{
+"id": "s01e01-q07",
+"by": "Tom",
+"to": "Greg",
+"conf": "high",
+"alt": "Kendall",
+"why": "Softball: 'I hear you're the new kid'; Tom hazes Greg, 'would you kiss me'"
+},
+{
+"id": "s01e01-q08",
+"by": "Frank",
+"to": "Logan",
+"conf": "high",
+"alt": null,
+"why": "Frank demoted to 'light duties'; 'You are what you do, Logan'"
+},
+{
+"id": "s01e01-q09",
+"by": "Logan",
+"to": "Frank",
+"conf": "high",
+"alt": null,
+"why": "Logan dismisses fired Frank about his payout"
+},
+{
+"id": "s01e01-q10",
+"by": "Lawrence Yee",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Lawrence after hearing of Logan's hemorrhage: chicken coop threat"
+},
+{
+"id": "s01e02-q01",
+"by": "Connor",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Kendall calls Connor an idiot over cryogenics; Connor shrugs it off"
+},
+{
+"id": "s01e02-q02",
+"by": "Frank",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Frank declining chairman role to Kendall (Prufrock quote)"
+},
+{
+"id": "s01e02-q03",
+"by": "Frank",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Frank's parting words; 'good luck, Kenny' follows"
+},
+{
+"id": "s01e02-q04",
+"by": "Kendall",
+"to": "Roman",
+"conf": "high",
+"alt": null,
+"why": "Roman claims COO; Kendall dismisses him"
+},
+{
+"id": "s01e02-q05",
+"by": "Kendall",
+"to": "Lawrence Yee",
+"conf": "high",
+"alt": null,
+"why": "Kendall's phone threat to Lawrence over editorial independence"
+},
+{
+"id": "s01e02-q06",
+"by": "Roman",
+"to": "Gerri",
+"conf": "high",
+"alt": null,
+"why": "Roman's clumsy pitch offering Gerri the top job"
+},
+{
+"id": "s01e02-q07",
+"by": "Gerri",
+"to": "Roman",
+"conf": "high",
+"alt": null,
+"why": "Gerri's dry reply to Roman's 'killer bitch' compliment"
+},
+{
+"id": "s01e02-q08",
+"by": "Shiv",
+"to": "Tom",
+"conf": "high",
+"alt": null,
+"why": "Tom proposes at hospital; Shiv rebukes"
+},
+{
+"id": "s01e02-q09",
+"by": "Connor",
+"to": "Kendall",
+"conf": "high",
+"alt": "Roman",
+"why": "Self-styled mediator said no; Kendall's 'white helmet' jab; Connor replies"
+},
+{
+"id": "s01e02-q10",
+"by": "Kendall",
+"to": "Gerri",
+"conf": "high",
+"alt": null,
+"why": "Gerri delivers bad debt news to new CEO Kendall"
+},
+{
+"id": "s01e03-q01",
+"by": "Kendall",
+"to": "Fiona",
+"conf": "high",
+"alt": null,
+"why": "Kendall asks assistant Fiona to send flowers to Rava"
+},
+{
+"id": "s01e03-q02",
+"by": "Roman",
+"to": "his personal trainer",
+"conf": "high",
+"alt": null,
+"why": "Roman on massage table bragging to trainer about COO title"
+},
+{
+"id": "s01e03-q03",
+"by": "Polk",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Banker Polk on speakerphone after Kendall swears at him"
+},
+{
+"id": "s01e03-q04",
+"by": "Shiv",
+"to": "Nate",
+"conf": "high",
+"alt": null,
+"why": "Nate mocked Joyce; Shiv retorts mocking Nate's boss Gil"
+},
+{
+"id": "s01e03-q05",
+"by": "Tom",
+"to": "Greg",
+"conf": "high",
+"alt": null,
+"why": "Tom mocks Greg's footwear"
+},
+{
+"id": "s01e03-q06",
+"by": "Greg",
+"to": "Tom",
+"conf": "high",
+"alt": null,
+"why": "Greg defending his dog-poop-bag food"
+},
+{
+"id": "s01e03-q07",
+"by": "Sandy Furness",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Sandy's visit; 'wise apples' old-man idiom, Kendall then exits"
+},
+{
+"id": "s01e03-q08",
+"by": "Kendall",
+"to": "Waystar staff",
+"conf": "high",
+"alt": null,
+"why": "Kendall's 'lifeboats' all-hands speech"
+},
+{
+"id": "s01e03-q09",
+"by": "Marcia",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Marcia rebuffs Shiv's probing at the hospital"
+},
+{
+"id": "s01e04-q01",
+"by": "Logan",
+"to": "Joan",
+"conf": "high",
+"alt": "Marcia",
+"why": "Logan's physio with Joan; he orders the music off"
+},
+{
+"id": "s01e04-q02",
+"by": "Roman",
+"to": "Shiv",
+"conf": "high",
+"alt": "Tom",
+"why": "Roman on phone with the leaked photo; ATN viewership jab"
+},
+{
+"id": "s01e04-q03",
+"by": "Tom",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Tom accepts eating the cruise shit after Kendall's 'my dad' remark"
+},
+{
+"id": "s01e04-q04",
+"by": "Kendall",
+"to": "Roman",
+"conf": "high",
+"alt": null,
+"why": "Roman complains about Frank babysitter; CEO Kendall reassures"
+},
+{
+"id": "s01e04-q05",
+"by": "Logan",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Logan pushing data-mining buy; Kendall calls it outdated sexism"
+},
+{
+"id": "s01e04-q06",
+"by": "Logan",
+"to": "his doctor",
+"conf": "high",
+"alt": null,
+"why": "Logan demanding another injection"
+},
+{
+"id": "s01e04-q07",
+"by": "Roman",
+"to": "Tom",
+"conf": "medium",
+"alt": "Kendall",
+"why": "Same speaker then leaves to tell 'Pa' about retirement speech: Roman"
+},
+{
+"id": "s01e04-q08",
+"by": "Connor",
+"to": "Stephanie (event staff)",
+"conf": "high",
+"alt": "Willa",
+"why": "Connor herding RECNY guests with Willa, fussing over flow"
+},
+{
+"id": "s01e04-q09",
+"by": "Logan",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Logan confronts Kendall over retirement speech"
+},
+{
+"id": "s01e04-q10",
+"by": "Connor",
+"to": "Anna Ng",
+"conf": "high",
+"alt": null,
+"why": "Connor's date with journalist Anna"
+},
+{
+"id": "s01e05-q01",
+"by": "Greg",
+"to": "Ewan",
+"conf": "high",
+"alt": null,
+"why": "Greg clumsily asks grandpa Ewan to give up board seat"
+},
+{
+"id": "s01e05-q02",
+"by": "Tom",
+"to": "Shiv",
+"conf": "high",
+"alt": "Shiv",
+"why": "Prenup talk; Tom renouncing a 'parachute'"
+},
+{
+"id": "s01e05-q03",
+"by": "Tom",
+"to": "Greg",
+"conf": "high",
+"alt": null,
+"why": "Tom on phone to Greg in document room"
+},
+{
+"id": "s01e05-q04",
+"by": "Connor",
+"to": "Willa",
+"conf": "high",
+"alt": null,
+"why": "Connor offering to fund Willa's playwriting"
+},
+{
+"id": "s01e05-q05",
+"by": "Ewan",
+"to": "Logan",
+"conf": "low",
+"alt": "Logan",
+"why": "Ewan-Logan row; either could say it; reply ambiguous"
+},
+{
+"id": "s01e05-q06",
+"by": "Ewan",
+"to": "Greg",
+"conf": "high",
+"alt": null,
+"why": "Greg corrects him: boa constrictors"
+},
+{
+"id": "s01e05-q07",
+"by": "Roman",
+"to": "Thanksgiving kids",
+"conf": "medium",
+"alt": "Connor",
+"why": "Man scolding kids watching turkey movie Grace put on"
+},
+{
+"id": "s01e05-q08",
+"by": "Shiv",
+"to": "Willa",
+"conf": "medium",
+"alt": "Roman",
+"why": "Jab at Willa after Connor's 'next steps' announcement"
+},
+{
+"id": "s01e05-q09",
+"by": "Willa",
+"to": "Shiv",
+"conf": "medium",
+"alt": "Marcia",
+"why": "Retort to 'financial arrangement' jab about Connor relationship"
+},
+{
+"id": "s01e05-q10",
+"by": "Gerri",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Gerri arrives; Kendall notes she's at Logan's; she claims neutrality"
+},
+{
+"id": "s01e06-q01",
+"by": "Kendall",
+"to": "Stewy",
+"conf": "high",
+"alt": null,
+"why": "Kendall tells old friend Stewy of no-confidence vote"
+},
+{
+"id": "s01e06-q02",
+"by": "Roman",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Roman wants to handle Lawrence; Kendall hesitates"
+},
+{
+"id": "s01e06-q03",
+"by": "Logan",
+"to": "White House staffer",
+"conf": "high",
+"alt": null,
+"why": "Logan at the White House, being led down hallway"
+},
+{
+"id": "s01e06-q04",
+"by": "Tom",
+"to": "Greg",
+"conf": "high",
+"alt": null,
+"why": "Tom's fancy-dinner lesson for Greg"
+},
+{
+"id": "s01e06-q05",
+"by": "Roman",
+"to": "Lawrence Yee",
+"conf": "high",
+"alt": null,
+"why": "Roman's 'tasty morsels' pitch to Lawrence"
+},
+{
+"id": "s01e06-q06",
+"by": "Nate",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Nate recruiting Shiv for Gil; she defends Joyce"
+},
+{
+"id": "s01e06-q07",
+"by": "Logan",
+"to": "the board",
+"conf": "high",
+"alt": null,
+"why": "Logan's reaction to being told to recuse"
+},
+{
+"id": "s01e06-q08",
+"by": "Logan",
+"to": "Frank",
+"conf": "high",
+"alt": null,
+"why": "Caption labels LOGAN, mocking Frank's minute"
+},
+{
+"id": "s01e06-q09",
+"by": "Frank",
+"to": "Logan",
+"conf": "low",
+"alt": "Kendall",
+"why": "Vote-raiser could be Frank (chair) or Kendall; 'Judas' target unclear"
+},
+{
+"id": "s01e06-q10",
+"by": "Logan",
+"to": "the President",
+"conf": "high",
+"alt": null,
+"why": "Logan on phone with the President"
+},
+{
+"id": "s01e07-q01",
+"by": "Logan",
+"to": "Stewy",
+"conf": "high",
+"alt": null,
+"why": "Logan sneers at Stewy, Kendall's college friend, in meeting"
+},
+{
+"id": "s01e07-q02",
+"by": "Connor",
+"to": "the family",
+"conf": "medium",
+"alt": "Logan",
+"why": "Connor hosting at Austerlitz, rambling metaphor; 'Barely comprehensible' reply"
+},
+{
+"id": "s01e07-q03",
+"by": "Connor",
+"to": "Randall",
+"conf": "high",
+"alt": null,
+"why": "Connor ribbing pesticide-neighbor Randall"
+},
+{
+"id": "s01e07-q04",
+"by": "Connor",
+"to": "Willa",
+"conf": "high",
+"alt": null,
+"why": "Willa excluded from photo; Connor consoles, then woos"
+},
+{
+"id": "s01e07-q05",
+"by": "Roman",
+"to": "Kendall",
+"conf": "medium",
+"alt": "Connor",
+"why": "Visitor declines Kendall's crank; Roman fetching him for therapy"
+},
+{
+"id": "s01e07-q06",
+"by": "Gil",
+"to": "Shiv",
+"conf": "low",
+"alt": "Shiv",
+"why": "Mutual intros; either may say the other's or own label"
+},
+{
+"id": "s01e07-q07",
+"by": "Shiv",
+"to": "Gil",
+"conf": "high",
+"alt": null,
+"why": "Shiv on working with Nate under Gil"
+},
+{
+"id": "s01e07-q08",
+"by": "Shiv",
+"to": "Logan",
+"conf": "high",
+"alt": null,
+"why": "Shiv defends Eavis job, attacks Logan's model"
+},
+{
+"id": "s01e07-q09",
+"by": "Logan",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Logan's attack on Shiv's marriage to Tom"
+},
+{
+"id": "s01e07-q10",
+"by": "Kendall",
+"to": "the family",
+"conf": "high",
+"alt": null,
+"why": "Kendall arrives high and interrupts family therapy"
+},
+{
+"id": "s01e08-q01",
+"by": "Logan",
+"to": "Roman",
+"conf": "high",
+"alt": null,
+"why": "Logan cuts off ROMAN-labelled line about fair deal"
+},
+{
+"id": "s01e08-q02",
+"by": "Roman",
+"to": "Logan",
+"conf": "high",
+"alt": null,
+"why": "Addresses 'Dad', argues the deal is good"
+},
+{
+"id": "s01e08-q03",
+"by": "Kendall",
+"to": "the art collective",
+"conf": "high",
+"alt": null,
+"why": "Kendall's sneakers pitch to the art collective"
+},
+{
+"id": "s01e08-q04",
+"by": "Kendall",
+"to": "Roman",
+"conf": "high",
+"alt": null,
+"why": "Roman asks about apps; Kendall jabs back"
+},
+{
+"id": "s01e08-q05",
+"by": "Roman",
+"to": "Greg",
+"conf": "high",
+"alt": null,
+"why": "Greg asks if it's an orgy; Roman answers"
+},
+{
+"id": "s01e08-q06",
+"by": "Roman",
+"to": "Kendall",
+"conf": "medium",
+"alt": "Tom",
+"why": "Kendall says 'business is my fucking'; host Roman mocks"
+},
+{
+"id": "s01e08-q07",
+"by": "Connor",
+"to": "Roman",
+"conf": "high",
+"alt": null,
+"why": "Connor takes Roman's molly"
+},
+{
+"id": "s01e08-q08",
+"by": "Roman",
+"to": "Tom",
+"conf": "medium",
+"alt": "Greg",
+"why": "Tom asks about a handy; Roman's crude advice"
+},
+{
+"id": "s01e08-q09",
+"by": "Kendall",
+"to": "Frank",
+"conf": "high",
+"alt": null,
+"why": "Kendall shouts at Frank about art-collective deal"
+},
+{
+"id": "s01e08-q10",
+"by": "Kendall",
+"to": "Sandy Furness",
+"conf": "high",
+"alt": null,
+"why": "Kendall pitches hostile takeover to Sandy; Sandy asks his end"
+},
+{
+"id": "s01e09-q01",
+"by": "Tom",
+"to": "Charlotte",
+"conf": "high",
+"alt": null,
+"why": "Tom (Parks/cruises) berates wedding planner Charlotte"
+},
+{
+"id": "s01e09-q02",
+"by": "Caroline",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Shiv thanks mother for coming; Caroline's barb"
+},
+{
+"id": "s01e09-q03",
+"by": "Kendall",
+"to": "Frank",
+"conf": "high",
+"alt": null,
+"why": "Frank angles for a cut; Kendall rebuffs"
+},
+{
+"id": "s01e09-q04",
+"by": "Kendall",
+"to": "Rava",
+"conf": "high",
+"alt": null,
+"why": "Kendall with Rava at the wedding"
+},
+{
+"id": "s01e09-q05",
+"by": "Tom",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Tom after Caroline's wine jab; Shiv answers"
+},
+{
+"id": "s01e09-q06",
+"by": "Logan",
+"to": "Gil",
+"conf": "high",
+"alt": null,
+"why": "Logan debating Gil at dinner"
+},
+{
+"id": "s01e09-q07",
+"by": "Marcia",
+"to": "Shiv",
+"conf": "high",
+"alt": "Shiv",
+"why": "Marcia's put-down after Shiv's grapefruit jab"
+},
+{
+"id": "s01e09-q08",
+"by": "Gerri",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Shiv meets Gerri to blackmail; Gerri mocks Gil"
+},
+{
+"id": "s01e09-q09",
+"by": "Sandy Furness",
+"to": "Kendall",
+"conf": "medium",
+"alt": "Stewy",
+"why": "Sandy on speaker forcing timing; 'Thanks, kid' follows"
+},
+{
+"id": "s01e09-q10",
+"by": "Logan",
+"to": "Gil",
+"conf": "high",
+"alt": null,
+"why": "Logan's UK rant to Gil"
+},
+{
+"id": "s01e10-q01",
+"by": "Roman",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Roman's rocket gift; Shiv objects"
+},
+{
+"id": "s01e10-q02",
+"by": "Logan",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Logan confronts Kendall over takeover"
+},
+{
+"id": "s01e10-q03",
+"by": "Connor",
+"to": "Gil",
+"conf": "high",
+"alt": null,
+"why": "Connor's debate with Gil"
+},
+{
+"id": "s01e10-q04",
+"by": "Roman",
+"to": "Gerri",
+"conf": "high",
+"alt": "Kendall",
+"why": "Roman relieved rocket only cost thumbs; Tom then greets Roman"
+},
+{
+"id": "s01e10-q05",
+"by": "Connor",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "CONNOR label on line before"
+},
+{
+"id": "s01e10-q06",
+"by": "Logan",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Logan belittling Kendall"
+},
+{
+"id": "s01e10-q07",
+"by": "Shiv",
+"to": "Tom",
+"conf": "medium",
+"alt": "Tom",
+"why": "Shiv pitches open marriage; Tom may be riffing along"
+},
+{
+"id": "s01e10-q08",
+"by": "Tom",
+"to": "Nate",
+"conf": "high",
+"alt": null,
+"why": "Tom threatens Nate"
+},
+{
+"id": "s01e10-q09",
+"by": "Kendall",
+"to": "Andrew Dodds (waiter)",
+"conf": "high",
+"alt": null,
+"why": "Kendall driving the waiter"
+},
+{
+"id": "s01e10-q10",
+"by": "Logan",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Logan's cover-up offer to Kendall"
+},
+{
+"id": "s02e01-q01",
+"by": "Jamie Laird",
+"to": "Logan",
+"conf": "high",
+"alt": null,
+"why": "Logan's banker Jamie, asked for advice over wine, tells him to sell."
+},
+{
+"id": "s02e01-q02",
+"by": "Logan",
+"to": "Shiv",
+"conf": "medium",
+"alt": "Roman",
+"why": "Logan's deadpan defence of the lobster beating; next caption labels LOGAN, so a Roman impression is possible."
+},
+{
+"id": "s02e01-q03",
+"by": "Kendall",
+"to": "Greg",
+"conf": "high",
+"alt": null,
+"why": "Kendall in his penthouse; Greg bought the park coke ('take it back for a refund, Greg')."
+},
+{
+"id": "s02e01-q04",
+"by": "Marcia",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Marcia greets Kendall in French at the Summer Palace."
+},
+{
+"id": "s02e01-q05",
+"by": "Roman",
+"to": "Logan",
+"conf": "high",
+"alt": null,
+"why": "Roman's one-on-one pitch: financialization, 'Scooby Doo it, Dad'."
+},
+{
+"id": "s02e01-q06",
+"by": "Logan",
+"to": "Roy contractor",
+"conf": "high",
+"alt": null,
+"why": "Logan mocking the contractor over the raccoons in the chimney."
+},
+{
+"id": "s02e01-q07",
+"by": "Stewy",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Stewy confronting Kendall for walking out on the bear hug."
+},
+{
+"id": "s02e01-q08",
+"by": "Shiv",
+"to": "Logan",
+"conf": "high",
+"alt": null,
+"why": "Logan asks Shiv 'What do you think?'; she bristles before saying sell."
+},
+{
+"id": "s02e01-q09",
+"by": "Logan",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Logan interrogating Kendall about Sandy and Stewy's approach."
+},
+{
+"id": "s02e01-q10",
+"by": "Logan",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Logan offering Shiv the succession."
+},
+{
+"id": "s02e02-q01",
+"by": "Roman",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Roman sneering at Vaulter's beehive; Kendall replies 'Rome, just cool it'."
+},
+{
+"id": "s02e02-q02",
+"by": "Logan",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Caption labels LOGAN ROY while watching Stewy on TV."
+},
+{
+"id": "s02e02-q03",
+"by": "Tom",
+"to": "Greg",
+"conf": "high",
+"alt": null,
+"why": "Tom to Greg about cost-cutting ATN for Logan."
+},
+{
+"id": "s02e02-q04",
+"by": "Cyd",
+"to": "Tom",
+"conf": "medium",
+"alt": "Tom",
+"why": "Retort to Tom's 'catch up with you later'; BTS replays it in Cyd segment."
+},
+{
+"id": "s02e02-q05",
+"by": "Logan",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Logan answering Shiv's 'A woman. That's a minus'."
+},
+{
+"id": "s02e02-q06",
+"by": "Roman",
+"to": "Logan",
+"conf": "high",
+"alt": null,
+"why": "Caption labels ROMAN for 'shutter it... gut it' immediately before."
+},
+{
+"id": "s02e02-q07",
+"by": "Shiv",
+"to": "Kendall",
+"conf": "medium",
+"alt": "Kendall",
+"why": "Shiv joins smoking Kendall, asks for a drag, then raises Vaulter."
+},
+{
+"id": "s02e02-q08",
+"by": "Shiv",
+"to": "Tom",
+"conf": "high",
+"alt": null,
+"why": "Shiv telling Tom about Logan's offer."
+},
+{
+"id": "s02e02-q09",
+"by": "Roman",
+"to": "Shiv and Tom",
+"conf": "high",
+"alt": null,
+"why": "Roman greeting dinner guests; Tabitha says he's nervous, he denies it."
+},
+{
+"id": "s02e02-q10",
+"by": "Shiv",
+"to": "Gil Eavis",
+"conf": "high",
+"alt": null,
+"why": "Shiv's retort after Gil says he fired her."
+},
+{
+"id": "s02e03-q01",
+"by": "Greg",
+"to": "Michelle Pantsil",
+"conf": "high",
+"alt": null,
+"why": "Greg's nervous meeting with Logan's biographer."
+},
+{
+"id": "s02e03-q02",
+"by": "Logan",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Logan asks 'Ken, is it you?' then jokes 'I'm kidding, son'."
+},
+{
+"id": "s02e03-q03",
+"by": "Tom",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Tom defending the Pierce bid; Shiv replies 'Tom, it's batshit'."
+},
+{
+"id": "s02e03-q04",
+"by": "Shiv",
+"to": "Tom",
+"conf": "high",
+"alt": null,
+"why": "Shiv mocking Tom's reluctance; 'Tom, I'm joking'."
+},
+{
+"id": "s02e03-q05",
+"by": "Tom",
+"to": "Greg",
+"conf": "high",
+"alt": null,
+"why": "Greg asks Tom if Rat-fucker Sam is nice."
+},
+{
+"id": "s02e03-q06",
+"by": "Tom",
+"to": "Gerri",
+"conf": "high",
+"alt": null,
+"why": "Tom's sarcasm as Gerri and Karl flatter him into confronting Logan."
+},
+{
+"id": "s02e03-q07",
+"by": "Shiv",
+"to": "Connor",
+"conf": "high",
+"alt": null,
+"why": "Shiv visiting Connor; he explains hyper-decanting to her."
+},
+{
+"id": "s02e03-q08",
+"by": "Logan",
+"to": "Greg",
+"conf": "high",
+"alt": null,
+"why": "Boar on the Floor: Logan sends Greg 'over there'."
+},
+{
+"id": "s02e03-q09",
+"by": "Roman",
+"to": "Gerri",
+"conf": "high",
+"alt": null,
+"why": "Roman reacting to Gerri's 'price of a gallon of milk' advice."
+},
+{
+"id": "s02e03-q10",
+"by": "Frank",
+"to": "Logan",
+"conf": "high",
+"alt": null,
+"why": "Frank answering Logan's 'her head on a platter'; Kendall: 'Good work, Frank'."
+},
+{
+"id": "s02e04-q01",
+"by": "Tom",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Shiv's first day in, visiting Tom at ATN."
+},
+{
+"id": "s02e04-q02",
+"by": "Roman",
+"to": "Gerri",
+"conf": "high",
+"alt": null,
+"why": "Roman on phone from Tampa training; Gerri asks about America."
+},
+{
+"id": "s02e04-q03",
+"by": "Roman",
+"to": "Roman's fellow trainees",
+"conf": "high",
+"alt": null,
+"why": "Roman's terror/Normandy theme-park pitch."
+},
+{
+"id": "s02e04-q04",
+"by": "Shiv",
+"to": "Mark Ravenhead",
+"conf": "high",
+"alt": null,
+"why": "Tom chuckles at it; Shiv sitting in on Ravenhead vetting."
+},
+{
+"id": "s02e04-q05",
+"by": "Tom",
+"to": "Greg",
+"conf": "medium",
+"alt": "Greg",
+"why": "Continuation of Tom's panicked window speculation; Greg could be adding."
+},
+{
+"id": "s02e04-q06",
+"by": "Shiv",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Follows Shiv's 'That's fine, Ken. Do your secret shit'."
+},
+{
+"id": "s02e04-q07",
+"by": "Rhea",
+"to": "Logan",
+"conf": "high",
+"alt": null,
+"why": "Caption labels RHEA delivering the Pierce family's message."
+},
+{
+"id": "s02e04-q08",
+"by": "Logan",
+"to": "Rhea",
+"conf": "high",
+"alt": null,
+"why": "Logan selling himself to Rhea as a news-loving owner."
+},
+{
+"id": "s02e04-q09",
+"by": "Tom",
+"to": "Greg",
+"conf": "high",
+"alt": null,
+"why": "Tom answering Greg's documents leverage."
+},
+{
+"id": "s02e04-q10",
+"by": "Connor",
+"to": "Michelle Pantsil",
+"conf": "high",
+"alt": null,
+"why": "Biographer approaches Connor at the funeral."
+},
+{
+"id": "s02e05-q01",
+"by": "Roman",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Roman back from Tampa; Shiv: 'Roman, you were slinging candy apples'."
+},
+{
+"id": "s02e05-q02",
+"by": "Logan",
+"to": "family",
+"conf": "medium",
+"alt": "Kendall",
+"why": "Logan's sign-off before leaving separately; Kendall had just echoed 'what Dad is saying'."
+},
+{
+"id": "s02e05-q03",
+"by": "Naomi Pierce",
+"to": "Roman",
+"conf": "high",
+"alt": null,
+"why": "Kendall introduces Naomi to Roman; she needles about the bid."
+},
+{
+"id": "s02e05-q04",
+"by": "Logan",
+"to": "Roman",
+"conf": "high",
+"alt": null,
+"why": "'Romulus'; Roman replies 'Thanks, Pop'."
+},
+{
+"id": "s02e05-q05",
+"by": "Tom",
+"to": "Pierce family",
+"conf": "high",
+"alt": null,
+"why": "Logan says 'Tom's the barbarian'; Tom introduces himself."
+},
+{
+"id": "s02e05-q06",
+"by": "Shiv",
+"to": "Nan Pierce",
+"conf": "high",
+"alt": null,
+"why": "Nan asks Shiv if she's pleased to be out of politics."
+},
+{
+"id": "s02e05-q07",
+"by": "Tom",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Tom's 'Jeepers' in their room, then 'Shiv, explain the chess move'."
+},
+{
+"id": "s02e05-q08",
+"by": "Tabitha",
+"to": "Roman",
+"conf": "high",
+"alt": null,
+"why": "Tabitha rejecting Roman's dead-body role play."
+},
+{
+"id": "s02e05-q09",
+"by": "Roman",
+"to": "Gerri",
+"conf": "high",
+"alt": null,
+"why": "Roman sneaks to Gerri's door; 'Oh, the Romanity' is Gerri."
+},
+{
+"id": "s02e05-q10",
+"by": "Logan",
+"to": "Nan Pierce",
+"conf": "high",
+"alt": null,
+"why": "Nan: 'You can't put a value on what we do'."
+},
+{
+"id": "s02e06-q01",
+"by": "Roman",
+"to": "Logan",
+"conf": "high",
+"alt": null,
+"why": "Caption labels ROMAN just before; addresses 'Dad'."
+},
+{
+"id": "s02e06-q02",
+"by": "Frank",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Frank taking Shiv to the audit committee."
+},
+{
+"id": "s02e06-q03",
+"by": "Tom",
+"to": "Greg",
+"conf": "high",
+"alt": null,
+"why": "Tom at Argestes with Greg, before Greg raises the talk."
+},
+{
+"id": "s02e06-q04",
+"by": "Rhea",
+"to": "Logan",
+"conf": "high",
+"alt": null,
+"why": "Rhea to Logan after 'I can take a bit of tittle tattle'."
+},
+{
+"id": "s02e06-q05",
+"by": "Shiv",
+"to": "Roman",
+"conf": "high",
+"alt": null,
+"why": "Roman asks 'Shiv? Is it bad?'"
+},
+{
+"id": "s02e06-q06",
+"by": "Shiv",
+"to": "Rhea",
+"conf": "high",
+"alt": null,
+"why": "Shiv apologizing to Rhea for the piece; transcript later labels SHIV."
+},
+{
+"id": "s02e06-q07",
+"by": "Logan",
+"to": "Hugo",
+"conf": "high",
+"alt": null,
+"why": "Logan mocking Hugo's 'It's difficult'."
+},
+{
+"id": "s02e06-q08",
+"by": "Tom",
+"to": "Argestes audience",
+"conf": "high",
+"alt": null,
+"why": "Tom's onstage talk heard; Roman: 'Your boyfriend's really suckin' ass out there'."
+},
+{
+"id": "s02e06-q09",
+"by": "Roman",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Roman after Logan knocks out his tooth."
+},
+{
+"id": "s02e06-q10",
+"by": "Nan Pierce",
+"to": "Logan and Rhea",
+"conf": "high",
+"alt": null,
+"why": "Caption labels NAN."
+},
+{
+"id": "s02e07-q01",
+"by": "Logan",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Caption labels LOGAN; about pilot Serge."
+},
+{
+"id": "s02e07-q02",
+"by": "Kendall",
+"to": "Rhea",
+"conf": "medium",
+"alt": "Rhea",
+"why": "Kendall's reply to Rhea; next line labelled RHEA, implying a speaker change."
+},
+{
+"id": "s02e07-q03",
+"by": "Greg",
+"to": "Kenneth (lawyers)",
+"conf": "high",
+"alt": null,
+"why": "Greg's bathroom excuse to the investigators."
+},
+{
+"id": "s02e07-q04",
+"by": "Tom",
+"to": "Greg",
+"conf": "high",
+"alt": null,
+"why": "Tom pressing Greg for the documents."
+},
+{
+"id": "s02e07-q05",
+"by": "Tom",
+"to": "Greg",
+"conf": "high",
+"alt": null,
+"why": "Tom mocking Greg's 'Receipts' envelope."
+},
+{
+"id": "s02e07-q06",
+"by": "Roman",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Roman taunting Shiv about her memo and Rhea."
+},
+{
+"id": "s02e07-q07",
+"by": "Shiv",
+"to": "Rhea",
+"conf": "high",
+"alt": null,
+"why": "Rhea asks 'But you're okay?'"
+},
+{
+"id": "s02e07-q08",
+"by": "Logan",
+"to": "Gerri, Hugo, Karolina",
+"conf": "high",
+"alt": null,
+"why": "Logan agreeing to visit the dead kid's family."
+},
+{
+"id": "s02e07-q09",
+"by": "Caroline",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Caption labels CAROLINE; Kendall then says 'Mom'."
+},
+{
+"id": "s02e07-q10",
+"by": "Logan",
+"to": "Rhea",
+"conf": "high",
+"alt": null,
+"why": "Rhea asks how it went with Shiv."
+},
+{
+"id": "s02e08-q01",
+"by": "Logan",
+"to": "Rhea",
+"conf": "high",
+"alt": null,
+"why": "Logan answers Rhea's 'Shiv'."
+},
+{
+"id": "s02e08-q02",
+"by": "Roman",
+"to": "Rhea",
+"conf": "high",
+"alt": null,
+"why": "Roman flattering Rhea; she says he has the best instincts."
+},
+{
+"id": "s02e08-q03",
+"by": "Marcia",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Shiv probes Marcia about Rhea."
+},
+{
+"id": "s02e08-q04",
+"by": "Logan",
+"to": "Shiv, Kendall, Roman",
+"conf": "high",
+"alt": null,
+"why": "Logan's Rosebud riff; 'Good story, Dad'."
+},
+{
+"id": "s02e08-q05",
+"by": "Kendall",
+"to": "Connor",
+"conf": "high",
+"alt": null,
+"why": "Connor asks to get Jennifer back."
+},
+{
+"id": "s02e08-q06",
+"by": "Roman",
+"to": "Eduard",
+"conf": "high",
+"alt": null,
+"why": "Eduard pitches buying a club; Roman mocks 'kicky-ball'."
+},
+{
+"id": "s02e08-q07",
+"by": "Roman",
+"to": "Tom",
+"conf": "medium",
+"alt": "Kendall",
+"why": "Roman pitches Tom flirting with Rhea; Kendall present."
+},
+{
+"id": "s02e08-q08",
+"by": "Rhea",
+"to": "Logan",
+"conf": "high",
+"alt": null,
+"why": "Rhea's 'bit of feedback' to Logan."
+},
+{
+"id": "s02e08-q09",
+"by": "Logan",
+"to": "Kendall and Roman",
+"conf": "high",
+"alt": null,
+"why": "Logan reacts to Hearts gift."
+},
+{
+"id": "s02e08-q10",
+"by": "Logan",
+"to": "party guests",
+"conf": "high",
+"alt": null,
+"why": "Logan's tribute-night speech, caption-labelled."
+},
+{
+"id": "s02e09-q01",
+"by": "Rhea",
+"to": "Logan",
+"conf": "high",
+"alt": null,
+"why": "Rhea to Logan after Roman exits."
+},
+{
+"id": "s02e09-q02",
+"by": "Rhea",
+"to": "Logan",
+"conf": "high",
+"alt": null,
+"why": "Rhea's new-bride metaphor; Logan: 'they kept this from me'."
+},
+{
+"id": "s02e09-q03",
+"by": "Bill",
+"to": "Tom and Gerri",
+"conf": "medium",
+"alt": "Tom",
+"why": "Bill explaining his presence; Tom could be welcoming him."
+},
+{
+"id": "s02e09-q04",
+"by": "Roman",
+"to": "football team",
+"conf": "high",
+"alt": null,
+"why": "Roman's team speech; 'Go, you lovely bastards'."
+},
+{
+"id": "s02e09-q05",
+"by": "Connor",
+"to": "Greg",
+"conf": "high",
+"alt": null,
+"why": "Caption labels CONNOR ROY."
+},
+{
+"id": "s02e09-q06",
+"by": "Tom",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Tom after the hearing."
+},
+{
+"id": "s02e09-q07",
+"by": "Shiv",
+"to": "Nate",
+"conf": "high",
+"alt": null,
+"why": "Shiv offering dirt to Gil's team."
+},
+{
+"id": "s02e09-q08",
+"by": "Rhea",
+"to": "Logan",
+"conf": "high",
+"alt": null,
+"why": "Rhea quitting; 'Little Miss Prim' Logan."
+},
+{
+"id": "s02e09-q09",
+"by": "Logan",
+"to": "Rhea",
+"conf": "high",
+"alt": null,
+"why": "Logan says Rhea is fungible."
+},
+{
+"id": "s02e09-q10",
+"by": "Roman",
+"to": "Laird and Karl",
+"conf": "high",
+"alt": null,
+"why": "Caption labels ROMAN in captivity."
+},
+{
+"id": "s02e10-q01",
+"by": "Roman",
+"to": "Logan",
+"conf": "medium",
+"alt": "Karl",
+"why": "Logan asks Roman; Roman continues with warship joke."
+},
+{
+"id": "s02e10-q02",
+"by": "Frank",
+"to": "Roman",
+"conf": "high",
+"alt": null,
+"why": "Caption labels FRANK."
+},
+{
+"id": "s02e10-q03",
+"by": "Logan",
+"to": "Connor",
+"conf": "high",
+"alt": null,
+"why": "Connor asking Pa for help."
+},
+{
+"id": "s02e10-q04",
+"by": "Naomi Pierce",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Naomi refusing to come to the boat."
+},
+{
+"id": "s02e10-q05",
+"by": "Tom",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Tom worries about performing in the threesome."
+},
+{
+"id": "s02e10-q06",
+"by": "Logan",
+"to": "family",
+"conf": "high",
+"alt": null,
+"why": "Logan's 'it's a family' speech on yacht."
+},
+{
+"id": "s02e10-q07",
+"by": "Roman",
+"to": "Greg",
+"conf": "medium",
+"alt": "Connor",
+"why": "Roman's Greg-sprinkles riff continued."
+},
+{
+"id": "s02e10-q08",
+"by": "Roman",
+"to": "Logan",
+"conf": "high",
+"alt": null,
+"why": "Logan names Roman COO; Roman questions."
+},
+{
+"id": "s02e10-q09",
+"by": "Tom",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Tom on the open-relationship proposal."
+},
+{
+"id": "s02e10-q10",
+"by": "Logan",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Logan reacting to Tom eating his chicken."
+},
+{
+"id": "s03e01-q01",
+"by": "Kendall",
+"to": "Karolina",
+"conf": "high",
+"alt": null,
+"why": "Addresses Karolina by name in the car; Kendall's recruiting pitch, 'revolution' follows."
+},
+{
+"id": "s03e01-q02",
+"by": "Logan",
+"to": null,
+"conf": "medium",
+"alt": "Roman",
+"why": "Logan's camp in Croatia; flows into Logan's 'I don't talk to the babysitter'. Roman-style quip possible."
+},
+{
+"id": "s03e01-q03",
+"by": "Kendall",
+"to": "Greg",
+"conf": "high",
+"alt": null,
+"why": "Retort to Greg's O.J. joke; Kendall follows with 'Juice is loose, baby!'"
+},
+{
+"id": "s03e01-q04",
+"by": "Greg",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Greg's media-monitoring report continues; stammering 'and and, uh, so on'."
+},
+{
+"id": "s03e01-q05",
+"by": "Karl",
+"to": "Frank",
+"conf": "medium",
+"alt": "Frank",
+"why": "Continues Karl's pessimistic list after Frank's 'comeback kid'; Frank could be conceding."
+},
+{
+"id": "s03e01-q06",
+"by": "Logan",
+"to": "Karl",
+"conf": "high",
+"alt": null,
+"why": "Caption labels LOGAN; addresses Karl."
+},
+{
+"id": "s03e01-q07",
+"by": "Logan",
+"to": "Frank",
+"conf": "high",
+"alt": null,
+"why": "Logan dismissing Frank's short-term pitch, then lists Shiv/Roman/Gerri."
+},
+{
+"id": "s03e01-q08",
+"by": "Roman",
+"to": "Gerri",
+"conf": "high",
+"alt": null,
+"why": "Gerri answers 'Can I remind you, Roman'."
+},
+{
+"id": "s03e01-q09",
+"by": "Shiv",
+"to": "Lisa Arthur",
+"conf": "medium",
+"alt": "Lisa Arthur",
+"why": "Lisa echoes 'honey' sarcastically; Shiv continues attacking Kendall, ends 'thanks, pal'."
+},
+{
+"id": "s03e01-q10",
+"by": "Kendall",
+"to": "Naomi",
+"conf": "high",
+"alt": null,
+"why": "Caption labels KENDALL greeting Naomi's arrival."
+},
+{
+"id": "s03e02-q01",
+"by": "Tom",
+"to": "Greg",
+"conf": "high",
+"alt": null,
+"why": "Tom's phone threats to Greg; Greg replies 'not a part of this, Tom'."
+},
+{
+"id": "s03e02-q02",
+"by": "Shiv",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Kendall replies 'That's fair. I get it, sis.'"
+},
+{
+"id": "s03e02-q03",
+"by": "Tom",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Tom on phone asking Shiv whether she loves him."
+},
+{
+"id": "s03e02-q04",
+"by": "Kendall",
+"to": "Roman, Shiv, Connor",
+"conf": "high",
+"alt": null,
+"why": "Kendall's 'big picture' pitch to siblings at Rava's; 'Amen, brother' follows."
+},
+{
+"id": "s03e02-q05",
+"by": "Gerri",
+"to": "Roman",
+"conf": "high",
+"alt": null,
+"why": "'Stick with me, Roman'; Roman answers 'don't threaten me Gerri'."
+},
+{
+"id": "s03e02-q06",
+"by": "Kendall",
+"to": "Sandi and Sandy",
+"conf": "high",
+"alt": null,
+"why": "Kendall pitching Sandi/Sandy; 'Back me' answers 'shorter's better'."
+},
+{
+"id": "s03e02-q07",
+"by": "Ewan",
+"to": "Greg",
+"conf": "high",
+"alt": null,
+"why": "Greg visits 'Gramps' Ewan; Ewan continues 'self-regarding popinjay'."
+},
+{
+"id": "s03e02-q08",
+"by": "Kendall",
+"to": "Shiv",
+"conf": "medium",
+"alt": "Shiv",
+"why": "Kendall mocking Shiv's reasons; Shiv retorts 'national fucking prick', 'Save the planet, Ken'."
+},
+{
+"id": "s03e02-q09",
+"by": "Logan",
+"to": "Hugo",
+"conf": "high",
+"alt": null,
+"why": "Logan's rant at Hugo about getting Marcia and flight options."
+},
+{
+"id": "s03e02-q10",
+"by": "Marcia",
+"to": "Hugo and Karolina",
+"conf": "high",
+"alt": null,
+"why": "Dash splits it from PR line; Marcia's terms, continues 'She's a whore'."
+},
+{
+"id": "s03e03-q01",
+"by": "Kendall",
+"to": "Tana",
+"conf": "high",
+"alt": null,
+"why": "Kendall gossiping to Tana about Waystar and his immunity deal."
+},
+{
+"id": "s03e03-q02",
+"by": "Logan",
+"to": "Gerri",
+"conf": "high",
+"alt": null,
+"why": "Caption labels LOGAN ROY; jab at acting CEO Gerri."
+},
+{
+"id": "s03e03-q03",
+"by": "Kendall",
+"to": "Greg",
+"conf": "high",
+"alt": null,
+"why": "Kendall warning Greg 'On the level, buddy' about DOJ."
+},
+{
+"id": "s03e03-q04",
+"by": "Reece",
+"to": "Greg",
+"conf": "high",
+"alt": null,
+"why": "Continues REECE's phone-vs-watch riff; Kendall: 'Shut the fuck up, Reece.'"
+},
+{
+"id": "s03e03-q05",
+"by": "Kendall",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Shiv labelled telling Ken to wait; he apologises for Rava's next."
+},
+{
+"id": "s03e03-q06",
+"by": "Logan",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Logan's reply to Shiv's 'the law' warning."
+},
+{
+"id": "s03e03-q07",
+"by": "Tom",
+"to": "Logan",
+"conf": "high",
+"alt": null,
+"why": "Tom volunteering to go to prison; Logan thanks Tom."
+},
+{
+"id": "s03e03-q08",
+"by": "Logan",
+"to": "Michelle-Anne",
+"conf": "high",
+"alt": null,
+"why": "Logan on the President; Michelle-Anne replies about coverage."
+},
+{
+"id": "s03e03-q09",
+"by": "Kendall",
+"to": "Tom",
+"conf": "high",
+"alt": null,
+"why": "Kendall needling Tom over immunity deal; 'no beef with you, Tom'."
+},
+{
+"id": "s03e03-q10",
+"by": "Connor",
+"to": "Roman",
+"conf": "high",
+"alt": null,
+"why": "Caption labels CONNOR."
+},
+{
+"id": "s03e04-q01",
+"by": "Logan",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Logan's reply to Shiv's 'There's a line'."
+},
+{
+"id": "s03e04-q02",
+"by": "Logan",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Answers Shiv's 'you okayed me'; she replies 'Okay, Dad'."
+},
+{
+"id": "s03e04-q03",
+"by": "Tom",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Tom's self-deprecation; Shiv asks 'You doing okay?'"
+},
+{
+"id": "s03e04-q04",
+"by": "Mark Ravenhead",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Mark answers Shiv's 'with a question mark'; 'Shiv, I have a perspective'."
+},
+{
+"id": "s03e04-q05",
+"by": "Shiv",
+"to": "Mark Ravenhead",
+"conf": "high",
+"alt": null,
+"why": "Shiv pressing Mark; he threatens to go public."
+},
+{
+"id": "s03e04-q06",
+"by": "Greg",
+"to": "Tom",
+"conf": "high",
+"alt": null,
+"why": "Greg baffled by Tom's Nero and Sporus reference."
+},
+{
+"id": "s03e04-q07",
+"by": "Logan",
+"to": "Greg",
+"conf": "high",
+"alt": null,
+"why": "Logan sizing up Greg's 'What can I get?'"
+},
+{
+"id": "s03e04-q08",
+"by": "Logan",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Logan rebuffs Kendall's heart-attack question on the hike."
+},
+{
+"id": "s03e04-q09",
+"by": "Roman",
+"to": "Gerri",
+"conf": "high",
+"alt": null,
+"why": "Roman pocketing the Tattoo Brothers photo despite Gerri's 'Don't use this'."
+},
+{
+"id": "s03e04-q10",
+"by": "Roman",
+"to": "Kendall",
+"conf": "medium",
+"alt": "Shiv",
+"why": "ROMAN labelled opening the needling; Shiv may be on the call too."
+},
+{
+"id": "s03e05-q01",
+"by": "Kendall",
+"to": "Bianca",
+"conf": "high",
+"alt": null,
+"why": "Kendall on phone to the nanny about the rabbit."
+},
+{
+"id": "s03e05-q02",
+"by": "Logan",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Logan refuses to go himself, dispatches Shiv, Karl, Gerri, Roman."
+},
+{
+"id": "s03e05-q03",
+"by": "Sandi",
+"to": "Shiv",
+"conf": "medium",
+"alt": "Stewy",
+"why": "Answers 'he's your meat puppet' about her father Sandy; Sandi's voice."
+},
+{
+"id": "s03e05-q04",
+"by": "Kendall",
+"to": "Greg",
+"conf": "high",
+"alt": null,
+"why": "Caption labels KENDALL."
+},
+{
+"id": "s03e05-q05",
+"by": "Ewan",
+"to": "Greg",
+"conf": "high",
+"alt": null,
+"why": "Caption labels EWAN."
+},
+{
+"id": "s03e05-q06",
+"by": "Ewan",
+"to": "Greg",
+"conf": "high",
+"alt": null,
+"why": "Caption labels EWAN answering Greg's 'Why?'"
+},
+{
+"id": "s03e05-q07",
+"by": "Logan",
+"to": "Tom",
+"conf": "high",
+"alt": null,
+"why": "Confused Logan labelled 'Nobody should be'; Tom soothes him."
+},
+{
+"id": "s03e05-q08",
+"by": "Logan",
+"to": "Roman",
+"conf": "high",
+"alt": null,
+"why": "Only Logan is hiding backstage; rejects flattery about his absence."
+},
+{
+"id": "s03e05-q09",
+"by": "Logan",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Logan dismisses the kids' deal; Shiv defends the seat."
+},
+{
+"id": "s03e05-q10",
+"by": "Logan",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Logan rejects Shiv's 'savor this', pushes acquisition with Gerri."
+},
+{
+"id": "s03e06-q01",
+"by": "Lisa Arthur",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Lisa answers Kendall's DOJ wish list before the session."
+},
+{
+"id": "s03e06-q02",
+"by": "Logan",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Logan on Boyer replying to Shiv."
+},
+{
+"id": "s03e06-q03",
+"by": "Tom",
+"to": "Greg",
+"conf": "high",
+"alt": null,
+"why": "Tom accepts Greg's bauble on his Christmas tree."
+},
+{
+"id": "s03e06-q04",
+"by": "Lisa Arthur",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Lisa after DOJ interview; Kendall: 'I know how this works'."
+},
+{
+"id": "s03e06-q05",
+"by": "Mencken",
+"to": "Logan",
+"conf": "high",
+"alt": null,
+"why": "Mencken dismissing ATN; 'No disrespect, Logan Roy'."
+},
+{
+"id": "s03e06-q06",
+"by": "Shiv",
+"to": "Roman",
+"conf": "high",
+"alt": null,
+"why": "Caption labels SHIV; Roman responds 'route one'."
+},
+{
+"id": "s03e06-q07",
+"by": "Tom",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Tom's reply to Kendall's 'Christmas tree'."
+},
+{
+"id": "s03e06-q08",
+"by": "Tom",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Tom answers Kendall's 'far from the tree' flattery."
+},
+{
+"id": "s03e06-q09",
+"by": "Roman",
+"to": "Logan",
+"conf": "high",
+"alt": null,
+"why": "'Dad?' Roman selling Mencken as box office."
+},
+{
+"id": "s03e06-q10",
+"by": "Logan",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Logan answers Shiv's 'look at the climate'."
+},
+{
+"id": "s03e07-q01",
+"by": "Roman",
+"to": "Shiv",
+"conf": "medium",
+"alt": "Tom",
+"why": "Roman defends Logan dating Kerry after Shiv's 'No, it's not, Rome'."
+},
+{
+"id": "s03e07-q02",
+"by": "Tom",
+"to": "Greg",
+"conf": "high",
+"alt": null,
+"why": "Tom razzing Greg about Comfrey."
+},
+{
+"id": "s03e07-q03",
+"by": "Tom",
+"to": "Greg",
+"conf": "high",
+"alt": null,
+"why": "Answers Greg's 'how'd you get Shiv?'"
+},
+{
+"id": "s03e07-q04",
+"by": "Roman",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "ROMAN labelled; Shiv chuckles at the treehouse joke."
+},
+{
+"id": "s03e07-q05",
+"by": "Lukas Matsson",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Matsson coy about Logan's bid; Kendall: 'Amtrak buys Tesla'."
+},
+{
+"id": "s03e07-q06",
+"by": "Kendall",
+"to": "his party team",
+"conf": "high",
+"alt": null,
+"why": "Kendall killing his own crucifixion number: 'I'm not doing it', then 'Let's just pull it'."
+},
+{
+"id": "s03e07-q07",
+"by": "Tom",
+"to": "Greg",
+"conf": "high",
+"alt": null,
+"why": "Tom objects to Greg telling complimenter he took cocaine."
+},
+{
+"id": "s03e07-q08",
+"by": "Tom",
+"to": "Greg",
+"conf": "high",
+"alt": null,
+"why": "Tom jealous of Greg's happiness."
+},
+{
+"id": "s03e07-q09",
+"by": "Roman",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Roman mocking Kendall's private room; Kendall answers 'full of shit'."
+},
+{
+"id": "s03e07-q10",
+"by": "Roman",
+"to": "Logan",
+"conf": "high",
+"alt": null,
+"why": "Roman's voice message to Logan after landing Matsson."
+},
+{
+"id": "s03e08-q01",
+"by": "Kendall",
+"to": "Logan",
+"conf": "medium",
+"alt": "Logan",
+"why": "Kendall's 'I want out' speech; Logan cut-in conceivable but scoff continues Kendall."
+},
+{
+"id": "s03e08-q02",
+"by": "Kendall",
+"to": "Logan",
+"conf": "high",
+"alt": null,
+"why": "Caption labels KENDALL; Logan answers 'you just noticed'."
+},
+{
+"id": "s03e08-q03",
+"by": "Logan",
+"to": "Roman",
+"conf": "high",
+"alt": null,
+"why": "Logan on Matsson; Roman: 'He's not a clown'."
+},
+{
+"id": "s03e08-q04",
+"by": "Logan",
+"to": "Roman",
+"conf": "high",
+"alt": null,
+"why": "Caption labels LOGAN."
+},
+{
+"id": "s03e08-q05",
+"by": "Tom",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "TOM labelled; his halting follow-up about 'say something filthy'."
+},
+{
+"id": "s03e08-q06",
+"by": "Lukas Matsson",
+"to": "Roman",
+"conf": "high",
+"alt": null,
+"why": "Matsson answering Roman's 'do you want this deal?'"
+},
+{
+"id": "s03e08-q07",
+"by": "Logan",
+"to": "Roman",
+"conf": "high",
+"alt": null,
+"why": "Logan answers Roman's 'dick pics, Dad?'"
+},
+{
+"id": "s03e08-q08",
+"by": "Caroline",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Caption labels CAROLINE, in her lunch with Shiv."
+},
+{
+"id": "s03e08-q09",
+"by": "Roman",
+"to": "Gerri",
+"conf": "high",
+"alt": null,
+"why": "Roman deflecting Gerri's 'find some other outlet, Roman'."
+},
+{
+"id": "s03e08-q10",
+"by": "Connor",
+"to": "Gerri",
+"conf": "high",
+"alt": null,
+"why": "'You ever met the pope, Con?'; Connor's anecdote."
+},
+{
+"id": "s03e09-q01",
+"by": "Roman",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Roman snapping at 'Siobhan' about Logan's expletives."
+},
+{
+"id": "s03e09-q02",
+"by": "Shiv",
+"to": "Roman",
+"conf": "high",
+"alt": null,
+"why": "Shiv echoes Roman's 'cool beans'."
+},
+{
+"id": "s03e09-q03",
+"by": "Roman",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Roman's 'who's the real victim' joke after Kendall's confession."
+},
+{
+"id": "s03e09-q04",
+"by": "Logan",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Logan answering Kendall's 'love'."
+},
+{
+"id": "s03e09-q05",
+"by": "Logan",
+"to": "Kendall, Shiv, Roman",
+"conf": "high",
+"alt": null,
+"why": "Follows Logan's 'I fucking win'; Roman's protest 'Dad' after."
+},
+{
+"id": "s03e09-q06",
+"by": "Connor",
+"to": "Kendall, Shiv, Roman",
+"conf": "high",
+"alt": null,
+"why": "Connor's eldest-son outburst; addressed to siblings."
+},
+{
+"id": "s03e09-q07",
+"by": "Greg",
+"to": "Tom",
+"conf": "high",
+"alt": null,
+"why": "Greg accepting Tom's devil's deal."
+},
+{
+"id": "s03e09-q08",
+"by": "Tom",
+"to": "Greg",
+"conf": "high",
+"alt": null,
+"why": "Tom's pitch; Greg echoes 'The bottom of the top?'"
+},
+{
+"id": "s03e09-q09",
+"by": "Logan",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Logan answers 'Why?'; 'all I fucking got'."
+},
+{
+"id": "s03e09-q10",
+"by": "Lukas Matsson",
+"to": "Logan",
+"conf": "high",
+"alt": null,
+"why": "Matsson echoes Logan's 'everything is boring'; Logan: 'How interested?'"
+},
+{
+"id": "s04e01-q01",
+"by": "Kerry",
+"to": "Greg",
+"conf": "high",
+"alt": "Logan",
+"why": "Kerry pulled Greg aside; Greg answers 'Um, Kerry'; she calls Logan 'your uncle'"
+},
+{
+"id": "s04e01-q02",
+"by": "Greg",
+"to": "Kerry",
+"conf": "high",
+"alt": null,
+"why": "Greg defending bringing Bridget as plus-one"
+},
+{
+"id": "s04e01-q03",
+"by": "Shiv",
+"to": "Tom",
+"conf": "high",
+"alt": null,
+"why": "Shiv mocking Tom's Naomi-style dating disclosure; addresses Tom"
+},
+{
+"id": "s04e01-q04",
+"by": "Kendall",
+"to": "Shiv",
+"conf": "medium",
+"alt": "Roman",
+"why": "Kendall is the Pierce skeptic; sarcastic echo of Shiv's 'can't we do both?'"
+},
+{
+"id": "s04e01-q05",
+"by": "Logan",
+"to": "Colin",
+"conf": "high",
+"alt": null,
+"why": "Logan's diner monologue to Colin: 'you're my best pal'"
+},
+{
+"id": "s04e01-q06",
+"by": "Tom",
+"to": "Greg",
+"conf": "high",
+"alt": null,
+"why": "Tom warning Greg about Logan's CCTV after Greg's guest-bedroom tryst"
+},
+{
+"id": "s04e01-q07",
+"by": "Nan Pierce",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Nan's peasant-wine speech to the visiting siblings; Naomi quips after"
+},
+{
+"id": "s04e01-q08",
+"by": "Greg",
+"to": "Logan",
+"conf": "high",
+"alt": "Frank",
+"why": "Logan says 'Greggy' after Frank fails; Greg's nervous roast follows"
+},
+{
+"id": "s04e01-q09",
+"by": "Roman",
+"to": "Tellis",
+"conf": "low",
+"alt": "Kendall",
+"why": "Sibling side of Tellis call; crude jab fits Roman, Kendall also says 'T'"
+},
+{
+"id": "s04e01-q10",
+"by": "Shiv",
+"to": "Tom",
+"conf": "high",
+"alt": null,
+"why": "Shiv returning to apartment for clothes; addresses Tom"
+},
+{
+"id": "s04e02-q01",
+"by": "Logan",
+"to": "ATN staff",
+"conf": "high",
+"alt": null,
+"why": "Logan's surprise ATN floor visit"
+},
+{
+"id": "s04e02-q02",
+"by": "Greg",
+"to": "Tom",
+"conf": "high",
+"alt": null,
+"why": "Greg describing Logan on the floor to Tom by phone"
+},
+{
+"id": "s04e02-q03",
+"by": "Logan",
+"to": "ATN staff",
+"conf": "high",
+"alt": null,
+"why": "Logan's rally speech to ATN newsroom"
+},
+{
+"id": "s04e02-q04",
+"by": "Lukas Matsson",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Lukas FaceTime: asks Kendall 'you sleep good?' then answers himself"
+},
+{
+"id": "s04e02-q05",
+"by": "Tom",
+"to": "Greg",
+"conf": "high",
+"alt": null,
+"why": "Tom tells Greg to deliver bad news to Shiv"
+},
+{
+"id": "s04e02-q06",
+"by": "Roman",
+"to": "Greg",
+"conf": "high",
+"alt": null,
+"why": "Roman grilling Greg about the ATN focus group on him"
+},
+{
+"id": "s04e02-q07",
+"by": "Connor",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Connor's karaoke-bar 'I don't need love' rant to siblings"
+},
+{
+"id": "s04e02-q08",
+"by": "Logan",
+"to": "Roman",
+"conf": "medium",
+"alt": "Kerry",
+"why": "Logan greets arriving Roman ('Hey, Dad') then invites him to Matsson"
+},
+{
+"id": "s04e02-q09",
+"by": "Logan",
+"to": "ATN sales staff",
+"conf": "high",
+"alt": null,
+"why": "Logan quizzing an ATN employee during floor speech"
+},
+{
+"id": "s04e02-q10",
+"by": "Logan",
+"to": "Roman",
+"conf": "high",
+"alt": null,
+"why": "Logan recruiting Roman, 'Romulus', for ATN"
+},
+{
+"id": "s04e03-q01",
+"by": "Greg",
+"to": "Tom",
+"conf": "high",
+"alt": null,
+"why": "Tom coins 'Gregging'/'Greglets'; Greg objects"
+},
+{
+"id": "s04e03-q02",
+"by": "Kendall",
+"to": "Roman",
+"conf": "medium",
+"alt": "Shiv",
+"why": "Kendall approaches jittery Roman on the boat; asker continues"
+},
+{
+"id": "s04e03-q03",
+"by": "Gerri",
+"to": "Roman",
+"conf": "high",
+"alt": null,
+"why": "Gerri rebuts Roman's DOJ firing pretext"
+},
+{
+"id": "s04e03-q04",
+"by": "Roman",
+"to": "Logan",
+"conf": "high",
+"alt": null,
+"why": "Roman speaking into dying Logan's ear by phone"
+},
+{
+"id": "s04e03-q05",
+"by": "Frank",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Captioned FRANK on plane phone; Kendall thanks Frank"
+},
+{
+"id": "s04e03-q06",
+"by": "Connor",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Connor's lament he never made Logan proud"
+},
+{
+"id": "s04e03-q07",
+"by": "Roman",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Roman insisting they don't know Logan is dead; Shiv replies 'Rome'"
+},
+{
+"id": "s04e03-q08",
+"by": "Tom",
+"to": "Greg",
+"conf": "high",
+"alt": null,
+"why": "Tom labelled; Greg replies 'Tom, man!'"
+},
+{
+"id": "s04e03-q09",
+"by": "Kendall",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Captioned KENDALL; arguing about whether to cancel the wedding"
+},
+{
+"id": "s04e03-q10",
+"by": "Shiv",
+"to": "Tom",
+"conf": "high",
+"alt": null,
+"why": "Shiv responds to Tom's 'choreography' remark"
+},
+{
+"id": "s04e04-q01",
+"by": "Karl",
+"to": "Tom",
+"conf": "high",
+"alt": null,
+"why": "Karl labelled, framing negative case against Tom"
+},
+{
+"id": "s04e04-q02",
+"by": "Tom",
+"to": "Karl",
+"conf": "high",
+"alt": null,
+"why": "Tom pleading to greybeards Karl, Frank, Gerri at the wake"
+},
+{
+"id": "s04e04-q03",
+"by": "Frank",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Frank labelled; consoling Kendall"
+},
+{
+"id": "s04e04-q04",
+"by": "Shiv",
+"to": "Roman",
+"conf": "high",
+"alt": null,
+"why": "Captioned SHIV; about Logan's view of Mencken"
+},
+{
+"id": "s04e04-q05",
+"by": "Roman",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Captioned ROMAN; counters Shiv's 'my dad just died' veto"
+},
+{
+"id": "s04e04-q06",
+"by": "Tom",
+"to": "Greg",
+"conf": "high",
+"alt": null,
+"why": "Captioned TOM whispering to Greg during eulogy"
+},
+{
+"id": "s04e04-q07",
+"by": "Roman",
+"to": "Tom",
+"conf": "high",
+"alt": null,
+"why": "Roman teasing Tom (Tommy-wommy) after Tom's approach"
+},
+{
+"id": "s04e04-q08",
+"by": "Stewy",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Stewy arrives at wake, compares Logan with his own dad"
+},
+{
+"id": "s04e04-q09",
+"by": "Kendall",
+"to": "Stewy",
+"conf": "high",
+"alt": null,
+"why": "Kendall asking Stewy to swing in; Stewy asked if he likes deal"
+},
+{
+"id": "s04e04-q10",
+"by": "Shiv",
+"to": "Kendall",
+"conf": "medium",
+"alt": "Roman",
+"why": "Kendall asks Shiv about her issue with him; she answers"
+},
+{
+"id": "s04e05-q01",
+"by": "Kendall",
+"to": "Roman's team",
+"conf": "high",
+"alt": null,
+"why": "Captioned KENDALL arriving at Roman's team in Norway"
+},
+{
+"id": "s04e05-q02",
+"by": "Hugo",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Captioned HUGO"
+},
+{
+"id": "s04e05-q03",
+"by": "Mark Rosenstock",
+"to": "Hugo",
+"conf": "high",
+"alt": null,
+"why": "Captioned MARK ROSENSTOCK"
+},
+{
+"id": "s04e05-q04",
+"by": "Roman",
+"to": "Karl",
+"conf": "high",
+"alt": null,
+"why": "Captioned ROMAN; addresses Karl"
+},
+{
+"id": "s04e05-q05",
+"by": "Greg",
+"to": "Lukas Matsson",
+"conf": "high",
+"alt": null,
+"why": "Captioned GREG answering Lukas's 'who are you?'"
+},
+{
+"id": "s04e05-q06",
+"by": "Lukas Matsson",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Lukas dismissing ATN to Kendall and Roman"
+},
+{
+"id": "s04e05-q07",
+"by": "Shiv",
+"to": "Lukas Matsson",
+"conf": "high",
+"alt": null,
+"why": "Lukas confides Ebba blood story to Shiv alone; she advises"
+},
+{
+"id": "s04e05-q08",
+"by": "Lukas Matsson",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Lukas mocking Kendall and Roman as Logan's 'two big boys'"
+},
+{
+"id": "s04e05-q09",
+"by": "Roman",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Captioned ROMAN after helicopter exit"
+},
+{
+"id": "s04e05-q10",
+"by": "Frank",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Captioned FRANK on revised 192 offer"
+},
+{
+"id": "s04e06-q01",
+"by": "Lukas Matsson",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Shiv boards Lukas's jet, says 'Tired interior'; he owns it"
+},
+{
+"id": "s04e06-q02",
+"by": "Lukas Matsson",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Shiv says maybe she hates him; Lukas replies"
+},
+{
+"id": "s04e06-q03",
+"by": "Roman",
+"to": "Waystar Studios executives",
+"conf": "high",
+"alt": null,
+"why": "Roman refusing condolences on studio visit"
+},
+{
+"id": "s04e06-q04",
+"by": "Gerri",
+"to": "Roman",
+"conf": "high",
+"alt": null,
+"why": "Gerri ('not on kill list') warns Roman; he then fires her"
+},
+{
+"id": "s04e06-q05",
+"by": "Roman",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Roman reports firing Gerri; Kendall reacts"
+},
+{
+"id": "s04e06-q06",
+"by": "Shiv",
+"to": "Tom",
+"conf": "high",
+"alt": null,
+"why": "Bitey game; Shiv names Tom as the one who hurt her"
+},
+{
+"id": "s04e06-q07",
+"by": "Tom",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Tom's speech about loving money; Shiv replies 'Tom Wambsgans'"
+},
+{
+"id": "s04e06-q08",
+"by": "Karl",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Karl, the CFO, threatening Kendall; addresses 'Ken'"
+},
+{
+"id": "s04e06-q09",
+"by": "Kendall",
+"to": "Roman",
+"conf": "medium",
+"alt": "Roman",
+"why": "Kendall riffing on Living+ immortality; Roman riff equally possible"
+},
+{
+"id": "s04e06-q10",
+"by": "Tom",
+"to": "Greg",
+"conf": "high",
+"alt": "Greg",
+"why": "Tom backstage, introduced next after Kendall's Living+ presentation"
+},
+{
+"id": "s04e07-q01",
+"by": "Connor",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Formal register and 'Pop's requirements': Connor runs funeral planning"
+},
+{
+"id": "s04e07-q02",
+"by": "Tom",
+"to": "Nate Sofrelli",
+"conf": "high",
+"alt": null,
+"why": "Tom greeting Nate at his party"
+},
+{
+"id": "s04e07-q03",
+"by": "Kendall",
+"to": "party guests",
+"conf": "high",
+"alt": null,
+"why": "Kendall's welcome toast at election-eve party"
+},
+{
+"id": "s04e07-q04",
+"by": "Lukas Matsson",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Lukas echoes Shiv's warning, then turns to Ebba"
+},
+{
+"id": "s04e07-q05",
+"by": "Lukas Matsson",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Lukas confessing India subs to Shiv; she replies one India"
+},
+{
+"id": "s04e07-q06",
+"by": "Roman",
+"to": "Gerri",
+"conf": "high",
+"alt": null,
+"why": "Roman's mock apology to Gerri"
+},
+{
+"id": "s04e07-q07",
+"by": "Roman",
+"to": "Connor",
+"conf": "high",
+"alt": null,
+"why": "Roman pushing Connor to drop out; Connor answers 'Rome'"
+},
+{
+"id": "s04e07-q08",
+"by": "Shiv",
+"to": "Tom",
+"conf": "high",
+"alt": null,
+"why": "Balcony fight; Shiv attacks Tom's family as striving"
+},
+{
+"id": "s04e07-q09",
+"by": "Kendall",
+"to": "Frank",
+"conf": "high",
+"alt": null,
+"why": "Kendall's 'Franky and Kenny' pitch to block GoJo"
+},
+{
+"id": "s04e07-q10",
+"by": "Tom",
+"to": "party guests",
+"conf": "high",
+"alt": null,
+"why": "Captioned TOM ending party"
+},
+{
+"id": "s04e08-q01",
+"by": "Tom",
+"to": "Greg",
+"conf": "high",
+"alt": null,
+"why": "Greg offers Shiv-Matsson info; Tom 'Information, Greg'"
+},
+{
+"id": "s04e08-q02",
+"by": "Jeryd Mencken",
+"to": "Roman",
+"conf": "high",
+"alt": null,
+"why": "Mencken's election-night call to Roman"
+},
+{
+"id": "s04e08-q03",
+"by": "Jeryd Mencken",
+"to": "Roman",
+"conf": "high",
+"alt": null,
+"why": "Mencken continuing his losing-narrative request"
+},
+{
+"id": "s04e08-q04",
+"by": "Tom",
+"to": "Greg",
+"conf": "high",
+"alt": null,
+"why": "Tom busting Greg over bodega sushi"
+},
+{
+"id": "s04e08-q05",
+"by": "Tom",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Tom reacting to Shiv's pregnancy news"
+},
+{
+"id": "s04e08-q06",
+"by": "Roman",
+"to": "Darwin",
+"conf": "high",
+"alt": null,
+"why": "Captioned ROMAN at the decision desk"
+},
+{
+"id": "s04e08-q07",
+"by": "Darwin",
+"to": "Greg",
+"conf": "high",
+"alt": "Tom",
+"why": "Darwin has wasabi in eyes; captions note his groans"
+},
+{
+"id": "s04e08-q08",
+"by": "Roman",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Roman urging Kendall to call it for Mencken"
+},
+{
+"id": "s04e08-q09",
+"by": "Connor",
+"to": "viewers",
+"conf": "high",
+"alt": null,
+"why": "Connor's concession speech ('those two jackrabbits')"
+},
+{
+"id": "s04e08-q10",
+"by": "Roman",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Captioned ROMAN; Kendall answers 'Rome'"
+},
+{
+"id": "s04e09-q01",
+"by": "Tom",
+"to": "Greg",
+"conf": "high",
+"alt": null,
+"why": "Tom complaining about Darwin graphic, wanting Mencken goodies"
+},
+{
+"id": "s04e09-q02",
+"by": "Lukas Matsson",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Captioned LUKAS mocking US democracy to Shiv"
+},
+{
+"id": "s04e09-q03",
+"by": "Caroline",
+"to": "Shiv",
+"conf": "medium",
+"alt": "Roman",
+"why": "Caroline mocks husband Peter as he excuses himself"
+},
+{
+"id": "s04e09-q04",
+"by": "Shiv",
+"to": "Lukas Matsson",
+"conf": "high",
+"alt": null,
+"why": "Lukas asks Shiv to intro him to Mencken; she answers"
+},
+{
+"id": "s04e09-q05",
+"by": "Ewan",
+"to": "funeral mourners",
+"conf": "high",
+"alt": null,
+"why": "Ewan's eulogy"
+},
+{
+"id": "s04e09-q06",
+"by": "Jeryd Mencken",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Mencken rebuffing Kendall's 'shared vision' approach"
+},
+{
+"id": "s04e09-q07",
+"by": "Lukas Matsson",
+"to": "Jeryd Mencken",
+"conf": "high",
+"alt": null,
+"why": "Mencken asks Lukas his philosophy; he answers"
+},
+{
+"id": "s04e09-q08",
+"by": "Shiv",
+"to": "Caroline",
+"conf": "medium",
+"alt": "Tom",
+"why": "Shiv's sardonic reply to congratulations on the pregnancy"
+},
+{
+"id": "s04e09-q09",
+"by": "Kendall",
+"to": "Hugo",
+"conf": "high",
+"alt": null,
+"why": "Kendall recruiting Hugo; 'Hugo' named"
+},
+{
+"id": "s04e09-q10",
+"by": "Kendall",
+"to": "Roman",
+"conf": "high",
+"alt": null,
+"why": "Kendall tells Roman he fucked the eulogy"
+},
+{
+"id": "s04e10-q01",
+"by": "Tom",
+"to": "Shiv",
+"conf": "medium",
+"alt": "Shiv",
+"why": "Tom's 'Czechoslovakia it' wordplay; Shiv then probes"
+},
+{
+"id": "s04e10-q02",
+"by": "Caroline",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Captioned CAROLINE"
+},
+{
+"id": "s04e10-q03",
+"by": "Tom",
+"to": "Lukas Matsson",
+"conf": "high",
+"alt": null,
+"why": "Tom answering Lukas's 'who are you?' at the hang"
+},
+{
+"id": "s04e10-q04",
+"by": "Lukas Matsson",
+"to": "Tom",
+"conf": "high",
+"alt": null,
+"why": "Lukas pitching US CEO role to Tom"
+},
+{
+"id": "s04e10-q05",
+"by": "Lukas Matsson",
+"to": "Tom",
+"conf": "medium",
+"alt": "Tom",
+"why": "Dash marks speaker change after Tom's 'I could do it'"
+},
+{
+"id": "s04e10-q06",
+"by": "Kendall",
+"to": "Tellis",
+"conf": "high",
+"alt": null,
+"why": "Kendall's call to Tellis"
+},
+{
+"id": "s04e10-q07",
+"by": "Kendall",
+"to": "Roman",
+"conf": "high",
+"alt": null,
+"why": "Captioned KENDALL consoling Roman"
+},
+{
+"id": "s04e10-q08",
+"by": "Connor",
+"to": "Logan",
+"conf": "high",
+"alt": null,
+"why": "Young Connor's Logan-impression teapot song in home video"
+},
+{
+"id": "s04e10-q09",
+"by": "Kendall",
+"to": "Shiv",
+"conf": "high",
+"alt": null,
+"why": "Captioned KENDALL before the vote"
+},
+{
+"id": "s04e10-q10",
+"by": "Roman",
+"to": "Kendall",
+"conf": "high",
+"alt": null,
+"why": "Captioned ROMAN"
+}
+]
+}

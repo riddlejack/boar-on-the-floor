@@ -1,0 +1,1519 @@
+{
+ "ep": "s01e01",
+ "title": "Celebration",
+ "body": {
+  "start": 1,
+  "end": 934
+ },
+ "facts": [
+  {
+   "id": "s01e01-f01",
+   "scene": "Cold open: Logan wakes in the night",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Logan wakes in the dark, has no idea where he is and relieves himself on the spot. How does Marcia explain where they are?",
+   "oblique": "The patriarch wakes in the dark, lost in his own home, and relieves himself on the spot. How does his wife explain where they are?",
+   "cryptic": "The very first scene of the series: an old man wakes up asking where the fuck he is. What is the answer he is given?",
+   "answers": [
+    {
+     "a": "The new place",
+     "alt": [
+      "new place",
+      "we're in the new place",
+      "in the new place"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Marcia calls for him by name through the flat, then soothes him: \"It's okay. We're in the new place.\" He apologises.",
+   "ev": "We're in the new place"
+  },
+  {
+   "id": "s01e01-f02",
+   "scene": "Kendall's car to Vaulter",
+   "cat": "name",
+   "niche": 4,
+   "plain": "Kendall raps along to hip-hop in the back of his car on the way to the Vaulter meeting. What is the name of the driver who tells him, \"You're the man, Mr. Roy\"?",
+   "oblique": "On the way to buy a digital media company, Kendall raps along in the back of his car. What is the name of the driver who tells him he's the man?",
+   "cryptic": "The heir apparent's first scene: he hypes himself up to hip-hop in the back of a car on the way to a deal. Name the man at the wheel.",
+   "answers": [
+    {
+     "a": "Fikret",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"This is the day we make it happen, Fikret.\" Fikret replies \"You're the man, Mr. Roy\" twice. The meeting he drops Kendall at goes badly.",
+   "ev": "This is the day we make it happen, Fikret"
+  },
+  {
+   "id": "s01e01-f03",
+   "scene": "Vaulter offices",
+   "cat": "line",
+   "niche": 3,
+   "plain": "Buttering up Lawrence before the deal, Kendall says Vaulter is \"the\" what, a slang word Lawrence repeats back to him as a question?",
+   "oblique": "Buttering up the founder of the digital media company he wants to buy, Kendall says the company is \"the\" what, a slang word the founder repeats back in disbelief?",
+   "cryptic": "The series opens on a deal. The buyer tells a start-up founder his company is \"the\" what, and the founder echoes the word back as a question?",
+   "answers": [
+    {
+     "a": "Shiz",
+     "alt": [
+      "the shiz",
+      "shizz"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I think Vaulter is the shiz.\" \"We're the shiz?\" \"Yeah.\" Within a minute Lawrence is throwing them out.",
+   "ev": "I think Vaulter is the shiz"
+  },
+  {
+   "id": "s01e01-f04",
+   "scene": "Vaulter offices",
+   "cat": "object",
+   "niche": 4,
+   "plain": "Asking Lawrence \"What's it gonna take?\", what does Kendall offer to have sent over to his house that very day?",
+   "oblique": "Asking the founder of the company he's buying \"What's it gonna take?\", what does Kendall offer to have delivered to his house that day?",
+   "cryptic": "In the first episode, a buyer asks a reluctant founder \"What's it gonna take?\" and offers a same-day delivery to his house. Of what?",
+   "answers": [
+    {
+     "a": "A vintage Jaguar",
+     "alt": [
+      "vintage Jaguar",
+      "Jaguar",
+      "a Jaguar",
+      "Jag",
+      "vintage Jag",
+      "a vintage Jag",
+      "a vintage car"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Kendall also says he'd \"love to keep you and your team in place\". Lawrence answers that he can \"deliver a lot more value for our shareholders\" on his own.",
+   "ev": "send a vintage Jaguar over to your house today"
+  },
+  {
+   "id": "s01e01-f05",
+   "scene": "Vaulter offices",
+   "cat": "insult",
+   "niche": 3,
+   "plain": "Rejecting the bid, Lawrence tells Kendall's side they are a bunch of bloated what?",
+   "oblique": "Rejecting the bid, the founder of the website Kendall wants to buy calls Kendall's company a bunch of bloated what?",
+   "cryptic": "A start-up founder tells an old media giant it is a bunch of bloated creatures, too slow to notice the newcomers. What creatures?",
+   "answers": [
+    {
+     "a": "Dinosaurs",
+     "alt": [
+      "dinosaur",
+      "bloated dinosaurs"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "He has just called them \"Neanderthals\" too. The full line: \"You're a bunch of bloated dinosaurs who didn't even notice the monkeys swinging by till yesterday.\"",
+   "ev": "You're a bunch of bloated dinosaurs"
+  },
+  {
+   "id": "s01e01-f06",
+   "scene": "Vaulter offices",
+   "cat": "insult",
+   "niche": 3,
+   "plain": "Lawrence boasts of his track record from founding one of the most exciting new media brands. What does he say Kendall has instead?",
+   "oblique": "The founder Kendall is courting contrasts his own track record with what Kendall has to show, a dig at Kendall's drug history. What does he say Kendall has?",
+   "cryptic": "A digital founder turns \"track record\" into a jibe at the heir apparent's drug past. What does he say the heir has instead?",
+   "answers": [
+    {
+     "a": "Track marks",
+     "alt": [
+      "track marks from shooting junk"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"And what do you got? Track marks from shooting junk? Thanks for coming down.\" Kendall's father later hears that he let \"the guy from the website\" trash-talk him.",
+   "ev": "Track marks from shooting junk"
+  },
+  {
+   "id": "s01e01-f07",
+   "scene": "Kendall's office: calls with Frank",
+   "cat": "line",
+   "niche": 5,
+   "plain": "Frank reports that Vaulter won't budge unless the offer gets to \"a stupid number\". What made-up figure does Kendall throw out as an example?",
+   "oblique": "The company's veteran COO says the website's people won't budge unless the offer reaches \"a stupid number\". What made-up figure does Kendall suggest?",
+   "cryptic": "Told that a seller will only move at \"a stupid number\", the heir apparent asks whether that means what invented quantity?",
+   "answers": [
+    {
+     "a": "A badillion",
+     "alt": [
+      "badillion",
+      "a bajillion",
+      "bajillion"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"What's a stupid number? What's stupid? A 'badillion'?\" He has already pushed the bid to 120 and says 120 is stupid; Frank counters that \"it's not really a money thing right now.\"",
+   "ev": "What's stupid? A badillion"
+  },
+  {
+   "id": "s01e01-f08",
+   "scene": "Kendall and Lawrence close the deal",
+   "cat": "number",
+   "niche": 3,
+   "plain": "After the softball game, Kendall phones Lawrence with his final offer for Vaulter. What is the number?",
+   "oblique": "After the founder's morning of insults, Kendall phones him with a final offer. What is the number?",
+   "cryptic": "Late in the first episode, a seller who threw the buyers out that morning is phoned with a bigger offer and told to play nice. What's the number now?",
+   "answers": [
+    {
+     "a": "140",
+     "alt": [
+      "one forty",
+      "one-forty",
+      "a hundred and forty",
+      "one hundred forty",
+      "one hundred and forty"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The bid went 120 in the morning, 125 by the time Roman asked, and 140 at the end. Kendall adds: \"You're on our board. Take the stock, you'll own a nice piece of us.\"",
+   "ev": "The number is 140. Cash, with a stock alternative"
+  },
+  {
+   "id": "s01e01-f09",
+   "scene": "Waystar Royco corporate video",
+   "cat": "number",
+   "niche": 4,
+   "plain": "In the Waystar Royco corporate video, the company \"family\" spans four continents and how many countries?",
+   "oblique": "In the corporate video the patriarch narrates, his company \"family\" spans four continents and how many countries?",
+   "cryptic": "A corporate video in the first episode promises \"a net that can hold the world\". Across how many countries, by its own count?",
+   "answers": [
+    {
+     "a": "50",
+     "alt": [
+      "fifty"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"A family that spans four continents, 50 countries, three divisions: Entertainment, News and Resorts.\" It plays to park staff before Greg goes out in costume.",
+   "ev": "spans four continents, 50 countries"
+  },
+  {
+   "id": "s01e01-f10",
+   "scene": "The theme park",
+   "cat": "name",
+   "niche": 2,
+   "plain": "Which theme-park mascot is Greg dressed as when he throws up in front of the children?",
+   "oblique": "Which costumed character is the cousin playing when he is sick in front of the children at the company's park?",
+   "cryptic": "In the first episode, a young man in a furry costume is sick in front of children at a theme park. Which character is he playing?",
+   "answers": [
+    {
+     "a": "Doderick",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"It's me, Doderick!\" A boy shouts \"He's puking out of his eyes!\" and Greg later tells Logan it came \"out of Doderick's eyeholes\".",
+   "ev": "It's me, Doderick"
+  },
+  {
+   "id": "s01e01-f11",
+   "scene": "The theme park",
+   "cat": "line",
+   "niche": 4,
+   "plain": "As Greg is led away after vomiting inside the mascot suit, what two-word euphemism does someone at the park use for the mess?",
+   "oblique": "When the cousin is sick inside the costume, what two-word euphemism does someone at the park use as he is steered away?",
+   "cryptic": "A mascot vomits in front of a birthday crowd. What clinical two-word phrase does someone use for it?",
+   "answers": [
+    {
+     "a": "Protein spill",
+     "alt": [
+      "a protein spill"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Protein spill. Okay, this way, this way.\" Earlier the children had been told \"Don't pull on my tail!\"",
+   "ev": "Protein spill. Okay, this way"
+  },
+  {
+   "id": "s01e01-f12",
+   "scene": "Greg phones his mother",
+   "cat": "deed",
+   "niche": 3,
+   "plain": "Greg tells his mother the joint smoked in his car wasn't his. Who smoked it, by his account?",
+   "oblique": "Phoning his mother after being sent away from the park, the cousin blames the smell of skunk weed in his car on whom?",
+   "cryptic": "In the episode before \"Shit Show at the Fuck Factory\", a young man explains to his mother why his car smelled of skunk weed. Whom does he blame?",
+   "answers": [
+    {
+     "a": "A hitchhiker",
+     "alt": [
+      "hitchhiker",
+      "the hitchhiker",
+      "a hitchhiker kid",
+      "hitchhiker kid"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "He picked the kid up \"'cause it was raining\" and he didn't want him to be assaulted. His mother asks whether he even thought to tell them who he is.",
+   "ev": "this hitchhiker kid that I picked up"
+  },
+  {
+   "id": "s01e01-f13",
+   "scene": "Greg phones his mother",
+   "cat": "object",
+   "niche": 3,
+   "plain": "Greg's mother tells him to get Logan a nice gift and turn up in a grown-up shirt and a grown-up what?",
+   "oblique": "Sending her son to his great-uncle's birthday, the cousin's mother tells him to wear a grown-up shirt and a grown-up what?",
+   "cryptic": "Packing her son off to his great-uncle's party, a mother specifies a grown-up shirt and a grown-up what?",
+   "answers": [
+    {
+     "a": "Blazer",
+     "alt": [
+      "a blazer",
+      "grown-up blazer"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"You're gonna get a plane ticket to New York.\" Greg's only response is a dismayed \"A blazer?\"",
+   "ev": "a grown-up shirt and a grown-up blazer"
+  },
+  {
+   "id": "s01e01-f14",
+   "scene": "Outside Logan's building",
+   "cat": "name",
+   "niche": 3,
+   "plain": "Pinned by Logan's bodyguard in the street, Greg identifies himself by his mother's first name. What is it?",
+   "oblique": "Grabbed by the family's security man as he rushes up to his great-uncle, the cousin identifies himself by his mother's name. What is it?",
+   "cryptic": "A young man who lunges at the patriarch in the street is saved from the bodyguard by naming his mother. What is her first name?",
+   "answers": [
+    {
+     "a": "Marianne",
+     "alt": [
+      "Marianne Hirsch",
+      "Marianne Roy Hirsch"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Greg! I'm Greg! I'm Marianne's Greg.\" Once released he praises Colin: \"He's a very good bodyguard.\"",
+   "ev": "I'm Marianne's Greg"
+  },
+  {
+   "id": "s01e01-f15",
+   "scene": "Kendall's office: the sage",
+   "cat": "line",
+   "niche": 4,
+   "plain": "What does the woman Roman sends to burn sage in Kendall's office call herself?",
+   "oblique": "A woman turns up in Kendall's office to burn sage as a gift from his younger brother. What does she call herself?",
+   "cryptic": "On deal day, a woman arrives at an executive's office to burn sage as a present from his brother. What is her job, in her own words?",
+   "answers": [
+    {
+     "a": "A business alchemist",
+     "alt": [
+      "business alchemist",
+      "alchemist"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"It's auspicious.\" When Frank worries about the smoke alarms she offers essential oils instead, and Kendall tells her to fuck off.",
+   "ev": "I'm a business alchemist"
+  },
+  {
+   "id": "s01e01-f16",
+   "scene": "Kendall's office: Roman visits",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Recalling the job where he was stuck in LA alongside Frank, what does Roman call Frank?",
+   "oblique": "Recalling his time at the studio in LA, Roman gives the company's veteran COO what nickname?",
+   "cryptic": "The youngest son remembers being parked in LA with an older executive, the pair of them \"the pool boys\". What does he call his old colleague?",
+   "answers": [
+    {
+     "a": "Old Father Time",
+     "alt": [
+      "Father Time"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"They stuck me in LA with Old Father Time right here. We were the pool boys, right, Frank? Fuckin' banana cabana?\" Frank: \"Good times.\"",
+   "ev": "LA with Old Father Time right here"
+  },
+  {
+   "id": "s01e01-f17",
+   "scene": "Logan's apartment: before the surprise",
+   "cat": "name",
+   "niche": 5,
+   "plain": "As Marcia shoos Logan out of the apartment ahead of his surprise party, which member of staff is told to fetch his coat?",
+   "oblique": "As the patriarch is sent out of his own flat before the surprise, which member of staff is told to fetch his coat?",
+   "cryptic": "An old man is sent out of his apartment so his birthday surprise can be set up. Who is told to get him his coat?",
+   "answers": [
+    {
+     "a": "Richard",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Logan is \"heading out, as ordered\" until 1:00, and warns he doesn't want \"a fuckin' heart attack from the surprise\" or anyone by the elevator. Richard: \"Of course.\"",
+   "ev": "Richard, get him his coat"
+  },
+  {
+   "id": "s01e01-f18",
+   "scene": "Shiv at work",
+   "cat": "line",
+   "niche": 4,
+   "plain": "A colleague tells Shiv the candidate's office wants the poll numbers by when, using a word Shiv has never heard?",
+   "oblique": "A political colleague tells Logan's daughter the office wants the poll numbers by when, a coinage that makes her swear?",
+   "cryptic": "In the first episode, a political aide coins a word for the stretch from Thursday lunch through Friday afternoon. What is it?",
+   "answers": [
+    {
+     "a": "Preekend",
+     "alt": [
+      "the preekend",
+      "pre-weekend"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"What the fuck's a 'preekend'?\" It's Friday, she's told, or \"Thursday lunch through Friday afternoon\". \"If he wants them by Friday, can he not say Friday?\"",
+   "ev": "his office wants the poll numbers by the preekend"
+  },
+  {
+   "id": "s01e01-f19",
+   "scene": "Shiv at work",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Rather than deal with the poll numbers herself before the family weekend, whom does Shiv tell her colleague to get to look at them?",
+   "oblique": "Logan's daughter hands off a set of poll numbers before heading to her father's birthday. To whom?",
+   "cryptic": "The only daughter, off to her father's 80th, palms off some poll numbers on someone else. Name them.",
+   "answers": [
+    {
+     "a": "Rennie",
+     "alt": [
+      "Renny"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Oh, fine. Get Rennie to look at the numbers.\" She promises to look at the candidate's speech by Sunday night.",
+   "ev": "Get Rennie to look at the numbers"
+  },
+  {
+   "id": "s01e01-f20",
+   "scene": "Shiv advises Tom on the gift",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Shiv tells Tom that whatever he gives her father will mean an equal amount of nothing, so it only has to look like it's worth how much?",
+   "oblique": "The only daughter tells her partner any present for the patriarch will mean nothing, so it just has to look like it cost how much?",
+   "cryptic": "Asked what to give a man who \"doesn't really like things\" for his 80th, his daughter names a price range. What is it?",
+   "answers": [
+    {
+     "a": "10 to 15 grand",
+     "alt": [
+      "10-15 grand",
+      "10 to 15k",
+      "10-15k",
+      "ten to fifteen grand",
+      "10 to 15 thousand",
+      "$10,000 to $15,000",
+      "10,000 to 15,000"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Tom wanted the gift to say \"I respect you, but I'm not awed by you.\" Shiv: \"My dad doesn't really like things.\" Her final advice is two words: get him a watch.",
+   "ev": "make sure it looks like 10 to 15 grand's worth"
+  },
+  {
+   "id": "s01e01-f21",
+   "scene": "The helipad",
+   "cat": "org",
+   "niche": 3,
+   "plain": "Tom hands Logan a watch for his birthday. What make is it?",
+   "oblique": "The daughter's partner hands the patriarch a luxury watch at the helipad. What make?",
+   "cryptic": "A would-be son-in-law hands the birthday boy a watch, with a joke he admits he rehearsed. What make is it?",
+   "answers": [
+    {
+     "a": "Patek Philippe",
+     "alt": [
+      "Patek",
+      "Patek Phillipe"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"It's incredibly accurate. Every time you look at it, it tells you exactly how rich you are.\" Logan: \"Did you rehearse that?\" Tom: \"No. Well, no. Yes.\"",
+   "ev": "It's just a Patek Philippe"
+  },
+  {
+   "id": "s01e01-f22",
+   "scene": "Kendall's office: Logan drops in",
+   "cat": "place",
+   "niche": 5,
+   "plain": "When Logan drops in on Kendall's office on deal day, Frank says he'd have expected him to be where by now?",
+   "oblique": "When the patriarch drops in on his son's office, the veteran COO says he thought he'd be on which island by now?",
+   "cryptic": "The patriarch drops by his heir's office on the morning of a deal. His oldest lieutenant says he thought he'd be on which island by now?",
+   "answers": [
+    {
+     "a": "St. Barts",
+     "alt": [
+      "St Barts",
+      "Saint Barts",
+      "St. Barths",
+      "St Barths",
+      "Saint Barthelemy",
+      "St. Barthelemy",
+      "Saint Barthélemy"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Logan has come with \"just some paperwork\": putting Marcy on the trust. \"It's housekeeping.\"",
+   "ev": "I thought you'd be in St. Barts by now"
+  },
+  {
+   "id": "s01e01-f23",
+   "scene": "Connor on his ranch",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Connor explains that a giant aquifer, like an underground lake, runs under his five farms. What kind of rights does he say he holds?",
+   "oblique": "The eldest son brags that a giant aquifer runs under his farms. What kind of rights does he say he holds over it?",
+   "cryptic": "The eldest son predicts that what lies under his land will one day be \"more precious than gold\". What kind of rights does he hold?",
+   "answers": [
+    {
+     "a": "Pumping rights",
+     "alt": [
+      "pumping"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I have five farms... I have pumping rights.\" Someday, he says, people will kill each other for it. Told to stop, he whispers \"But I'm gonna have the water. And I'll share with you.\"",
+   "ev": "I have pumping rights"
+  },
+  {
+   "id": "s01e01-f24",
+   "scene": "Arrivals at Logan's apartment",
+   "cat": "insult",
+   "niche": 5,
+   "plain": "As the family gathers at Logan's apartment, what nickname is Tom greeted with?",
+   "oblique": "As the family arrives for the patriarch's birthday, the daughter's partner is greeted by what nickname?",
+   "cryptic": "Arriving at the patriarch's 80th, the man who runs the parks is greeted with a nickname that nods to his ambitions. What nickname?",
+   "answers": [
+    {
+     "a": "Global Tom",
+     "alt": [
+      "Global"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Hey, Global Tom. How you shaking? You still fucking shit up for us?\" Tom: \"Still cleaning up your mess, pal.\" Later we hear he \"thinks he might be ready for the parks, you know, globally\".",
+   "ev": "Hey, Global Tom"
+  },
+  {
+   "id": "s01e01-f25",
+   "scene": "The surprise",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Working the room after the surprise, what does Logan call Connor as he greets him?",
+   "oblique": "Greeting his children after the surprise, what does Logan call his eldest son?",
+   "cryptic": "Working the room after his surprise party, the patriarch greets his firstborn by what nickname?",
+   "answers": [
+    {
+     "a": "Primo",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Connor, Primo! How are you?\" \"Excellent, Pa.\" Roman gets \"Romulus!\" and Shiv \"Sweetheart.\"",
+   "ev": "Connor, Primo! How are you"
+  },
+  {
+   "id": "s01e01-f26",
+   "scene": "The surprise",
+   "cat": "insult",
+   "niche": 3,
+   "plain": "Working the room after the surprise, Logan hails Roman by what grander name?",
+   "oblique": "Greeting his children after the surprise, the patriarch hails his youngest son by what mythological name?",
+   "cryptic": "At his surprise party, the patriarch hails his youngest son by the name of a legendary founder of a city. Which name?",
+   "answers": [
+    {
+     "a": "Romulus",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Roman! Romulus! Look at you! You look fantastic!\" Romulus is also given as Roman's full name elsewhere in the show.",
+   "ev": "Roman! Romulus! Look at you"
+  },
+  {
+   "id": "s01e01-f27",
+   "scene": "The party: Kendall's call",
+   "cat": "org",
+   "niche": 4,
+   "plain": "Kendall's call at the party brings bad news: which bank has \"got their nose in\" and might be rustling up a rival bid?",
+   "oblique": "A call pulls Kendall away from the birthday party with news that which bank might be rustling up a rival bid?",
+   "cryptic": "A phone call pulls the heir apparent away from his father's 80th: a rival bid may be forming behind which bank?",
+   "answers": [
+    {
+     "a": "PPG Bank",
+     "alt": [
+      "PPG"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Kendall's fix: call PPG and offer to cut them in on the financing if they make the other bid go away. A guest cheers: \"Boom. Kendall takes over.\"",
+   "ev": "PPG Bank have got their nose in"
+  },
+  {
+   "id": "s01e01-f28",
+   "scene": "The party: gifts",
+   "cat": "food",
+   "niche": 3,
+   "plain": "What is Connor's birthday present, which Logan unwraps and asks if it's \"a fucking goo\"?",
+   "oblique": "What does the eldest son give his father for his 80th, a gift the father calls \"a goo\"?",
+   "cryptic": "In the episode before \"Shit Show at the Fuck Factory\", an 80-year-old unwraps his eldest son's gift and admits he doesn't know what the fuck it is. What is it?",
+   "answers": [
+    {
+     "a": "Sourdough starter",
+     "alt": [
+      "sourdough",
+      "a sourdough starter",
+      "starter",
+      "bread starter"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"It's sourdough starter to make bread without yeast. The old way.\" Logan: \"Oh, okay. Old bread.\" Later he tells the children \"I love the bread goo\".",
+   "ev": "It's sourdough starter"
+  },
+  {
+   "id": "s01e01-f29",
+   "scene": "Kendall's children arrive",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Kendall sends his children off to find which friend, so they can make Grandpa a drawing for his birthday?",
+   "oblique": "The heir apparent packs his children off upstairs to find a friend and draw something for their grandfather. Who is the friend?",
+   "cryptic": "A father apologises for not Skyping his kids for a couple of days, then sends them upstairs to find a friend and draw a birthday picture. Name the friend.",
+   "answers": [
+    {
+     "a": "Isla",
+     "alt": [
+      "Islay"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"You see Isla up there? Your friend Isla? You guys wanna go see her, maybe make a drawing for Grandpa for his birthday?\"",
+   "ev": "Your friend Isla"
+  },
+  {
+   "id": "s01e01-f30",
+   "scene": "Kendall and Rava",
+   "cat": "deed",
+   "niche": 4,
+   "plain": "Rava says she's seeing someone and hopes this one doesn't leave what smeared all over the kids' iPads?",
+   "oblique": "Kendall's ex-wife tells him she's seeing someone and hopes he won't leave what smeared all over the children's tablets?",
+   "cryptic": "The heir apparent's ex-wife has a new man and hopes he won't leave something smeared over the children's tablets, as happened three years ago. What?",
+   "answers": [
+    {
+     "a": "Coke",
+     "alt": [
+      "cocaine"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Kendall is mortified; \"It was three years ago, but\" — then \"Kendall, I'm fucking with you.\" She wishes him well: \"Coronation day.\"",
+   "ev": "doesn't leave coke smeared all over the kids' iPads"
+  },
+  {
+   "id": "s01e01-f31",
+   "scene": "The trust announcement",
+   "cat": "line",
+   "niche": 3,
+   "plain": "Refusing to take sides on the trust, Connor says he won't engage, because he is what?",
+   "oblique": "Refusing to take sides when his siblings fight over the trust, the eldest son compares himself to what?",
+   "cryptic": "The eldest son declines to block or back his father's trust change, likening himself to a substance that flows. Which?",
+   "answers": [
+    {
+     "a": "Water",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"On the trust, I refuse to play. I don't want to engage. I'm water, I flow.\" He had said \"Whatever you three decide, goes.\"",
+   "ev": "I'm water, I flow"
+  },
+  {
+   "id": "s01e01-f32",
+   "scene": "Logan and Kendall row",
+   "cat": "place",
+   "niche": 4,
+   "plain": "When Logan suggests he might be soft, Kendall protests that he did a year where?",
+   "oblique": "Told by his father that he might be \"soft, as yet\", Kendall cites a year spent in which city?",
+   "cryptic": "Accused by his father of being soft, the heir apparent cites a year's posting in which city as proof otherwise?",
+   "answers": [
+    {
+     "a": "Shanghai",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"S-Soft? Are you kidding? I did a fucking year in Shanghai.\" Logan has just called rehab \"the nuthouse\".",
+   "ev": "I did a fucking year in Shanghai"
+  },
+  {
+   "id": "s01e01-f33",
+   "scene": "Logan and Kendall row",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Kendall accuses Logan of ripping up how many months of corporate strategy because he didn't shout at someone?",
+   "oblique": "When his father postpones the handover, Kendall accuses him of ripping up how long a corporate strategy?",
+   "cryptic": "When the patriarch postpones his retirement, his son accuses him of tearing up how many months of corporate strategy?",
+   "answers": [
+    {
+     "a": "18 months",
+     "alt": [
+      "18",
+      "eighteen",
+      "eighteen months"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"So I should have shouted at some guy, but I didn't. So you've ripped up 18 months of corporate strategy?\" Logan adds that Kendall never lawyered the trust change.",
+   "ev": "you've ripped up 18 months of corporate strategy"
+  },
+  {
+   "id": "s01e01-f34",
+   "scene": "Lunch",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Over the birthday lunch, someone's mother is remembered as having been drunk and sitting in which writer's lap?",
+   "oblique": "Over the birthday lunch, a story about someone's mother has her drunk in which American author's lap?",
+   "cryptic": "At the patriarch's 80th birthday lunch, a tale of someone's tipsy mother ends in which novelist's lap, and someone at the table has to ask who he was?",
+   "answers": [
+    {
+     "a": "Gore Vidal",
+     "alt": [
+      "Vidal"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"She was drunk and sitting in Gore Vidal's lap.\" \"Who's Gore Vidal?\" The answer given is a joke: \"She's the one, you know, with the hair.\" The speakers are not labelled.",
+   "ev": "sitting in Gore Vidal's lap"
+  },
+  {
+   "id": "s01e01-f35",
+   "scene": "Lunch",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "After Tom thanks Marcia for a delicious lunch, he is mocked as a suck-up gushing \"You are so swell\" to her under what title?",
+   "oblique": "After the daughter's partner thanks the patriarch's wife for lunch, he is mocked as a suck-up gushing \"You are so swell\" to her under what title?",
+   "cryptic": "A suck-up thanks his hostess for lunch and is mocked for fawning over her as if addressing her by a four-word title about her new trust powers. What title?",
+   "answers": [
+    {
+     "a": "Double Vote Power Mom",
+     "alt": [
+      "Double Vote Power Mum"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"You're a suck-up.\" Then: \"'You are so swell, Double Vote Power Mom!'\" Tom: \"You know what? Fuck you.\"",
+   "ev": "You are so swell, Double Vote Power Mom"
+  },
+  {
+   "id": "s01e01-f36",
+   "scene": "The birthday toast",
+   "cat": "place",
+   "niche": 4,
+   "plain": "The birthday toast says Logan was born in Scotland. Where does it say he was raised?",
+   "oblique": "The birthday toast says the patriarch was born in Scotland 80 years ago. Where was he raised?",
+   "cryptic": "The toast at an 80th birthday lunch says the guest of honour was born in Scotland but raised where?",
+   "answers": [
+    {
+     "a": "Quebec",
+     "alt": [
+      "Québec"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Born in Dundee, Scotland, 80 years ago today, raised in Quebec by an uncle with a print shop and a few advertising billboards and an aunt with a herd of cattle.\"",
+   "ev": "raised in Quebec by an uncle"
+  },
+  {
+   "id": "s01e01-f37",
+   "scene": "The birthday toast",
+   "cat": "object",
+   "niche": 5,
+   "plain": "The toast says Logan was raised by an uncle with a print shop and some billboards, and an aunt with what?",
+   "oblique": "According to the birthday toast, the patriarch was raised by an uncle with a print shop and an aunt with what?",
+   "cryptic": "According to the toast at an 80th birthday, the guest of honour's uncle had a print shop. What did his aunt have?",
+   "answers": [
+    {
+     "a": "A herd of cattle",
+     "alt": [
+      "herd of cattle",
+      "cattle",
+      "cows",
+      "a herd of cows"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The toaster says he arrived \"to give him legal advice 30 years ago\" and never got out the door. The toast calls the company the \"fifth largest media conglomerate in the world\".",
+   "ev": "an aunt with a herd of cattle"
+  },
+  {
+   "id": "s01e01-f38",
+   "scene": "The helipad: Greg and Logan",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Greg suggests his grandfather's seat on the holding company might go to someone \"a bit more\" what?",
+   "oblique": "Angling for a job, the cousin suggests his grandfather's seat on the holding company could go to someone a bit more what?",
+   "cryptic": "A young relative suggests his grandfather's board seat could go to someone \"a bit more\" what, using a word he seems to have saved up?",
+   "answers": [
+    {
+     "a": "Perspicacious",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Someone \"who could learn the ropes, running a theme park, say.\" He then fumbles: \"You scratch my back, I I'm not gonna say I could scratch yours.\"",
+   "ev": "someone a bit more perspicacious"
+  },
+  {
+   "id": "s01e01-f39",
+   "scene": "The helipad: Roman and Logan",
+   "cat": "deed",
+   "niche": 4,
+   "plain": "Roman complains his ideas at the studio met resistance. Which of his schemes does Logan bring up?",
+   "oblique": "The youngest son says he had lots of ideas at the studio that met resistance. Which one does his father name?",
+   "cryptic": "The youngest son says he is \"quite an innovative thinker\" whose studio ideas were blocked. Which of them does his father bring up?",
+   "answers": [
+    {
+     "a": "Robot Olympics",
+     "alt": [
+      "the Robot Olympics"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Is this still the film thing? No Oh, what, Robot Olympics?\" Roman: \"It's not about one fantastic idea. It was a culture.\"",
+   "ev": "Oh, what, Robot Olympics"
+  },
+  {
+   "id": "s01e01-f40",
+   "scene": "The helipad: Roman and Logan",
+   "cat": "line",
+   "niche": 3,
+   "plain": "Roman says his dream is to run the damn show, but until that opens up, which job does he want?",
+   "oblique": "Asked for his dream outfit, the youngest son says he wants to run the show and, until then, which role?",
+   "cryptic": "Asked his dream job, the youngest son names a role he admits is already held by his father's longtime lieutenant. Which role?",
+   "answers": [
+    {
+     "a": "Chief Operating Officer",
+     "alt": [
+      "COO",
+      "chief operating officer"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"But I guess I guess that's Frank, huh?\" Logan's answer is \"Mm-hmm.\" By the end of the day Frank is on \"light duties\".",
+   "ev": "And until it opens up, Chief Operating Officer"
+  },
+  {
+   "id": "s01e01-f41",
+   "scene": "The helipad: Shiv and Logan",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Logan tells Shiv politics is what comes out the asshole. Wouldn't she rather be up front, doing what?",
+   "oblique": "The patriarch tells his daughter politics is what comes out the back end. Wouldn't she rather be up front doing what?",
+   "cryptic": "The patriarch tries to lure his politically minded daughter into the firm with an equine metaphor. What could she be doing up front?",
+   "answers": [
+    {
+     "a": "Feeding the horse",
+     "alt": [
+      "feeding the horse",
+      "feed the horse"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Not to be crude about it, but politics is what comes out the asshole. Wouldn't you rather be up front, feeding the horse?\"",
+   "ev": "Wouldn't you rather be up front, feeding the horse"
+  },
+  {
+   "id": "s01e01-f42",
+   "scene": "The helipad: Shiv and Logan",
+   "cat": "name",
+   "niche": 4,
+   "plain": "Shiv tells Logan she's not just playing at politics. Which politician, she says, has \"that Air Force One look\"?",
+   "oblique": "Pressed to join the family firm, the only daughter says a politician she works with has \"that Air Force One look\". Who?",
+   "cryptic": "The only daughter tells her father that a woman in politics has \"that Air Force One look\". Name her.",
+   "answers": [
+    {
+     "a": "Joyce",
+     "alt": [
+      "Joyce Miller",
+      "Miller"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Well, Joyce, she's got that Air Force One look.\" To come back, Shiv says, she'd want the top job, or at least everything outside the US: \"What, like Tom's boss?\" \"Yeah. Stepping stones.\"",
+   "ev": "Joyce, she's got that Air Force One look"
+  },
+  {
+   "id": "s01e01-f43",
+   "scene": "The helipad: Shiv and Logan",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Shiv asks her father what Greg is looking for. What does she call him?",
+   "oblique": "The only daughter asks her father what the newly arrived cousin wants, referring to him as what?",
+   "cryptic": "In the first episode, the only daughter asks her father what the unexpected young guest is after, calling him what?",
+   "answers": [
+    {
+     "a": "The rescue pup",
+     "alt": [
+      "rescue pup",
+      "a rescue pup",
+      "rescue puppy"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"What's the rescue pup looking for?\" Logan: \"He screwed up. Needs help. He might fit in eventually to the parks.\" Then: \"Do you think Tom can handle the competition?\"",
+   "ev": "What's the rescue pup looking for"
+  },
+  {
+   "id": "s01e01-f44",
+   "scene": "The softball game",
+   "cat": "line",
+   "niche": 3,
+   "plain": "To persuade Roman and Shiv to block the trust, what shared title does Kendall offer them under him?",
+   "oblique": "Pitching his younger brother and sister on a joint block of the trust, what title does Kendall offer them to share under him?",
+   "cryptic": "At a family softball game, the heir apparent pitches \"the power of three\" to his two younger siblings. What would their shared title be?",
+   "answers": [
+    {
+     "a": "Co-presidents",
+     "alt": [
+      "co-president",
+      "co presidents",
+      "copresidents"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"We say no, all of us, on the trust. Full block... You two, under me, co-presidents.\" Roman: \"The power of three? Interesting.\" Shiv: \"I thought about it. Fuck you.\"",
+   "ev": "You two, under me, co-presidents"
+  },
+  {
+   "id": "s01e01-f45",
+   "scene": "The softball game",
+   "cat": "number",
+   "niche": 3,
+   "plain": "Roman promises a boy a million dollars for a home run. When the boy is tagged out, how does Roman describe the consolation he hands over?",
+   "oblique": "The youngest son promises a boy a million dollars for a home run. When the boy falls short, how does the youngest son describe the consolation he hands over?",
+   "cryptic": "A boy falls just short of a seven-figure home-run bounty. How does the man who offered it describe the consolation he hands over?",
+   "answers": [
+    {
+     "a": "A quarter million",
+     "alt": [
+      "quarter million",
+      "a quarter of a million",
+      "quarter of a million"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"So take this back to your life. It's a quarter million. Enjoy.\" He had insisted on \"Witnesses.\" Shiv: \"Rome, don't be an asshole.\"",
+   "ev": "So take this back to your life. It's a quarter million"
+  },
+  {
+   "id": "s01e01-f46",
+   "scene": "Kendall and Lawrence close the deal",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Kendall tells Lawrence he'll stuff his mouth with so much money that he'll shit what?",
+   "oblique": "Closing the deal, Kendall tells the founder he'll be stuffed with so much money that he'll excrete what?",
+   "cryptic": "Closing his acquisition, the heir apparent promises the seller so much money he'll excrete what?",
+   "answers": [
+    {
+     "a": "Gold figurines",
+     "alt": [
+      "golden figurines",
+      "gold figures"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Then the terms: \"Non-disclosure agreement. Non-voting shares. Non-compete.\" And the golden cage line, ending \"pay you so much you sing whatever song I want.\"",
+   "ev": "you're gonna shit gold figurines"
+  },
+  {
+   "id": "s01e01-f47",
+   "scene": "Logan and Frank after the game",
+   "cat": "line",
+   "niche": 3,
+   "plain": "Telling Frank it's time for a new role, Logan offers him what?",
+   "oblique": "The patriarch tells his veteran COO it might be time for a new role. Which two words describe it?",
+   "cryptic": "After the softball game, the patriarch tells his longtime lieutenant it's time for a new role. Which two words describe it?",
+   "answers": [
+    {
+     "a": "Light duties",
+     "alt": [
+      "light duty"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Are you kidding me?\" There's a press release already on Frank's phone. \"You might want to give it a bit of color, it's quite dry.\" Frank: \"After 30 Jesus Christ.\"",
+   "ev": "As in what sort? Light duties"
+  },
+  {
+   "id": "s01e01-f48",
+   "scene": "The helicopter",
+   "cat": "name",
+   "niche": 5,
+   "plain": "In the helicopter, moments before he collapses, Logan says someone will set up some figures. Who?",
+   "oblique": "Moments before the patriarch collapses in the helicopter, he names someone nobody recognises who will set up some figures. Who?",
+   "cryptic": "Moments before the patriarch collapses mid-air, he names someone nobody recognises who will \"set up some figures\". Name them.",
+   "answers": [
+    {
+     "a": "Kelly",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"So so Kelly, uh\" \"Who's Kelly?\" \"Kelly will set up some figures.\" The children have just told him the trust change is \"not sufficiently attractive as a proposition\".",
+   "ev": "Kelly will set up some figures"
+  },
+  {
+   "id": "s01e01-f49",
+   "scene": "Lawrence calls Kendall",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Having agreed the sale, Lawrence tells Kendall that with his father in hospital, Kendall has just invited him into where?",
+   "oblique": "The founder Kendall has just bought out breaks the news of Logan's hemorrhage and says Kendall has invited him into where?",
+   "cryptic": "A newly bought-out founder breaks the news of the patriarch's hemorrhage and warns the heir apparent he has been let into where?",
+   "answers": [
+    {
+     "a": "The chicken coop",
+     "alt": [
+      "chicken coop",
+      "a chicken coop",
+      "the coop",
+      "henhouse"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"And without Daddy around to protect you, I'm gonna eat you all. One by fucking one.\" He had opened with \"I hope there's no hard feelings over all the shit-talking.\"",
+   "ev": "you just invited me into the chicken coop"
+  },
+  {
+   "id": "s01e01-f50",
+   "scene": "The hospital",
+   "cat": "place",
+   "niche": 5,
+   "plain": "In the hospital at the end of the episode, a TV advert says most first-time homebuyers would love to live where?",
+   "oblique": "As the patriarch lies on a monitor, a TV advert says most first-time homebuyers would love to live in which Californian town?",
+   "cryptic": "The series' first episode ends in a hospital, where a TV advert notes that the average home price somewhere is over a million dollars. Where?",
+   "answers": [
+    {
+     "a": "Newport Beach",
+     "alt": [
+      "Newport"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The ad fades into news reports: Waystar Royco's chairman is in critical condition and there is \"a degree of stock market volatility\".",
+   "ev": "would love to live in Newport Beach"
+  }
+ ],
+ "lists": [
+  {
+   "id": "s01e01-l01",
+   "title": "The birthday toast",
+   "prompt": "The toast at Logan's birthday lunch sketches his early life. Name the five details: where he was born, where he was raised, the two things his uncle had and what his aunt had.",
+   "oblique": "The toast at the patriarch's 80th sketches his childhood. Name the five details: birthplace, where he grew up, his uncle's two businesses and his aunt's livestock.",
+   "items": [
+    {
+     "a": "Dundee",
+     "alt": [
+      "Dundee, Scotland"
+     ],
+     "clue": "Birthplace"
+    },
+    {
+     "a": "Quebec",
+     "alt": [
+      "Québec"
+     ],
+     "clue": "Where he was raised"
+    },
+    {
+     "a": "Print shop",
+     "alt": [
+      "a print shop",
+      "printshop",
+      "printing shop"
+     ],
+     "clue": "The uncle's business"
+    },
+    {
+     "a": "Advertising billboards",
+     "alt": [
+      "billboards",
+      "a few advertising billboards"
+     ],
+     "clue": "The uncle's other line"
+    },
+    {
+     "a": "Herd of cattle",
+     "alt": [
+      "cattle",
+      "a herd of cattle",
+      "cows"
+     ],
+     "clue": "The aunt's"
+    }
+   ],
+   "ordered": false,
+   "note": "The toast at the end of the birthday lunch, just before Logan announces it's time to play the game.",
+   "ev": "Born in Dundee, Scotland, 80 years ago today"
+  },
+  {
+   "id": "s01e01-l02",
+   "title": "The pilot's menagerie",
+   "prompt": "Name the seven animals that turn up in insults and metaphors: Lawrence's two for old media and new, Kendall's for a fattened deal, Logan's for the front end of politics, Shiv's for Greg, Lawrence's for the Roys, and Greg's for the smell in his car.",
+   "oblique": "Name the seven animals invoked in the first episode's insults and metaphors, from the start-up founder's tirade to the smell in the cousin's car.",
+   "items": [
+    {
+     "a": "Dinosaurs",
+     "alt": [
+      "dinosaur"
+     ],
+     "clue": "Bloated, says the founder"
+    },
+    {
+     "a": "Monkeys",
+     "alt": [
+      "monkey"
+     ],
+     "clue": "Swinging by till yesterday"
+    },
+    {
+     "a": "Goose",
+     "alt": [
+      "geese"
+     ],
+     "clue": "We fattened it"
+    },
+    {
+     "a": "Horse",
+     "alt": [
+      "horses"
+     ],
+     "clue": "Up front, feeding it"
+    },
+    {
+     "a": "Pup",
+     "alt": [
+      "rescue pup",
+      "puppy",
+      "dog"
+     ],
+     "clue": "Shiv's word for Greg"
+    },
+    {
+     "a": "Chickens",
+     "alt": [
+      "chicken",
+      "chicken coop",
+      "hens"
+     ],
+     "clue": "Kendall invited Lawrence into their coop"
+    },
+    {
+     "a": "Skunk",
+     "alt": [
+      "skunk weed"
+     ],
+     "clue": "What Greg's car smelled like"
+    }
+   ],
+   "ordered": false,
+   "note": "From the Vaulter offices in the morning to Lawrence's call as Logan is rushed to hospital.",
+   "ev": "But we fattened the goose nice now"
+  },
+  {
+   "id": "s01e01-l03",
+   "title": "Kendall's final terms",
+   "prompt": "Kendall's closing offer to Lawrence comes with a stock option and three 'non-' conditions. Name all four.",
+   "oblique": "The heir apparent's final terms to the start-up founder: one alternative to cash and three conditions that all start the same way. Name all four.",
+   "items": [
+    {
+     "a": "Stock alternative",
+     "alt": [
+      "stock",
+      "cash with a stock alternative",
+      "a stock alternative"
+     ],
+     "clue": "Instead of cash"
+    },
+    {
+     "a": "Non-disclosure agreement",
+     "alt": [
+      "NDA",
+      "nondisclosure agreement",
+      "non-disclosure"
+     ],
+     "clue": "Keep quiet"
+    },
+    {
+     "a": "Non-voting shares",
+     "alt": [
+      "non voting shares",
+      "nonvoting shares"
+     ],
+     "clue": "Shares, but no say"
+    },
+    {
+     "a": "Non-compete",
+     "alt": [
+      "non compete",
+      "noncompete",
+      "non-compete clause"
+     ],
+     "clue": "Don't start a rival"
+    }
+   ],
+   "ordered": false,
+   "note": "Kendall's call to Lawrence after the softball game, at 140, ending in the golden cage threat.",
+   "ev": "Non-disclosure agreement. Non-voting shares. Non-compete"
+  }
+ ],
+ "people": [
+  {
+   "name": "Fikret",
+   "alt": [],
+   "kind": "seen",
+   "role": "Kendall's driver, who takes him to the Vaulter meeting.",
+   "clues": [
+    "I told my passenger twice that he was the man.",
+    "My boss rapped along to a song about New York in the back of my car.",
+    "I drove Kendall to Vaulter on the morning he thought he'd become CEO."
+   ],
+   "ev": "This is the day we make it happen, Fikret"
+  },
+  {
+   "name": "Marianne Roy Hirsch",
+   "alt": [
+    "Marianne",
+    "Marianne Hirsch"
+   ],
+   "kind": "seen",
+   "role": "Greg's mother, who sends him to New York for Logan's birthday after he loses his theme-park job.",
+   "clues": [
+    "I told my son to get a gift and a grown-up blazer.",
+    "I promised to call Marcia so my boy could come to the party.",
+    "Greg used my name to stop Colin grabbing him."
+   ],
+   "ev": "I'm Marianne's Greg"
+  },
+  {
+   "name": "Doderick",
+   "alt": [],
+   "kind": "seen",
+   "role": "Theme-park mascot whose costume Greg vomits inside.",
+   "clues": [
+    "Children were told not to pull my tail.",
+    "Someone was sick out of my eyeholes.",
+    "Greg was inside me at the company theme park."
+   ],
+   "ev": "It's me, Doderick"
+  },
+  {
+   "name": "Richard",
+   "alt": [],
+   "kind": "seen",
+   "role": "Member of the Roys' household staff, told to fetch Logan's coat before the surprise.",
+   "clues": [
+    "My only line was \"Of course.\"",
+    "I helped get the birthday boy out of the flat before the surprise.",
+    "I was told to get Logan his coat."
+   ],
+   "ev": "Richard, get him his coat"
+  },
+  {
+   "name": "Rennie",
+   "alt": [
+    "Renny"
+   ],
+   "kind": "mentioned",
+   "role": "Shiv's political colleague, assigned the poll numbers she won't look at before the weekend.",
+   "clues": [
+    "The candidate's office wanted my numbers by the preekend.",
+    "Shiv handed me work so she could go to her father's birthday.",
+    "I was told to look at the poll numbers."
+   ],
+   "ev": "Get Rennie to look at the numbers"
+  },
+  {
+   "name": "Alessandro Daniels",
+   "alt": [
+    "Alessandro",
+    "Daniels"
+   ],
+   "kind": "seen",
+   "role": "Kendall's deal adviser, who calls during the party with news that PPG Bank may back a rival bid. Named only by the caption label.",
+   "clues": [
+    "\"Word's out. We gotta move.\"",
+    "I warned that a bank had its nose in the deal.",
+    "I called Kendall at Logan's birthday about Vaulter."
+   ],
+   "ev": "PPG Bank have got their nose in"
+  },
+  {
+   "name": "Isla",
+   "alt": [
+    "Islay"
+   ],
+   "kind": "mentioned",
+   "role": "Friend of Kendall's children, upstairs at the party.",
+   "clues": [
+    "I was upstairs at an 80th birthday party.",
+    "Two children were sent to find me and draw a picture.",
+    "Kendall's kids' friend."
+   ],
+   "ev": "Your friend Isla"
+  },
+  {
+   "name": "Joyce Miller",
+   "alt": [
+    "Joyce",
+    "Miller"
+   ],
+   "kind": "mentioned",
+   "role": "Politician Shiv is working with; Shiv says she has \"that Air Force One look\".",
+   "clues": [
+    "Someone said I looked presidential.",
+    "My name came up when a father told his daughter politics comes out the back end.",
+    "Shiv's politician."
+   ],
+   "ev": "Joyce, she's got that Air Force One look"
+  },
+  {
+   "name": "Kelly",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "Name Logan mumbles in the helicopter just before he collapses; no one knows who he means.",
+   "clues": [
+    "Nobody in the helicopter knew who I was.",
+    "I was supposedly going to set up some figures.",
+    "Logan said my name as he collapsed."
+   ],
+   "ev": "Who's Kelly? Kelly will set up some figures"
+  }
+ ],
+ "beats": [
+  {
+   "t": "Logan wakes disoriented in the night in his new apartment and relieves himself on the floor.",
+   "w": 1
+  },
+  {
+   "t": "Kendall's bid for the digital media company Vaulter stalls when its founder, Lawrence, insults him and throws him out.",
+   "w": 2
+  },
+  {
+   "t": "Greg is sick inside a mascot costume at a company theme park and is sent home after a hitchhiker smokes a joint in his car.",
+   "w": 2
+  },
+  {
+   "t": "Roman sends a 'business alchemist' to burn sage in Kendall's office.",
+   "w": 1
+  },
+  {
+   "t": "Greg turns up at Logan's 80th birthday and is grabbed by Colin in the street.",
+   "w": 2
+  },
+  {
+   "t": "Connor gives his father sourdough starter for his birthday.",
+   "w": 1
+  },
+  {
+   "t": "Logan tells his children he is adding Marcia to the family trust with a double vote, and that he is not stepping down after all.",
+   "w": 3
+  },
+  {
+   "t": "Kendall and Logan row in private; Logan calls him soft and dismisses Vaulter as a website.",
+   "w": 2
+  },
+  {
+   "t": "At the family softball game, Roman promises a boy a million dollars for a home run and hands him 'a quarter million' when he falls short.",
+   "w": 2
+  },
+  {
+   "t": "Logan moves Frank to 'light duties', and Kendall closes the Vaulter deal.",
+   "w": 2
+  },
+  {
+   "t": "Roman and Shiv refuse to sign the trust change, and Logan collapses in the helicopter.",
+   "w": 3
+  },
+  {
+   "t": "Lawrence breaks the news of Logan's brain hemorrhage to Kendall and threatens to eat the Roys one by one.",
+   "w": 2
+  }
+ ],
+ "quotes": [
+  {
+   "q": "You're a bunch of bloated dinosaurs who didn't even notice the monkeys swinging by till yesterday.",
+   "by": "Lawrence",
+   "to": "Kendall",
+   "ctx": "At the Vaulter offices, refusing the bid."
+  },
+  {
+   "q": "Every intern on the street knows that you're stepping up.",
+   "by": "Roman",
+   "to": "Kendall",
+   "ctx": "Dropping into Kendall's office after sending the sage-burner."
+  },
+  {
+   "q": "This place was essentially a cage to me.",
+   "by": "Roman",
+   "to": "Kendall",
+   "ctx": "Explaining how happy he is to be out of the company."
+  },
+  {
+   "q": "Not to be crude about it, but politics is what comes out the asshole.",
+   "by": "Logan",
+   "to": "Shiv",
+   "ctx": "At the helipad, trying to lure her into the company."
+  },
+  {
+   "q": "And once you've done it, apparently, everybody's of the opinion it was all so fucking obvious.",
+   "by": "Logan",
+   "to": "Kendall",
+   "ctx": "Their row before lunch, about buying the studio and making your own reality."
+  },
+  {
+   "q": "Rehab, Dad. It's called rehab.",
+   "by": "Kendall",
+   "to": "Logan",
+   "ctx": "After Logan says he was \"still in the nuthouse\" three years ago."
+  },
+  {
+   "q": "But the thing about me is that I'm a terrible, terrible prick.",
+   "by": "Tom",
+   "to": "Greg",
+   "ctx": "Meeting the new recruit to the parks at the softball game."
+  },
+  {
+   "q": "In the end, you're just what you do.",
+   "by": "Frank",
+   "to": "Logan",
+   "ctx": "On being moved to light duties."
+  },
+  {
+   "q": "Don't worry, you'll get your nut.",
+   "by": "Logan",
+   "to": "Frank",
+   "ctx": "Right after Frank's demotion."
+  },
+  {
+   "q": "And without Daddy around to protect you, I'm gonna eat you all.",
+   "by": "Lawrence",
+   "to": "Kendall",
+   "ctx": "On the phone, after telling Kendall about his father's hemorrhage."
+  }
+ ],
+ "oddities": [
+  {
+   "t": "The series begins with an 80-year-old billionaire, lost in his own new apartment, relieving himself on the floor.",
+   "ev": "Where am I? It's okay. We're in the new place"
+  },
+  {
+   "t": "A corporate video promises 'a net that can hold the world, or catapult it forward'.",
+   "ev": "a net that can hold the world"
+  },
+  {
+   "t": "A young man vomits through the eyeholes of a children's mascot.",
+   "ev": "Out of Doderick's eyeholes"
+  },
+  {
+   "t": "Greg's explanation for the weed: he picked up a hitchhiker because it was raining.",
+   "ev": "Cause it was raining and I didn't want"
+  },
+  {
+   "t": "An executive's brother sends him, as a gift, a woman who burns sage in his office.",
+   "ev": "I was sent by Roman to burn some sage"
+  },
+  {
+   "t": "A political aide insists that Thursday lunch through Friday afternoon is called the 'preekend'.",
+   "ev": "Thursday lunch through Friday afternoon is the preekend"
+  },
+  {
+   "t": "A billionaire's eldest son gives him sourdough starter for his 80th, and he admits he doesn't know what it is.",
+   "ev": "I just don't know what the fuck it is"
+  },
+  {
+   "t": "Connor predicts people will kill each other for the water under his farms, then whispers that he'll share.",
+   "ev": "people are gonna kill each other to try to get that water"
+  },
+  {
+   "t": "A man offers a child a million dollars, cash, for a home run, and insists on witnesses.",
+   "ev": "one million dollars, cash, for a home fucking run"
+  },
+  {
+   "t": "Greg pitches himself for his grandfather's board seat as someone who could learn the ropes 'running a theme park, say'.",
+   "ev": "running a theme park, say"
+  },
+  {
+   "t": "Moments before collapsing, Logan names a 'Kelly' whom nobody in the helicopter knows.",
+   "ev": "Who's Kelly? Kelly will set up some figures"
+  },
+  {
+   "t": "As the family waits by a beeping monitor, a TV ad complains about house prices in Newport Beach.",
+   "ev": "average home price in Newport Beach is over"
+  }
+ ],
+ "poorly": [
+  {
+   "text": "Local man loses theme-park job over a passenger's cannabis; his mother prescribes a plane ticket and a blazer.",
+   "why": "Local man = Greg; loses theme-park job over a passenger's cannabis = the hitchhiker he picked up smoked a joint in his car, the car smelled of skunk weed and he was told 'Get all your stuff and go'; his mother prescribes a plane ticket and a blazer = Marianne: 'You're gonna get a plane ticket to New York... a grown-up shirt and a grown-up blazer.'",
+   "target": "episode"
+  },
+  {
+   "text": "Executive receives a sage-burning consultant as a gift from his brother; smoke-alarm concerns prevail.",
+   "why": "Executive = Kendall on deal day; sage-burning consultant = the self-described 'business alchemist'; gift from his brother = 'It's a gift, from your brother' (Roman); smoke-alarm concerns prevail = 'Will it set off the smokey alarms?' and Frank's 'we're concerned about the alarms', after which Kendall sends her away.",
+   "target": "episode"
+  },
+  {
+   "text": "Octogenarian unwraps a bread culture from his eldest son and admits he does not know what it is.",
+   "why": "Octogenarian = Logan on his 80th birthday; bread culture = Connor's sourdough starter, 'to make bread without yeast, the old way'; admits he does not know what it is = 'It's a fucking goo?... I just don't know what the fuck it is.'",
+   "target": "episode"
+  },
+  {
+   "text": "Employee of thirty years is reassigned to light duties at a softball game; his employer later describes him as dead.",
+   "why": "Employee of thirty years = Frank ('After 30 Jesus Christ'); reassigned to light duties = Logan's 'new role' for him after the family softball game; employer later describes him as dead = Logan in the helicopter: 'Frank's out of the picture... Frank's dead.'",
+   "target": "episode"
+  }
+ ]
+}

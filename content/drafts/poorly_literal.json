@@ -1,0 +1,962 @@
+[
+ {
+  "k": "poorly",
+  "id": "s01e01-x01",
+  "ep": "s01e01",
+  "text": "Man turning eighty is given a bread culture by his eldest son and admits he does not know what it is.",
+  "why": "Octogenarian = Logan on his 80th birthday; bread culture = Connor's sourdough starter, 'to make bread without yeast, the old way'; admits he does not know what it is = 'It's a fucking goo?... I just don't know what the fuck it is.'",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s01e01-x02",
+  "ep": "s01e01",
+  "text": "Executive receives a sage-burning consultant as a gift from his brother; smoke-alarm concerns prevail.",
+  "why": "Executive = Kendall on deal day; sage-burning consultant = the self-described 'business alchemist'; gift from his brother = 'It's a gift, from your brother' (Roman); smoke-alarm concerns prevail = 'Will it set off the smokey alarms?' and Frank's 'we're concerned about the alarms', after which Kendall sends her away.",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s01e01-x03",
+  "ep": "s01e01",
+  "text": "Boy narrowly fails to hit a home run for a million dollars; he receives a torn quarter of the cheque, and his family a confidentiality agreement.",
+  "why": "Roman offers a staff member's son a million dollars for a home run at the family softball game. The boy is thrown out, Roman tears up the cheque and hands him a piece ('It's a quarter million. Enjoy.'), and Colin has the family sign a non-disclosure agreement.",
+  "level": 1
+ },
+ {
+  "k": "poorly",
+  "id": "s01e02-x01",
+  "ep": "s01e02",
+  "text": "Young man sent to fetch slippers phones his mother to ask whether 'checked' covers tartan.",
+  "why": "Young man = Greg; sent to fetch slippers = Marcia's errand for 'the ones with the dark checks'; phones his mother = Marianne on the line; whether 'checked' covers tartan = 'Does \"checked\" mean plaid? Cause then there's gingham, there's tartan' (she replies 'fuck the slippers, Greg').",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s01e02-x02",
+  "ep": "s01e02",
+  "text": "Prospective son-in-law wonders whether it would have been polite to ask the father's unconscious body for permission.",
+  "why": "Prospective son-in-law = Tom, who has been meaning to propose to Shiv; the father's unconscious body = Logan after the stroke; ask permission = 'would it have been nice to have asked his body?'",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s01e02-x03",
+  "ep": "s01e02",
+  "text": "Widow remembered by her visitor chiefly for her late husband's tortoise is offered her employer's top job and declines.",
+  "why": "Widow = Gerri, whose husband Baird was brought to the same hospital; her visitor = Roman, who remembers Baird as Shiv's godfather 'with the tortoise'; offered her employer's top job and declines = Roman and Shiv's offer to make her stopgap CEO, which she turns down.",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s01e03-x01",
+  "ep": "s01e03",
+  "text": "Hostel resident carries free food in dog-waste bags; his new manager responds by ordering him English shoes.",
+  "why": "Hostel resident = Greg, staying in a youth hostel on $80 a day; free food in dog-waste bags = the 'dog poop baggie' from back home; new manager = Tom; English shoes = cap-toe Oxfords from Crockett & Jones, ordered because of Greg's deck shoes.",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s01e03-x02",
+  "ep": "s01e03",
+  "text": "Fitness client threatens his personal trainer with three or four dozen lawyers over a sore back, then tells him to take it more seriously.",
+  "why": "Fitness client = Roman; personal trainer = Brex, recommended by Pax; three or four dozen lawyers = 'three or four dozen white-shoe lawyers' as a test case; sore back = 'fucked since Monday'; take it more seriously = 'you need to take this more seriously', echoing Brex's own speech at their first session.",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s01e04-x01",
+  "ep": "s01e04",
+  "text": "Charity organiser fires the kitchen staff over cold butter, then tells a young performer from Bushwick that federal support should be eradicated.",
+  "why": "Charity organiser = Connor, running the RECNY ball; fires the kitchen staff over cold butter = 'The butter's too cold! ... You're all fired!'; young performer from Bushwick = the nervous performer backstage; federal support eradicated = Connor's theory that social equality could come from 'a complete eradication of federal support'.",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s01e04-x02",
+  "ep": "s01e04",
+  "text": "Man thanks gala guests for their support during his head cold, then announces he is returning to work full-time.",
+  "why": "Man = Logan at the RECNY ball; support during his head cold = 'thanks to those who have supported me during my recent health nonsense. Head cold.' (his stroke); returning to work full-time = 'I'm officially announcing I'm back... Full-time better than ever.', upending Kendall's speech.",
+  "level": 1
+ },
+ {
+  "k": "poorly",
+  "id": "s01e04-x03",
+  "ep": "s01e04",
+  "text": "Retiring manager prints a document so as to leave no handwriting; its recipient shows it to a junior colleague, then accuses him of squealing.",
+  "why": "Retiring manager = Bill Lockhart, who air-gaps and prints a Word document; recipient = Tom; junior colleague = Greg, shown 'the death pit'; accuses him of squealing = Tom at the ball, after Gerri finds out about the press conference: 'Did you squeal?'",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s01e05-x01",
+  "ep": "s01e05",
+  "text": "A woman undresses her husband for bed while he recites a shopping list: a potato, a hat, a pony and a hen.",
+  "why": "Woman = Marcia, taking off Logan's shoe at bedtime; shopping list = the 'I went to the market' memory game he failed at the table; he finally recites 'a potato, a new hat, a pony, a big fat hen, and this'.",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s01e05-x02",
+  "ep": "s01e05",
+  "text": "Man drives his grandfather across an international border for a holiday dinner, then declines to drive him home, citing work and hunger.",
+  "why": "Man = Greg; grandfather = Ewan, driven down from Canada ('about 12 hours'); holiday dinner = Thanksgiving at Logan's; declines to drive him home = when Ewan says 'We're leaving. Come on, Greg', Greg says he's 'pretty important here' and 'starving, too', and Ewan is told to take an Uber.",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s01e05-x03",
+  "ep": "s01e05",
+  "text": "Woman tells her boyfriend a children's film about a large bird is pretty good; he ends the relationship.",
+  "why": "Woman = Grace; children's film about a large bird = 'The Biggest Turkey in the World', which she puts on for the kids; 'It's actually pretty good'; boyfriend = Roman, who tried to stop the film at the studio and replies 'clearly we have irreconcilable differences'.",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s01e06-x01",
+  "ep": "s01e06",
+  "text": "Charter pilot declines passenger's offer of lifetime compensation, citing the risk of being shot down by the air force.",
+  "why": "Charter pilot = Kendall's helicopter pilot during the temporary flight restriction; lifetime compensation = 'Whatever you lose financially, I'll make up in perpetuity'; shot down = 'we can be shot down by an F-16'. Kendall ends up phoning in to the vote from traffic.",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s01e06-x02",
+  "ep": "s01e06",
+  "text": "A man the head of state declined to meet takes his apology call the next day and reports personally taking down a terrorist.",
+  "why": "Man = Logan, snubbed at the White House (offered an 'alternative face' while the president deals with homeland security); next day the White House calls, 'very apologetic'; the terrorist he has taken down = 'My son', Kendall, after the failed no-confidence vote.",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s01e06-x03",
+  "ep": "s01e06",
+  "text": "Young man eats a songbird whole at an exclusive pop-up, then mentions he has already had dinner with his grandfather.",
+  "why": "Young man = Greg; songbird = the ortolan Tom orders ('You eat it whole'); exclusive pop-up = 'one of the most exclusive popups in the city'; already had dinner with his grandfather = 'My grandpa already bought me dinner tonight', which reveals that Ewan has come to vote, and Tom passes it to Kendall.",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s01e06-x04",
+  "ep": "s01e06",
+  "text": "Company board takes attendance for the first time in its history, to buy time for a director who is running through traffic.",
+  "why": "With Kendall grounded by closed airspace and stuck on the road, the board stalls his vote of no confidence with a roll call. 'We've never done roll call.' 'We're doing it today.'",
+  "level": 1
+ },
+ {
+  "k": "poorly",
+  "id": "s01e07-x01",
+  "ep": "s01e07",
+  "text": "Specialist hired to repair a family's communication loses teeth after the family repeatedly tells him to jump.",
+  "why": "Specialist = Alon Parfit, the corporate therapist; repair communication = the therapy weekend; the family chants 'Jump! Jump! Jump!' at the pool; he dives into the shallow end and smashes his teeth ('He smashed his teeth out in the pool').",
+  "level": 1
+ },
+ {
+  "k": "poorly",
+  "id": "s01e07-x02",
+  "ep": "s01e07",
+  "text": "Rancher's dying dog shot in bar car park for $3,000; the owner's brother later smokes methamphetamine with the gunman.",
+  "why": "Rancher = Connor; dying dog = his dog with cancer, which he couldn't watch die; $3,000 = 'Skunkhead Tanner over there took three grand, shot her in the parking lot'; the owner's brother = Kendall, who confronts Tanner ('Heard you killed my brother's dog') and ends up smoking meth with him at Chang's house.",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s01e07-x03",
+  "ep": "s01e07",
+  "text": "Financier tells a man recently struck with a bag of urine that he must fix his visuals before buying more television.",
+  "why": "Financier = Stewy; the man = Logan, doused in the cold open; Stewy says 'can we please fix the visuals?' before backing the purchase of a block of local TV stations ('You want to go on a shopping spree').",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s01e08-x01",
+  "ep": "s01e08",
+  "text": "Grown men at a sex party disagree over whether a meal one ate in a dog cage was dog food or chocolate cake.",
+  "why": "Sex party = Rhomboid; Roman tells Sandy he was locked in the 'dog pound' aged four, eating dog food from a cold tin bowl; Kendall calls it chow and a game; Connor says 'It was chocolate cake. I think.'",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s01e08-x02",
+  "ep": "s01e08",
+  "text": "Art start-up declines funding from a man who gave away his trainers mid-pitch, citing his surname.",
+  "why": "Art start-up = Dust; Kendall hands his sneakers to Ilhan during the pitch; at the party Angela tells him the problem is the name Roy, 'like I was marrying Hitler'.",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s01e08-x03",
+  "ep": "s01e08",
+  "text": "Junior theme-park employee, asked by his great-uncle to prevent a cousin's overdose, snorts the cocaine himself.",
+  "why": "Junior theme-park employee = Greg, who works in Parks; great-uncle = Logan, who asks him to make sure Kendall 'doesn't come back in a box'; Kendall threatens four more lines, so Greg snorts them ('Greg, you total coke whore').",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s01e09-x01",
+  "ep": "s01e09",
+  "text": "Senator promised the bride's father would not attend is reassured that a hawk is standing by to stop drones.",
+  "why": "Senator = Gil, who says he was assured when he accepted that Logan wouldn't be there. Logan comes anyway. The reassurance: no press, no pictures, \"jammers and a fucking hawk to take out drones.\"",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s01e09-x02",
+  "ep": "s01e09",
+  "text": "Coach refuses bridge; groom forced to carry a bag tells the wedding planner his mother is dying of thirst.",
+  "why": "Coach refuses bridge = the driver won't cross the three-and-a-half-ton bridge on the estate. Groom forced to carry a bag = Tom: \"I'm carrying a case on my wedding eve.\" Mother dying of thirst = \"I hope you're happy now, Charlotte, 'cause my mother is dying of thirst.\"",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s01e09-x03",
+  "ep": "s01e09",
+  "text": "Man gathers siblings in a boat after a party, tells them they are adopted and he inherits everything; a group hug follows.",
+  "why": "Roman calls Shiv and Kendall down to the boat, claims Mom's papers show they (and Connor) are adopted so \"all that shit's comin' to me\", and it ends in a hug.",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s01e10-x01",
+  "ep": "s01e10",
+  "text": "Driver explains he struggles with a manual gearbox because he is incredibly rich; his passenger does not complete the journey.",
+  "why": "Kendall grinds the gears of the waiter's stick-shift car (\"I'm incredibly rich and I mostly get driven everywhere\"), then crashes into the water, and the waiter drowns.",
+  "level": 1
+ },
+ {
+  "k": "poorly",
+  "id": "s01e10-x02",
+  "ep": "s01e10",
+  "text": "Rocket explodes on the launch pad; the man who hurried it is relieved to hear only two thumbs and an arm are at risk.",
+  "why": "Roman accelerated the satellite launch for Shiv's wedding day. Gerri reports it blew up; later she tells him nobody died: \"Two guys lost thumbs, and there might be an arm.\" Roman: \"that's great.\"",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s01e10-x03",
+  "ep": "s01e10",
+  "text": "Groom on his wedding night refuses a guest permission to finish his wine, citing his parents' contribution.",
+  "why": "Tom evicts Nate after Shiv's confession and makes him put his glass back: \"My mom and dad made a contribution to the wine.\"",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s02e01-x01",
+  "ep": "s02e01",
+  "text": "Elderly homeowner accuses his builder of stuffing live raccoons up a chimney, then offers him a third of the quoted price.",
+  "why": "Elderly homeowner = Logan at the summer house; builder = the contractor on the stable works; live raccoons up a chimney = the source of the smell; a third of the quoted price = 100 grand all in against a 300-grand job.",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s02e01-x02",
+  "ep": "s02e01",
+  "text": "Antiques dealer reports that a dried piece of a French emperor has come to market; a relative suggests a smoothie.",
+  "why": "Antiques dealer = Connor's dealer calling; dried piece of a French emperor = Napoleon's penis in the Napoleonica package; smoothie = the joke about blending it with Hitler's into a take-over-Europe smoothie.",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s02e01-x03",
+  "ep": "s02e01",
+  "text": "Spa guest is collected before his mud treatment and ends up explaining on live television how a city would replace a bus.",
+  "why": "Spa guest = Kendall in Iceland; collected = Ragnar Magnusson pulls him out; mud treatment = the silica mud he misses; replacing a bus = his answer that the Municipality of New York would find another bus.",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s02e02-x01",
+  "ep": "s02e02",
+  "text": "Grandfather closes a theme park for a child's birthday party; the birthday girl's father is mocked for how he hugs.",
+  "why": "Grandfather = Logan closing the park; child's birthday = Sophie meeting Snow Joe; mocked for how he hugs = Roman's 'broken robot. Can't even hug your own kids.'",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s02e02-x02",
+  "ep": "s02e02",
+  "text": "Man shown a flat with a mezzanine is given a bigger one by his cousin, then finds strangers having sex in the bedroom.",
+  "why": "Flat with a mezzanine = Stanley's viewing; bigger one = Kendall bought all five units and gives Greg one; strangers in the bedroom = the party guests 'humping in my bedroom'.",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s02e02-x03",
+  "ep": "s02e02",
+  "text": "Staff taken out for drinks by an executive mention unionizing; the company gives them fifteen minutes to leave the building.",
+  "why": "Executive = Roman getting Vaulter staffers shitfaced and learning they plan to unionize; fifteen minutes = Kendall's mass firing terms after Logan says gut it.",
+  "level": 1
+ },
+ {
+  "k": "poorly",
+  "id": "s02e03-x01",
+  "ep": "s02e03",
+  "text": "Leak inquiry at a company retreat conducted as a sausage-eating contest among senior staff. The actual source was in a hospice and died that night.",
+  "why": "Leak inquiry = Logan hunting whoever talked to Michelle Pantsil; sausage-eating contest = Boar on the floor, 'the last piggy to eat a sausage is the mole'; source in a hospice = Mo, whom Maria said had a week or two; died that night = 'Mo passed away last night.'",
+  "level": 1
+ },
+ {
+  "k": "poorly",
+  "id": "s02e03-x02",
+  "ep": "s02e03",
+  "text": "Young man insists his meeting with a writer was not a meeting, then asks that the way he stands up be off the record.",
+  "why": "Young man = Greg; meeting with a writer = the biographer, 'this isn't a meeting... a precursor to see if I might be willing to meet'; stands up off the record = 'how I look, and how I'm getting up and everything, is off the record'.",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s02e03-x03",
+  "ep": "s02e03",
+  "text": "Rancher who ages wine five years in ten seconds offers his sister a job. Her first condition is a lobotomy.",
+  "why": "Rancher = Connor ('I ranch, I ride'); ages wine five years in ten seconds = his hyper-decanted Burgundy in a blender; offers his sister a job = 'Shiv, come and work for me... You'd run the whole shebang'; first condition a lobotomy = 'A lobotomy. And a total realignment of modern politics.'",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s02e04-x01",
+  "ep": "s02e04",
+  "text": "Mourner confirms that the deceased was a man, lived 78 years and is now dead. His widow is described as sad.",
+  "why": "Mourner = Connor reading Willa's edited eulogy; 'Lester was a man'; 'Lester was alive for 78 years. But no more. Now he is dead'; 'Lester's wife is Maria... Now she is sad.' Written to give the biographer nothing.",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s02e04-x02",
+  "ep": "s02e04",
+  "text": "After a gunshot at work, an executive shut in the second-best secure room throws bottled water at his assistant for requesting a transfer.",
+  "why": "Gunshot = the ATN segment producer's suicide; news executive = Tom, head of ATN, in 'the shit room'; bottles = 'The bottles, the attack'; transfer = Greg's 'business open relationship' request to work in another department.",
+  "level": 1
+ },
+ {
+  "k": "poorly",
+  "id": "s02e04-x03",
+  "ep": "s02e04",
+  "text": "Costumed turkey tells a couple they need to sort out their sex life, then pitches a ride simulating a wartime beach landing.",
+  "why": "Costumed turkey = Roman as Dirk Turkey at the park ('So I'm guessing you two aren't fucking much?'); ride pitch = the VR landing craft at Normandy in the management-training exercise.",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s02e05-x01",
+  "ep": "s02e05",
+  "text": "Aviation incident: two adults in addiction recovery take drugs at a country house, start a parked helicopter, then abort. No injuries reported.",
+  "why": "Two adults in recovery = Kendall and Naomi Pierce, who both say they are in recovery; take drugs = 'Would you like to do some illegal drugs with me? Yes, I would'; start a parked helicopter = 'Chopper ahoy ... Altimeter is go'; abort = 'Abort! Turn it off'; no injuries = 'We're okay.'",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s02e05-x02",
+  "ep": "s02e05",
+  "text": "Couple leaves a dinner party early over their dog's suspected arthritis. Someone at the table decides the dog's name is helpful.",
+  "why": "Couple = Tom and Shiv, escaping the Pierce dinner; dog's suspected arthritis = 'We think it's arthritis. His hips'; dog's name = Mondale, the Democratic presidential candidate; helpful = 'A dog named Mondale. That's helpful, right?' with liberal sellers.",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s02e05-x03",
+  "ep": "s02e05",
+  "text": "Unitarian household that has given up on Jesus for Shakespeare agrees to sell for an extra billion dollars.",
+  "why": "Unitarian household = the Pierces ('we've gone so Unitarian out here that we've given up on poor Jesus, and we have started worshipping Shakespeare'); extra billion = Logan raising his offer from 24 to 25 billion; agrees to sell = Nan's 'from the family's point of view yes' and the eventual deal.",
+  "level": 1
+ },
+ {
+  "k": "poorly",
+  "id": "s02e06-x01",
+  "ep": "s02e06",
+  "text": "Television network scraps a new slogan after its lawyers warn that the slogan is literally true.",
+  "why": "Television network = ATN; new slogan = 'ATN: We're listening'; lawyers warn = 'legal and comms wanted you to be aware'; literally true = the set-top boxes' voice activation mode means 'We actually are listening.' It becomes 'We hear for you.'",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s02e06-x02",
+  "ep": "s02e06",
+  "text": "Private jet circles a mountain resort for an hour while a passenger orders junior staff, by phone, to put their snacks away.",
+  "why": "Private jet = Logan's plane waiting for a slot ('400 jets fighting over 100 spaces'; 'We've been circling for a fucking hour'); passenger = Kendall; junior staff = the deal team on the Pierce paperwork; 'Put the fucking snacks away.'",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s02e06-x03",
+  "ep": "s02e06",
+  "text": "Man proposes a business partnership in which he swings through trees and his older female colleague cooks soup. She sends him to bed.",
+  "why": "Man = Roman; business partnership = 'chair and CEO' with Gerri; swings through trees = 'a Jagger-Tarzan ... swinging through trees with my little dick'; cooks soup = 'you, back home, cooking us soup, and making sure the numbers are right'; sends him to bed = 'It's late. Off you go.'",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s02e07-x01",
+  "ep": "s02e07",
+  "text": "Man who got a haircut so that someone would touch his head burns an envelope marked 'Receipts' with his boss, who slept over.",
+  "why": "Man = Greg, who after his Blanch interview 'got a haircut' because he 'just wanted someone to touch my head'; envelope marked 'Receipts' = the copied cruise papers inside the 'Secret' envelope; his boss who slept over = Tom, who announced 'I'm staying here tonight' and the next day helped burn them.",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s02e07-x02",
+  "ep": "s02e07",
+  "text": "Divorcée serves her adult children a game bird with the shot still in it, then offers their father a choice between his summer house and their Christmases.",
+  "why": "Divorcée = Caroline; visiting adult children = Shiv and Roman (Kendall is at the pub); game bird with the shot still in it = the pigeon with 'quite a lot of shot'; ex-husband choose between his summer house and their Christmases = 'He can keep the summer palace if I get the family every Christmas'; Logan takes 20 million and Christmas.",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s02e07-x03",
+  "ep": "s02e07",
+  "text": "Two Americans call on a bereaved English couple; one has brought a photographer, the other accepts some water.",
+  "why": "Two American visitors = Logan and Kendall; bereaved English couple = Steven and Theresa Dodds, parents of the drowned waiter; brought a photographer = Phillip Cleave, arranged by Max; accepts a glass of water = Kendall, who says yes to Paul's offer of water and nothing else, because he cannot say what he actually did.",
+  "level": 1
+ },
+ {
+  "k": "poorly",
+  "id": "s02e08-x01",
+  "ep": "s02e08",
+  "text": "Two heirs buy a football club as an anniversary present for a man who, it turns out, supports its local rival.",
+  "why": "Two heirs = Roman and Eduard, son of the Azeri investor; buy a Scottish football club = 'We bought the Hearts'; anniversary present = for Logan's 50 years in business; supports a different club = 'I'm Hibs.'",
+  "level": 1
+ },
+ {
+  "k": "poorly",
+  "id": "s02e08-x02",
+  "ep": "s02e08",
+  "text": "A play in previews loses an actress to a private jet; a front-row complaint about possible mites in the stage sand is referred to the supplier.",
+  "why": "Play in previews = Willa's Sands, whose first preview opens the episode; loses an actress to a private jet = Kendall has Jennifer flown to Dundee, costing the show two nights; front-row complaint about mites = Greg, who 'had great seats', suspects sand mites; referred to the supplier = Connor: 'You'll have to talk to the sand supplier, like everyone else.'",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s02e08-x03",
+  "ep": "s02e08",
+  "text": "Elderly man threatens to leave a grandson's 250-million-dollar inheritance to an environmental charity; the grandson discusses it with his employer in a bathroom.",
+  "why": "Elderly man = Ewan; 250-million-dollar inheritance = 'Around 250 mil'; environmental charity = Greenpeace; grandson = Greg; employer in a bathroom = Greg corners Logan at the venue toilets ('Uncle Logs') to discuss a 'Grexit', and Logan answers 'Uncle Fun or Grandpa Grumps.'",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s02e09-x01",
+  "ep": "s02e09",
+  "text": "Senate committee establishes that a media executive emailed a junior colleague the same breakfast pun 67 times in one night, pausing only between 3 and 5 a.m.",
+  "why": "Senate committee = Commerce, Science and Transportation; media executive = Tom; junior colleague = Greg; breakfast pun = 'You Can't Make a Tomlette Without Breaking Some Greggs'; 67 times; pausing only between 3 and 5 a.m. on March 12th, per Gil Eavis.",
+  "level": 1
+ },
+ {
+  "k": "poorly",
+  "id": "s02e09-x02",
+  "ep": "s02e09",
+  "text": "American delegation to a Turkish investment conference loses its bodyguard, is confined at gunpoint, plays I Spy, then pitches a leveraged buyout.",
+  "why": "American delegation = Roman, Karl and Laird; Turkish investment conference = the 'Azeri investment conference in Bursa'; loses its bodyguard = 'Dave just walked out'; confined at gunpoint = the 'administrative action function'; plays I Spy = 'something that begins with H' / 'Hostages'; pitches a leveraged buyout = the take-private pitch to Eduard's side, with Laird as 'master of leverage'.",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s02e09-x03",
+  "ep": "s02e09",
+  "text": "Man who declined a quarter-billion-dollar inheritance is told by a presidential hopeful that five million would make him the world's tallest dwarf.",
+  "why": "Man = Greg, who turned down Ewan's money; presidential hopeful = Connor; five million = what Greg's mom says he'll get anyway; world's tallest dwarf = one of Connor's comparisons, alongside poorest rich person in America and weakest strongman at the circus.",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s02e10-x01",
+  "ep": "s02e10",
+  "text": "Husband tells a rock he loves it, then eats his father-in-law's chicken.",
+  "why": "Husband = Tom; tells a rock he loves it = \"I love this rock. Bye, rock. You're dead\" on the beach with Shiv; eats his father-in-law's chicken = \"Thank you for the chicken\" at lunch, prompting Logan's potato-salad line.",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s02e10-x02",
+  "ep": "s02e10",
+  "text": "Freed hostage rates his captivity above a past stay at a Marriott, then talks his father out of ten billion dollars.",
+  "why": "Freed hostage = Roman, back from Turkey (\"I once stayed at a Marriott\"); talks his father out of ten billion dollars = Roman calls the Azeris' 'ten bil' go-private deal 'probably horse shit' and Logan drops it.",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s02e10-x03",
+  "ep": "s02e10",
+  "text": "Witness answers a senator in the manner of a medieval herald, then wishes he had answered everything with a reggae song.",
+  "why": "Witness = Greg; medieval herald = \"If it is to be said, so it be so it is\"; reggae song = he later wishes he had said \"No woman, no cry\" to every single question.",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s03e01-x01",
+  "ep": "s03e01",
+  "text": "Elderly executive's team read out countries without U.S. extradition treaties, ending with the Vatican; he flies to Bosnia.",
+  "why": "Elderly executive = Logan; the list of 'other places to consider' (Bahrain, Bosnia, Kuwait... the Vatican), all without an extradition treaty with the U.S.; he flies to Bosnia = the jet is rerouted to Sarajevo.",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s03e01-x02",
+  "ep": "s03e01",
+  "text": "Woman lets her ex-husband hold meetings in her living room; a lanky guest breaks the bottle her godfather gave her.",
+  "why": "Woman = Rava; ex-husband = Kendall, who needs 'a hiding hole for meetings' and welcomes Berry Schneider to 'my ex-wife's living room'; lanky guest = Greg, who breaks a dusty bottle Naomi told him to open; 'That was one my godfather gave me.'",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s03e01-x03",
+  "ep": "s03e01",
+  "text": "Man cancels his mother's gold card after news of his cousin's press conference sends her panic-buying blenders and South African gold coins.",
+  "why": "Man = Greg; his mother's gold card = 'I guaranteed her gold card'; his cousin's press conference = Kendall's denunciation, which convinced her 'Ken's taking the company down'; blenders = NutriBullets; South African gold coins = Krugerrands.",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s03e02-x01",
+  "ep": "s03e02",
+  "text": "Investor sends an old friend an imitation horse; a severed head, he explains, would have meant too much paperwork.",
+  "why": "Investor = Stewy; old friend = Kendall; imitation horse = the gift that prompts 'Who's the Trojan horse here?', later 'Thanks for the horse, man'; severed head and paperwork = 'I wanted to send a real one. Well, a severed head. But you wouldn't believe the paperwork.'",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s03e02-x02",
+  "ep": "s03e02",
+  "text": "Four adult siblings abandon a workplace reorganisation shortly after their father has doughnuts delivered to his grandchildren's house.",
+  "why": "Four adult siblings = Kendall, Shiv, Roman, Connor; workplace reorganisation = Kendall's plan to oust Logan; father has doughnuts delivered = 'Dad sent doughnuts'; grandchildren's house = 'send poisoned doughnuts to the house of his grandchildren'; abandon = Connor, Roman and Shiv walk out.",
+  "level": 1
+ },
+ {
+  "k": "poorly",
+  "id": "s03e02-x03",
+  "ep": "s03e02",
+  "text": "Grandfather putting his affairs in order introduces his grandson to a lawyer whose second priority is the structural contradictions of capitalism.",
+  "why": "Grandfather = Ewan, 'putting my affairs in order'; grandson = Greg, who asked for independent legal advice; lawyer = Pugh, also setting Ewan's estate in order; second priority = 'expose the structural contradictions of capitalism'.",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s03e03-x01",
+  "ep": "s03e03",
+  "text": "Young man buys a $40,000 watch he had assumed was a gift. It does not tell the time.",
+  "why": "Young man = Greg; $40,000 = 'It's 40k'; assumed was a gift = 'I think this is, uh, like a gift situation', but Kendall says 'I'm not buying him a fucking watch'; does not tell the time = 'like the 18th century... when watches didn't work'.",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s03e03-x02",
+  "ep": "s03e03",
+  "text": "Man returns to his workplace to find his access card expired and his office air conditioning, he estimates, at sixty-two degrees.",
+  "why": "Man = Kendall going into Waystar; access card expired = 'Your key card has expired'; air conditioning = 'they've hacked my AC... this is like sixty-five, sixty-two'.",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s03e03-x03",
+  "ep": "s03e03",
+  "text": "Late-night comic diagnoses a booked guest with a brain condition caused by inherited wealth; the guest cancels after his sister's press release.",
+  "why": "Comic = Sophie Iwobi; booked guest = Kendall; brain condition = 'Caucasian Rich Brain'; cancels = 'Oedipussy has ghosted my ass'; sister's press release = Shiv's open letter, which Iwobi reads on air.",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s03e04-x01",
+  "ep": "s03e04",
+  "text": "Two men search a stranger's forehead for initials he had removed after four years, then ask what the photographs would cost. A million dollars.",
+  "why": "Roman and Hugo meet Justin Albescu, 'tattoo man', who had Kendall's initials tattooed at Kendall's bachelor party; his side says the design came off 'After a four-year period'; Roman peers for the R and the K; asked for a number for the photos, Albescu says a million dollars.",
+  "level": 1
+ },
+ {
+  "k": "poorly",
+  "id": "s03e04-x02",
+  "ep": "s03e04",
+  "text": "Man ranks federal prisons by their vending machines, then confides to his wife that he fears forgetting to burp his ketchup wine.",
+  "why": "Tom ranks FCI Otisville first for its 'Kosher vending machines'; later he tells Shiv the prison blogs say toilet wine is made 'from fruit and ketchup' and must be burped: 'What if I forget to burp the toilet wine?'",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s03e04-x03",
+  "ep": "s03e04",
+  "text": "Man planning to run for President in four years turns down a wine-tasting show because spitting on camera won't carry the Rust Belt.",
+  "why": "Connor, aiming to 'make my move in four', asks Shiv for a role; offered Gourmando and 'a wine tasting show', he asks whether 'me spitting out rioja on camera is going to help me win the rust belt'.",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s03e04-x04",
+  "ep": "s03e04",
+  "text": "Investor's feverish daughter moves a meeting to his island; she is up within the hour, and an elderly guest needs a doctor on the walk back.",
+  "why": "Josh Aaronson asks Logan and Kendall to come to his island because Kitty has a fever; she is heard giggling ('She was in bed an hour ago'); on the long walk back Logan collapses and Josh calls for 'a cart and a doctor'.",
+  "level": 1
+ },
+ {
+  "k": "poorly",
+  "id": "s03e05-x01",
+  "ep": "s03e05",
+  "text": "Nanny follows published guidance on rabbit diets, is overruled by her employer, and is later told to send the family doctor to the rabbit.",
+  "why": "Bianca 'looked it up' that rabbits shouldn't eat bagels; Kendall says 'Let the rabbit have some bagel'; Megathump gets sick; Kendall: 'Just call our doctor... if he can do people, he can do rabbits.'",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s03e05-x02",
+  "ep": "s03e05",
+  "text": "Because an old man has a urinary infection, his youngest son takes a call from the President, who is not running again.",
+  "why": "Logan's UTI leaves him delirious, so when the President rings Roman takes the call; the President says he is pulling out of the race.",
+  "level": 1
+ },
+ {
+  "k": "poorly",
+  "id": "s03e05-x03",
+  "ep": "s03e05",
+  "text": "Grandfather leaves his fortune to an environmental charity; grandson, told he cannot sue a living grandparent, plans to sue the charity.",
+  "why": "Ewan tells Greg he is giving everything to Greenpeace; Greg asks about suing a grandparent affectionately, then reports 'I can't technically sue Ewan while he's still alive, but I can sue Greenpeace.'",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s03e06-x01",
+  "ep": "s03e06",
+  "text": "Hotel guest with a bare fridge asks the vice president to bring him a Coke; next morning his TV channel promotes a congressman.",
+  "why": "Hotel guest = Logan in his suite ('my fridge is bare'); vice president = Dave Boyer, phoned on speaker and asked to 'run me over a Coke'; next morning his TV channel promotes a congressman = 'Sunday show pushed him this morning', ATN backing Mencken instead of Boyer.",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s03e06-x02",
+  "ep": "s03e06",
+  "text": "Man who expects his meals to be free soon won't let a younger relative pay for a breakfast he calls a salty gym mat.",
+  "why": "Man = Tom, expecting prison ('all my meals will be free soon'); younger relative = Greg, who asks 'Can I get this?' and is refused; breakfast he calls a salty gym mat = the training omelet, 'that endless salty gym mat that you're eating'.",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s03e06-x03",
+  "ep": "s03e06",
+  "text": "A media proprietor and the vice president each separately confide that their face is on the deputy attorney general's dartboard.",
+  "why": "Media proprietor = Logan on the plane ('the deputy AG has a picture of me on her dartboard'); vice president = Dave Boyer, telling Logan the same rumour about himself at the summit ('a dartboard with my face on it').",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s03e07-x01",
+  "ep": "s03e07",
+  "text": "Man injured doing an Irish jig refuses to surrender his coat at a birthday party, citing a previous loss in Vancouver.",
+  "why": "Man injured doing an Irish jig = Connor, who slipped after a Cognac with Maxim; refuses to surrender his coat = he won't use the coat check and turns down the cashmere sweater; a previous loss in Vancouver = 'I lost a Norwegian Wool in a fusion restaurant in Vancouver.'",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s03e07-x02",
+  "ep": "s03e07",
+  "text": "Host cancels his own staged crucifixion and spends the rest of his party tracing a present wrapped in rabbit paper.",
+  "why": "Man turning forty = Kendall; staged crucifixion = the tuxedo-and-cross 'Honesty' number he pulls as 'master's degree hokum'; present wrapped in rabbit paper = the gift his children made him, which Rava left 'with one of the people' and which never turns up.",
+  "level": 1
+ },
+ {
+  "k": "poorly",
+  "id": "s03e07-x03",
+  "ep": "s03e07",
+  "text": "Publicist left with a stack of vintage cartoon lunchboxes to resell agrees to a date with the man she may have to brief against.",
+  "why": "Publicist = Comfry; vintage cartoon lunchboxes = the He-Man lunchboxes Kendall cancelled, now for sale on eBay; the man she may have to brief against = Greg, whom she warned 'I might have to brief the press against you'; he asks her out and she says yes.",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s03e08-x01",
+  "ep": "s03e08",
+  "text": "Photograph sent to the wrong recipient; a coworker urges the intended recipient to report the sender to HR before it reflects badly on her.",
+  "why": "Roman's explicit photo meant for Gerri goes to Logan (wrong recipient); Shiv (coworker) tells Gerri (intended recipient) to report Roman to HR because otherwise it could be argued she welcomed the photos and it undermines her position.",
+  "level": 1
+ },
+ {
+  "k": "poorly",
+  "id": "s03e08-x02",
+  "ep": "s03e08",
+  "text": "Nursing-home investor, formerly in smoked salmon, is to marry; the bride's son has had him investigated.",
+  "why": "Peter Munion turns around a nursing-home group and lost his Pimlico place to a salmon-smoking business; he marries Caroline in Tuscany; Roman announces he had \"Peter Onions rat-fucked\".",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s03e08-x03",
+  "ep": "s03e08",
+  "text": "Tall man told to keep a fermented-yogurt influencer company, but not to look at her.",
+  "why": "Roman, leaving to see Matsson, tells Greg to keep the contessa company \"But don't look at her\"; she is an online brand ambassador for a fermented yogurt drink.",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s03e09-x01",
+  "ep": "s03e09",
+  "text": "Man finally learns why the bar service at his sister's wedding was so slow.",
+  "why": "When Kendall confesses that the waiter at Shiv's wedding died, Roman says \"one waiter down, that makes sense\" and recalls waiting three quarters of an hour for a gin and tonic.",
+  "level": 1
+ },
+ {
+  "k": "poorly",
+  "id": "s03e09-x02",
+  "ep": "s03e09",
+  "text": "Elderly man adds maca root to his smoothies; his adult children convene to discuss how to prevent a baby.",
+  "why": "Connor reveals the maca root \"for Dad's smoothie\" (his \"baby batter\"); Roman responds \"we need a plan to kill this baby\".",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s03e09-x03",
+  "ep": "s03e09",
+  "text": "Man courts the eighth in line to a European grand duchy while his previous date helps her refresh her personal branding.",
+  "why": "Greg pursues the contessa (eighth in line for the throne of Luxembourg, \"actually a Grand Duchy\") while Comfrey, his date from the night before, \"might be helping her refresh her personal branding\".",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s04e01-x01",
+  "ep": "s04e01",
+  "text": "Woman who used all the display towels in a bathroom has her phone searched by security at a birthday party.",
+  "why": "Woman = Bridget, Greg's date; display towels = Tom's list of her offences; phone searched by security = Colin going through her phone after she posts to social media; birthday party = Logan's.",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s04e01-x02",
+  "ep": "s04e01",
+  "text": "Three adults pay half a billion extra for an elderly woman's newspapers because ten is a rounder number than nine-five.",
+  "why": "Three adults = Kendall, Shiv, Roman; elderly woman's newspapers = Nan Pierce's PGN; half a billion extra = jumping from nine-five to ten billion because 'it rounds it out' and 'ends the conversation'.",
+  "level": 1
+ },
+ {
+  "k": "poorly",
+  "id": "s04e01-x03",
+  "ep": "s04e01",
+  "text": "Man ends his birthday by phoning a cable executive to criticise a firearms fair segment.",
+  "why": "Man = Logan, whose birthday it is; cable executive = Cyd; firearms fair segment = ATN's report on the Fayetteville Gun Show brawl, which closes the episode.",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s04e02-x01",
+  "ep": "s04e02",
+  "text": "Groom-to-be spends the eve of his wedding watching his fiancée's phone visit an aquarium supply store.",
+  "why": "Groom-to-be = Connor; eve of his wedding = the rehearsal night; watching her phone = the shared location dot on the bar screen; aquarium supply store = 'Her dot is at a aquarium supply retailer.'",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s04e02-x02",
+  "ep": "s04e02",
+  "text": "Father cancels his children's helicopter, then visits a karaoke bar to apologise, chiefly for the helicopter.",
+  "why": "Father = Logan, who says 'Axe that chopper' in the cold open; karaoke bar = where the siblings are drinking with Connor; 'I'm sorry for the helicopter for a start.'",
+  "level": 1
+ },
+ {
+  "k": "poorly",
+  "id": "s04e02-x03",
+  "ep": "s04e02",
+  "text": "Junior employee informs his boss's girlfriend that a focus group of grandpas found her arms unsuitable for television.",
+  "why": "Junior employee = Greg, sent by Tom; boss's girlfriend = Kerry; focus group of grandpas = 'a bunch of grandpas and little twerps'; arms = 'the arms aren't right... a little un-TV'.",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s04e03-x01",
+  "ep": "s04e03",
+  "text": "Groom rules his wedding cake may be looked at but not eaten, citing a reluctance to see the inside.",
+  "why": "Groom = Connor; cake may be looked at but not eaten = 'we can have it as display... but I do not want it served'; reluctance to see the inside = 'I don't want to see the internal qualities.'",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s04e03-x02",
+  "ep": "s04e03",
+  "text": "Man who has just lost his protector asks a junior colleague to empty a computer trash folder, then wishes him Merry Christmas.",
+  "why": "Man = Tom, who tells Greg 'I lost my protector'; trash folder = delete the 'Logistics' folder 'and then you delete that from the trash'; Merry Christmas = 'Merry Christmas, Greg... An old guy who fucking hated you.'",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s04e03-x03",
+  "ep": "s04e03",
+  "text": "Woman sent to rest at the back of an aircraft after colleagues compare her expression to a baseball fan's.",
+  "why": "Woman = Kerry on Logan's jet; sent to rest = Frank's 'Why don't you rest up in there?'; baseball fan = 'it looks like she caught a foul ball at Yankee Stadium.'",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s04e03-x04",
+  "ep": "s04e03",
+  "text": "Woman told one of her parents is in trouble guesses the other, and later admits it was wishful thinking.",
+  "why": "Woman = Shiv; Kendall's 'Shivy, honey' gets 'Mom?'; she later says she thought it was Dad but 'I was hoping it was Mom.'",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s04e04-x01",
+  "ep": "s04e04",
+  "text": "Man buys his stepmother's apartment during the wake being held in it; deal sealed with saliva.",
+  "why": "Man = Connor; stepmother = Marcia; apartment = Logan's, where the wake is held; price 'Sixty-three' and 'Done'; the captions record both spitting before the handshake.",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s04e04-x02",
+  "ep": "s04e04",
+  "text": "Woman who came to collect a bag is refused access upstairs and sent home by taxi to the subway.",
+  "why": "Woman = Kerry, whose things are upstairs 'in a bag'; Marcia: 'I don't want her up'; 'We're calling Kerry a taxi to the subway so that she can go home to her little apartment.'",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s04e04-x03",
+  "ep": "s04e04",
+  "text": "Guest gives unscheduled tribute calling the deceased a lion of freedom; mourners whisper about his toilet and his hosiery.",
+  "why": "Guest = Ron Petkus, who taps a glass uninvited; 'a great lion of freedom'; whispers that Logan died 'fishing his iPhone from a clogged toilet' and skipped his compression socks to look hot for Kerry.",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s04e05-x01",
+  "ep": "s04e05",
+  "text": "Man who repeatedly sent an employee he once dated his frozen blood receives free crisis-communications advice from a recently bereaved woman.",
+  "why": "Man who repeatedly sent ... frozen blood = Matsson's half-litre blood bricks to Ebba, his head of comms. Free crisis-communications advice = Shiv's \"three-point PR plan\", starting with \"stop sending people your blood\". Recently bereaved woman = Shiv, days after Logan's death.",
+  "level": 1
+ },
+ {
+  "k": "poorly",
+  "id": "s04e05-x02",
+  "ep": "s04e05",
+  "text": "Insulted to his face on a hillside, a buyer raises his offer by five dollars a share.",
+  "why": "Insulted to his face = Roman calls Matsson an \"inhuman fucking dogman\" and says \"I fucking hate you\". On a hillside = the ridge above the GoJo retreat. Raises his offer by five dollars a share = the revised offer of 192, up from 187.",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s04e05-x03",
+  "ep": "s04e05",
+  "text": "Presidential hopeful cancels an event in the Midwest to stop his stepmother dressing his late father like a 1970s Scottish pop group.",
+  "why": "Presidential hopeful = Connor. Cancels an event in the Midwest = \"cancel on a room full of working-class Whites in Cleveland\". Stepmother = Marcia. Dressing his late father = putting Logan's body in a kilt. Scottish pop group = \"like a fucking Bay City Roller\".",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s04e05-x04",
+  "ep": "s04e05",
+  "text": "At an office celebration, a leaked spreadsheet of projected severance costs is read aloud by one of the few senior staff not on it.",
+  "why": "Office celebration = the party after the 192 offer. Leaked spreadsheet of projected severance costs = the GoJo finance draft list Jess got hold of. Read aloud by one not on it = Gerri reads out Ray, Mark, Hugo, Frank and Karl; she, Karolina and Tom are not on it.",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s04e06-x01",
+  "ep": "s04e06",
+  "text": "Separated couple settle who hurt whom more by biting each other's arms at an investors' drinks reception.",
+  "why": "Separated couple = Shiv and Tom. Settle who hurt whom = Tom says sorry \"for fucking you up\"; Shiv says he \"hardly scratched the surface\". Biting each other's arms = the game of Bitey (\"Give me your arm\"). Investors' drinks reception = the investor reception the night before the launch.",
+  "level": 1
+ },
+ {
+  "k": "poorly",
+  "id": "s04e06-x02",
+  "ep": "s04e06",
+  "text": "Dead man's earnings forecast for a parks division revised upward by a sound editor; shares rise.",
+  "why": "Dead man = Logan. Earnings forecast revised upward = his promo re-cut from \"a significant boost\" to \"double the earnings of our parks division\". By a sound editor = \"Mr. Snippy-snip\". Shares rise = \"Price rocket\" after the launch.",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s04e06-x03",
+  "ep": "s04e06",
+  "text": "Employee dismissed for warning her supervisor that his dismissal of another employee had not gone through Legal and HR.",
+  "why": "Employee dismissed = Gerri, fired by Roman. Warning that his dismissal of another employee had not gone through Legal and HR = \"you absolutely cannot fire a studio executive without speaking to Legal and HR\" about the firing of Joy Palmer.",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s04e07-x01",
+  "ep": "s04e07",
+  "text": "Hours before polls open, a one-percent candidate is offered a car-bomby embassy to quit, haggles up to a sultanate, and stays in.",
+  "why": "One-percent candidate = Connor ('Connor's one percent'); car-bomby embassy = Mogadishu ('Little bit car-bomby'); haggles up to a sultanate = Roman runs him through the Slos and the Koreas to Oman; stays in = his 'slight change of heart', on Willa's advice.",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s04e07-x02",
+  "ep": "s04e07",
+  "text": "Host coaches caterers to sell a slightly fizzy red as light and fruity; a guest later reports the red smells like wet dog.",
+  "why": "Host coaches caterers = Tom: 'don't say it's biodynamic and don't say it's German... a little bit of fizz is normal'; a guest later = Frank telling Kendall 'The red wine smells like wet dog.'",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s04e07-x03",
+  "ep": "s04e07",
+  "text": "Fired executive attends a party to tell her former boss she holds pictures of his genitals, publishable if he crosses her within five years.",
+  "why": "Fired executive = Gerri, whom Roman fired two episodes earlier; her former boss = Roman, whose explicit photos she has; publishable if he crosses her within five years = 'if I ever get a whiff of anything undermining my narrative anytime in the next five years, I will sue and I will go public'.",
+  "level": 1
+ },
+ {
+  "k": "poorly",
+  "id": "s04e08-x01",
+  "ep": "s04e08",
+  "text": "Statistician gets a sushi condiment in his eyes, is rinsed with lemon sparkling water, and a state's result is announced shortly afterwards.",
+  "why": "Statistician = Darwin, head of ATN's decision desk; sushi condiment = wasabi from Greg's bodega sushi; lemon sparkling water = Greg's La Croix ('It's just a hint of lemon'); a state's result = Wisconsin called for Mencken minutes later.",
+  "level": 1
+ },
+ {
+  "k": "poorly",
+  "id": "s04e08-x02",
+  "ep": "s04e08",
+  "text": "Two brothers with a country waiting on their decision revisit a childhood dispute over roast chicken and steak.",
+  "why": "Two brothers = Roman and Kendall alone in the war room; declare a national election winner = whether ATN calls Arizona and the presidency for Mencken; childhood dispute = 'if you want roast chicken and I wanted steak, we always had chicken'.",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s04e08-x03",
+  "ep": "s04e08",
+  "text": "Fringe candidate concedes on television, blames two jackrabbits, and apologises for being a billionaire.",
+  "why": "Fringe candidate = Connor, conceding after Roman hints at an ambassadorship; two jackrabbits = his two failed running mates; apologises = 'I happen to be a billionaire. Sorry.'",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s04e09-x01",
+  "ep": "s04e09",
+  "text": "Pet-supply entrepreneur's unused tomb sells at auction; buyer's eldest son, formerly keen on cryogenics, would accept a top bunk.",
+  "why": "Pet-supply entrepreneur = the 'dot-com pet supply guy' who built the mausoleum and 'decided against'; sells at auction = Logan 'went in for it at auction', five mil all in; eldest son = Connor; formerly keen on cryogenics = 'I was crazy for cryogenics'; top bunk = 'I wouldn't say no to a top bunk.'",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s04e09-x02",
+  "ep": "s04e09",
+  "text": "Assistant gives notice at her employer's father's funeral, moments after being asked to set up meetings with custody lawyers.",
+  "why": "Assistant = Jess; employer's father's funeral = Logan's; custody lawyers = Kendall asks her to book family lawyers 'early next week' because 'I want custody' after Rava takes the kids upstate; Jess then says it's 'time for me to move on to another position'.",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s04e09-x03",
+  "ep": "s04e09",
+  "text": "Ex-wife volunteers her current husband to help wheel her former husband's coffin.",
+  "why": "Ex-wife = Caroline; current husband = Peter Munion; Tom can't leave ATN so there's 'a wheel free on the casket'; Greg wants it, but Caroline says 'Peter could take a wheel?' and Peter replies 'A wheel? Yes, certainly.'",
+  "level": 3
+ },
+ {
+  "k": "poorly",
+  "id": "s04e10-x01",
+  "ep": "s04e10",
+  "text": "Eldest son introduces a sticker-based tie-break procedure for his late father's belongings, having already held a private first round for the medals.",
+  "why": "Eldest son = Connor at Logan's apartment; sticker-based tie-break = the 'tie-break stickering perambulation circuit' (TBSPC) after two SPCs; private first round = asked where the medals are, he admits an initial round attended by 'myself, solely'.",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s04e10-x02",
+  "ep": "s04e10",
+  "text": "Man injured in a debate about liberal democracy has his eye drops administered by his mother's husband.",
+  "why": "Man = Roman, beaten up walking into the post-election protests at the end of the previous episode; debate about liberal democracy = 'a discussion with some of your pals about the merits of liberal democracy'; mother's husband = Peter ('Peter did my eye drops').",
+  "level": 2
+ },
+ {
+  "k": "poorly",
+  "id": "s04e10-x03",
+  "ep": "s04e10",
+  "text": "Englishwoman's husband and his friend from Monaco pitch care homes offering a basic level of care to three grieving adults over fish.",
+  "why": "Englishwoman = Caroline; her husband = Peter Munion; his friend from Monaco = Jonathan; care homes = 'our facilities' and the 'fantasy care home' they are not; basic level of care = 'a really solid basic level of care'; three grieving adults = Kendall, Shiv and Roman days after Logan's funeral; over fish = the dinner whose fish 'will just be gummy'.",
+  "level": 3
+ }
+]

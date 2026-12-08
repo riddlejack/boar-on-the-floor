@@ -1,0 +1,1735 @@
+{
+ "ep": "s02e07",
+ "title": "Return",
+ "body": {
+  "start": 20,
+  "end": 976
+ },
+ "facts": [
+  {
+   "id": "s02e07-f01",
+   "scene": "Cold open: Kendall on the phone to Naomi",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Naomi chants at Kendall down the phone until he gives in and sends her an explicit photo. What reason does she give for needing it?",
+   "oblique": "The Pierce heiress Kendall met at Tern Haven chants at him down the phone until he sends her an explicit photo. What reason does she give for needing it?",
+   "cryptic": "In the cold open of the episode after \"Argestes\", a woman in Venice chants a two-word demand down the phone until the man on the other end gives in. What reason does she give for needing it?",
+   "answers": [
+    {
+     "a": "For her records",
+     "alt": [
+      "records",
+      "for my records",
+      "her records",
+      "I need it for my records"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Kendall opens with \"How's Venice?\"; Naomi calls it \"not a request; it's a demand\" and leads the chant until he says \"Okay, fine. Fine, fine, fuck you, fine.\"",
+   "ev": "I need it for my records."
+  },
+  {
+   "id": "s02e07-f02",
+   "scene": "Cold open: the shareholder gathering",
+   "cat": "org",
+   "niche": 3,
+   "plain": "Which outside firm does Gerri bring in to run the internal investigation into the cruise scandal?",
+   "oblique": "Which outside firm does the company's general counsel bring in to investigate historic abuse on its ships?",
+   "cryptic": "In the episode after \"Argestes\", the name of the law firm hired to run an internal abuse inquiry is greeted with a delighted whisper. Name the firm.",
+   "answers": [
+    {
+     "a": "Blanch and Partners",
+     "alt": [
+      "Blanch",
+      "Blanch & Partners"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The firm is welcomed as \"Beautiful, soft-soaping fucks!\" Its lawyers interview Tom after the titles, and he finds it \"wasn't all softballs\".",
+   "ev": "Blanch and Partners."
+  },
+  {
+   "id": "s02e07-f03",
+   "scene": "Cold open: the shareholder gathering",
+   "cat": "culture",
+   "niche": 5,
+   "plain": "When Gerri reveals which firm will run the cruise investigation, the coming interview is pictured as a bubble bath with a scented candle and music by which band?",
+   "oblique": "Told that a friendly outside firm will investigate abuse on the company's ships, an executive pictures the interview as a bubble bath with a scented candle and music by which band?",
+   "cryptic": "A soft-touch abuse inquiry is pictured as a bubble bath, with a scented candle lit and which band playing?",
+   "answers": [
+    {
+     "a": "The Eagles",
+     "alt": [
+      "Eagles"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"...put some Eagles on and start playing with myself.\" The captions do not label the speaker; it follows Roman's \"Thank you, Gerri.\"",
+   "ev": "put some Eagles on and start playing with myself"
+  },
+  {
+   "id": "s02e07-f04",
+   "scene": "Cold open: Sandy and Stewy's attack ad",
+   "cat": "number",
+   "niche": 5,
+   "plain": "In Sandy and Stewy's attack ad, a fairground vendor names his price just before the narrator asks whether you ever feel you're being fed a bad investment. What is the price?",
+   "oblique": "In the rival investors' proxy-fight attack ad, a fairground vendor names his price just before the narrator asks whether you ever feel you're being fed a bad investment. What is the price?",
+   "cryptic": "A season-two attack ad aimed at shareholders opens at a fairground, where a vendor quotes an absurd price. How much?",
+   "answers": [
+    {
+     "a": "$18,000",
+     "alt": [
+      "18000",
+      "18,000",
+      "18,000 dollars",
+      "eighteen thousand",
+      "eighteen thousand dollars"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The ad then scores the Roys: corporate governance, acquisition strategy and succession planning, each \"Fail!\", and urges shareholders to replace Logan's \"rubber-stamp board\".",
+   "ev": "That'll be 18,000 dollars."
+  },
+  {
+   "id": "s02e07-f05",
+   "scene": "Cold open: the war room",
+   "cat": "org",
+   "niche": 5,
+   "plain": "After the attack ad goes out, Frank asks what one real proxy-solicitation firm makes of it, and is told it might be time to start getting worried. Which firm?",
+   "oblique": "Logan's longest-serving lieutenant asks what one real proxy-solicitation firm makes of the shareholder revolt, and is told it might be time to start getting worried. Which firm?",
+   "cryptic": "As a proxy fight heats up, the patriarch's oldest lieutenant asks for the view of a real Wall Street proxy solicitor. Name the firm.",
+   "answers": [
+    {
+     "a": "D.F. King",
+     "alt": [
+      "DF King",
+      "D F King",
+      "D.F. King & Co.",
+      "DF King and Co"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Frank's question, \"What does DF King say?\", gets the answer \"They say it might be time to start getting worried.\" Then come the wavering names: Jack the Ulsterman (four percent) and Caroline.",
+   "ev": "What does DF King say?"
+  },
+  {
+   "id": "s02e07-f06",
+   "scene": "Cold open: the war room",
+   "cat": "insult",
+   "niche": 5,
+   "plain": "When one of the brothers complains that flying everyone to London makes the family an octopus giving reach-arounds to every fish on the reef, what fishy nickname comes straight back?",
+   "oblique": "When one of the brothers complains that the trip to England makes the family an octopus giving reach-arounds to every fish on the reef, what fishy nickname comes straight back?",
+   "answers": [
+    {
+     "a": "Branzino-porno-man",
+     "alt": [
+      "branzino porno man",
+      "branzinopornoman",
+      "branzino pornoman"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"All right, relax, branzino-porno-man.\" Logan then settles it: \"It's fine. Colin will come.\" The captions leave both speakers unlabelled.",
+   "ev": "All right, relax, branzino-porno-man."
+  },
+  {
+   "id": "s02e07-f07",
+   "scene": "Cold open: the war room",
+   "cat": "place",
+   "niche": 5,
+   "plain": "Logan asks Kerry to reshuffle the Dundee commitments so he can fly to London. Which two cities is the trip then routed 'straight to'?",
+   "oblique": "Logan has his assistant push back the Scottish engagement about a journalism wing so he can fly to London. Which two cities is the trip then routed 'straight to'?",
+   "cryptic": "To squeeze in a trip to England, the patriarch has his assistant reshuffle a Scottish engagement about a journalism wing. Which two cities is the trip then routed straight on to?",
+   "answers": [
+    {
+     "a": "Singapore",
+     "alt": []
+    },
+    {
+     "a": "Christchurch",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Then straight to Singapore, Christchurch, do it that way.\" Logan: \"Kerry, we're hunkering.\" The Dundee event becomes the next episode.",
+   "ev": "Then straight to Singapore, Christchurch, do it that way."
+  },
+  {
+   "id": "s02e07-f08",
+   "scene": "Cold open: the war room",
+   "cat": "insult",
+   "niche": 3,
+   "plain": "Relaying Logan's 'rain check' to Shiv, Roman asks whether her nipples are hard. Why, he says, must they be?",
+   "oblique": "Passing on their father's 'Sorry, rain check. Maybe in the a.m.', Roman asks Shiv whether her nipples are hard. Why must they be?",
+   "cryptic": "Passing on their father's 'rain check' for a promised talk, a brother asks his sister whether her nipples are hard. Why, he says, must they be?",
+   "answers": [
+    {
+     "a": "She's so out in the cold",
+     "alt": [
+      "out in the cold",
+      "the cold",
+      "cold",
+      "so out in the cold",
+      "because she's out in the cold"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The last line before the titles. Logan had told Shiv \"In a minute\" and then shut himself away with Frank and Gerri for an all-nighter.",
+   "ev": "because you are so out in the cold"
+  },
+  {
+   "id": "s02e07-f09",
+   "scene": "Tom's Blanch and Partners interview",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Name the two Blanch and Partners lawyers who question Tom about the cruise division.",
+   "oblique": "Name the two lawyers from the outside firm who question Tom about historic abuse on the company's ships.",
+   "cryptic": "Two outside lawyers question the former head of the parks and cruises division about historic abuse and destroyed records. One introduces the other as his colleague. Name both.",
+   "answers": [
+    {
+     "a": "Kenneth Chan",
+     "alt": [
+      "Kenneth",
+      "Chan"
+     ]
+    },
+    {
+     "a": "Stefan Strauss",
+     "alt": [
+      "Stefan",
+      "Strauss",
+      "Stephan Strauss"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Chan does the talking: \"This is my colleague, Stefan Strauss... My name's Kenneth Chan.\" They are investigating \"historic sexual abuse and associated wrongdoings at Brightstar Cruises.\"",
+   "ev": "This is my colleague, Stefan Strauss."
+  },
+  {
+   "id": "s02e07-f10",
+   "scene": "Tom's Blanch and Partners interview",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Sitting down with the investigators into historic sexual abuse, Tom jokes that he managed to push what to the afternoon?",
+   "oblique": "Sitting down with the outside lawyers investigating historic sexual abuse on the company's ships, Tom jokes that he managed to push what to the afternoon?",
+   "cryptic": "A husband sitting down with investigators into historic sexual abuse breaks the ice by saying he has moved something to the afternoon to make time for them. What?",
+   "answers": [
+    {
+     "a": "His gropes",
+     "alt": [
+      "gropes",
+      "all my gropes",
+      "all his gropes",
+      "my gropes"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"No, I managed to push all my gropes to this afternoon. I'm just kidding.\" It is almost the first thing he says to them.",
+   "ev": "I managed to push all my gropes to this afternoon."
+  },
+  {
+   "id": "s02e07-f11",
+   "scene": "Tom's Blanch and Partners interview",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Tom tells the investigators he was 'but a minnow' trailing in the wake of his predecessor, Bill. What does he call Bill?",
+   "oblique": "Tom tells the investigators he was 'but a minnow' trailing in the wake of the man who ran the cruise division before him. What does he call that man?",
+   "cryptic": "Asked about his time running a cruise division, a husband calls himself a minnow trailing in his predecessor's wake. What creature was the predecessor?",
+   "answers": [
+    {
+     "a": "A big sperm whale",
+     "alt": [
+      "sperm whale",
+      "a sperm whale",
+      "the big sperm whale",
+      "whale"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Bill, the big sperm whale, the legend.\" Minutes later Tom claims a \"pathetically weak bladder\" and walks out to pee.",
+   "ev": "Bill, the big sperm whale, the legend."
+  },
+  {
+   "id": "s02e07-f12",
+   "scene": "The jet to London",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Boarding the jet for London, Logan checks that one pilot is off rotation. Name the pilot he is glad to avoid.",
+   "oblique": "Boarding his jet for England, Logan checks that one pilot is off rotation, because he likes 'a boring bastard flying me'. Name the pilot he is glad to avoid.",
+   "cryptic": "Boarding a transatlantic flight, the patriarch checks that a pilot who always looks as if he's about to recommend a good pinot is off rotation. Name the pilot.",
+   "answers": [
+    {
+     "a": "Serge",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Serge always looks as if his dick's still wet, and he's gonna give me the name of a good fucking pinot.\"",
+   "ev": "Who's the pilot today? Not Serge, right?"
+  },
+  {
+   "id": "s02e07-f13",
+   "scene": "The jet to London",
+   "cat": "deed",
+   "niche": 3,
+   "plain": "What reason does Rhea give, to Kendall on the plane and later to Shiv, for being in London?",
+   "oblique": "What reason does the fired Pierce CEO give, to Kendall on the plane and later to Shiv, for being in London?",
+   "cryptic": "The fired chief of a rival network turns up on the patriarch's jet to England and twice gives the same reason for making the trip. What is it?",
+   "answers": [
+    {
+     "a": "Seeing some theater",
+     "alt": [
+      "theater",
+      "theatre",
+      "to see some theater",
+      "some theater",
+      "seeing some theatre",
+      "the theatre",
+      "the theater",
+      "to check out some theater"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "To Kendall: \"I was going anyway to check out some theater.\" To Shiv: \"Seeing some theater.\" Shiv repeats it back with audible quotation marks.",
+   "ev": "I was going anyway to check out some theater"
+  },
+  {
+   "id": "s02e07-f14",
+   "scene": "The jet to London",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "As the Roys board for London, Roman announces 'Roy boys on tour, and we got 'em in all sizes'. Name the three sizes.",
+   "oblique": "Boarding the jet with his father and brother, Roman announces the boys on tour come 'in all sizes'. Name the three sizes.",
+   "cryptic": "Boarding a jet for England with his father and brother, a son announces that the boys on tour come 'in all sizes'. Name all three.",
+   "answers": [
+    {
+     "a": "Alpha",
+     "alt": []
+    },
+    {
+     "a": "Beta",
+     "alt": []
+    },
+    {
+     "a": "Cuck",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "He says it right after Rhea's arrival is waved off as \"Not a big deal\" and \"convenient\". The line is unlabelled but follows Roman's \"Course it's not a big deal.\"",
+   "ev": "Alpha, beta, cuck."
+  },
+  {
+   "id": "s02e07-f15",
+   "scene": "Logan and Rhea on the plane",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Unburdening himself to Rhea, Logan says that if he kills Sandy or Sandy kills him, so what: something else then comes along and swallows you whole. What does he call it?",
+   "oblique": "Unburdening himself to his new confidante on the plane, Logan says that whoever wins the proxy fight, something else then comes along and swallows you whole. What does he call it?",
+   "cryptic": "Shrugging off a proxy fight, the patriarch says the real threat is a tech predator that swallows you whole, and he names it with a rude coinage. What is it?",
+   "answers": [
+    {
+     "a": "The next Zucker-fucker",
+     "alt": [
+      "Zucker-fucker",
+      "Zuckerfucker",
+      "Zucker fucker"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"...comes along and swallows you whole. Shits you out as an app.\" It is the bleakest thing he says all episode about his own business.",
+   "ev": "The next Zucker-fucker comes along and swallows you whole."
+  },
+  {
+   "id": "s02e07-f16",
+   "scene": "Logan and Rhea on the plane",
+   "cat": "deed",
+   "niche": 3,
+   "plain": "Asked by Logan for a 'clear eye' on his children as executives, Rhea says Shiv thinks she's smarter than she is. Which child does she say 'could actually be good, but nowhere near right now'?",
+   "oblique": "Asked by Logan for a 'clear eye' on his children as executives, his new confidante says the daughter thinks she's smarter than she is. Which child does she say 'could actually be good, but nowhere near right now'?",
+   "cryptic": "Asked by the patriarch for a clear eye on his children as executives, a fired rival CEO says one 'could actually be good, but nowhere near right now'. Which child?",
+   "answers": [
+    {
+     "a": "Roman",
+     "alt": [
+      "Romulus",
+      "Rome"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Logan has just mentioned \"private polling on potential next CEOs\". On Kendall: \"he has all the shots but he doesn't know when to play them.\"",
+   "ev": "Roman could actually be good, but, um but nowhere near right now."
+  },
+  {
+   "id": "s02e07-f17",
+   "scene": "The brothers watch Logan and Rhea",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Watching Logan fawn over Rhea, one brother says they haven't seen him like this since whom, and 'the summer of the horses'?",
+   "oblique": "Watching their father fawn over the fired Pierce CEO, one brother says they haven't seen him like this since a particular woman and 'the summer of the horses'. Who was she?",
+   "cryptic": "Two brothers watching their father flirt on a plane agree they haven't seen him like this since a particular woman and 'the summer of the horses'. Who was she?",
+   "answers": [
+    {
+     "a": "Sally-Anne",
+     "alt": [
+      "Sally Anne",
+      "Sally-Anne Cordell",
+      "Sally Anne Cordell",
+      "Cordell"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Fucking coochie-fucking-coo\" sets it off. The captions do not say which brother says which line. Sally-Anne Cordell is the credited character from the previous episode.",
+   "ev": "not since Sally Anne and the summer of the horses"
+  },
+  {
+   "id": "s02e07-f18",
+   "scene": "The brothers watch Logan and Rhea",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Wondering aloud whether Logan and Rhea are sleeping together, Roman compares the pairing to two animals. Which two?",
+   "oblique": "Wondering aloud whether his father and the fired Pierce CEO are sleeping together, Roman compares the pairing to two animals. Which two?",
+   "answers": [
+    {
+     "a": "Rhino",
+     "alt": [
+      "rhinoceros",
+      "a rhino"
+     ]
+    },
+    {
+     "a": "Hummingbird",
+     "alt": [
+      "a hummingbird"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"She'd have to go cowgirl, right? Otherwise, he'd just like snap her like a candy cane.\" Kendall: \"Dude, are you like talking yourself hard right now?\"",
+   "ev": "Like a rhino fucking a hummingbird."
+  },
+  {
+   "id": "s02e07-f19",
+   "scene": "The memo read-through",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Mocking Shiv's memo, Kendall says it kicks off with a bang thanks to 'twin quotes' from which two figures?",
+   "oblique": "Mocking his sister's strategy memo in front of Logan and Rhea, Kendall says it kicks off with a bang thanks to 'twin quotes' from which two figures?",
+   "cryptic": "A daughter's strategy memo is picked apart by her father, two brothers and his new confidante. It opens with twin quotes from a medieval theologian and a vanished aviator. Name both.",
+   "answers": [
+    {
+     "a": "Thomas Aquinas",
+     "alt": [
+      "Aquinas",
+      "St Thomas Aquinas",
+      "Saint Thomas Aquinas"
+     ]
+    },
+    {
+     "a": "Amelia Earhart",
+     "alt": [
+      "Earhart"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman adds that its many pictures of smiling children \"melted the heart of even this hardened racist\"; someone else calls it \"a rich gumbo of ideas and buzz words.\"",
+   "ev": "the twin quotes from Thomas Aquinas and Amelia Earhart"
+  },
+  {
+   "id": "s02e07-f20",
+   "scene": "Tom at Greg's dinner party",
+   "cat": "culture",
+   "niche": 5,
+   "plain": "Demanding Greg's copies of the cruise papers, Tom reminds him what he got from their deal: the office and a 'pretty little' poster by which artist?",
+   "oblique": "Demanding his protégé's copies of the cruise papers, Tom reminds him he got an office out of their deal, plus a 'pretty little' poster by which artist?",
+   "cryptic": "Demanding a junior colleague's secret copies of incriminating papers, an executive reminds him he was paid in an office and a 'pretty little' poster by which artist?",
+   "answers": [
+    {
+     "a": "Gustav Klimt",
+     "alt": [
+      "Klimt"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"...and now it's time for me to habeas the corpus.\" Greg's dinner guests are \"a talking shop for renewal\", which Tom mocks.",
+   "ev": "a pretty little Gustav Klimt poster up there"
+  },
+  {
+   "id": "s02e07-f21",
+   "scene": "Tom at Greg's dinner party",
+   "cat": "deed",
+   "niche": 4,
+   "plain": "Telling Tom how his Blanch and Partners interview went, Greg admits he did something afterwards that he 'didn't really need'. What?",
+   "oblique": "Telling Tom how his interview with the outside investigators went, Greg admits he did something afterwards that he 'didn't really need'. What?",
+   "cryptic": "Shaken by an interview with abuse investigators, a young man treats himself to something he didn't need, because he wanted someone to touch his head. What?",
+   "answers": [
+    {
+     "a": "Got a haircut",
+     "alt": [
+      "a haircut",
+      "haircut"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I think I just wanted someone to touch my head, you know. Soothing.\" Tom then announces he is staying the night.",
+   "ev": "got a haircut. Even though I didn't really need a haircut."
+  },
+  {
+   "id": "s02e07-f22",
+   "scene": "Gerri's oppo session with Roman",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Reading Roman yes-or-no questions from his oppo research, Gerri raises rumours of what kind of 'situation'?",
+   "oblique": "Reading Roman yes-or-no questions from the opposition research she commissioned on him, Gerri raises rumours of what kind of 'situation'?",
+   "cryptic": "Vetting a would-be CEO for scandal, the company's general counsel reads him yes-or-no questions. After one about his personal trainer, she raises rumours of what 'situation'?",
+   "answers": [
+    {
+     "a": "A face tattoo",
+     "alt": [
+      "face tattoo",
+      "face tattoo situation",
+      "a face tattoo situation"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "His answer: \"no memory of that.\" The personal-trainer question gets a flat \"Libel.\" Kendall interrupts with a story \"From UK Comms\".",
+   "ev": "There's rumors of a face tattoo situation."
+  },
+  {
+   "id": "s02e07-f23",
+   "scene": "The crisis call",
+   "cat": "object",
+   "niche": 4,
+   "plain": "On the crisis call about the tabloid story, Logan denies punching Andrew Dodds but admits he shouted a little and jostled what?",
+   "oblique": "On the crisis call about the tabloid story, Logan denies punching the waiter who drowned at Shiv's wedding, but admits he shouted a little and jostled what?",
+   "cryptic": "Accused by a tabloid of punching a waiter who later drove into a river, the patriarch admits only to shouting a little and jostling what?",
+   "answers": [
+    {
+     "a": "A glass",
+     "alt": [
+      "glass"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Karolina's summary of the story: \"you punched him, which caused him, in effect, to drive his car into the river.\" Logan: \"Oh, I shouted him into the river?\"",
+   "ev": "Jostled a glass but"
+  },
+  {
+   "id": "s02e07-f24",
+   "scene": "The crisis call",
+   "cat": "line",
+   "niche": 3,
+   "plain": "Hugo wants it made clear that Sandy and Stewy are beating their drum with what?",
+   "oblique": "Logan's head of PR wants it made clear that the proxy-fight challengers are beating their drum with what?",
+   "answers": [
+    {
+     "a": "The bones of a dead kid",
+     "alt": [
+      "bones",
+      "bones of a dead kid",
+      "a dead kid's bones",
+      "the bones of a dead boy"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"So it rebounds.\" Gerri points out that it is \"Sandy's tabloid\" that interviewed the family. Logan agrees to the visit: \"everybody has to apologize for everything now-a-days.\"",
+   "ev": "beating their drum with the bones of a dead kid"
+  },
+  {
+   "id": "s02e07-f25",
+   "scene": "The crisis call",
+   "cat": "org",
+   "niche": 4,
+   "plain": "Hugo warns that the Dodds family may come to the US and tell their story on which programme?",
+   "oblique": "Logan's head of PR warns that the drowned waiter's family may cross to the US and tell their story on which programme?",
+   "cryptic": "The patriarch's PR man warns that a grieving English family may cross the Atlantic to tell their story on a breakfast show. Which show?",
+   "answers": [
+    {
+     "a": "The Morning Juice",
+     "alt": [
+      "Morning Juice"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Gerri cuts in: what the family really want is \"just the apology. A personal apology.\"",
+   "ev": "appear on the Morning Juice with this"
+  },
+  {
+   "id": "s02e07-f26",
+   "scene": "Naomi at the London house",
+   "cat": "place",
+   "niche": 5,
+   "plain": "Logan asks Naomi how her cousin is. Where does Naomi say the cousin has gone for the month?",
+   "oblique": "Logan asks the Pierce heiress how her cousin is doing after the whole sale saga. Where does she say the cousin has gone for the month?",
+   "answers": [
+    {
+     "a": "British Columbia",
+     "alt": [
+      "BC",
+      "B.C."
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I think the whole sale experience was quite draining for her.\" Logan: \"Oh, I bet she is.\" Roman greets Naomi, fresh from the Venice Biennale, as \"Italian take out\".",
+   "ev": "taking the month off - to visit British Columbia."
+  },
+  {
+   "id": "s02e07-f27",
+   "scene": "Logan briefs the boys on Caroline",
+   "cat": "number",
+   "niche": 3,
+   "plain": "Logan tells the boys to offer Caroline ten million for her vote. How high does he say he'll go, though he 'won't be happy'?",
+   "oblique": "Logan tells his sons to offer their mother ten million to bring her back into line. How high does he say he'll go, though he 'won't be happy'?",
+   "cryptic": "Sending two sons to win back their mother's three percent, the patriarch names an opening offer of ten million. What is his ceiling?",
+   "answers": [
+    {
+     "a": "50 million",
+     "alt": [
+      "50",
+      "$50 million",
+      "fifty million",
+      "fifty"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Anything you save under the 50, we can split.\" Roman: \"Well, that oughta cover the subsequent therapy.\"",
+   "ev": "I'll go as high as 50"
+  },
+  {
+   "id": "s02e07-f28",
+   "scene": "Logan and Kendall after the briefing",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Kendall tells Logan that Naomi wants him to take her to the zoo. Which duo's song does he say they must be in?",
+   "oblique": "Kendall tells his father that the Pierce heiress wants a day at a London zoo. Which duo's song does he say they must be in?",
+   "cryptic": "A son tells his father that his new girlfriend wants a day at a London zoo, and says that apparently they're in a song by which duo?",
+   "answers": [
+    {
+     "a": "Simon and Garfunkel",
+     "alt": [
+      "Simon & Garfunkel",
+      "Simon and Garfunkel's"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The zoo is \"The Regent's Park Zoo\" (presumably a nod to their song \"At the Zoo\"). The plan dies at once: Logan asks Kendall to come with him \"down to the boy's family.\"",
+   "ev": "we're in a fucking Simon and Garfunkel song"
+  },
+  {
+   "id": "s02e07-f29",
+   "scene": "Shiv lands in London",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "What nickname does Roman greet Shiv with when she lands in London to find their father gone?",
+   "oblique": "What nickname does Roman greet his sister with when she flies to England to find their father gone again?",
+   "cryptic": "Flying to England to find her father gone again, a sister is greeted by her brother with a nickname borrowing the first name of a famous young activist. What is the full nickname?",
+   "answers": [
+    {
+     "a": "Malala Roy",
+     "alt": [
+      "Malala"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Hey, what's poppin', Malala Roy?\" Logan \"is ghost. Again.\" Roman then calls her memo \"eye crack\".",
+   "ev": "what's poppin', Malala Roy?"
+  },
+  {
+   "id": "s02e07-f30",
+   "scene": "Shiv lands in London",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Needling Shiv for not knowing Rhea is in town, Roman sums up what Waystar Royco does in two things. What are they?",
+   "oblique": "Needling his sister for not knowing their father's new confidante is in town, Roman sums up the family company's business in two things. What are they?",
+   "cryptic": "A brother asks his sister whether she knows anything about the company she's supposed to be taking over, then sums up its business in two things. What are they?",
+   "answers": [
+    {
+     "a": "Hate speech",
+     "alt": []
+    },
+    {
+     "a": "Roller coasters",
+     "alt": [
+      "rollercoasters",
+      "roller-coasters"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Do you know nothing of the company you're supposed to be taking over? Y'know, Waystar? Waystar Royco? We do hate speech and roller coasters.\"",
+   "ev": "We do hate speech and roller coasters."
+  },
+  {
+   "id": "s02e07-f31",
+   "scene": "Tom and Greg at the office",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Before handing over the papers, Greg makes a last bid for a corner office, citing a neighbour who sneezes like a cartoon character. What is the neighbour's name?",
+   "oblique": "Before handing over the cruise papers, Greg makes a last bid for a corner office, citing the colleague at the next desk. What is that colleague's name?",
+   "cryptic": "About to surrender incriminating papers, a young employee makes one last bid for a corner office, citing a colleague who sneezes like a cartoon character. Name the colleague.",
+   "answers": [
+    {
+     "a": "Leo",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Tom: \"Don't overplay your hand, Gregory.\"",
+   "ev": "Leo, my neighbor here, uh, he sneezes like a cartoon character"
+  },
+  {
+   "id": "s02e07-f32",
+   "scene": "Tom and Greg at the office",
+   "cat": "object",
+   "niche": 4,
+   "plain": "Greg's envelope of copied cruise papers is marked 'Secret', but not 'Top Secret'. What does the envelope inside actually say?",
+   "oblique": "Greg's envelope of copied papers is marked 'Secret', but not 'Top Secret'. What does the envelope inside actually say?",
+   "cryptic": "Handing over stolen evidence of a cover-up, a young man shows that the outer envelope is marked 'Secret' and the inner one carries a decoy label. What does the decoy say?",
+   "answers": [
+    {
+     "a": "Receipts",
+     "alt": [
+      "receipt"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"But they're not, in fact, receipts.\" Tom: \"You're a criminal mastermind. What polyglot genius could ever hope to crack your impenetrable code?\"",
+   "ev": "But look, the actual envelope says \"Receipts\"."
+  },
+  {
+   "id": "s02e07-f33",
+   "scene": "Rhea and Shiv",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Floating the Pierce CEO job to Shiv, Rhea says Nan Pierce wouldn't mind putting a sharp, burnt stick in Logan's what?",
+   "oblique": "Floating the top job at the rival media family's company to Shiv, Rhea says its matriarch wouldn't mind putting a sharp, burnt stick in Logan's what?",
+   "cryptic": "Offering to float a daughter for a rival network's top job, her father's new confidante says that network's owner would love to put a sharp, burnt stick in the father's what?",
+   "answers": [
+    {
+     "a": "Cyclops eye",
+     "alt": [
+      "his cyclops eye",
+      "cyclops",
+      "cyclops's eye",
+      "cyclops' eye"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Odysseus blinds Polyphemus with a sharpened, fire-hardened stake. Rhea promises she can get Shiv's name \"floated with clean hands\".",
+   "ev": "a fucking sharp, burnt stick in your dad's cyclops eye"
+  },
+  {
+   "id": "s02e07-f34",
+   "scene": "Logan and Kendall in the car",
+   "cat": "place",
+   "niche": 3,
+   "plain": "Where is Logan off to that night to see the Ulsterman, with a possible dinner with Rhea afterwards?",
+   "oblique": "Where is Logan off to that night to court the wavering Northern Irish shareholder, with a possible dinner with his new confidante afterwards?",
+   "cryptic": "A father tells his son he's off to the races that night to watch a wavering investor 'eat a fucking horse', perhaps with his new confidante in tow. Which racecourse town?",
+   "answers": [
+    {
+     "a": "Cheltenham",
+     "alt": [
+      "Cheltenham Racecourse",
+      "the Cheltenham races"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Watch him eat a fucking horse.\" Rhea, Logan adds, \"has never been to Cheltenham.\" Kendall: \"it could be nice to see Cheltenham.\" Logan: \"You got a problem?\"",
+   "ev": "Tonight? Cheltenham. Uh, the Ulsterman."
+  },
+  {
+   "id": "s02e07-f35",
+   "scene": "The Dodds house",
+   "cat": "name",
+   "niche": 4,
+   "plain": "What are the first names of Andrew Dodds' parents?",
+   "oblique": "What are the first names of the parents of the waiter who drowned on the night of Shiv's wedding?",
+   "cryptic": "In the episode before \"Dundee\", three of the regulars are driven to a family home in England. Name the couple who live there.",
+   "answers": [
+    {
+     "a": "Steven",
+     "alt": [
+      "Stephen",
+      "Steve"
+     ]
+    },
+    {
+     "a": "Theresa",
+     "alt": [
+      "Teresa"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Paul, Andrew's uncle, shows Logan and Kendall in: \"Steven and Theresa are in the lounge.\" The credits list the father as Steve Dodds.",
+   "ev": "Steven and Theresa are in the lounge"
+  },
+  {
+   "id": "s02e07-f36",
+   "scene": "The Dodds house",
+   "cat": "name",
+   "niche": 4,
+   "plain": "What is the first name of Andrew Dodds' uncle, who shows Logan and Kendall through to the parents and later makes the teas?",
+   "oblique": "At the drowned waiter's family home, the boy's uncle shows the visitors through to the parents and later makes the teas. What is his first name?",
+   "cryptic": "Two episodes after \"Tern Haven\", a dead young man's uncle ushers a media mogul and his son in to see the parents, then offers to make tea. What is the uncle's first name?",
+   "answers": [
+    {
+     "a": "Paul",
+     "alt": [
+      "Paul Dodds"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Max introduces him: \"Paul, Andrew's uncle.\" Later he asks Kendall, \"You staying at your mother's?\"",
+   "ev": "Paul, Andrew's uncle."
+  },
+  {
+   "id": "s02e07-f37",
+   "scene": "The Dodds house",
+   "cat": "name",
+   "niche": 5,
+   "plain": "What is the name of the photographer Max introduces outside the Dodds house?",
+   "oblique": "When Logan pays his respects to the dead waiter's family, a photographer is on hand. What is his name?",
+   "cryptic": "A condolence call in season two doubles as a photo opportunity. Name the man holding the camera.",
+   "answers": [
+    {
+     "a": "Philip Cleave",
+     "alt": [
+      "Phillip Cleave",
+      "Cleave",
+      "Philip",
+      "Phillip"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"This is Phillip Cleave. He'll take a few photographs.\" Max, the fixer, adds: \"I'll put together some press comments.\" The captions spell him Phillip; the credits, Philip.",
+   "ev": "This is Phillip Cleave."
+  },
+  {
+   "id": "s02e07-f38",
+   "scene": "The Dodds house",
+   "cat": "insult",
+   "niche": 3,
+   "plain": "Logan tells Kendall to come into the Dodds house rather than wait outside. What does he say Kendall would look like sitting in the car?",
+   "oblique": "Logan tells Kendall to come into the dead waiter's family home rather than wait outside. What does he say Kendall would look like sitting in the car?",
+   "cryptic": "Outside a grieving family's home in the episode before \"Dundee\", a father talks his son out of waiting in the car by comparing him to an animal. Which one? Be specific.",
+   "answers": [
+    {
+     "a": "A Labrador",
+     "alt": [
+      "Labrador",
+      "a lab",
+      "lab",
+      "Labrador retriever"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"You know, I bring you all this way, and you sit in the car like a Labrador. Come in.\" Kendall had protested it \"looks a little weird.\"",
+   "ev": "you sit in the car like a Labrador"
+  },
+  {
+   "id": "s02e07-f39",
+   "scene": "The Dodds house",
+   "cat": "food",
+   "niche": 5,
+   "plain": "Inside the Dodds house, Kendall turns down Paul's offer of a tea. What does he accept instead?",
+   "oblique": "In the drowned waiter's family home, Kendall turns down the uncle's offer of a tea. What does he accept instead?",
+   "cryptic": "In the episode before \"Dundee\", a young man sits in the home of a family whose son died partly because of him, and turns down a hot drink. What does he accept instead?",
+   "answers": [
+    {
+     "a": "Water",
+     "alt": [
+      "a glass of water",
+      "some water"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Logan had already declined Theresa's \"tea or a coffee\". Later Kendall asks whether he should say something to the family; Logan: \"No.\"",
+   "ev": "Water? Uh, yes. Actually, thank you."
+  },
+  {
+   "id": "s02e07-f40",
+   "scene": "Leaving the Dodds house",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Driving away from the Dodds house, Logan says the family are 'embarrassed, really'. Why, according to him?",
+   "oblique": "Driving away from the dead waiter's family home, Logan says the parents are 'embarrassed, really'. Why, according to him?",
+   "answers": [
+    {
+     "a": "They knew he was a druggie",
+     "alt": [
+      "druggie",
+      "he was a druggie",
+      "a druggie"
+     ]
+    }
+   ],
+   "grade": "open",
+   "note": "\"Yeah, that is life. Don't forget it.\" Then a sermon: his company gives such people \"a bit of a laugh, some decent TV to watch, news that doesn't talk down to them.\"",
+   "ev": "They knew he was a druggie."
+  },
+  {
+   "id": "s02e07-f41",
+   "scene": "The village shop",
+   "cat": "food",
+   "niche": 5,
+   "plain": "Shopping before supper at Caroline's, Shiv and Roman recall what they bought last time: some lard and a Scotch egg mistaken for what?",
+   "oblique": "Shopping before supper at their mother's, Shiv and Roman recall last visit's purchases: some lard and a Scotch egg mistaken for what?",
+   "cryptic": "Shopping before a night at their mother's in England, a brother and sister recall last time's purchases: some lard, and a Scotch egg mistaken for what?",
+   "answers": [
+    {
+     "a": "A huge arancini",
+     "alt": [
+      "arancini",
+      "arancino",
+      "an arancini"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The shop is \"a museum of wartime food\". Roman settles on a banana: \"Can't get food poisoning from bananas.\" Shiv: \"You'd be surprised.\"",
+   "ev": "a Scotch egg that I thought was a huge arancini"
+  },
+  {
+   "id": "s02e07-f42",
+   "scene": "Supper at Caroline's",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "What pet name does Caroline call Roman as she greets her children?",
+   "oblique": "What pet name does the boys' mother call Roman as she greets her children at her English home?",
+   "cryptic": "Greeting two of her children at her English home, the patriarch's ex-wife uses a doubled pet name for her youngest son. What is it?",
+   "answers": [
+    {
+     "a": "Ro-Ro",
+     "alt": [
+      "RoRo",
+      "Ro Ro"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Shiv gets a formal \"Siobhan.\" Roman answers \"Hey, Mommy!\" Caroline later asks whether the alternative was \"whoring in Soho\".",
+   "ev": "Ro-Ro! Hey, Mommy!"
+  },
+  {
+   "id": "s02e07-f43",
+   "scene": "Supper at Caroline's",
+   "cat": "object",
+   "niche": 4,
+   "plain": "Serving the pigeon, Caroline warns there's quite a lot of something in it, so mind you don't crack a tooth. What?",
+   "oblique": "Serving the game bird she's had done for supper, the boys' mother warns there's quite a lot of something in it, so mind you don't crack a tooth. What?",
+   "cryptic": "A mother serving game bird to her grown children warns there's quite a lot of something in it, and that it can take a bit of feather in too. What?",
+   "answers": [
+    {
+     "a": "Shot",
+     "alt": [
+      "lead shot",
+      "buckshot",
+      "birdshot",
+      "pellets",
+      "shotgun pellets"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"And the shot can take a bit of feather in, too.\" Someone echoes: \"Mm, shot and feather.\" She has already apologised that it isn't \"a 48-ounce T-bone steak with truffle fries\".",
+   "ev": "There's quite a lot of shot in the pigeon"
+  },
+  {
+   "id": "s02e07-f44",
+   "scene": "Supper at Caroline's",
+   "cat": "name",
+   "niche": 3,
+   "plain": "Whom does Caroline say she has discussed her shareholder vote with?",
+   "oblique": "Whom does the boys' mother say she has discussed her vote in the proxy fight with?",
+   "cryptic": "The patriarch's ex-wife says she has talked her shareholder vote over with her partner, whom her children mock for rolling 'tobacco and hash monstrosities'. Name him.",
+   "answers": [
+    {
+     "a": "Rory",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Rory's wonderful,\" she says earlier. The reply: \"Yeah, well, great to get his brain on it.\" Caroline insists he's \"actually rather clever.\"",
+   "ev": "I've discussed with Rory."
+  },
+  {
+   "id": "s02e07-f45",
+   "scene": "Supper at Caroline's",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Over the pigeon, Caroline is told that going with Sandy and Stewy would mean burning down which building with her children inside it?",
+   "oblique": "Over supper, the boys' mother is told that voting with the proxy-fight challengers would mean burning down which building with her children inside it?",
+   "cryptic": "At supper in England, a mother is warned that voting with corporate raiders would be like burning down a famous ancient building with her children inside. Which building?",
+   "answers": [
+    {
+     "a": "The Coliseum",
+     "alt": [
+      "Coliseum",
+      "Colosseum",
+      "the Colosseum"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The captions do not label the speaker. Caroline's reply: \"I've thought about it. I've discussed with Rory.\"",
+   "ev": "burning down the Coliseum with your children inside it"
+  },
+  {
+   "id": "s02e07-f46",
+   "scene": "Supper at Caroline's",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Roman blows the negotiation by telling Caroline that Logan told him to say ten. What does he say the real figure is?",
+   "oblique": "Roman blows the negotiation by telling his mother that his father told him to say ten. What does he say the real figure is?",
+   "cryptic": "Sent to buy back his mother's vote, a son blurts out that he was told to say ten, 'but it's' what?",
+   "answers": [
+    {
+     "a": "40 million",
+     "alt": [
+      "40",
+      "forty",
+      "$40 million",
+      "forty million"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Someone translates it to \"So, it's 50.\" Roman insists \"No, it's 40.\" Caroline: \"Roman, you're not very good at this.\"",
+   "ev": "he told me to tell you ten, but it's 40"
+  },
+  {
+   "id": "s02e07-f47",
+   "scene": "Logan's choice",
+   "cat": "deed",
+   "niche": 3,
+   "plain": "Offered the choice between giving up the Hamptons house and Caroline's cheaper alternative, what does Logan agree to give her alongside 20 million?",
+   "oblique": "Offered the choice between giving up the summer palace and his ex-wife's cheaper alternative, what does Logan agree to give her alongside 20 million?",
+   "cryptic": "To keep his summer house, the patriarch agrees to pay his ex-wife 20 million and to hand her something every year. What?",
+   "answers": [
+    {
+     "a": "Christmas with the children",
+     "alt": [
+      "Christmas",
+      "Christmas every year",
+      "the kids at Christmas",
+      "family Christmas",
+      "the children every Christmas"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Logan: \"Decent deal. Right? 20 and Christmas.\" Caroline's verdict: he \"was prepared to sell you all off like chattels to keep a piece of real estate.\"",
+   "ev": "Decent deal. Right? 20 and Christmas."
+  },
+  {
+   "id": "s02e07-f48",
+   "scene": "Kendall and Caroline at bedtime",
+   "cat": "food",
+   "niche": 3,
+   "plain": "When Kendall tries to tell Caroline about something he's done that he doesn't feel great about, she suggests it might be better to do it over what?",
+   "oblique": "When Kendall tries to confess something to his mother at bedtime, she suggests it might be better to do it over what?",
+   "cryptic": "A son tries to confess something to his mother at bedtime; she says she's a bit tired for home truths and suggests doing it in the morning, over what?",
+   "answers": [
+    {
+     "a": "An egg",
+     "alt": [
+      "egg",
+      "eggs",
+      "over an egg"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Sleep tight, sweet boy.\" By morning Kendall reports that she's sorry if she misses their departure: \"She's got quite a lot to do.\"",
+   "ev": "it might be better to do it over an egg?"
+  },
+  {
+   "id": "s02e07-f49",
+   "scene": "Tom and Greg burn the papers",
+   "cat": "line",
+   "niche": 4,
+   "plain": "As Tom and Greg set fire to the cruise papers, whose 'divine blessing' is invoked?",
+   "oblique": "As Tom and his protégé set fire to the copied records of hush money and intimidation, whose 'divine blessing' is invoked?",
+   "cryptic": "Two men burning records of off-book hush money and illegal intimidation invoke a mock deity's divine blessing. Name the deity.",
+   "answers": [
+    {
+     "a": "The Lord of Malfeasance",
+     "alt": [
+      "Lord of Malfeasance"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The fire is started with \"the disappearing sauce\". Greg, who earlier rehearsed recording with his phone in different pockets, makes sure to say aloud that Tom \"sent me to shred the records\".",
+   "ev": "Oh, Lord of Malfeasance, give us your divine blessing."
+  },
+  {
+   "id": "s02e07-f50",
+   "scene": "Shiv confronts Logan",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Explaining why he still hasn't responded to Shiv's memo, Logan says he has an in-tray the size of which country?",
+   "oblique": "Explaining why he still hasn't responded to his daughter's strategy memo, Logan says he has an in-tray the size of which country?",
+   "cryptic": "A father excuses not having answered his daughter's strategy memo by citing an in-tray the size of which country?",
+   "answers": [
+    {
+     "a": "Argentina",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "He then turns on her: \"Nan Pierce is shouting it like a war trophy in the city.\" The scene ends with \"Family, Siobhan! If you don't understand that then fuck off.\"",
+   "ev": "I have an in-tray the size of Argentina."
+  }
+ ],
+ "lists": [
+  {
+   "id": "s02e07-l01",
+   "title": "At the Dodds house",
+   "prompt": "Name the five people Logan, Kendall and Colin meet at the Dodds house.",
+   "oblique": "Name the five people waiting at the dead waiter's family home.",
+   "items": [
+    {
+     "a": "Max",
+     "alt": [],
+     "clue": "The PR fixer who greets them"
+    },
+    {
+     "a": "Philip Cleave",
+     "alt": [
+      "Phillip Cleave",
+      "Cleave",
+      "Philip",
+      "Phillip"
+     ],
+     "clue": "The photographer"
+    },
+    {
+     "a": "Paul",
+     "alt": [],
+     "clue": "Andrew's uncle"
+    },
+    {
+     "a": "Steven",
+     "alt": [
+      "Stephen",
+      "Steve"
+     ],
+     "clue": "Andrew's father"
+    },
+    {
+     "a": "Theresa",
+     "alt": [
+      "Teresa"
+     ],
+     "clue": "Andrew's mother"
+    }
+   ],
+   "ordered": false,
+   "note": "Two-thirds of the way through: the condolence visit to the Dodds family in England.",
+   "ev": "Steven and Theresa are in the lounge"
+  },
+  {
+   "id": "s02e07-l02",
+   "title": "The memo round table",
+   "prompt": "Roman tells Shiv her memo was read at 'a little round table thing'. Name the four who were there.",
+   "oblique": "A sister learns her strategy memo was mocked at a four-person round table in London. Name the four.",
+   "items": [
+    {
+     "a": "Roman",
+     "alt": [
+      "Romulus"
+     ],
+     "clue": "The one telling her"
+    },
+    {
+     "a": "Kendall",
+     "alt": [
+      "Ken"
+     ],
+     "clue": "Quoted the twin quotes"
+    },
+    {
+     "a": "Logan",
+     "alt": [
+      "Dad"
+     ],
+     "clue": "Still hasn't replied"
+    },
+    {
+     "a": "Rhea",
+     "alt": [
+      "Rhea Jarrell"
+     ],
+     "clue": "She's in town?"
+    }
+   ],
+   "ordered": false,
+   "note": "Roman lists them when Shiv lands in London: \"me, Ken, Dad, Rhea.\"",
+   "ev": "me, Ken, Dad, Rhea."
+  },
+  {
+   "id": "s02e07-l03",
+   "title": "The price of Caroline's vote",
+   "prompt": "Name the five dollar figures, in millions, floated for Caroline's vote or set against it.",
+   "oblique": "Name the five dollar figures, in millions, floated in the bargaining over the ex-wife's three percent.",
+   "items": [
+    {
+     "a": "10 million",
+     "alt": [
+      "10",
+      "ten",
+      "ten million"
+     ],
+     "clue": "Logan's opening offer"
+    },
+    {
+     "a": "50 million",
+     "alt": [
+      "50",
+      "fifty",
+      "fifty million"
+     ],
+     "clue": "Logan's ceiling"
+    },
+    {
+     "a": "40 million",
+     "alt": [
+      "40",
+      "forty",
+      "forty million"
+     ],
+     "clue": "Roman's blurted 'real' number"
+    },
+    {
+     "a": "150 million",
+     "alt": [
+      "150",
+      "a hundred and fifty million"
+     ],
+     "clue": "Roman's value for the Hamptons house"
+    },
+    {
+     "a": "20 million",
+     "alt": [
+      "20",
+      "twenty",
+      "twenty million"
+     ],
+     "clue": "Paid alongside Christmas"
+    }
+   ],
+   "ordered": false,
+   "note": "From Logan's briefing in London through supper at Caroline's to the drive to the airport.",
+   "ev": "he told me to tell you ten, but it's 40"
+  },
+  {
+   "id": "s02e07-l04",
+   "title": "Food around Caroline's",
+   "prompt": "Name nine foods mentioned around the visit to Caroline's: served, bought, remembered from last time, wished for, or proposed for a hard conversation.",
+   "oblique": "Name nine foods mentioned around the visit to the boys' mother in England: served, bought, remembered, wished for, or proposed for a hard conversation.",
+   "items": [
+    {
+     "a": "Pigeon",
+     "alt": [],
+     "clue": "Supper, 'a little bit... done'"
+    },
+    {
+     "a": "Potatoes",
+     "alt": [
+      "potato"
+     ],
+     "clue": "Passed round at supper"
+    },
+    {
+     "a": "T-bone steak",
+     "alt": [
+      "steak",
+      "T-bone"
+     ],
+     "clue": "48 ounces, what supper isn't"
+    },
+    {
+     "a": "Trout",
+     "alt": [
+      "muddy trout"
+     ],
+     "clue": "Three of them, for six people, last time"
+    },
+    {
+     "a": "Mustard",
+     "alt": [],
+     "clue": "What you fill up on"
+    },
+    {
+     "a": "Scotch egg",
+     "alt": [],
+     "clue": "Mistaken for something Italian"
+    },
+    {
+     "a": "Lard",
+     "alt": [],
+     "clue": "Also bought last time"
+    },
+    {
+     "a": "Banana",
+     "alt": [
+      "bananas"
+     ],
+     "clue": "Can't give you food poisoning"
+    },
+    {
+     "a": "Egg",
+     "alt": [
+      "an egg",
+      "eggy pegs"
+     ],
+     "clue": "Over which to hear a confession"
+    }
+   ],
+   "ordered": false,
+   "note": "From Roman's memory of 'three muddy trout for six' in London to the morning-after 'eggy pegs'.",
+   "ev": "I've just had a little bit of pigeon done."
+  }
+ ],
+ "people": [
+  {
+   "name": "Philip Cleave",
+   "alt": [
+    "Phillip Cleave",
+    "Cleave"
+   ],
+   "kind": "seen",
+   "role": "Photographer brought along to shoot Logan's condolence visit to the Dodds family.",
+   "clues": [
+    "I came to a grieving family's house in England to work, not to grieve.",
+    "A PR fixer introduced me on the doorstep: 'He'll take a few photographs.'",
+    "I photographed Logan Roy apologising to the parents of the waiter who drowned."
+   ],
+   "ev": "This is Phillip Cleave."
+  },
+  {
+   "name": "Max",
+   "alt": [],
+   "kind": "seen",
+   "role": "PR fixer who meets the Roys outside the Dodds house and drafts press comments.",
+   "clues": [
+    "I briefed a billionaire on who was waiting inside: mother, father and the boy's uncle.",
+    "Colin introduced himself to me on a doorstep in England.",
+    "I brought the photographer to the Dodds house and promised to put together press comments."
+   ],
+   "ev": "I'm Colin. Max. Pleasure."
+  },
+  {
+   "name": "Paul",
+   "alt": [
+    "Paul Dodds"
+   ],
+   "kind": "seen",
+   "role": "Andrew Dodds' uncle; shows the visitors in and makes the teas.",
+   "clues": [
+    "I asked a visiting American whether he was staying at his mother's.",
+    "I offered teas and settled for fetching a glass of water.",
+    "I'm the drowned waiter's uncle, and I showed Logan and Kendall through to the lounge."
+   ],
+   "ev": "Paul, Andrew's uncle."
+  },
+  {
+   "name": "Steven",
+   "alt": [
+    "Steve",
+    "Steve Dodds",
+    "Stephen"
+   ],
+   "kind": "seen",
+   "role": "Andrew Dodds' father, who receives Logan in the lounge.",
+   "clues": [
+    "My answer to a billionaire's 'terrible tragedy' was 'Of course.'",
+    "I was waiting in the lounge with my wife when the photographer's camera started clicking.",
+    "My son drowned after Shiv's wedding, and Logan Roy came to my house to say sorry."
+   ],
+   "ev": "Steven and Theresa are in the lounge"
+  },
+  {
+   "name": "Theresa",
+   "alt": [
+    "Teresa",
+    "Theresa Dodds"
+   ],
+   "kind": "seen",
+   "role": "Andrew Dodds' mother; offers Logan tea or coffee.",
+   "clues": [
+    "I asked a visitor to take a seat in my own lounge.",
+    "I offered Logan Roy 'a tea or a coffee', and he declined.",
+    "I am the mother of the waiter who drowned on the night of Shiv's wedding."
+   ],
+   "ev": "Steven and Theresa are in the lounge"
+  },
+  {
+   "name": "Andrew Dodds",
+   "alt": [
+    "Andrew"
+   ],
+   "kind": "mentioned",
+   "role": "The waiter who drowned in Kendall's car in season one; the tabloid story and the visit concern him.",
+   "clues": [
+    "A tabloid claims I was punched before I drove my car into a river.",
+    "Logan says my family were embarrassed because they knew I was 'a druggie'.",
+    "I was the cater-waiter in the car with Kendall on the night of Shiv's wedding."
+   ],
+   "ev": "Paul, Andrew's uncle."
+  },
+  {
+   "name": "Kenneth Chan",
+   "alt": [
+    "Chan",
+    "Kenneth"
+   ],
+   "kind": "seen",
+   "role": "Blanch and Partners lawyer leading Tom's interview about the cruise scandal.",
+   "clues": [
+    "I asked whether anyone was aware of document destruction that might hinder our inquiries.",
+    "My witness said he had a pathetically weak bladder and left the room.",
+    "I introduced my colleague Stefan Strauss before questioning Tom Wambsgans."
+   ],
+   "ev": "My name's Kenneth Chan"
+  },
+  {
+   "name": "Stefan Strauss",
+   "alt": [
+    "Strauss",
+    "Stefan"
+   ],
+   "kind": "seen",
+   "role": "Second Blanch and Partners lawyer at Tom's interview.",
+   "clues": [
+    "I sat in on an interview that ended with the witness needing to pee.",
+    "My colleague introduced me before he introduced himself.",
+    "I'm the quieter of the two outside lawyers who interviewed Tom about Brightstar Cruises."
+   ],
+   "ev": "This is my colleague, Stefan Strauss."
+  },
+  {
+   "name": "Serge",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "A pilot on Logan's roster, off rotation for the London flight.",
+   "clues": [
+    "My employer prefers 'a boring bastard' at the controls.",
+    "He says I always look as if I'm about to recommend a good pinot.",
+    "Logan was relieved I wasn't flying him to London."
+   ],
+   "ev": "Not Serge, right?"
+  },
+  {
+   "name": "Leo",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "Greg's desk neighbour at the office.",
+   "clues": [
+    "I was cited in a last-minute bid for a corner office.",
+    "I sneeze like a cartoon character, apparently.",
+    "Greg Hirsch sits next to me."
+   ],
+   "ev": "Leo, my neighbor here"
+  },
+  {
+   "name": "Rory",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "Caroline's partner, consulted on her vote.",
+   "clues": [
+    "My partner's children say I roll 'tobacco and hash monstrosities'.",
+    "She insists I'm actually rather clever.",
+    "Caroline discussed her Waystar vote with me."
+   ],
+   "ev": "Rory's wonderful."
+  },
+  {
+   "name": "Sally-Anne",
+   "alt": [
+    "Sally Anne",
+    "Sally-Anne Cordell"
+   ],
+   "kind": "mentioned",
+   "role": "A past flame of Logan's, recalled by his sons.",
+   "clues": [
+    "My name comes up while two brothers watch their father flirt on a plane.",
+    "I'm associated with 'the summer of the horses'.",
+    "Logan hadn't been this smitten since me, according to his sons."
+   ],
+   "ev": "not since Sally Anne and the summer of the horses"
+  },
+  {
+   "name": "Jack",
+   "alt": [
+    "the Ulsterman",
+    "Jack the Ulsterman"
+   ],
+   "kind": "mentioned",
+   "role": "Wavering four-percent shareholder Logan courts at Cheltenham.",
+   "clues": [
+    "My four percent is suddenly in play.",
+    "I'm courted at the races, where Logan expects to watch me 'eat a fucking horse'.",
+    "Everyone calls me by where I'm from in Northern Ireland."
+   ],
+   "ev": "Jack, the Ulsterman is wavering."
+  },
+  {
+   "name": "Bill",
+   "alt": [
+    "Bill Lockhart"
+   ],
+   "kind": "mentioned",
+   "role": "Tom's predecessor running Parks and Cruises.",
+   "clues": [
+    "My successor told investigators he was a minnow in my wake.",
+    "He called mine a 'long reign'.",
+    "Tom Wambsgans calls me 'the big sperm whale, the legend'."
+   ],
+   "ev": "I followed Bill's long reign."
+  },
+  {
+   "name": "Edward",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "Owner of the Mayfair 'hell hole' where one of the Roy brothers spent the evening.",
+   "clues": [
+    "A Roy came home late from my place the night the tabloid story broke.",
+    "My place is in Mayfair.",
+    "One of the brothers calls my place a 'hell hole'."
+   ],
+   "ev": "I was at Edward's hell hole in Mayfair."
+  },
+  {
+   "name": "Peter",
+   "alt": [],
+   "kind": "seen",
+   "role": "Acquaintance Shiv and Tom greet in passing during the cold open.",
+   "clues": [
+    "I interrupt a conversation about thrashing things out with a father.",
+    "Tom tells me it's been a long time.",
+    "Shiv greets me by name in the cold open."
+   ],
+   "ev": "Hey, Peter."
+  }
+ ],
+ "beats": [
+  {
+   "t": "Naomi, in Venice, chants down the phone until Kendall sends her an explicit photo.",
+   "w": 1
+  },
+  {
+   "t": "Sandy and Stewy's attack ad reaches shareholders, and Logan's team learns that the Ulsterman and Caroline are wavering, so Logan sends his sons to England.",
+   "w": 2
+  },
+  {
+   "t": "Tom walks out of his interview with the Blanch and Partners lawyers, claiming he urgently needs to pee.",
+   "w": 1
+  },
+  {
+   "t": "Rhea turns up on Logan's flight to London and gives him a candid verdict on each of his children as a future CEO.",
+   "w": 2
+  },
+  {
+   "t": "Logan, Kendall, Roman and Rhea pick apart Shiv's strategy memo for sport.",
+   "w": 1
+  },
+  {
+   "t": "Tom invites himself to stay the night at Greg's so that Greg cannot avoid handing over his copies of the cruise documents.",
+   "w": 2
+  },
+  {
+   "t": "A British tabloid claims Logan punched the waiter who drowned after Shiv's wedding, and his team arranges a visit to the family to apologise.",
+   "w": 3
+  },
+  {
+   "t": "Rhea asks Shiv's blessing to see Logan and offers to float her name for the Pierce CEO job.",
+   "w": 2
+  },
+  {
+   "t": "Logan takes Kendall to the Dodds family home, where Kendall stays silent about his part in Andrew's death.",
+   "w": 3
+  },
+  {
+   "t": "At Caroline's, Roman bungles the bargaining, Caroline makes Logan choose between the Hamptons house and Christmas with the children, and she puts off Kendall's attempt to confess until morning.",
+   "w": 2
+  },
+  {
+   "t": "Tom and Greg burn the copied cruise papers together while Greg secretly records Tom.",
+   "w": 2
+  },
+  {
+   "t": "Logan confronts Shiv about the Pierce job and tells her to fuck off, then tells Rhea he may look outside the family for his successor.",
+   "w": 3
+  }
+ ],
+ "quotes": [
+  {
+   "q": "I like a boring bastard flying me.",
+   "by": "Logan",
+   "to": "a crew member",
+   "ctx": "Boarding the jet to London, glad that the pilot Serge is off rotation."
+  },
+  {
+   "q": "For a media guy, he's not the greatest communicator.",
+   "by": "Kendall",
+   "to": "Rhea",
+   "ctx": "On the jet, after learning his father didn't tell him she was coming."
+  },
+  {
+   "q": "I'm like an old woman who's had a baby somehow.",
+   "by": "Tom",
+   "to": "Kenneth Chan and Stefan Strauss",
+   "ctx": "Excusing himself from the Blanch and Partners interview to pee."
+  },
+  {
+   "q": "If you were uninsured, you'd be a lot safer.",
+   "by": "Tom",
+   "to": "Greg",
+   "ctx": "At Greg's dinner party, demanding the copied documents Greg calls his insurance policy."
+  },
+  {
+   "q": "What polyglot genius could ever hope to crack your impenetrable code?",
+   "by": "Tom",
+   "to": "Greg",
+   "ctx": "On learning the envelope marked 'Secret' contains an envelope marked 'Receipts'."
+  },
+  {
+   "q": "Do you know nothing of the company you're supposed to be taking over?",
+   "by": "Roman",
+   "to": "Shiv",
+   "ctx": "When Shiv lands in London and learns Rhea is in town."
+  },
+  {
+   "q": "I feel like a flame-roasted, wood-fired dipshit.",
+   "by": "Shiv",
+   "to": "Rhea",
+   "ctx": "Admitting she isn't okay after Logan's change of heart over the succession."
+  },
+  {
+   "q": "Well, I suppose everybody has to apologize for everything now-a-days.",
+   "by": "Logan",
+   "to": "Gerri, Karolina and Hugo",
+   "ctx": "Agreeing to visit the drowned waiter's family."
+  },
+  {
+   "q": "Turned out your father was prepared to sell you all off like chattels to keep a piece of real estate",
+   "by": "Caroline",
+   "to": "Kendall",
+   "ctx": "Late at night, after Logan chooses the 20 million and Christmas over the Hamptons house."
+  },
+  {
+   "q": "With the ammunition, I think I got the noose from around my neck.",
+   "by": "Logan",
+   "to": "Rhea",
+   "ctx": "On the plane home, after his row with Shiv."
+  }
+ ],
+ "oddities": [
+  {
+   "t": "A shareholder attack ad features a fairground vendor charging 18,000 dollars.",
+   "ev": "That'll be 18,000 dollars."
+  },
+  {
+   "t": "A witness walks out of an interview about historic abuse and document destruction because he says he really needs to pee.",
+   "ev": "but I really need to pee."
+  },
+  {
+   "t": "A media mogul is relieved his pilot isn't the one who looks as if he's about to recommend a good pinot.",
+   "ev": "gonna give me the name of a good fucking pinot"
+  },
+  {
+   "t": "A young man got a haircut he didn't need because he wanted someone to touch his head.",
+   "ev": "I think I just wanted someone to touch my head"
+  },
+  {
+   "t": "An executive invites himself to sleep over at a junior colleague's apartment so that he can personally escort him to some documents in the morning.",
+   "ev": "I'm staying here tonight"
+  },
+  {
+   "t": "Evidence of a cruise-line cover-up is kept in an envelope marked 'Secret' inside which is an envelope marked 'Receipts'.",
+   "ev": "But look, the actual envelope says \"Receipts\"."
+  },
+  {
+   "t": "A man rehearses being threatened with prison by voicing both sides of an imaginary phone call into his own recorder.",
+   "ev": "Hey, hi hi hi, I'm involved in a criminal conspiracy."
+  },
+  {
+   "t": "A condolence visit arrives with its own photographer and a PR man drafting press comments.",
+   "ev": "He'll take a few photographs."
+  },
+  {
+   "t": "An heir buys a banana on the grounds that you can't get food poisoning from bananas.",
+   "ev": "Can't get food poisoning from bananas."
+  },
+  {
+   "t": "A mother serves her grown children pigeon with enough lead shot in it to crack a tooth.",
+   "ev": "There's quite a lot of shot in the pigeon"
+  },
+  {
+   "t": "A woman settles a dispute over her shareholder vote for 20 million dollars and her children's company every Christmas.",
+   "ev": "20 million and you kids give me Christmas every year"
+  },
+  {
+   "t": "Two men burning evidence of hush money pray to the Lord of Malfeasance.",
+   "ev": "Oh, Lord of Malfeasance, give us your divine blessing."
+  }
+ ],
+ "poorly": [
+  {
+   "text": "Divorcée serves her visiting adult children a game bird with the shot still in it, then makes her ex-husband choose between his summer house and their Christmases.",
+   "why": "Divorcée = Caroline; visiting adult children = Shiv and Roman (Kendall is at the pub); game bird with the shot still in it = the pigeon with 'quite a lot of shot'; ex-husband choose between his summer house and their Christmases = 'He can keep the summer palace if I get the family every Christmas'; Logan takes 20 million and Christmas.",
+   "target": "episode"
+  },
+  {
+   "text": "Man who got a haircut only so that someone would touch his head later burns the contents of an envelope marked 'Receipts' with his boss, who slept over.",
+   "why": "Man = Greg, who after his Blanch interview 'got a haircut' because he 'just wanted someone to touch my head'; envelope marked 'Receipts' = the copied cruise papers inside the 'Secret' envelope; his boss who slept over = Tom, who announced 'I'm staying here tonight' and the next day helped burn them.",
+   "target": "episode"
+  },
+  {
+   "text": "Memo opening with quotes from a medieval saint and a missing aviator is passed round for laughs by its author's father, two brothers and his new lady friend.",
+   "why": "Workplace memo = Shiv's strategy memo; medieval saint and missing aviator = Thomas Aquinas and Amelia Earhart; passed round for laughs = the London read-through ('a rich gumbo of ideas and buzz words'); father, two brothers, new lady friend = Logan, Kendall, Roman and Rhea ('me, Ken, Dad, Rhea').",
+   "target": "episode"
+  },
+  {
+   "text": "Two American visitors call on a bereaved English couple; one has brought a photographer, the other accepts some water.",
+   "why": "Two American visitors = Logan and Kendall; bereaved English couple = Steven and Theresa Dodds, parents of the drowned waiter; brought a photographer = Phillip Cleave, arranged by Max; accepts a glass of water = Kendall, who says yes to Paul's offer of water and nothing else, because he cannot say what he actually did.",
+   "target": "episode"
+  }
+ ]
+}

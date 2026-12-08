@@ -1,0 +1,2426 @@
+<title>Boar on the Floor</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Libre+Franklin:wght@400;500;600;700&display=swap">
+<style>
+/* ==========================================================================
+   1. TOKENS. Every colour lives here. Light on :root, dark twice (system
+   preference unless forced light, and forced dark).
+   Season colours follow production script revision paper:
+   1 white, 2 blue, 3 pink, 4 yellow.
+   ========================================================================== */
+:root{
+  --desk:#e6e8eb;
+  --paper:#fcfcfd;
+  --s1:#fcfcfd; --s2:#e1e9f5; --s3:#f5e0e8; --s4:#f4edc9;
+  --s1d:#3a4047; --s2d:#27446e; --s3d:#73304e; --s4d:#5a5017;
+  --ink:#1c2025; --muted:#58606a; --faint:#868d96;
+  --line:#d3d7dc; --line-strong:#a1a8b0;
+  --redact:#1c2025; --on-ink:#fcfcfd; --pencil:#1c2025; --focus:#1c2025;
+  --wash:color-mix(in srgb, var(--ink) 7%, transparent);
+  --script:"Courier Prime","Courier New",Courier,monospace;
+  --ui:"Libre Franklin","Franklin Gothic Book","Helvetica Neue",Arial,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --desk:#0e1012; --paper:#1a1d21;
+    --s1:#1a1d21; --s2:#162132; --s3:#2b1a23; --s4:#29261a;
+    --s1d:#c9ced4; --s2d:#8fb0de; --s3d:#d99ab6; --s4d:#d3c47a;
+    --ink:#e4e7ea; --muted:#a2a9b2; --faint:#757c85;
+    --line:#30353b; --line-strong:#5b626b;
+    --redact:#d6dade; --on-ink:#15181b; --pencil:#e4e7ea; --focus:#e4e7ea;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --desk:#0e1012; --paper:#1a1d21;
+  --s1:#1a1d21; --s2:#162132; --s3:#2b1a23; --s4:#29261a;
+  --s1d:#c9ced4; --s2d:#8fb0de; --s3d:#d99ab6; --s4d:#d3c47a;
+  --ink:#e4e7ea; --muted:#a2a9b2; --faint:#757c85;
+  --line:#30353b; --line-strong:#5b626b;
+  --redact:#d6dade; --on-ink:#15181b; --pencil:#e4e7ea; --focus:#e4e7ea;
+  color-scheme:dark;
+}
+[data-s="1"]{--tint:var(--s1);--deep:var(--s1d)} [data-s="2"]{--tint:var(--s2);--deep:var(--s2d)}
+[data-s="3"]{--tint:var(--s3);--deep:var(--s3d)} [data-s="4"]{--tint:var(--s4);--deep:var(--s4d)}
+
+/* ==========================================================================
+   2. BASE AND PAGE. The sheet (#page) is the one outer wrapper: it carries
+   the side gutter and takes its season's revision colour.
+   ========================================================================== */
+[hidden]{display:none!important}
+*,*::before,*::after{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--desk);color:var(--ink);font:400 16px/1.5 var(--ui);
+  -webkit-text-size-adjust:100%;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+#page{--sheet:var(--paper);background:var(--sheet);max-width:760px;min-height:100%;margin:0 auto;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));
+  padding-block:14px 40px;transition:background-color .6s ease;overflow-x:clip}
+#page[data-season="1"]{--sheet:var(--s1)} #page[data-season="2"]{--sheet:var(--s2)}
+#page[data-season="3"]{--sheet:var(--s3)} #page[data-season="4"]{--sheet:var(--s4)}
+@media (min-width:800px){
+  #page{border-left:1px solid var(--line);border-right:1px solid var(--line);
+    padding-left:max(56px, env(safe-area-inset-left, 0px));padding-right:max(56px, env(safe-area-inset-right, 0px));padding-block:22px 64px}
+}
+h1,h2,h3,p,ol,ul,dl,dd{margin:0}
+ol,ul{padding:0;list-style:none}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
+button,input,select{font:inherit;color:inherit}
+button{background:none;border:0;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button:disabled{cursor:default}
+:focus-visible{outline:2px solid var(--focus);outline-offset:3px}
+::selection{background:var(--wash)}
+
+/* ==========================================================================
+   3. TYPE. Franklin for chrome, Courier Prime for anything that is script.
+   Scale: 12 / 13 / 15 / 16 / 17 / 20 / 28 / 40.
+   ========================================================================== */
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:40px;
+  border-bottom:1px solid var(--line);margin-bottom:22px;font-size:13px}
+.top a{text-decoration:none;font-weight:600;display:inline-flex;align-items:center;min-height:40px}
+.top .sync{color:var(--muted)}
+.top.bare{border-bottom:0;margin-bottom:6px;min-height:0;justify-content:flex-end}
+h1{font-size:28px;line-height:1.15;font-weight:600;letter-spacing:-.01em}
+.home h1{font-size:40px;line-height:1.05;font-weight:700;letter-spacing:-.02em}
+h2{font-size:13px;font-weight:500;color:var(--muted);margin:32px 0 10px}
+.sub{color:var(--muted);font-size:15px;margin-top:6px;max-width:34em}
+.mode-head{margin-bottom:18px}
+.label{font-size:13px;color:var(--muted);margin:18px 0 8px}
+.hint{font-size:13px;color:var(--muted);min-height:1.5em;margin-top:6px}
+.meta{font-size:13px;color:var(--muted);margin-top:10px}
+.note{font-size:15px;line-height:1.55;margin-top:12px;max-width:36em}
+.plainer{color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
+.keys{font-size:12px;color:var(--faint)}
+.crumb{font-size:13px;color:var(--muted);margin:-8px 0 8px}
+.crumb a{display:inline-flex;align-items:center;min-height:40px}
+@media (pointer:coarse){.keys{display:none}}
+.num{font-variant-numeric:tabular-nums}
+.script{font-family:var(--script);font-size:17px;line-height:1.5}
+.scene-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:14px}
+.slug{font-weight:700;text-transform:uppercase}
+.folio{white-space:nowrap;margin-left:auto}
+.action{max-width:38em}
+.big{font-size:22px;line-height:1.45}
+@media (min-width:600px){.big{font-size:25px}}
+.dialogue{margin:14px 0 0;padding-left:min(18%, 7ch);max-width:40ch}
+.dialogue .cue{text-transform:uppercase;text-align:center;margin-bottom:2px;padding-right:min(18%, 7ch)}
+.dialogue .paren{padding-left:3ch;color:var(--muted)}
+.epline{font-size:15px;margin-top:14px}
+.eptag{display:inline-block;font:500 12px/1.6 var(--ui);background:var(--tint);border:1px solid var(--line);
+  border-radius:2px;padding:0 6px;white-space:nowrap;text-decoration:none;color:var(--ink);vertical-align:1px}
+.swatch{display:inline-block;width:.75em;height:.75em;background:var(--tint);border:1px solid var(--line-strong);
+  margin-right:.5em;vertical-align:-.05em}
+
+/* Redaction bars and pencil marks: the two things the page does. */
+.redact{display:inline-block;min-width:10ch;height:1.05em;vertical-align:-.15em;background:var(--redact);border-radius:1px}
+.redact-s{min-width:5ch}
+.redact.open{min-width:0;height:auto;vertical-align:baseline;background:transparent;transition:background-color .45s ease}
+.redact.missed{color:var(--muted)}
+.ok{text-decoration-line:underline;text-decoration-thickness:2px;text-underline-offset:5px;text-decoration-color:var(--pencil)}
+.no{text-decoration-line:line-through;text-decoration-thickness:2px;text-decoration-color:var(--pencil)}
+.vword{font:500 14px var(--ui);color:var(--muted)}
+.typed{margin-top:14px}
+.tries{font-family:var(--script);font-size:15px;color:var(--muted);margin-top:4px}
+.tries span{margin-right:1.2ch}
+.alts{font-size:13px;color:var(--muted);margin-top:2px}
+
+/* ==========================================================================
+   4. CONTROLS. One solid primary per screen, everything else is text.
+   ========================================================================== */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:3px;
+  font-weight:600;font-size:15px;white-space:nowrap}
+.primary{background:var(--ink);color:var(--on-ink)}
+.primary:disabled{opacity:.35}
+.outline{border:1px solid var(--line-strong)}
+.quiet{min-height:44px;padding:0 2px;font-size:15px;text-decoration:underline;text-decoration-color:var(--line-strong);
+  text-underline-offset:5px;text-decoration-thickness:1px}
+.quiet:disabled{opacity:.4}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;margin-top:10px}
+.entry{display:flex;gap:10px;align-items:flex-end;margin-top:14px}
+.answer-input{flex:1;min-width:0;width:100%;font-family:var(--script);font-size:17px;line-height:1.4;color:var(--ink);
+  background:transparent;border:0;border-bottom:1px solid var(--ink);border-radius:0;padding:10px 0 8px;outline:0;-webkit-appearance:none;appearance:none}
+.answer-input:focus{border-bottom-width:2px;padding-bottom:7px}
+.answer-input:disabled{border-bottom-color:var(--line);color:var(--muted)}
+.answer-input::placeholder{color:var(--faint)}
+select{min-height:40px;border:0;border-bottom:1px solid var(--line-strong);background:transparent;border-radius:0;padding:0 4px;font-size:15px}
+.seg{display:flex;flex-wrap:wrap;gap:0 18px}
+.seg button{min-height:40px;font-size:15px;color:var(--muted);border-bottom:2px solid transparent;padding:0 1px}
+.seg button[aria-pressed="true"]{color:var(--ink);border-bottom-color:var(--ink)}
+.seg button:disabled{opacity:.4}
+.dock{position:sticky;bottom:0;z-index:3;background:var(--sheet);transition:background-color .6s ease;
+  display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;margin-top:22px;border-top:1px solid var(--line);
+  padding:12px 0 max(14px, env(safe-area-inset-bottom, 0px))}
+.mini{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;font-size:17px;color:var(--muted);border-radius:3px}
+.mini:disabled{opacity:.25}
+
+/* Settings strip */
+.strip-toggle{display:flex;width:100%;text-align:left;gap:10px;align-items:baseline;justify-content:space-between;
+  min-height:44px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:14px;color:var(--muted);padding:8px 0}
+.strip-toggle b{font-weight:600;color:var(--ink)}
+.strip-toggle .chev{font-size:13px;white-space:nowrap}
+.strip{border-bottom:1px solid var(--line);padding:4px 0 14px}
+.strip-row{display:grid;grid-template-columns:8.5em 1fr;gap:4px 14px;align-items:start;padding-top:8px}
+.strip-row>span{font-size:13px;color:var(--muted);padding-top:10px}
+@media (max-width:520px){.strip-row{grid-template-columns:1fr}.strip-row>span{padding-top:4px}}
+.count{font-size:13px;color:var(--muted);margin:10px 0 18px}
+.tally{font-size:13px;color:var(--muted);margin:4px 0 0}
+
+/* ==========================================================================
+   5. THE EPISODE GRID. Four seasons, numbers only. 40px minimum targets.
+   ========================================================================== */
+.grid{display:grid;gap:6px;margin:6px 0 4px}
+.grid-row{display:grid;grid-template-columns:5.2em repeat(10, minmax(0,1fr));gap:4px;align-items:stretch}
+.grid-row .rl{font-size:13px;color:var(--muted);align-self:center;white-space:nowrap}
+.cell{display:flex;align-items:center;justify-content:center;min-height:42px;min-width:0;background:var(--tint);
+  border:1px solid var(--line-strong);border-radius:2px;font:500 15px var(--ui);font-variant-numeric:tabular-nums;
+  color:var(--ink);text-decoration:none}
+.grid-map .cell{background:color-mix(in srgb, var(--deep) var(--m, 0%), var(--tint))}
+.grid-map .cell.deep{color:var(--on-ink)}
+.grid-map .cell.nodata{color:var(--faint);border-color:var(--line)}
+.grid-answer .cell:disabled{opacity:.35}
+.grid-answer.locked .cell:disabled{opacity:.55}
+.grid-answer .cell.ok,.grid-answer .cell.no{opacity:1;border:2px solid var(--ink)}
+.grid-row.dim .rl{opacity:.4}
+@media (max-width:560px){
+  .grid{gap:10px}
+  .grid-row{grid-template-columns:repeat(5, minmax(0,1fr))}
+  .grid-row .rl{grid-column:1/-1;padding-top:2px}
+  .cell{min-height:44px}
+}
+.legend{font-size:13px;color:var(--muted);margin-top:10px;max-width:40em}
+
+/* ==========================================================================
+   6. HOME: a contents page.
+   ========================================================================== */
+.contents{border-top:1px solid var(--line)}
+.contents a{display:grid;grid-template-columns:1fr auto;gap:1px 18px;padding:13px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.contents .name{font-size:18px;font-weight:600;letter-spacing:-.005em}
+.contents .desc{font-size:14px;color:var(--muted);grid-column:1}
+.contents .stat{grid-column:2;grid-row:1/3;align-self:center;text-align:right;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+.contents a.off .name{color:var(--muted)}
+.foot{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;margin-top:28px;font-size:13px;color:var(--muted)}
+.foot a{min-height:40px;display:inline-flex;align-items:center}
+
+/* ==========================================================================
+   7. MODE PIECES
+   ========================================================================== */
+.slots{display:flex;flex-direction:column;gap:8px;margin:16px 0 4px}
+.place{margin-top:20px}
+.after{margin-top:4px}
+.sugg{display:flex;flex-wrap:wrap;gap:0 18px;margin-top:6px}
+.sugg button{min-height:40px;font-family:var(--script);font-size:16px;text-decoration:underline;text-decoration-color:var(--line-strong);text-underline-offset:4px}
+.status{display:flex;gap:18px;align-items:baseline;font-size:15px;margin:12px 0 0;font-variant-numeric:tabular-nums}
+.status b{font-weight:600}
+.rc-slots{margin:16px 0 0;counter-reset:rc;font-family:var(--script);font-size:17px}
+.rc-slots li{display:grid;grid-template-columns:2.4ch 1fr;gap:0 8px;padding:6px 0;border-bottom:1px solid var(--line)}
+.rc-slots li::before{counter-increment:rc;content:counter(rc) ".";color:var(--faint);font-size:15px}
+.rc-slots.unordered li{grid-template-columns:1fr}
+.rc-slots.unordered li::before{content:none}
+.rc-slots .clue{grid-column:-2;font:400 13px var(--ui);color:var(--muted)}
+.lists-index li a{display:grid;grid-template-columns:1fr auto;gap:0 16px;padding:11px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.lists-index .t{font-weight:600}
+.lists-index .p{grid-column:1;font-size:14px;color:var(--muted)}
+.lists-index .b{grid-column:2;grid-row:1/3;align-self:center;font-size:13px;color:var(--muted);text-align:right;font-variant-numeric:tabular-nums}
+.lists-index h3{font-size:14px;font-weight:600;margin:20px 0 4px}
+.order{margin-top:14px;border-top:1px solid var(--line)}
+.orow{display:grid;grid-template-columns:2ch 1fr auto;gap:0 10px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line);
+  font-family:var(--script);font-size:16px;cursor:pointer;-webkit-user-select:none;user-select:none}
+.orow .onum{color:var(--faint);font-size:14px}
+.orow .omove{display:flex}
+.orow.picked{background:var(--wash)}
+.orow.over{box-shadow:inset 0 2px 0 var(--ink)}
+.orow.done{cursor:default}
+.order-key li{padding:8px 0;border-bottom:1px solid var(--line);font-family:var(--script);font-size:16px}
+.order-key .eptag{margin-right:8px}
+.card{display:block;width:100%;text-align:left;min-height:260px;border:1px solid var(--line-strong);border-radius:4px;background:var(--paper);
+  padding:18px 18px 22px;margin-top:14px;touch-action:pan-y;cursor:pointer}
+.card .face-label{font:500 13px var(--ui);color:var(--muted);margin-bottom:12px;display:block}
+.card .who{font-family:var(--script);font-weight:700;font-size:22px;text-transform:uppercase}
+.grade3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.grade3 .btn{width:100%}
+.tiles{display:grid;grid-template-columns:repeat(4, minmax(0,1fr));gap:6px;margin-top:14px}
+.tile{min-height:64px;padding:6px 4px;border:1px solid var(--line-strong);border-radius:3px;font:600 13px/1.25 var(--ui);
+  overflow-wrap:anywhere;hyphens:auto;text-align:center}
+.tile[aria-pressed="true"]{background:var(--ink);color:var(--on-ink);border-color:var(--ink)}
+@media (min-width:600px){.tile{min-height:76px;font-size:15px}}
+.band{grid-column:1/-1;border:1px solid var(--ink);border-radius:3px;padding:10px 12px;text-align:left}
+.band b{display:block;font-size:14px}
+.band span{font-size:14px;color:var(--muted)}
+.band.missed{border-style:dashed;border-color:var(--line-strong)}
+.sec{margin-top:30px}
+.sec>h2{margin-top:0;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.beats li{display:grid;grid-template-columns:2.4ch 1fr;gap:0 8px;padding:6px 0;font-family:var(--script);font-size:16px}
+.beats li .n{color:var(--faint);font-size:14px}
+.beats li.w1{color:var(--muted)}
+.beats li.w3{font-weight:700}
+.facts>li{padding:12px 0;border-bottom:1px solid var(--line)}
+.facts .q{font-family:var(--script);font-size:16px;margin-top:2px}
+.facts .slug{font-family:var(--script);font-size:13px}
+.reveal{display:block;text-align:left;min-height:40px;margin-top:6px;font-family:var(--script);font-size:16px}
+.reveal .redact{margin-right:1.2ch}
+.reveal .pt{margin-right:1.2ch}
+.ppl li{padding:8px 0;border-bottom:1px solid var(--line)}
+.ppl b{font-family:var(--script);text-transform:uppercase}
+.ppl span{font-size:14px;color:var(--muted)}
+.quotes li{padding:10px 0;border-bottom:1px solid var(--line)}
+.quotes .dialogue{margin-top:0}
+.eplist li a{display:grid;grid-template-columns:2.2ch 1fr auto;gap:0 10px;padding:10px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.eplist .n{color:var(--muted);font-variant-numeric:tabular-nums}
+.eplist .c{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;text-align:right}
+.season-h{display:flex;align-items:center;font-size:14px;font-weight:600;margin:24px 0 4px;color:var(--ink)}
+.search{display:flex;gap:10px;align-items:flex-end}
+.results h3{font-size:13px;font-weight:500;color:var(--muted);margin:22px 0 2px}
+.results li{padding:10px 0;border-bottom:1px solid var(--line)}
+.results .t{font-family:var(--script);font-size:16px}
+.pager{display:flex;justify-content:space-between;gap:16px;margin-top:30px;font-size:15px}
+.pager a{min-height:44px;display:inline-flex;align-items:center}
+.stats li{padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.stats li .swatch{margin-right:.6em}
+.confirm{border:1px solid var(--ink);border-radius:3px;padding:14px;margin-top:12px}
+.loading{color:var(--muted);font-family:var(--script);padding:40px 0}
+.end-line{font-family:var(--script);font-size:20px;margin-top:18px}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+
+<div id="page">
+  <header class="top">
+    <a id="home-link" href="#">Boar on the Floor</a>
+    <span class="sync" id="sync-note" aria-live="polite"></span>
+  </header>
+  <main id="view"><p class="loading">Loading the script.</p></main>
+</div>
+
+<script>
+/* ==========================================================================
+   8. LOGIC. Pure functions only (no DOM, no storage). tools/test_app_logic.mjs
+   extracts the text between the two LOGIC markers and runs it under node.
+   ========================================================================== */
+// LOGIC-BEGIN
+const Logic = (() => {
+  'use strict';
+  const DAY = 86400000;
+  const INTERVALS = [0, 1, 3, 7, 21];          // Leitner boxes 0-4, in days
+
+  /* Answer matching ------------------------------------------------------ */
+  function norm(s) {
+    let t = String(s == null ? '' : s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    t = t.replace(/&/g, ' and ');
+    t = t.replace(/(\d),(?=\d)/g, '$1');                 // 1,000,000 -> 1000000
+    t = t.replace(/(\d)\.(?=\d)/g, '$1_');               // keep decimals distinct: 2.5 != 25
+    t = t.replace(/['\u2018\u2019\u02bc`.]/g, '');       // logan's -> logans, u.s. -> us
+    t = t.replace(/[^a-z0-9_]+/g, ' ').trim();
+    return t.replace(/^(a|an|the) /, '');
+  }
+
+  function lev(a, b, max) {
+    if (max == null) max = Infinity;
+    if (a === b) return 0;
+    const la = a.length, lb = b.length;
+    if (Math.abs(la - lb) > max) return max + 1;
+    let prev = new Array(lb + 1), cur = new Array(lb + 1);
+    for (let j = 0; j <= lb; j++) prev[j] = j;
+    for (let i = 1; i <= la; i++) {
+      cur[0] = i;
+      let rowMin = i;
+      for (let j = 1; j <= lb; j++) {
+        const cost = a.charCodeAt(i - 1) === b.charCodeAt(j - 1) ? 0 : 1;
+        cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + cost);
+        if (cur[j] < rowMin) rowMin = cur[j];
+      }
+      if (rowMin > max) return max + 1;
+      const tmp = prev; prev = cur; cur = tmp;
+    }
+    return prev[lb];
+  }
+
+  // How many typos an accepted form tolerates: none for numbers or short strings.
+  function allowance(form) {
+    if (/\d/.test(form)) return 0;
+    if (form.length >= 9) return 2;
+    if (form.length >= 5) return 1;
+    return 0;
+  }
+
+  function forms(part) {
+    const out = [];
+    if (!part) return out;
+    const list = [part.a].concat(Array.isArray(part.alt) ? part.alt : []);
+    for (const x of list) { const n = norm(x); if (n && out.indexOf(n) < 0) out.push(n); }
+    return out;
+  }
+
+  // fuzzy=false: exact after normalising (used on every keystroke).
+  // fuzzy=true: also within edit distance (used when the player presses Enter).
+  function matchPart(input, part, fuzzy) {
+    const t = norm(input);
+    if (!t) return false;
+    const fs = forms(part);
+    if (fs.indexOf(t) >= 0) return true;
+    if (!fuzzy || t.length < 5 || /\d/.test(t)) return false;
+    for (const f of fs) {
+      const k = allowance(f);
+      if (k && lev(t, f, k) <= k) return true;
+    }
+    return false;
+  }
+
+  // First unfilled part the input matches. Exact matches win over fuzzy ones.
+  // strict: only the next unfilled part may be taken (ordered lists).
+  function matchFirst(input, parts, filled, o) {
+    o = o || {};
+    const res = { i: -1, later: false, dup: false };
+    const passes = o.fuzzy ? [false, true] : [false];
+    for (const fz of passes) {
+      for (let i = 0; i < parts.length; i++) {
+        if (!matchPart(input, parts[i], fz)) continue;
+        if (filled[i]) { res.dup = true; continue; }
+        if (o.strict && i !== filled.indexOf(false)) { res.later = true; continue; }
+        res.i = i;
+        return res;
+      }
+    }
+    return res;
+  }
+
+  // Speaker names: the usual rule, plus a surname added to a one-word cue
+  // ("logan roy" for LOGAN). Never the reverse.
+  function matchSpeaker(input, by) {
+    if (matchPart(input, { a: by, alt: [] }, true)) return true;
+    const t = norm(input), b = norm(by);
+    if (!t || !b || b.indexOf(' ') >= 0) return false;
+    const w = t.split(' ');
+    return w.length >= 2 && w.length <= 3 && w[0] === b;
+  }
+
+  /* Spaced repetition ---------------------------------------------------- */
+  // how: undefined for right/wrong; 'hard' = right but the box does not move.
+  function grade(rec, right, now, how) {
+    const r = Object.assign({ b: 0, d: 0, n: 0, r: 0, t: 0 }, rec || {});
+    r.n += 1;
+    if (right && how === 'hard') {
+      r.r += 1;
+      r.d = now + Math.max(1, INTERVALS[r.b]) * DAY;
+    } else if (right) {
+      r.r += 1;
+      r.b = Math.min(4, r.b + 1);
+      r.d = now + INTERVALS[r.b] * DAY;
+    } else {
+      r.b = 0;
+      r.d = now;
+    }
+    r.t = now;
+    return r;
+  }
+
+  function isDue(rec, now) { return !!rec && typeof rec.d === 'number' && rec.d <= now; }
+
+  function shuffle(a, rng) {
+    rng = rng || Math.random;
+    const out = a.slice();
+    for (let i = out.length - 1; i > 0; i--) {
+      const j = Math.floor(rng() * (i + 1));
+      const t = out[i]; out[i] = out[j]; out[j] = t;
+    }
+    return out;
+  }
+
+  // Due first (lowest box, longest overdue), then unseen (shuffled), then the rest by due date.
+  function buildQueue(ids, recs, now, rng) {
+    const due = [], unseen = [], rest = [];
+    for (const id of ids) {
+      const r = recs[id];
+      if (!r || !r.n) unseen.push(id);
+      else if (isDue(r, now)) due.push(id);
+      else rest.push(id);
+    }
+    due.sort((a, b) => (recs[a].b - recs[b].b) || (recs[a].d - recs[b].d));
+    rest.sort((a, b) => recs[a].d - recs[b].d);
+    return due.concat(shuffle(unseen, rng), rest);
+  }
+
+  function queueCounts(ids, recs, now) {
+    let due = 0, unseen = 0, right = 0;
+    for (const id of ids) {
+      const r = recs[id];
+      if (!r || !r.n) unseen++;
+      else { if (isDue(r, now)) due++; if (r.r > 0) right++; }
+    }
+    return { total: ids.length, due, unseen, right };
+  }
+
+  /* Episodes, placement, ordering ---------------------------------------- */
+  function seasonOfId(id) { const m = /^s0*(\d+)e/i.exec(String(id || '')); return m ? +m[1] : 0; }
+  function epNum(id) { const m = /^s0*(\d+)e0*(\d+)/i.exec(String(id || '')); return m ? (+m[1]) * 100 + (+m[2]) : 0; }
+
+  function placeScore(guess, truth) {
+    if (!guess || !truth) return 'miss';
+    if (guess === truth) return 'exact';
+    const s = seasonOfId(guess);
+    return s && s === seasonOfId(truth) ? 'near' : 'miss';
+  }
+
+  function scoreOrder(placed, correct) {
+    const marks = placed.map((id, i) => id === correct[i]);
+    return { right: marks.filter(Boolean).length, marks };
+  }
+
+  function sortBeats(bs) {
+    return bs.slice().sort((x, y) => (epNum(x.ep) - epNum(y.ep)) || ((x.i || 0) - (y.i || 0)));
+  }
+
+  function groupBy(arr, key) {
+    const out = {};
+    for (const x of arr) { const k = key(x); (out[k] = out[k] || []).push(x); }
+    return out;
+  }
+
+  function orderScopes(beats, n) {
+    n = n || 5;
+    const byEp = groupBy(beats.filter(b => b && b.ep), b => b.ep);
+    const eps = Object.keys(byEp);
+    const bySeason = groupBy(eps, seasonOfId);
+    return {
+      episode: eps.some(e => byEp[e].length >= n),
+      season: Object.keys(bySeason).some(s => bySeason[s].length >= n),
+      series: eps.length >= n,
+    };
+  }
+
+  function heaviest(list, rng) {
+    const w = Math.max.apply(null, list.map(b => b.w || 0));
+    const top = list.filter(b => (b.w || 0) === w);
+    return top[Math.floor(rng() * top.length)];
+  }
+
+  // Returns n beats in their true order, or null when the data cannot support the scope.
+  function pickOrderSet(beats, scope, rng, n) {
+    rng = rng || Math.random; n = n || 5;
+    const byEp = groupBy(beats.filter(b => b && b.ep), b => b.ep);
+    const eps = Object.keys(byEp);
+    if (scope === 'episode') {
+      const ok = eps.filter(e => byEp[e].length >= n);
+      if (!ok.length) return null;
+      const ep = ok[Math.floor(rng() * ok.length)];
+      return sortBeats(shuffle(byEp[ep], rng).slice(0, n));
+    }
+    let pool = eps;
+    if (scope === 'season') {
+      const bySeason = groupBy(eps, seasonOfId);
+      const ok = Object.keys(bySeason).filter(s => bySeason[s].length >= n);
+      if (!ok.length) return null;
+      pool = bySeason[ok[Math.floor(rng() * ok.length)]];
+    }
+    if (pool.length < n) return null;
+    return sortBeats(shuffle(pool, rng).slice(0, n).map(e => heaviest(byEp[e], rng)));
+  }
+
+  /* Progress records and sync merging ------------------------------------ */
+  // Keys: item ids (facts, people, quotes, beats, poorly), "L:<list>", "W:<wall>",
+  // "set" (settings), "run" (best gauntlet run), "cont" (continuity tally).
+  const SHARDS = ['s1', 's2', 's3', 's4', 'x', 'meta'];
+  function shardOf(key) {
+    key = String(key);
+    if (/^[LW]:/.test(key) || key === 'set' || key === 'run' || key === 'cont') return 'meta';
+    const s = seasonOfId(key);
+    return s >= 1 && s <= 4 ? 's' + s : 'x';
+  }
+
+  // Merge one shard. z is a reset time: records last touched at or before it are gone.
+  // Per record, the newer t wins; ties keep the local copy.
+  function mergeShard(local, remote) {
+    const lz = (local && local.z) || 0, rz = (remote && remote.z) || 0;
+    const z = Math.max(lz, rz);
+    const lr = (local && local.r) || {}, rr = (remote && remote.r) || {};
+    const r = {};
+    let localChanged = z !== lz;
+    let remoteBehind = !remote || lz > rz;
+    const keys = Object.keys(lr);
+    for (const k of Object.keys(rr)) if (!(k in lr)) keys.push(k);
+    for (const k of keys) {
+      const a = lr[k], b = rr[k];
+      const av = a && (a.t || 0) > z ? a : null;
+      const bv = b && (b.t || 0) > z ? b : null;
+      if (a && !av) localChanged = true;
+      if (b && !bv) remoteBehind = true;
+      let win = null;
+      if (av && bv) {
+        if ((bv.t || 0) > (av.t || 0)) { win = bv; localChanged = true; }
+        else { win = av; if ((av.t || 0) > (bv.t || 0)) remoteBehind = true; }
+      } else if (av) { win = av; remoteBehind = true; }
+      else if (bv) { win = bv; localChanged = true; }
+      if (win) r[k] = win;
+    }
+    if (!remote && !keys.length && !lz) remoteBehind = false;
+    return { z, r, localChanged, remoteBehind };
+  }
+
+  function betterList(old, neu) {
+    if (!old) return true;
+    if (neu.f !== old.f) return neu.f > old.f;
+    return neu.s < old.s;
+  }
+
+  function fmtTime(sec) {
+    sec = Math.max(0, Math.floor(sec || 0));
+    const m = Math.floor(sec / 60), s = sec % 60;
+    return m + ':' + (s < 10 ? '0' : '') + s;
+  }
+
+  return { DAY, INTERVALS, norm, lev, allowance, matchPart, matchFirst, matchSpeaker, grade, isDue, shuffle,
+    buildQueue, queueCounts, seasonOfId, epNum, placeScore, scoreOrder, sortBeats, orderScopes, pickOrderSet,
+    SHARDS, shardOf, mergeShard, betterList, fmtTime };
+})();
+// LOGIC-END
+</script>
+
+<script>
+'use strict';
+/* ==========================================================================
+   9. RUNTIME CORE: helpers, data, progress store, sync.
+   ========================================================================== */
+const L = Logic;
+const view = document.getElementById('view');
+const pageEl = document.getElementById('page');
+const coarse = window.matchMedia && matchMedia('(pointer: coarse)').matches;
+const now = () => Date.now();
+
+function h(tag, attrs, ...kids) {
+  const el = document.createElement(tag);
+  if (attrs) for (const k of Object.keys(attrs)) {
+    const v = attrs[k];
+    if (v == null || v === false) continue;
+    if (k === 'class') el.className = v;
+    else if (k === 'text') el.textContent = v;
+    else if (k.slice(0, 2) === 'on' && typeof v === 'function') el.addEventListener(k.slice(2), v);
+    else el.setAttribute(k, v === true ? '' : String(v));
+  }
+  for (const c of kids.flat(Infinity)) {
+    if (c == null || c === false) continue;
+    el.append(c instanceof Node ? c : String(c));
+  }
+  return el;
+}
+const fmtInt = n => Number(n || 0).toLocaleString('en-GB');
+const pct = (a, b) => b ? Math.round(100 * a / b) + '%' : '\u2013';
+const WORDS = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'];
+const word = n => WORDS[n] || String(n);
+const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
+const safeId = s => /^[A-Za-z0-9-]+$/.test(String(s));
+
+const CATS = { name: 'Names', place: 'Places', insult: 'Insults', number: 'Numbers', object: 'Objects',
+  food: 'Food and drink', culture: 'Culture', org: 'Organisations', line: 'Lines', deed: 'Deeds' };
+const CAT_KEYS = Object.keys(CATS);
+const SEASON_LENGTHS = [10, 10, 9, 10];
+
+/* ---- Data -------------------------------------------------------------- */
+const D = { eps: [], ep: {}, seasons: [[], [], [], []], facts: [], fact: {}, lists: [], list: {}, listRoute: {},
+  people: [], person: {}, beats: [], beat: {}, quotes: [], quote: {}, poorly: [], poor: {}, walls: [], wall: {},
+  wallRoute: {}, byEp: {}, speakers: [] };
+let READY = false;
+
+const arr = v => Array.isArray(v) ? v : [];
+const str = v => typeof v === 'string' ? v : (v == null ? '' : String(v));
+const part = p => ({ a: str(p && p.a), alt: arr(p && p.alt).map(str).filter(Boolean), clue: p && p.clue ? str(p.clue) : '' });
+
+function indexData(rows) {
+  const seen = new Set();
+  const take = r => { if (!r || typeof r !== 'object' || !r.id || seen.has(r.k + ':' + r.id)) return false; seen.add(r.k + ':' + r.id); return true; };
+  for (const r of rows) {
+    if (!take(r)) continue;
+    switch (r.k) {
+      case 'ep': {
+        const s = +r.s || L.seasonOfId(r.id), e = +r.e || (L.epNum(r.id) % 100);
+        if (s >= 1 && s <= 4 && e >= 1) { const ep = { id: str(r.id), s, e, title: str(r.title) }; D.eps.push(ep); D.ep[ep.id] = ep; }
+        break;
+      }
+      case 'fact': {
+        const answers = arr(r.answers).map(part).filter(p => p.a);
+        if (!answers.length || !(r.plain || r.oblique)) break;
+        const f = { id: str(r.id), ep: str(r.ep), scene: str(r.scene), cat: str(r.cat), niche: +r.niche || 3,
+          plain: str(r.plain || r.oblique), oblique: str(r.oblique || r.plain), cryptic: r.cryptic ? str(r.cryptic) : '',
+          answers, grade: r.grade === 'open' ? 'open' : 'exact', note: str(r.note) };
+        D.facts.push(f); D.fact[f.id] = f; break;
+      }
+      case 'list': {
+        const items = arr(r.items).map(part).filter(p => p.a);
+        if (!items.length) break;
+        const l = { id: str(r.id), ep: r.ep ? str(r.ep) : null, title: str(r.title || 'Untitled list'), prompt: str(r.prompt),
+          oblique: r.oblique ? str(r.oblique) : '', items, ordered: !!r.ordered, note: str(r.note) };
+        D.lists.push(l); D.list[l.id] = l; break;
+      }
+      case 'person': {
+        if (!r.name) break;
+        const p = { id: str(r.id), name: str(r.name), alt: arr(r.alt).map(str).filter(Boolean), kind: r.kind === 'mentioned' ? 'mentioned' : 'seen',
+          eps: arr(r.eps).map(str), role: str(r.role), clues: arr(r.clues).map(str).filter(Boolean) };
+        D.people.push(p); D.person[p.id] = p; break;
+      }
+      case 'beat': {
+        if (!r.t || !r.ep) break;
+        const b = { id: str(r.id), ep: str(r.ep), i: +r.i || 0, t: str(r.t), w: [1, 2, 3].indexOf(+r.w) >= 0 ? +r.w : 2 };
+        D.beats.push(b); D.beat[b.id] = b; break;
+      }
+      case 'quote': {
+        if (!r.q || !r.by || !r.ep) break;
+        const q = { id: str(r.id), ep: str(r.ep), q: str(r.q), by: str(r.by), to: r.to ? str(r.to) : '', ctx: r.ctx ? str(r.ctx) : '' };
+        D.quotes.push(q); D.quote[q.id] = q; break;
+      }
+      case 'poorly': {
+        // Either an episode (ep) or a character (who: {a, alt}) explained poorly.
+        const who = r.who && typeof r.who === 'object' && r.who.a ? part(r.who) : null;
+        if (!r.text || (!r.ep && !who)) break;
+        const p = { id: str(r.id), ep: who ? '' : str(r.ep), who, text: str(r.text), why: str(r.why), hint: str(r.hint), level: +r.level || 0 };
+        D.poorly.push(p); D.poor[p.id] = p; break;
+      }
+      case 'wall': {
+        const groups = arr(r.groups).map(g => ({ label: str(g && g.label), items: arr(g && g.items).map(str) }))
+          .filter(g => g.items.length === 4);
+        if (groups.length !== 4) break;
+        const w = { id: str(r.id), groups, note: str(r.note), level: str(r.level) };
+        D.walls.push(w); D.wall[w.id] = w; break;
+      }
+    }
+  }
+  // The grid always shows the whole series, even if episode records are missing.
+  SEASON_LENGTHS.forEach((n, i) => {
+    for (let e = 1; e <= n; e++) {
+      const id = 's0' + (i + 1) + 'e' + (e < 10 ? '0' : '') + e;
+      if (!D.ep[id]) { const ep = { id, s: i + 1, e, title: '' }; D.eps.push(ep); D.ep[id] = ep; }
+    }
+  });
+  D.eps.sort((a, b) => a.s - b.s || a.e - b.e);
+  D.seasons = [1, 2, 3, 4].map(s => D.eps.filter(e => e.s === s));
+  // Placement needs a known episode.
+  const known = x => !!D.ep[x.ep];
+  D.facts = D.facts.filter(known); D.beats = D.beats.filter(known); D.quotes = D.quotes.filter(known); D.poorly = D.poorly.filter(p => p.who || known(p));
+  for (const ep of D.eps) D.byEp[ep.id] = { facts: [], lists: [], beats: [], quotes: [], poorly: [], people: [] };
+  for (const f of D.facts) D.byEp[f.ep].facts.push(f);
+  for (const l of D.lists) if (l.ep && D.byEp[l.ep]) D.byEp[l.ep].lists.push(l);
+  for (const b of D.beats) D.byEp[b.ep].beats.push(b);
+  for (const q of D.quotes) D.byEp[q.ep].quotes.push(q);
+  for (const p of D.poorly) if (!p.who) D.byEp[p.ep].poorly.push(p);
+  for (const p of D.people) for (const e of p.eps) if (D.byEp[e]) D.byEp[e].people.push(p);
+  for (const k in D.byEp) D.byEp[k].beats.sort((a, b) => a.i - b.i);
+  D.lists.forEach((l, i) => { const r = safeId(l.id) ? l.id : 'n' + i; D.listRoute[r] = l; l.route = 'list-' + r; });
+  D.walls.forEach((w, i) => { const r = safeId(w.id) ? w.id : 'n' + i; D.wallRoute[r] = w; w.route = 'fours-' + r; });
+  const freq = {};
+  for (const q of D.quotes) { const k = L.norm(q.by); if (!freq[k]) freq[k] = { name: q.by, n: 0 }; freq[k].n++; }
+  D.speakers = Object.values(freq).sort((a, b) => b.n - a.n).map(x => x.name);
+}
+
+const seasonOf = id => (D.ep[id] && D.ep[id].s) || L.seasonOfId(id);
+const epShort = id => { const e = D.ep[id]; return e ? 'S' + e.s + ' E' + e.e : 'Series'; };
+const epLong = id => { const e = D.ep[id]; return e ? 'Season ' + e.s + ', episode ' + e.e + (e.title ? ': ' + e.title : '') : 'Series-wide'; };
+const epTag = (id, link) => h(link ? 'a' : 'span', { class: 'eptag', 'data-s': id ? seasonOf(id) : null, href: link && id ? '#bible-' + id : null }, epShort(id));
+
+/* ---- Progress store (local-first) --------------------------------------- */
+const LS_KEY = 'botf.progress.v1';
+const WIPE_BEFORE = 1796189412278;
+let P = { z: 0, r: {} };
+let saveTimer = 0;
+
+function loadLocal() {
+  try {
+    const raw = localStorage.getItem(LS_KEY);
+    const o = raw ? JSON.parse(raw) : null;
+    if (o && typeof o.r === 'object' && o.r) P = { z: +o.z || 0, r: o.r };
+  } catch (e) { /* storage unavailable: play on without it */ }
+  // Requested wipe: anything recorded before WIPE_BEFORE is dropped, here and (through z) on synced devices.
+  if (P.z < WIPE_BEFORE) {
+    const set = P.r.set;
+    P = { z: WIPE_BEFORE, r: {} };
+    if (set) P.r.set = Object.assign({}, set, { t: WIPE_BEFORE + 1 });
+    saveLocalNow();
+  }
+}
+function saveLocalNow() { clearTimeout(saveTimer); try { localStorage.setItem(LS_KEY, JSON.stringify(P)); } catch (e) {} }
+function saveLocal() { clearTimeout(saveTimer); saveTimer = setTimeout(saveLocalNow, 250); }
+
+function put(key, value) {
+  const old = P.r[key];
+  let t = Math.max(now(), P.z + 1);
+  if (old && (old.t || 0) >= t) t = old.t + 1;
+  value.t = t;
+  P.r[key] = value;
+  saveLocal();
+  Sync.queue(L.shardOf(key));
+}
+
+function gradeItem(id, right, how, extra) {
+  const prev = P.r[id] ? Object.assign({}, P.r[id]) : null;
+  const r = L.grade(prev, right, now(), how);
+  if (extra && extra.place) {
+    r.pe = (r.pe || 0) + 1;
+    if (extra.place === 'exact') r.px = (r.px || 0) + 1;
+    else if (extra.place === 'near') r.pn = (r.pn || 0) + 1;
+  }
+  put(id, r);
+  return { id, prev, how, extra };
+}
+function regradeItem(token, right) {
+  if (token.prev) P.r[token.id] = Object.assign({}, token.prev); else delete P.r[token.id];
+  return gradeItem(token.id, right, token.how, token.extra);
+}
+
+const DEFAULTS = { reg: 'oblique', nameEp: false, seasons: [1, 2, 3, 4], depth: 1, cats: [],
+  rcClues: false, rcStrict: true, sidesDeck: 'people', sidesFront: 'role', sidesClues: false,
+  sidesSeasons: [1, 2, 3, 4], sidesCat: '', placeW: 3, contScope: '', bcScope: 'both' };
+function S() {
+  const s = Object.assign({}, DEFAULTS, P.r.set || {});
+  if (!Array.isArray(s.seasons) || !s.seasons.length) s.seasons = [1, 2, 3, 4];
+  if (!Array.isArray(s.sidesSeasons) || !s.sidesSeasons.length) s.sidesSeasons = [1, 2, 3, 4];
+  if (!Array.isArray(s.cats)) s.cats = [];
+  return s;
+}
+function setS(patch) {
+  const s = Object.assign({}, P.r.set || {}, patch);
+  delete s.t;
+  put('set', s);
+}
+
+function resetProgress() {
+  const t = now();
+  const set = P.r.set;
+  P = { z: t, r: {} };
+  if (set) P.r.set = Object.assign({}, set, { t: t + 1 });
+  saveLocalNow();
+  for (const sh of L.SHARDS) Sync.queue(sh, 200);
+}
+
+/* ---- Sync through the Artifact runtime's per-user store -----------------
+   Local-first. When claude.use("db") and claude.use("user") both resolve and
+   the viewer has an id, each shard of progress lives at
+   data/users/<id>/<shard> and is merged per record by newest t. One write at
+   a time per document, debounced, and never before that document's first
+   snapshot has been merged. Any hard error: stay local, say "Not synced".   */
+const Sync = {
+  on: false, dead: false, state: 'local', refs: {}, busy: {}, again: {}, timer: {}, remote: {}, confirmed: new Set(), unsubs: [],
+  queue(sh, delay) {
+    if (!this.on || this.dead) return;
+    clearTimeout(this.timer[sh]);
+    this.timer[sh] = setTimeout(() => writeShard(sh), delay == null ? 2000 : delay);
+  },
+};
+const SYNC_TEXT = { local: 'Progress is saved in this browser.', connecting: 'Connecting to sync.',
+  synced: 'Progress syncs between your devices.', stale: 'Sync has not answered yet. Progress is saved in this browser.',
+  error: 'Not synced. Progress is saved in this browser only.' };
+
+function setSyncState(s) {
+  Sync.state = s;
+  const el = document.getElementById('sync-note');
+  if (el) el.textContent = (s === 'error' || s === 'stale') ? 'Not synced' : '';
+  document.querySelectorAll('[data-sync]').forEach(n => { n.textContent = SYNC_TEXT[s]; });
+}
+function localShard(sh) {
+  const r = {};
+  for (const k in P.r) if (L.shardOf(k) === sh) r[k] = P.r[k];
+  return { z: P.z, r };
+}
+function syncFail() {
+  Sync.dead = true;
+  for (const u of Sync.unsubs) { try { u(); } catch (e) {} }
+  Sync.unsubs = [];
+  setSyncState('error');
+}
+function onRemote(sh, snap) {
+  if (Sync.dead) return;
+  let remote = null;
+  if (snap && snap.exists) {
+    let data = null;
+    try { data = JSON.parse(JSON.stringify(snap.data() || {})); } catch (e) { data = {}; }
+    remote = { z: +data.z || 0, r: data.r && typeof data.r === 'object' ? data.r : {} };
+  }
+  Sync.remote[sh] = remote;
+  const m = L.mergeShard(localShard(sh), remote);
+  if (m.localChanged) {
+    for (const k of Object.keys(P.r)) if (L.shardOf(k) === sh && !(k in m.r)) delete P.r[k];
+    Object.assign(P.r, m.r);
+    if (m.z > P.z) {
+      P.z = m.z;
+      for (const k of Object.keys(P.r)) if ((P.r[k].t || 0) <= P.z) delete P.r[k];
+    }
+    saveLocal();
+    passiveRefresh();
+  }
+  if (m.remoteBehind) Sync.queue(sh, 1200);
+  if (!snap || !snap.metadata || !snap.metadata.fromCache) {
+    Sync.confirmed.add(sh);
+    if (Sync.confirmed.size === L.SHARDS.length && Sync.state !== 'error') setSyncState('synced');
+  }
+}
+async function writeShard(sh, retried) {
+  if (!Sync.on || Sync.dead || !Sync.refs[sh]) return;
+  if (Sync.remote[sh] === undefined) return;            // first snapshot not merged yet
+  if (Sync.busy[sh]) { Sync.again[sh] = true; return; }
+  const body = localShard(sh);
+  if (!L.mergeShard(body, Sync.remote[sh]).remoteBehind) return;
+  Sync.busy[sh] = true;
+  let retry = 0;
+  try {
+    await Sync.refs[sh].set({ v: 1, z: body.z, r: body.r });
+    Sync.remote[sh] = body;
+  } catch (e) {
+    const code = e && e.code;
+    if (code === 'resource_exhausted') retry = 30000;
+    else if (!retried && ['invalid_argument', 'quota_exceeded', 'revoked', 'not_granted', 'capability_disabled',
+      'capability_removed', 'transform_error'].indexOf(code) < 0) retry = 800 + Math.random() * 1600;
+    else syncFail(code);
+  }
+  Sync.busy[sh] = false;
+  if (retry) { setTimeout(() => writeShard(sh, true), retry); return; }
+  if (Sync.again[sh]) { Sync.again[sh] = false; Sync.queue(sh, 300); }
+}
+async function startSync() {
+  const c = window.claude;
+  if (!c || typeof c.use !== 'function') return;
+  let db = null, user = null, uid = null;
+  try { [db, user] = await Promise.all([c.use('db'), c.use('user')]); } catch (e) { return; }
+  if (!db || !user) return;
+  try { uid = await user.id(); } catch (e) { uid = null; }
+  if (!uid) return;
+  let col;
+  try { col = db.collection('data/users/' + uid); } catch (e) { return; }
+  Sync.on = true;
+  setSyncState('connecting');
+  const timer = setTimeout(() => { if (Sync.state === 'connecting') setSyncState('stale'); }, 10000);
+  for (const sh of L.SHARDS) {
+    try {
+      const ref = col.doc(sh);
+      Sync.refs[sh] = ref;
+      Sync.unsubs.push(ref.onSnapshot(snap => {
+        try { onRemote(sh, snap); } catch (e) { console.warn('sync merge', e); }
+        if (Sync.state === 'synced') clearTimeout(timer);
+      }, err => { clearTimeout(timer); syncFail(err && err.code); }));
+    } catch (e) { clearTimeout(timer); syncFail('invalid_argument'); return; }
+  }
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'hidden') { saveLocalNow(); for (const sh of L.SHARDS) if (Sync.timer[sh]) Sync.queue(sh, 0); }
+  });
+}
+let refreshTimer = 0;
+function passiveRefresh() {
+  clearTimeout(refreshTimer);
+  refreshTimer = setTimeout(() => {
+    const r = location.hash.replace(/^#/, '');
+    if (READY && (r === '' || r === 'progress' || r === 'roll-call')) route();
+  }, 400);
+}
+
+/* ---- Theme ------------------------------------------------------------- */
+function getTheme() { try { return localStorage.getItem('botf.theme') || 'auto'; } catch (e) { return 'auto'; } }
+function applyTheme(t) {
+  t = t || getTheme();
+  if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+  else document.documentElement.removeAttribute('data-theme');
+}
+function setTheme(t) { try { localStorage.setItem('botf.theme', t); } catch (e) {} applyTheme(t); }
+
+/* ==========================================================================
+   10. SHARED PIECES: page chrome, script typesetting, controls, the grid,
+   the play loop.
+   ========================================================================== */
+let keyHandler = null;
+let cleanups = [];
+const onCleanup = f => cleanups.push(f);
+document.addEventListener('keydown', e => { if (!e.defaultPrevented && keyHandler) keyHandler(e); });
+
+function setSeason(s) { if (s) pageEl.dataset.season = String(s); else delete pageEl.dataset.season; }
+
+function modeHead(title, sub) {
+  return h('header', { class: 'mode-head' }, h('h1', {}, title), sub ? h('p', { class: 'sub' }, sub) : null);
+}
+function empty(msg) { return h('p', { class: 'note' }, msg); }
+
+function sceneHead(slug, epId, hidden) {
+  const folio = h('span', { class: 'folio' });
+  setFolio(folio, epId, hidden);
+  return { el: h('div', { class: 'scene-head' }, h('span', { class: 'slug' }, slug || ''), folio), folio };
+}
+function setFolio(folio, epId, hidden) {
+  folio.replaceChildren(hidden ? h('span', { class: 'redact redact-s', role: 'img', 'aria-label': 'Episode hidden' }) : (epId ? epShort(epId) : ''));
+}
+function epline(id) { return h('p', { class: 'epline', 'data-s': seasonOf(id) }, h('span', { class: 'swatch', 'aria-hidden': 'true' }), epLong(id)); }
+
+// A redaction bar clears to show its text. The colour change is the only animation.
+function openBar(el, text, cls) {
+  el.textContent = text;
+  el.removeAttribute('aria-label');
+  el.removeAttribute('role');
+  el.classList.add('open');
+  if (cls) el.classList.add(cls);
+}
+
+function textInput(id, label, placeholder) {
+  return h('input', { id, type: 'text', class: 'answer-input', autocomplete: 'off', autocorrect: 'off', autocapitalize: 'off',
+    spellcheck: 'false', enterkeyhint: 'go', 'aria-label': label, placeholder: placeholder || '' });
+}
+
+function seg(idPrefix, options, value, onPick, label) {
+  const wrap = h('div', { class: 'seg', role: 'group', 'aria-label': label || null });
+  const btns = options.map(([v, t]) => {
+    const b = h('button', { type: 'button', id: idPrefix + '-' + v, 'aria-pressed': String(String(v) === String(value)) }, t);
+    b.addEventListener('click', () => { btns.forEach(x => x.setAttribute('aria-pressed', String(x === b))); onPick(v); });
+    return b;
+  });
+  wrap.append(...btns);
+  return wrap;
+}
+
+function seasonToggles(idPrefix, current, onChange) {
+  let cur = current.slice();
+  const btns = [1, 2, 3, 4].map(n => {
+    const b = h('button', { type: 'button', id: idPrefix + '-' + n, 'aria-pressed': String(cur.indexOf(n) >= 0), 'data-s': n },
+      h('span', { class: 'swatch', 'aria-hidden': 'true' }), 'Season ' + n);
+    b.addEventListener('click', () => {
+      if (cur.indexOf(n) >= 0) { if (cur.length === 1) return; cur = cur.filter(x => x !== n); } else cur = cur.concat(n).sort();
+      btns.forEach((x, i) => x.setAttribute('aria-pressed', String(cur.indexOf(i + 1) >= 0)));
+      onChange(cur.slice());
+    });
+    return b;
+  });
+  return h('div', { class: 'seg', role: 'group', 'aria-label': 'Seasons' }, btns);
+}
+
+// Typed entry: input + primary button + a quiet "give up". Enter submits, Esc gives up.
+function entry(area, o) {
+  const input = textInput(o.id, o.label, o.placeholder);
+  const go = h('button', { type: 'button', class: 'btn primary', id: o.id + '-go' }, o.submitText || 'Answer');
+  const hint = h('p', { class: 'hint', 'aria-live': 'polite' });
+  const give = h('button', { type: 'button', class: 'quiet', id: o.id + '-giveup' }, o.giveUpText || 'Don\u2019t know');
+  const extra = h('div');
+  const giveRow = h('div', { class: 'row' }, give, h('span', { class: 'keys' }, 'Enter to answer. Esc to give up.'));
+  const entryRow = h('div', { class: 'entry' }, input, go);
+  area.append(entryRow, hint, extra, giveRow);
+  let off = false;
+  const submit = () => { if (off) return; const v = input.value.trim(); if (!v) { input.focus(); return; } o.onSubmit(v); };
+  input.addEventListener('keydown', e => {
+    if (e.isComposing) return;
+    if (e.key === 'Enter') { e.preventDefault(); submit(); }
+    else if (e.key === 'Escape') { e.preventDefault(); if (!off) o.onGiveUp(); }
+  });
+  input.addEventListener('input', () => { hint.textContent = ''; if (o.onInput && !off) o.onInput(input.value); });
+  go.addEventListener('click', submit);
+  give.addEventListener('click', () => { if (!off) o.onGiveUp(); });
+  const escAnywhere = e => {
+    if (e.key !== 'Escape' || e.target === input) return;
+    if (off || !document.body.contains(input)) { document.removeEventListener('keydown', escAnywhere, true); return; }
+    e.preventDefault(); o.onGiveUp();
+  };
+  document.addEventListener('keydown', escAnywhere, true);
+  return {
+    input, hint, extra,
+    disable() { off = true; input.disabled = true; input.blur(); entryRow.hidden = true; giveRow.remove(); hint.textContent = ''; },
+  };
+}
+
+function typedLine(after, typed, right) {
+  const vword = h('span', { class: 'vword' }, typed ? (right ? 'Right.' : 'Wrong.') : 'Not answered.');
+  let typedEl = null;
+  if (typed) { typedEl = h('span', { class: right ? 'ok' : 'no' }, typed); after.append(h('p', { class: 'typed script' }, typedEl, ' ', vword)); }
+  else after.append(h('p', { class: 'typed' }, vword));
+  return {
+    flip(r) { if (typedEl) typedEl.className = r ? 'ok' : 'no'; vword.textContent = r ? 'Marked right.' : 'Marked wrong.'; },
+  };
+}
+
+/* The settings strip shared by Cold Read and the gauntlet. */
+function settingsStrip(onChange, opts) {
+  opts = opts || {};
+  const toggle = h('button', { type: 'button', class: 'strip-toggle', id: 'strip-toggle', 'aria-expanded': 'false', 'aria-controls': 'strip' });
+  const panel = h('div', { class: 'strip', id: 'strip', hidden: true });
+  function summary() {
+    const s = S();
+    const seas = s.seasons.length === 4 ? 'all seasons' : (s.seasons.length === 1 ? 'season ' : 'seasons ') + s.seasons.join(', ');
+    const cats = !s.cats.length ? 'all categories' : s.cats.length === 1 ? CATS[s.cats[0]].toLowerCase() : s.cats.length + ' categories';
+    toggle.replaceChildren(
+      h('span', {}, h('b', {}, cap(s.reg)), ', ' + seas + ', depth ' + s.depth + ' and up, ' + cats + (s.nameEp ? ', name the episode' : '')),
+      h('span', { class: 'chev' }, panel.hidden ? 'Change' : 'Done'));
+  }
+  toggle.addEventListener('click', () => { panel.hidden = !panel.hidden; toggle.setAttribute('aria-expanded', String(!panel.hidden)); summary(); });
+  const changed = patch => { setS(patch); summary(); onChange(S()); };
+  const row = (label, ctl) => h('div', { class: 'strip-row' }, h('span', {}, label), ctl);
+  function build() {
+    const s = S();
+    const catAll = h('button', { type: 'button', id: 'cat-all', 'aria-pressed': String(!s.cats.length) }, 'All');
+    const catBtns = CAT_KEYS.map(k => h('button', { type: 'button', id: 'cat-' + k, 'aria-pressed': String(s.cats.indexOf(k) >= 0) }, CATS[k]));
+    const paintCats = cur => {
+      catAll.setAttribute('aria-pressed', String(!cur.length));
+      catBtns.forEach((b, i) => b.setAttribute('aria-pressed', String(cur.indexOf(CAT_KEYS[i]) >= 0)));
+    };
+    catAll.addEventListener('click', () => { paintCats([]); changed({ cats: [] }); });
+    catBtns.forEach((b, i) => b.addEventListener('click', () => {
+      const k = CAT_KEYS[i];
+      let cur = S().cats.slice();
+      cur = cur.indexOf(k) >= 0 ? cur.filter(x => x !== k) : cur.concat(k);
+      if (cur.length === CAT_KEYS.length) cur = [];
+      paintCats(cur);
+      changed({ cats: cur });
+    }));
+    panel.replaceChildren(
+      row('Register', h('div', {},
+        seg('reg', [['plain', 'Plain'], ['oblique', 'Oblique'], ['cryptic', 'Cryptic']], s.reg, v => changed({ reg: v }), 'Register'),
+        h('p', { class: 'hint' }, 'How the question is put. Cryptic falls back to oblique where there is no cryptic form.'))),
+      row('Name the episode', seg('nameep', [['off', 'Off'], ['on', 'On']], s.nameEp ? 'on' : 'off', v => changed({ nameEp: v === 'on' }), 'Name the episode')),
+      row('Seasons', seasonToggles('season', s.seasons, cur => changed({ seasons: cur }))),
+      row('Minimum depth', h('div', {},
+        seg('depth', [1, 2, 3, 4, 5].map(n => [n, String(n)]), s.depth, v => changed({ depth: +v }), 'Minimum depth'),
+        h('p', { class: 'hint' }, '1 is well known. 5 is a freeze-frame detail.'))),
+      row('Categories', h('div', { class: 'seg', role: 'group', 'aria-label': 'Categories' }, catAll, catBtns)),
+      opts.note ? h('p', { class: 'hint' }, opts.note) : '');
+  }
+  build();
+  summary();
+  return { el: h('div', {}, toggle, panel) };
+}
+
+function factPool(s) {
+  s = s || S();
+  return D.facts.filter(f => s.seasons.indexOf(seasonOf(f.ep)) >= 0 && f.niche >= s.depth && (!s.cats.length || s.cats.indexOf(f.cat) >= 0));
+}
+
+/* The episode grid. mode 'map' shows mastery and links to the Bible;
+   mode 'answer' is how every "which episode?" is answered. Numbers only. */
+function episodeGrid(o) {
+  const answer = o.mode === 'answer';
+  const root = h('div', { class: 'grid ' + (answer ? 'grid-answer' : 'grid-map'), role: answer ? 'group' : null, 'aria-label': answer ? 'Episode grid' : null });
+  const cells = {}, rows = {};
+  for (let s = 1; s <= 4; s++) {
+    const row = h('div', { class: 'grid-row', 'data-s': s }, h('div', { class: 'rl' }, h('span', { class: 'swatch', 'aria-hidden': 'true' }), 'Season ' + s));
+    for (const ep of D.seasons[s - 1]) {
+      let c;
+      if (answer) {
+        c = h('button', { type: 'button', class: 'cell', id: 'pick-' + ep.id, 'aria-label': 'Season ' + s + ', episode ' + ep.e }, String(ep.e));
+        c.addEventListener('click', () => { if (!c.disabled && !root.classList.contains('locked')) o.onPick(ep.id); });
+      } else {
+        const m = o.mastery(ep.id);
+        c = h('a', { class: 'cell', id: 'map-' + ep.id, href: '#bible-' + ep.id,
+          'aria-label': 'Season ' + s + ', episode ' + ep.e + (ep.title ? ', ' + ep.title : '') + (m.total ? ', ' + pct(m.right, m.total) + ' known' : ', no facts yet') }, String(ep.e));
+        const share = m.total ? m.right / m.total : 0;
+        c.style.setProperty('--m', Math.round(share * 88) + '%');
+        if (share > 0.72) c.classList.add('deep');
+        if (!m.total) c.classList.add('nodata');
+      }
+      cells[ep.id] = c;
+      row.append(c);
+    }
+    rows[s] = row;
+    root.append(row);
+  }
+  return {
+    el: root, cells,
+    lock() { root.classList.add('locked'); for (const id in cells) cells[id].disabled = true; },
+    restrict(s) {
+      for (const k in rows) rows[k].classList.toggle('dim', +k !== s);
+      for (const id in cells) if (seasonOf(id) !== s) cells[id].disabled = true;
+    },
+    mark(id, cls) { if (cells[id]) cells[id].classList.add(cls); },
+  };
+}
+
+// Place something on the grid. tries 2 = one wrong guess allowed, then the season is shown.
+// done(outcome, firstGuessScore): outcome is exact | second | near | miss.
+function placeStep(host, truth, o, done) {
+  const status = h('p', { class: 'hint', 'aria-live': 'polite' });
+  const grid = episodeGrid({ mode: 'answer', onPick: pick });
+  const wrap = h('div', { class: 'place' }, h('p', { class: 'label' }, o.prompt || 'Which episode?'), grid.el, status);
+  host.append(wrap);
+  const guesses = [];
+  const tries = o.tries || 1;
+  if (!coarse) setTimeout(() => wrap.scrollIntoView({ block: 'nearest' }), 0);
+  else setTimeout(() => wrap.scrollIntoView({ block: 'nearest', behavior: 'smooth' }), 50);
+  function pick(id) {
+    guesses.push(id);
+    const sc = L.placeScore(id, truth);
+    grid.mark(id, sc === 'exact' ? 'ok' : 'no');
+    if (sc !== 'exact' && guesses.length < tries) {
+      const s = seasonOf(truth);
+      grid.restrict(s);
+      grid.cells[id].disabled = true;
+      status.textContent = 'Season ' + s + '. One more guess.';
+      if (o.onHint) o.onHint(s);
+      return;
+    }
+    if (sc !== 'exact') grid.mark(truth, 'ok');
+    grid.lock();
+    const first = L.placeScore(guesses[0], truth);
+    const at = guesses.indexOf(truth);
+    const outcome = at === 0 ? 'exact' : at > 0 ? 'second' : first === 'near' ? 'near' : 'miss';
+    status.textContent = { exact: 'Right episode.', second: 'Right, on the second guess.', near: 'Right season, wrong episode.', miss: 'Wrong season.' }[outcome];
+    done(outcome, first);
+  }
+  return wrap;
+}
+
+// After an overturn, Enter should mean Next, not "toggle it back".
+function focusNext() { const nx = document.getElementById('next'); if (nx) nx.focus({ preventScroll: true }); }
+
+// After an answer: optional placement, reveal, record, and the "I was right" overturn.
+function settle(ctx, o) {
+  let answerRight = o.answerRight, place = null, token = null;
+  const result = () => ({ right: answerRight && (!o.nameEp || place === 'exact'), near: answerRight && place === 'near', place });
+  const finish = () => {
+    if (o.reveal) o.reveal();
+    token = gradeItem(o.id, result().right, null, o.nameEp ? { place } : null);
+    const flip = h('button', { type: 'button', class: 'quiet', id: 'overturn' }, answerRight ? 'I was wrong' : 'I was right');
+    flip.addEventListener('click', () => {
+      answerRight = !answerRight;
+      token = regradeItem(token, result().right);
+      flip.textContent = answerRight ? 'I was wrong' : 'I was right';
+      if (o.onFlip) o.onFlip(answerRight);
+      ctx.amend(result());
+      focusNext();
+    });
+    ctx.finish(result(), [flip]);
+  };
+  if (o.nameEp && o.ep) placeStep(o.after, o.ep, { tries: 1 }, out => { place = out; finish(); });
+  else finish();
+}
+
+/* The play loop: one item at a time, a docked Next, Enter to advance. */
+function playLoop(host, o) {
+  const body = h('div', { class: 'round' });
+  const dock = h('div', { class: 'dock', hidden: true });
+  host.append(body, dock);
+  let ctx = null;
+  function advance() {
+    setSeason(null);
+    body.replaceChildren();
+    dock.replaceChildren();
+    dock.hidden = true;
+    const item = o.next();
+    if (!item) { ctx = null; if (o.empty) o.empty(body); return; }
+    const c = { body, item, finished: false, result: null, keys: null, at: 0 };
+    c.finish = (res, extras) => {
+      if (c.finished || c !== ctx) return;
+      c.finished = true;
+      c.at = performance.now();
+      c.result = res;
+      const label = o.onResult ? o.onResult(res, null, item) : null;
+      const next = h('button', { type: 'button', class: 'btn primary', id: 'next' }, label || 'Next');
+      next.addEventListener('click', advanceFromUser);
+      dock.replaceChildren(next, ...(extras || []), h('span', { class: 'keys' }, 'Enter for next'));
+      dock.hidden = false;
+      const a = document.activeElement;
+      if (a && a !== document.body && a.blur && !dock.contains(a)) a.blur();
+    };
+    c.amend = res => {
+      if (c !== ctx) return;
+      const prev = c.result;
+      c.result = res;
+      if (o.onResult) o.onResult(res, prev, item);
+    };
+    ctx = c;
+    o.run(item, c);
+  }
+  function advanceFromUser() {
+    if (o.beforeNext && o.beforeNext() === false) return;
+    advance();
+    const inp = body.querySelector('input:not([disabled])');
+    if (inp) inp.focus({ preventScroll: !coarse });
+    window.scrollTo(0, Math.min(window.scrollY, body.offsetTop - 80));
+  }
+  keyHandler = e => {
+    if (!ctx) return;
+    if (!ctx.finished) { if (ctx.keys) ctx.keys(e); return; }
+    if (e.key !== 'Enter' || e.repeat || performance.now() - ctx.at < 250) return;
+    const t = e.target && e.target.tagName;
+    if (t === 'BUTTON' || t === 'A' || t === 'INPUT' || t === 'SELECT' || t === 'TEXTAREA') return;
+    e.preventDefault();
+    advanceFromUser();
+  };
+  advance();
+  if (!coarse) { const inp = body.querySelector('input:not([disabled])'); if (inp) inp.focus({ preventScroll: true }); }
+  return { restart() { advance(); } };
+}
+
+/* ==========================================================================
+   11. RUNNERS: one item each. Shared by the modes and the gauntlet.
+   Each calls ctx.finish({right, near}) once the verdict is in.
+   ========================================================================== */
+function questionText(f, reg) {
+  if (reg === 'cryptic') return f.cryptic || f.oblique || f.plain;
+  if (reg === 'oblique') return f.oblique || f.plain;
+  return f.plain || f.oblique;
+}
+
+function runFact(f, ctx, o) {
+  const s = seasonOf(f.ep);
+  setSeason(o.nameEp ? null : s);
+  const head = sceneHead(f.scene, f.ep, o.nameEp);
+  const multi = f.answers.length > 1;
+  const n = f.answers.length;
+  ctx.body.append(
+    h('div', { class: 'script' }, head.el, h('p', { class: 'action' }, questionText(f, o.reg))),
+    h('p', { class: 'meta' }, [CATS[f.cat] || cap(f.cat || 'fact'), 'depth ' + f.niche, multi ? word(n) + ' parts' : null,
+      f.grade === 'open' ? 'you mark this one' : null].filter(Boolean).join(' \u00b7 ')));
+  const slots = f.answers.map(() => h('span', { class: 'redact', role: 'img', 'aria-label': 'Hidden answer' }));
+  ctx.body.append(h('div', { class: 'slots script' }, slots.map(x => h('div', {}, x))));
+  const area = h('div'), after = h('div', { class: 'after' });
+  ctx.body.append(area, after);
+  const filled = f.answers.map(() => false);
+  let done = false;
+  const reveal = () => { setSeason(s); setFolio(head.folio, f.ep, false); after.append(epline(f.ep)); };
+
+  function verdict(right, typed, gaveUp, noteShown) {
+    f.answers.forEach((p, i) => { if (!filled[i]) openBar(slots[i], p.a, multi ? 'missed' : (right ? 'ok' : '')); });
+    let line;
+    if (multi && !gaveUp) {
+      const got = filled.filter(Boolean).length;
+      const v = h('span', { class: 'vword' }, right ? 'All ' + word(n) + '.' : got + ' of ' + n + '.');
+      after.append(h('p', { class: 'typed' }, v));
+      line = { flip(r) { v.textContent = r ? 'Marked right.' : 'Marked wrong.'; } };
+    } else line = typedLine(after, gaveUp ? null : typed, right);
+    const alts = f.answers.filter(p => p.alt.length).map(p => multi ? p.alt.join(', ') + ' for ' + p.a : p.alt.join(', '));
+    if (alts.length) after.append(h('p', { class: 'alts' }, 'Also accepted: ' + alts.join('; ') + '.'));
+    if (f.note && !noteShown) after.append(h('p', { class: 'note' }, f.note));
+    settle(ctx, { id: f.id, ep: f.ep, nameEp: o.nameEp, answerRight: right, after, reveal, onFlip: r => line.flip(r) });
+  }
+
+  if (f.grade === 'open') {
+    const show = h('button', { type: 'button', class: 'btn primary', id: 'cr-show' }, 'Show answer');
+    const showRow = h('div', { class: 'row' }, show, h('span', { class: 'keys' }, 'Enter'));
+    area.append(h('p', { class: 'hint' }, 'Answer it in your head, then check.'), showRow);
+    const doShow = () => {
+      ctx.keys = null;
+      area.replaceChildren();
+      f.answers.forEach((p, i) => { openBar(slots[i], p.a); filled[i] = true; });
+      if (f.note) area.append(h('p', { class: 'note' }, f.note));
+      const got = h('button', { type: 'button', class: 'btn primary', id: 'cr-got' }, 'Got it');
+      const miss = h('button', { type: 'button', class: 'btn outline', id: 'cr-missed' }, 'Missed');
+      const r = h('div', { class: 'row' }, got, miss);
+      area.append(r);
+      const mark = right => {
+        if (done) return; done = true; r.remove();
+        const v = h('span', { class: 'vword' }, right ? 'Got it.' : 'Missed.');
+        after.append(h('p', { class: 'typed' }, v));
+        settle(ctx, { id: f.id, ep: f.ep, nameEp: o.nameEp, answerRight: right, after, reveal,
+          onFlip: x => { v.textContent = x ? 'Marked right.' : 'Marked wrong.'; } });
+      };
+      got.addEventListener('click', () => mark(true));
+      miss.addEventListener('click', () => mark(false));
+      if (!coarse) got.focus();
+    };
+    show.addEventListener('click', doShow);
+    ctx.keys = e => { if (e.key === 'Enter' && !e.repeat) { e.preventDefault(); doShow(); } };
+    return;
+  }
+
+  const tried = h('p', { class: 'tries' });
+  const ent = entry(area, {
+    id: 'cr-input', label: 'Your answer', placeholder: multi ? 'Type each part' : 'Type your answer',
+    submitText: multi ? 'Enter' : 'Answer', giveUpText: multi ? 'Give up' : 'Don\u2019t know',
+    onInput: v => { if (!multi) return; const m = L.matchFirst(v, f.answers, filled, {}); if (m.i >= 0) fill(m.i); },
+    onSubmit: v => {
+      if (!multi) { end(L.matchPart(v, f.answers[0], true), v, false); return; }
+      const m = L.matchFirst(v, f.answers, filled, { fuzzy: true });
+      if (m.i >= 0) { fill(m.i); return; }
+      ent.hint.textContent = m.dup ? 'Already in.' : 'Not one of them.';
+      tried.append(h('span', { class: 'no' }, v));
+      ent.input.select();
+    },
+    onGiveUp: () => end(false, null, !multi),
+  });
+  if (multi) ent.extra.append(tried);
+  function fill(i) {
+    filled[i] = true;
+    openBar(slots[i], f.answers[i].a, 'ok');
+    ent.input.value = '';
+    if (filled.every(Boolean)) end(true, null, false);
+  }
+  function end(right, typed, gaveUp) {
+    if (done) return;
+    done = true;
+    ent.disable();
+    verdict(right, typed, gaveUp);
+  }
+}
+
+function runQuote(q, ctx, o) {
+  const s = seasonOf(q.ep);
+  setSeason(o.nameEp ? null : s);
+  const head = sceneHead('', q.ep, o.nameEp);
+  const cue = h('span', { class: 'redact', role: 'img', 'aria-label': 'Hidden speaker' });
+  ctx.body.append(h('div', { class: 'script' }, head.el,
+    q.ctx ? h('p', { class: 'action' }, q.ctx) : null,
+    h('div', { class: 'dialogue' },
+      h('p', { class: 'cue' }, cue),
+      q.to ? h('p', { class: 'paren' }, '(to ' + q.to + ')') : null,
+      h('p', { class: 'line' }, q.q))));
+  const area = h('div'), after = h('div', { class: 'after' });
+  ctx.body.append(area, after);
+  let done = false;
+  const sugg = h('div', { class: 'sugg', 'aria-label': 'Suggestions' });
+  const ent = entry(area, { id: 'ws-input', label: 'Who said it', placeholder: 'Character',
+    onInput: v => paint(v), onSubmit: v => end(L.matchSpeaker(v, q.by), v), onGiveUp: () => end(false, null) });
+  ent.extra.append(sugg);
+  function paint(v) {
+    const t = L.norm(v);
+    sugg.replaceChildren();
+    if (!t) return;
+    const hits = D.speakers.filter(n => { const k = L.norm(n); return k.indexOf(t) === 0 || k.indexOf(' ' + t) >= 0; }).slice(0, 6);
+    if (hits.length === 1 && L.norm(hits[0]) === t) return;
+    for (const n of hits) {
+      const b = h('button', { type: 'button' }, n);
+      b.addEventListener('click', () => { ent.input.value = n; end(L.matchSpeaker(n, q.by), n); });
+      sugg.append(b);
+    }
+  }
+  function end(right, typed) {
+    if (done) return;
+    done = true;
+    ent.disable();
+    sugg.remove();
+    openBar(cue, q.by, right ? 'ok' : '');
+    const line = typedLine(after, typed, right);
+    settle(ctx, { id: q.id, ep: q.ep, nameEp: o.nameEp, answerRight: right, after,
+      reveal: () => { setSeason(s); setFolio(head.folio, q.ep, false); after.append(epline(q.ep)); },
+      onFlip: r => { line.flip(r); cue.classList.toggle('ok', r); } });
+  }
+}
+
+function personClue(p, reg) {
+  if (reg === 'cryptic') return p.clues[0] || p.role;
+  if (reg === 'oblique') return p.clues[1] || p.role;
+  return p.role || p.clues[p.clues.length - 1] || '';
+}
+function runPerson(p, ctx, o) {
+  setSeason(null);
+  const clue = personClue(p, o.reg);
+  const slot = h('span', { class: 'redact', role: 'img', 'aria-label': 'Hidden name' });
+  ctx.body.append(h('p', { class: 'label' }, p.kind === 'mentioned' ? 'Name this person. Mentioned, never seen.' : 'Name this person.'),
+    h('div', { class: 'script' }, h('p', { class: 'action' }, clue)),
+    h('div', { class: 'slots script' }, h('div', {}, slot)));
+  const area = h('div'), after = h('div', { class: 'after' });
+  ctx.body.append(area, after);
+  let done = false;
+  const ans = { a: p.name, alt: p.alt };
+  const ent = entry(area, { id: 'gp-input', label: 'Name', placeholder: 'Name',
+    onSubmit: v => end(L.matchPart(v, ans, true), v), onGiveUp: () => end(false, null) });
+  function end(right, typed) {
+    if (done) return;
+    done = true;
+    ent.disable();
+    openBar(slot, p.name, right ? 'ok' : '');
+    const line = typedLine(after, typed, right);
+    if (p.role && clue !== p.role) after.append(h('p', { class: 'note' }, p.role));
+    if (p.eps.length) after.append(h('p', { class: 'epline' }, p.eps.map(e => [epTag(e), ' '])));
+    settle(ctx, { id: p.id, answerRight: right, after, nameEp: false, onFlip: r => { line.flip(r); slot.classList.toggle('ok', r); } });
+  }
+}
+
+function runPoorly(p, ctx) {
+  setSeason(null);
+  if (p.who) { runPoorlyWho(p, ctx); return; }
+  const plain = h('p', { class: 'note plainer', hidden: true }, 'Put plainly: ' + (p.hint || ''));
+  ctx.body.append(h('p', { class: 'label' }, 'An episode, explained poorly.'), h('p', { class: 'big script' }, p.text), plain);
+  const after = h('div', { class: 'after' });
+  placeStep(ctx.body, p.ep, { tries: 2, prompt: 'Which episode is this?', onHint: s => { setSeason(s); if (p.hint) plain.hidden = false; } }, (out, first) => {
+    setSeason(seasonOf(p.ep));
+    if (p.hint) plain.hidden = false;
+    after.append(epline(p.ep));
+    if (p.why) after.append(h('p', { class: 'note' }, p.why));
+    const right = out === 'exact' || out === 'second';
+    gradeItem(p.id, right, out === 'second' ? 'hard' : null, { place: first });
+    ctx.finish({ right, near: out === 'near' });
+  });
+  ctx.body.append(after);
+}
+
+// A character explained poorly: typed, no suggestions (they would give it away), two guesses.
+function runPoorlyWho(p, ctx) {
+  const plain = h('p', { class: 'note plainer', hidden: true }, 'Put plainly: ' + (p.hint || ''));
+  ctx.body.append(h('p', { class: 'label' }, 'A character, explained poorly.'), h('p', { class: 'big script' }, p.text), plain);
+  const slot = h('span', { class: 'redact', role: 'img', 'aria-label': 'Hidden name' });
+  ctx.body.append(h('div', { class: 'slots script' }, h('div', {}, slot)));
+  const area = h('div'), after = h('div', { class: 'after' });
+  ctx.body.append(area, after);
+  const tried = h('p', { class: 'tries' });
+  let tries = 0, done = false;
+  const ent = entry(area, { id: 'bc-input', label: 'Who is it', placeholder: 'Character',
+    onSubmit: v => {
+      tries++;
+      if (L.matchPart(v, p.who, true)) { end(true, v); return; }
+      tried.append(h('span', { class: 'no' }, v));
+      if (tries >= 2) { end(false, null); return; }
+      ent.hint.textContent = 'Not them. One more guess.';
+      if (p.hint) plain.hidden = false;
+      ent.input.value = '';
+    },
+    onGiveUp: () => end(false, null) });
+  ent.extra.append(tried);
+  function end(right, typed) {
+    if (done) return;
+    done = true;
+    ent.disable();
+    if (p.hint) plain.hidden = false;
+    openBar(slot, p.who.a, right ? 'ok' : '');
+    after.append(h('p', { class: 'typed' }, h('span', { class: 'vword' }, right ? (tries > 1 ? 'Right, on the second guess.' : 'Right.') : 'Wrong.')));
+    const whoAlts = p.who.alt.filter(a => a.toLowerCase() !== p.who.a.toLowerCase());
+    if (whoAlts.length) after.append(h('p', { class: 'alts' }, 'Also accepted: ' + whoAlts.join(', ') + '.'));
+    if (p.why) after.append(h('p', { class: 'note' }, p.why));
+    const token = gradeItem(p.id, right, right && tries > 1 ? 'hard' : null, null);
+    let r = right;
+    const flip = h('button', { type: 'button', class: 'quiet', id: 'overturn' }, r ? 'I was wrong' : 'I was right');
+    let tk = token;
+    flip.addEventListener('click', () => {
+      r = !r; tk = regradeItem(tk, r);
+      flip.textContent = r ? 'I was wrong' : 'I was right';
+      slot.classList.toggle('ok', r);
+      ctx.amend({ right: r, near: false });
+      focusNext();
+    });
+    ctx.finish({ right, near: false }, [flip]);
+  }
+}
+
+function runBeat(b, ctx) {
+  setSeason(null);
+  ctx.body.append(h('div', { class: 'script' }, h('p', { class: 'action big' }, b.t)));
+  const after = h('div', { class: 'after' });
+  placeStep(ctx.body, b.ep, { tries: 1 }, out => {
+    setSeason(seasonOf(b.ep));
+    after.append(epline(b.ep));
+    const all = D.byEp[b.ep].beats;
+    if (all.length > 1) after.append(h('p', { class: 'meta' }, 'Beat ' + (all.indexOf(b) + 1) + ' of ' + all.length + ' in that episode.'));
+    gradeItem(b.id, out === 'exact', null, { place: out });
+    ctx.finish({ right: out === 'exact', near: out === 'near' });
+  });
+  ctx.body.append(after);
+}
+
+// Continuity: reorder by drag (desktop), tap-to-pick then tap-to-place, or the arrow buttons.
+function runOrder(beats, ctx, o) {
+  setSeason(null);
+  const correct = beats.map(b => b.id);
+  const byId = {};
+  beats.forEach(b => { byId[b.id] = b; });
+  let order = correct.slice();
+  for (let k = 0; k < 12 && order.join() === correct.join(); k++) order = L.shuffle(correct);
+  let picked = null, checked = false, marks = null, dragId = null;
+  const list = h('ol', { class: 'order', 'aria-label': 'Events, first at the top' });
+  const status = h('p', { class: 'hint', 'aria-live': 'polite' }, coarse ? 'Tap one, then tap where it goes. Or use the arrows.' : 'Drag to reorder, or tap one and then where it goes.');
+  const check = h('button', { type: 'button', class: 'btn primary', id: 'order-check' }, 'Check order');
+  ctx.body.append(h('p', { class: 'label' }, o.prompt), list, status, h('div', { class: 'row' }, check));
+  const move = (from, to) => {
+    if (to < 0 || to >= order.length || from === to) return;
+    const [x] = order.splice(from, 1);
+    order.splice(to, 0, x);
+    picked = null;
+    render();
+  };
+  function render() {
+    list.replaceChildren(...order.map((id, i) => {
+      const b = byId[id];
+      const up = h('button', { type: 'button', class: 'mini', 'aria-label': 'Move up', disabled: checked || i === 0 }, '\u2191');
+      const down = h('button', { type: 'button', class: 'mini', 'aria-label': 'Move down', disabled: checked || i === order.length - 1 }, '\u2193');
+      up.addEventListener('click', e => { e.stopPropagation(); move(i, i - 1); const f = list.children[i - 1]; if (f) f.querySelector('button').focus(); });
+      down.addEventListener('click', e => { e.stopPropagation(); move(i, i + 1); const f = list.children[i + 1]; if (f) f.querySelectorAll('button')[1].focus(); });
+      const text = h('span', { class: marks ? (marks[i] ? 'ok' : 'no') : null }, b.t);
+      const li = h('li', { class: 'orow' + (picked === id ? ' picked' : '') + (checked ? ' done' : ''), draggable: checked ? null : 'true',
+        tabindex: checked ? null : '0', 'aria-selected': picked === id ? 'true' : null },
+      h('span', { class: 'onum' }, String(i + 1)), text, checked ? h('span') : h('span', { class: 'omove' }, up, down));
+      if (!checked) {
+        li.addEventListener('click', () => tap(id));
+        li.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target === li) { e.preventDefault(); tap(id); } });
+        li.addEventListener('dragstart', e => { dragId = id; try { e.dataTransfer.setData('text/plain', id); e.dataTransfer.effectAllowed = 'move'; } catch (x) {} });
+        li.addEventListener('dragover', e => { if (dragId) { e.preventDefault(); li.classList.add('over'); } });
+        li.addEventListener('dragleave', () => li.classList.remove('over'));
+        li.addEventListener('drop', e => { e.preventDefault(); li.classList.remove('over'); if (dragId) move(order.indexOf(dragId), order.indexOf(id)); dragId = null; });
+        li.addEventListener('dragend', () => { dragId = null; });
+      }
+      return li;
+    }));
+  }
+  function tap(id) {
+    if (checked) return;
+    if (!picked) { picked = id; status.textContent = 'Picked. Tap where it goes.'; }
+    else if (picked === id) { picked = null; status.textContent = ''; }
+    else { const from = order.indexOf(picked); status.textContent = ''; move(from, order.indexOf(id)); return; }
+    render();
+  }
+  check.addEventListener('click', () => {
+    checked = true;
+    picked = null;
+    const sc = L.scoreOrder(order, correct);
+    marks = sc.marks;
+    render();
+    check.parentNode.remove();
+    status.textContent = sc.right + ' of ' + order.length + ' in the right place.';
+    const key = h('ol', { class: 'order-key' }, correct.map((id, i) => {
+      const b = byId[id];
+      const lab = o.scope === 'episode' ? epShort(b.ep) + ', beat ' + (D.byEp[b.ep].beats.indexOf(b) + 1) : epShort(b.ep) + (D.ep[b.ep].title ? ' ' + D.ep[b.ep].title : '');
+      return h('li', {}, h('span', { class: 'eptag', 'data-s': seasonOf(b.ep) }, lab), b.t);
+    }));
+    ctx.body.append(h('p', { class: 'label' }, 'The order'), key);
+    ctx.finish({ right: sc.right === order.length, score: sc.right, n: order.length });
+  });
+  render();
+}
+
+// Gauntlet only: name any three from a list.
+function runListBit(l, ctx, o) {
+  const need = Math.min(3, l.items.length);
+  setSeason(l.ep ? seasonOf(l.ep) : null);
+  const head = h('div', { class: 'scene-head' }, h('span', { class: 'slug' }, l.title), h('span', { class: 'folio' }, l.ep ? epShort(l.ep) : 'Series'));
+  ctx.body.append(h('div', { class: 'script' }, head, h('p', { class: 'action' }, (o.reg !== 'plain' && l.oblique) || l.prompt)),
+    h('p', { class: 'meta' }, 'Name any ' + word(need) + ' of the ' + word(l.items.length) + '.'));
+  const bars = Array.from({ length: need }, () => h('span', { class: 'redact', role: 'img', 'aria-label': 'Empty' }));
+  ctx.body.append(h('div', { class: 'slots script' }, bars.map(b => h('div', {}, b))));
+  const area = h('div'), after = h('div', { class: 'after' });
+  ctx.body.append(area, after);
+  const filled = l.items.map(() => false);
+  let got = 0, done = false;
+  const take = i => {
+    filled[i] = true;
+    openBar(bars[got], l.items[i].a, 'ok');
+    got++;
+    ent.input.value = '';
+    if (got >= need) end(true);
+  };
+  const ent = entry(area, { id: 'gl-input', label: 'Answer', placeholder: 'Type one at a time', submitText: 'Enter', giveUpText: 'Give up',
+    onInput: v => { const m = L.matchFirst(v, l.items, filled, {}); if (m.i >= 0) take(m.i); },
+    onSubmit: v => { const m = L.matchFirst(v, l.items, filled, { fuzzy: true }); if (m.i >= 0) take(m.i); else { ent.hint.textContent = m.dup ? 'Already in.' : 'Not on the list.'; ent.input.select(); } },
+    onGiveUp: () => end(false) });
+  function end(right) {
+    if (done) return;
+    done = true;
+    ent.disable();
+    after.append(h('p', { class: 'typed' }, h('span', { class: 'vword' }, right ? 'Right.' : got + ' of ' + need + '.')),
+      h('p', { class: 'label' }, 'The whole list'),
+      h('p', { class: 'script' }, l.items.map((it, i) => [h('span', { class: filled[i] ? 'ok' : 'redact open missed' }, it.a), i < l.items.length - 1 ? ', ' : ''])));
+    ctx.finish({ right });
+  }
+}
+
+/* ==========================================================================
+   12. MODES
+   ========================================================================== */
+const stripRow = (label, ctl) => h('div', { class: 'strip-row' }, h('span', {}, label), ctl);
+
+// A spaced-repetition drill over a pool: due first, then unseen, then the rest.
+function drill(o) {
+  let queue = [], pos = 0, items = [], byId = {};
+  const t = { right: 0, wrong: 0, near: 0 };
+  function rebuild() {
+    items = o.pool();
+    byId = {};
+    items.forEach(x => { byId[x.id] = x; });
+    const ids = items.map(x => x.id);
+    queue = L.buildQueue(ids, P.r, now(), Math.random);
+    pos = 0;
+    const c = L.queueCounts(ids, P.r, now());
+    o.count.textContent = ids.length ? fmtInt(c.total) + ' ' + o.noun + '. ' + fmtInt(c.due) + ' due, ' + fmtInt(c.unseen) + ' new.' : '';
+  }
+  const paint = () => {
+    o.tally.textContent = (t.right + t.wrong + t.near) ? 'This session: ' + t.right + ' right, ' + t.wrong + ' wrong' + (t.near ? ', ' + t.near + ' near' : '') + '.' : '';
+  };
+  const bump = (res, k) => { if (res.right) t.right += k; else if (res.near) t.near += k; else t.wrong += k; };
+  rebuild();
+  const loop = playLoop(o.host, {
+    next() { if (!items.length) return null; if (pos >= queue.length) rebuild(); return byId[queue[pos++]] || null; },
+    run: o.run,
+    onResult(res, prev, item) {
+      if (prev) bump(prev, -1);
+      bump(res, 1);
+      paint();
+      // A miss comes back four items later; overturning it to right cancels that.
+      if (!prev && !res.right && queue.length > pos + 4) queue.splice(pos + 4, 0, item.id);
+      if (prev && !prev.right && res.right) { const k = queue.indexOf(item.id, pos); if (k >= 0) queue.splice(k, 1); }
+      return null;
+    },
+    empty(body) { body.append(empty(o.emptyText())); },
+  });
+  return { restart() { rebuild(); loop.restart(); } };
+}
+function drillFrame() {
+  const count = h('p', { class: 'count' }), tally = h('p', { class: 'tally', 'aria-live': 'polite' }), host = h('div');
+  return { count, tally, host, els: [count, host, tally] };
+}
+
+/* Cold Read --------------------------------------------------------------- */
+function coldRead() {
+  view.append(modeHead('Cold Read', 'One question at a time. Type the answer.'));
+  if (!D.facts.length) { view.append(empty('No facts in the data yet.')); return; }
+  const f = drillFrame();
+  let d = null;
+  const strip = settingsStrip(() => d && d.restart());
+  view.append(strip.el, ...f.els);
+  d = drill({ host: f.host, count: f.count, tally: f.tally, noun: 'questions match', pool: () => factPool(),
+    run: (x, ctx) => { const s = S(); runFact(x, ctx, { reg: s.reg, nameEp: s.nameEp }); },
+    emptyText: () => 'No questions match these settings. Widen the seasons, depth or categories.' });
+}
+
+/* Roll Call --------------------------------------------------------------- */
+function listItem(l) {
+  const r = P.r['L:' + l.id], n = l.items.length;
+  const best = !r ? 'Not tried' : r.f >= n ? 'All ' + n + ', ' + L.fmtTime(r.s) : r.f + ' of ' + n;
+  return h('li', {}, h('a', { href: '#' + l.route }, h('span', { class: 't' }, l.title), h('span', { class: 'p' }, l.prompt), h('span', { class: 'b' }, best)));
+}
+const perfectLists = () => D.lists.filter(l => { const r = P.r['L:' + l.id]; return r && r.f >= l.items.length; }).length;
+
+function rollCallIndex() {
+  view.append(modeHead('Roll Call', 'Name everything on a list. The clock starts when you type.'));
+  if (!D.lists.length) { view.append(empty('No lists in the data yet.')); return; }
+  view.append(h('p', { class: 'count' }, perfectLists() + ' of ' + D.lists.length + ' lists perfected.'));
+  const wrap = h('div', { class: 'lists-index' });
+  const series = D.lists.filter(l => !l.ep || !D.ep[l.ep]);
+  if (series.length) wrap.append(h('h2', { class: 'season-h' }, 'Series-wide'), h('ul', {}, series.map(listItem)));
+  for (let s = 1; s <= 4; s++) {
+    const eps = D.seasons[s - 1].filter(e => D.byEp[e.id].lists.length);
+    if (!eps.length) continue;
+    wrap.append(h('h2', { class: 'season-h', 'data-s': s }, h('span', { class: 'swatch', 'aria-hidden': 'true' }), 'Season ' + s));
+    for (const e of eps) wrap.append(h('h3', {}, 'Episode ' + e.e + (e.title ? ', ' + e.title : '')), h('ul', {}, D.byEp[e.id].lists.map(listItem)));
+  }
+  view.append(wrap);
+}
+
+function onOff(id, label, value, onChange) {
+  const b = h('button', { type: 'button', id, 'aria-pressed': String(!!value) }, label);
+  b.addEventListener('click', () => { const v = b.getAttribute('aria-pressed') !== 'true'; b.setAttribute('aria-pressed', String(v)); onChange(v); });
+  return h('div', { class: 'seg' }, b);
+}
+
+function rollCallList(l) {
+  setSeason(l.ep ? seasonOf(l.ep) : null);
+  const st = S();
+  const n = l.items.length;
+  let reg = st.reg !== 'plain' && l.oblique ? 'oblique' : 'plain';
+  let clues = st.rcClues, strict = l.ordered && st.rcStrict;
+  view.append(h('p', { class: 'crumb' }, h('a', { href: '#roll-call' }, 'All lists')), modeHead(l.title));
+  const prompt = h('p', { class: 'action' });
+  const paintPrompt = () => { prompt.textContent = reg === 'oblique' ? l.oblique : l.prompt; };
+  paintPrompt();
+  view.append(h('div', { class: 'script' }, h('div', { class: 'scene-head' }, h('span', { class: 'slug' }), h('span', { class: 'folio' }, l.ep ? epShort(l.ep) : 'Series')), prompt));
+  const ctl = h('div', { class: 'row' });
+  if (l.oblique) ctl.append(seg('rc-reg', [['plain', 'Plain'], ['oblique', 'Oblique']], reg, v => { reg = v; paintPrompt(); }, 'Prompt'));
+  if (l.items.some(i => i.clue)) ctl.append(onOff('rc-clues', 'Clues', clues, v => { clues = v; setS({ rcClues: v }); paintSlots(); }));
+  if (l.ordered) ctl.append(onOff('rc-strict', 'Strict order', strict, v => { strict = v; setS({ rcStrict: v }); }));
+  if (ctl.children.length) view.append(ctl);
+  const countEl = h('b', {}, '0'), timerEl = h('span', {}, '0:00');
+  view.append(h('p', { class: 'status' }, h('span', {}, countEl, ' of ' + n), timerEl));
+  const area = h('div'), after = h('div', { class: 'after' });
+  const slotsEl = h('ol', { class: 'rc-slots' + (l.ordered ? '' : ' unordered') });
+  view.append(area, slotsEl, after);
+  const filled = l.items.map(() => false);
+  const bars = l.items.map(() => h('span', { class: 'redact', role: 'img', 'aria-label': 'Not found yet' }));
+  function paintSlots() {
+    slotsEl.replaceChildren(...l.items.map((it, i) => h('li', {}, h('span', {}, bars[i]), clues && it.clue ? h('span', { class: 'clue' }, it.clue) : null)));
+  }
+  paintSlots();
+  let t0 = 0, tick = 0, over = false, found = 0;
+  const secs = () => t0 ? (performance.now() - t0) / 1000 : 0;
+  const paintClock = () => { timerEl.textContent = L.fmtTime(secs()); };
+  const startClock = () => { if (!t0) { t0 = performance.now(); tick = setInterval(paintClock, 250); } };
+  onCleanup(() => clearInterval(tick));
+  const ent = entry(area, { id: 'rc-input', label: 'Answer', placeholder: 'Type one at a time', submitText: 'Enter', giveUpText: 'Give up',
+    onInput: v => { if (v.trim()) startClock(); const m = L.matchFirst(v, l.items, filled, { strict }); if (m.i >= 0) take(m.i); },
+    onSubmit: v => {
+      startClock();
+      const m = L.matchFirst(v, l.items, filled, { fuzzy: true, strict });
+      if (m.i >= 0) { take(m.i); return; }
+      ent.hint.textContent = m.later ? 'Strict order: that one comes later.' : m.dup ? 'Already found.' : 'Not on the list.';
+      ent.input.select();
+    },
+    onGiveUp: () => finish() });
+  function take(i) {
+    filled[i] = true;
+    found++;
+    openBar(bars[i], l.items[i].a, 'ok');
+    countEl.textContent = String(found);
+    ent.input.value = '';
+    if (found === n) finish();
+  }
+  function finish() {
+    if (over) return;
+    over = true;
+    clearInterval(tick);
+    paintClock();
+    const sec = Math.round(secs());
+    ent.disable();
+    l.items.forEach((it, i) => { if (!filled[i]) openBar(bars[i], it.a, 'missed'); });
+    const key = 'L:' + l.id, old = P.r[key];
+    const res = { f: found, n, s: sec };
+    const better = L.betterList(old, res);
+    if (better) put(key, res);
+    const msg = (found === n ? 'All ' + n : found + ' of ' + n) + (t0 ? ' in ' + L.fmtTime(sec) : '') + '.';
+    const bestMsg = !old ? '' : better ? ' A new best.' : ' Best: ' + (old.f >= n ? 'all ' + n : old.f + ' of ' + n) + ', ' + L.fmtTime(old.s) + '.';
+    after.append(h('p', { class: 'typed' }, h('span', { class: 'vword' }, msg + bestMsg)),
+      h('p', { class: 'meta' }, found < n ? 'Underlined: found. Grey: missed.' : null),
+      l.note ? h('p', { class: 'note' }, l.note) : '');
+    const again = h('button', { type: 'button', class: 'btn primary', id: 'rc-again' }, 'Again');
+    again.addEventListener('click', route);
+    const dock = h('div', { class: 'dock' }, again, h('a', { href: '#roll-call', class: 'quiet' }, 'All lists'));
+    view.append(dock);
+    const at = performance.now();
+    keyHandler = e => { if (e.key === 'Enter' && !e.repeat && performance.now() - at > 250 && !/^(BUTTON|A|INPUT)$/.test(e.target.tagName)) { e.preventDefault(); route(); } };
+  }
+  if (!coarse) ent.input.focus({ preventScroll: true });
+}
+
+/* Sides ------------------------------------------------------------------- */
+function sides() {
+  view.append(modeHead('Sides', 'Flashcards. Turn the card over, then say how it went.'));
+  const decks = [];
+  if (D.people.length) decks.push(['people', 'People']);
+  if (D.facts.length) decks.push(['facts', 'Facts']);
+  if (!decks.length) { view.append(empty('No people or facts in the data yet.')); return; }
+  let st = S();
+  let deck = decks.some(x => x[0] === st.sidesDeck) ? st.sidesDeck : decks[0][0];
+  const opts = h('div'), count = h('p', { class: 'count' }), stage = h('div');
+  view.append(stripRow('Deck', seg('sides-deck', decks, deck, v => { deck = v; setS({ sidesDeck: v }); buildOpts(); rebuild(); }, 'Deck')), opts, count, stage);
+  let queue = [], pos = 0, seen = 0, flipped = false, clueN = 1, cur = null;
+  function buildOpts() {
+    st = S();
+    if (deck === 'people') {
+      opts.replaceChildren(
+        stripRow('Front', seg('sides-front', [['role', 'Role'], ['name', 'Name']], st.sidesFront, v => { setS({ sidesFront: v }); buildOpts(); show(); }, 'Front of card')),
+        st.sidesFront === 'role' ? stripRow('Clues', seg('sides-clues', [['off', 'Off'], ['on', 'One at a time']], st.sidesClues ? 'on' : 'off',
+          v => { setS({ sidesClues: v === 'on' }); show(); }, 'Clues')) : '');
+    } else {
+      const sel = h('select', { id: 'sides-cat', 'aria-label': 'Category' }, h('option', { value: '' }, 'All categories'),
+        CAT_KEYS.filter(k => D.facts.some(f => f.cat === k)).map(k => h('option', { value: k, selected: st.sidesCat === k }, CATS[k])));
+      sel.addEventListener('change', () => { setS({ sidesCat: sel.value }); rebuild(); });
+      opts.replaceChildren(stripRow('Seasons', seasonToggles('sides-season', st.sidesSeasons, cur2 => { setS({ sidesSeasons: cur2 }); rebuild(); })), stripRow('Category', sel));
+    }
+  }
+  function ids() {
+    st = S();
+    if (deck === 'people') return D.people.map(p => p.id);
+    return D.facts.filter(f => st.sidesSeasons.indexOf(seasonOf(f.ep)) >= 0 && (!st.sidesCat || f.cat === st.sidesCat)).map(f => f.id);
+  }
+  function paintCount() {
+    const c = L.queueCounts(ids(), P.r, now());
+    count.textContent = fmtInt(c.total) + ' cards. ' + fmtInt(c.due) + ' due, ' + fmtInt(c.unseen) + ' new.' + (seen ? ' ' + seen + ' turned this session.' : '');
+  }
+  function rebuild() { queue = L.buildQueue(ids(), P.r, now(), Math.random); pos = 0; paintCount(); show(); }
+  function show() {
+    flipped = false;
+    clueN = 1;
+    setSeason(null);
+    if (!queue.length) { cur = null; stage.replaceChildren(empty('No cards match.')); return; }
+    if (pos >= queue.length) { queue = L.buildQueue(ids(), P.r, now(), Math.random); pos = 0; }
+    cur = queue[pos];
+    paint();
+  }
+  function faces() {
+    st = S();
+    if (deck === 'people') {
+      const p = D.person[cur];
+      const eps = p.eps.length ? h('p', { class: 'epline' }, p.eps.map(e => [epTag(e), ' '])) : null;
+      const useClues = st.sidesFront === 'role' && st.sidesClues && p.clues.length;
+      if (st.sidesFront === 'name') {
+        return {
+          front: [h('span', { class: 'face-label' }, 'Name'), h('p', { class: 'who' }, p.name)],
+          back: [h('span', { class: 'face-label' }, p.kind === 'mentioned' ? 'Role. Mentioned, never seen.' : 'Role'),
+            h('p', { class: 'script' }, p.role), eps],
+        };
+      }
+      const front = useClues
+        ? [h('span', { class: 'face-label' }, 'Clue ' + clueN + ' of ' + p.clues.length), p.clues.slice(0, clueN).map(c => h('p', { class: 'script', style: null }, c))]
+        : [h('span', { class: 'face-label' }, p.kind === 'mentioned' ? 'Role. Mentioned, never seen.' : 'Role'), h('p', { class: 'script' }, p.role)];
+      return {
+        front,
+        back: [h('span', { class: 'face-label' }, 'Name'), h('p', { class: 'who' }, p.name),
+          p.alt.length ? h('p', { class: 'alts' }, 'Also: ' + p.alt.join(', ')) : null,
+          useClues ? h('p', { class: 'note' }, p.role) : null, eps],
+      };
+    }
+    const f = D.fact[cur];
+    return {
+      front: [h('div', { class: 'script' }, h('div', { class: 'scene-head' }, h('span', { class: 'slug' }, f.scene), h('span', { class: 'folio' }, epShort(f.ep))),
+        h('p', {}, questionText(f, st.reg)))],
+      back: [h('span', { class: 'face-label' }, f.answers.length > 1 ? 'Answers' : 'Answer'),
+        f.answers.map(a => h('p', { class: 'who' }, a.a)), f.note ? h('p', { class: 'note' }, f.note) : null, epline(f.ep)],
+    };
+  }
+  function paint() {
+    const fc = faces();
+    const card = h('div', { class: 'card', id: 'sides-card', role: 'button', tabindex: '0', 'aria-label': flipped ? 'Card, back. Tap to see the front.' : 'Card, front. Tap to turn over.' },
+      flipped ? fc.back : fc.front);
+    let sx = 0, sy = 0, down = false;
+    card.addEventListener('pointerdown', e => { down = true; sx = e.clientX; sy = e.clientY; });
+    card.addEventListener('pointerup', e => {
+      if (!down) return;
+      down = false;
+      const dx = e.clientX - sx, dy = e.clientY - sy;
+      if (flipped && Math.abs(dx) > 60 && Math.abs(dx) > 1.5 * Math.abs(dy)) { grade(dx < 0 ? 'again' : 'good'); return; }
+      if (Math.abs(dx) < 12 && Math.abs(dy) < 12) flip();
+    });
+    card.addEventListener('pointercancel', () => { down = false; });
+    const controls = h('div');
+    if (!flipped) {
+      const turn = h('button', { type: 'button', class: 'btn primary', id: 'sides-flip' }, 'Turn over');
+      turn.addEventListener('click', flip);
+      const row = h('div', { class: 'row' }, turn);
+      const p = deck === 'people' ? D.person[cur] : null;
+      if (p && S().sidesFront === 'role' && S().sidesClues && clueN < p.clues.length) {
+        const more = h('button', { type: 'button', class: 'quiet', id: 'sides-more' }, 'Another clue');
+        more.addEventListener('click', () => { clueN++; paint(); });
+        row.append(more);
+      }
+      row.append(h('span', { class: 'keys' }, 'Space to turn'));
+      controls.append(row);
+    } else {
+      const mk = (how, label, cls) => { const b = h('button', { type: 'button', class: 'btn ' + cls, id: 'sides-' + how }, label); b.addEventListener('click', () => grade(how)); return b; };
+      controls.append(h('div', { class: 'grade3' }, mk('again', 'Again', 'outline'), mk('hard', 'Hard', 'outline'), mk('good', 'Good', 'primary')),
+        h('p', { class: 'hint' }, coarse ? 'Or swipe the card: left for again, right for good.' : 'Left arrow: again. Down: hard. Right: good.'));
+    }
+    stage.replaceChildren(card, controls);
+    if (!coarse && document.activeElement !== card) card.focus({ preventScroll: true });
+  }
+  function flip() {
+    if (!cur) return;
+    flipped = !flipped;
+    if (deck === 'facts') setSeason(flipped ? seasonOf(D.fact[cur].ep) : null);
+    paint();
+  }
+  function grade(how) {
+    if (!cur || !flipped) return;
+    gradeItem(cur, how !== 'again', how === 'hard' ? 'hard' : null);
+    seen++;
+    pos++;
+    if (how === 'again' && queue.length > pos + 4) queue.splice(pos + 4, 0, cur);
+    paintCount();
+    show();
+  }
+  keyHandler = e => {
+    if (!cur) return;
+    const t = e.target && e.target.tagName;
+    if (t === 'INPUT' || t === 'SELECT' || t === 'BUTTON' || t === 'A') return;
+    if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); flip(); return; }
+    if (!flipped) { if (e.key === 'ArrowUp') { e.preventDefault(); flip(); } return; }
+    const map = { ArrowLeft: 'again', 1: 'again', ArrowDown: 'hard', 2: 'hard', ArrowRight: 'good', 3: 'good' };
+    if (map[e.key]) { e.preventDefault(); grade(map[e.key]); }
+  };
+  buildOpts();
+  rebuild();
+}
+
+/* Bad Coverage ------------------------------------------------------------ */
+function badCoverage() {
+  view.append(modeHead('Bad Coverage', 'An episode or a character, explained poorly. Say which.'));
+  if (!D.poorly.length) { view.append(empty('Nothing explained poorly in the data yet.')); return; }
+  const epsP = D.poorly.filter(p => !p.who), whoP = D.poorly.filter(p => p.who);
+  const scopes = [];
+  if (epsP.length) scopes.push(['episodes', 'Episodes']);
+  if (whoP.length) scopes.push(['characters', 'Characters']);
+  if (epsP.length && whoP.length) scopes.push(['both', 'Both']);
+  let scope = scopes.some(s => s[0] === S().bcScope) ? S().bcScope : scopes[scopes.length - 1][0];
+  const f = drillFrame();
+  let d = null;
+  if (scopes.length > 1) view.append(stripRow('Explaining', seg('bc-scope', scopes, scope, v => { scope = v; setS({ bcScope: v }); if (d) d.restart(); }, 'Explaining')));
+  view.append(h('p', { class: 'hint' }, 'One wrong guess allowed. After it you get the plainer wording, and for an episode the season.'), ...f.els);
+  d = drill({ host: f.host, count: f.count, tally: f.tally, noun: 'to place',
+    pool: () => scope === 'episodes' ? epsP : scope === 'characters' ? whoP : D.poorly,
+    run: runPoorly, emptyText: () => 'Nothing here yet.' });
+}
+
+/* Who Said It ------------------------------------------------------------- */
+function whoSaidIt() {
+  view.append(modeHead('Who Said It', 'A line of dialogue with the name blacked out. Type who says it.'));
+  if (!D.quotes.length) { view.append(empty('No quotes in the data yet.')); return; }
+  const f = drillFrame();
+  let d = null;
+  view.append(stripRow('Name the episode', seg('ws-nameep', [['off', 'Off'], ['on', 'On']], S().nameEp ? 'on' : 'off',
+    v => { setS({ nameEp: v === 'on' }); if (d) d.restart(); }, 'Name the episode')), ...f.els);
+  d = drill({ host: f.host, count: f.count, tally: f.tally, noun: 'lines', pool: () => D.quotes,
+    run: (q, ctx) => runQuote(q, ctx, { nameEp: S().nameEp }), emptyText: () => 'No quotes in the data yet.' });
+}
+
+/* Continuity -------------------------------------------------------------- */
+const ORDER_PROMPTS = {
+  episode: 'Five events from one episode. Put them in order, first at the top.',
+  season: 'One event from each of five episodes in a season. Earliest at the top.',
+  series: 'Five events from across the series. Earliest at the top.',
+};
+function continuity() {
+  view.append(modeHead('Continuity', 'Put five events in the order they happen.'));
+  const sc = L.orderScopes(D.beats);
+  const all = [['episode', 'Within an episode'], ['season', 'Within a season'], ['series', 'Across the series']].filter(x => sc[x[0]]);
+  if (!all.length) { view.append(empty('Not enough events in the data yet. This needs five from one episode, or one each from five episodes.')); return; }
+  let scope = all.some(a => a[0] === S().contScope) ? S().contScope : all[0][0];
+  const tally = h('p', { class: 'tally', 'aria-live': 'polite' }), host = h('div');
+  let loop = null, plays = 0, perfect = 0;
+  view.append(stripRow('Scope', seg('cont', all, scope, v => { scope = v; setS({ contScope: v }); if (loop) loop.restart(); }, 'Scope')),
+    h('p', { class: 'hint' }, 'Within an episode is the hardest.'), host, tally);
+  loop = playLoop(host, {
+    next: () => L.pickOrderSet(D.beats, scope, Math.random, 5),
+    run: (set, ctx) => runOrder(set, ctx, { scope, prompt: ORDER_PROMPTS[scope] }),
+    onResult(res, prev) {
+      if (prev) return null;
+      plays++;
+      if (res.right) perfect++;
+      const c = P.r.cont || {};
+      put('cont', { n: (c.n || 0) + 1, p: (c.p || 0) + (res.right ? 1 : 0) });
+      tally.textContent = 'This session: ' + perfect + ' of ' + plays + ' perfect.';
+      return null;
+    },
+    empty(body) { body.append(empty('Not enough events for this scope.')); },
+  });
+}
+
+/* Placement --------------------------------------------------------------- */
+function placement() {
+  view.append(modeHead('Placement', 'A moment from the show. Which episode is it?'));
+  if (!D.beats.length) { view.append(empty('No events in the data yet.')); return; }
+  const ws = [[3, 'Headlines'], [2, 'Plot points'], [1, 'Small moments']].filter(x => D.beats.some(b => b.w === x[0]));
+  let w = ws.some(x => x[0] === S().placeW) ? S().placeW : ws[0][0];
+  const f = drillFrame();
+  let d = null;
+  view.append(stripRow('Depth', seg('place-w', ws, w, v => { w = +v; setS({ placeW: +v }); if (d) d.restart(); }, 'Depth')), ...f.els);
+  d = drill({ host: f.host, count: f.count, tally: f.tally, noun: 'events', pool: () => D.beats.filter(b => b.w === w),
+    run: runBeat, emptyText: () => 'No events at this depth yet.' });
+}
+
+/* Fours ------------------------------------------------------------------- */
+function wallStatus(w) {
+  const r = P.r['W:' + w.id];
+  if (!r) return 'Not tried';
+  return r.ok ? 'Solved' + (r.m != null ? ', ' + r.m + (r.m === 1 ? ' mistake' : ' mistakes') : '') : 'Not solved yet';
+}
+function foursIndex() {
+  if (!D.walls.length) { view.append(modeHead('Fours'), empty('No walls in the data.')); return; }
+  if (D.walls.length === 1) { foursPlay(D.walls[0]); return; }
+  view.append(modeHead('Fours', 'Sixteen tiles, four groups of four. Four mistakes allowed.'));
+  view.append(h('ul', { class: 'lists-index' }, D.walls.map((w, i) =>
+    h('li', {}, h('a', { href: '#' + w.route }, h('span', { class: 't' }, 'Wall ' + (i + 1)), h('span', { class: 'p' }, w.level || 'Four groups of four'), h('span', { class: 'b' }, wallStatus(w)))))));
+}
+function foursPlay(w) {
+  if (D.walls.length > 1) view.append(h('p', { class: 'crumb' }, h('a', { href: '#fours' }, 'All walls')));
+  view.append(modeHead('Fours', 'Find four groups of four. Four mistakes allowed.'));
+  let tiles = L.shuffle(w.groups.flatMap((g, gi) => g.items.map(t => ({ t, g: gi }))));
+  const sel = new Set(), solved = [], tried = new Set();
+  let mistakes = 0, over = false;
+  const board = h('div', { class: 'tiles', role: 'group', 'aria-label': 'Tiles' });
+  const status = h('p', { class: 'status' });
+  const hint = h('p', { class: 'hint', 'aria-live': 'polite' });
+  const submit = h('button', { type: 'button', class: 'btn primary', id: 'fours-submit', disabled: true }, 'Submit');
+  const shuffleB = h('button', { type: 'button', class: 'quiet', id: 'fours-shuffle' }, 'Shuffle');
+  const clear = h('button', { type: 'button', class: 'quiet', id: 'fours-clear' }, 'Deselect');
+  const controls = h('div', { class: 'row' }, submit, shuffleB, clear);
+  const after = h('div', { class: 'after' });
+  view.append(board, status, hint, controls, after);
+  function paint() {
+    const bands = solved.map(gi => h('div', { class: 'band' }, h('b', {}, w.groups[gi].label), h('span', {}, w.groups[gi].items.join(', '))));
+    const missed = over ? w.groups.map((g, gi) => gi).filter(gi => solved.indexOf(gi) < 0)
+      .map(gi => h('div', { class: 'band missed' }, h('b', {}, w.groups[gi].label), h('span', {}, w.groups[gi].items.join(', ')))) : [];
+    const left = over ? [] : tiles.filter(x => solved.indexOf(x.g) < 0).map(x => {
+      const i = tiles.indexOf(x);
+      const b = h('button', { type: 'button', class: 'tile', id: 'tile-' + i, 'aria-pressed': String(sel.has(i)) }, x.t);
+      b.addEventListener('click', () => {
+        if (sel.has(i)) sel.delete(i); else if (sel.size < 4) sel.add(i);
+        hint.textContent = '';
+        paint();
+        const again = document.getElementById('tile-' + i);
+        if (again && !coarse) again.focus();
+      });
+      return b;
+    });
+    board.replaceChildren(...bands, ...missed, ...left);
+    status.textContent = over ? '' : (4 - mistakes) + (4 - mistakes === 1 ? ' mistake left.' : ' mistakes left.');
+    submit.disabled = sel.size !== 4;
+    clear.disabled = !sel.size;
+  }
+  submit.addEventListener('click', () => {
+    if (sel.size !== 4 || over) return;
+    const picked = [...sel].map(i => tiles[i]);
+    const key = picked.map(x => x.t).sort().join('|');
+    if (tried.has(key)) { hint.textContent = 'Already tried.'; return; }
+    tried.add(key);
+    const counts = {};
+    picked.forEach(x => { counts[x.g] = (counts[x.g] || 0) + 1; });
+    const best = Math.max.apply(null, Object.values(counts));
+    if (best === 4) {
+      solved.push(picked[0].g);
+      sel.clear();
+      hint.textContent = '';
+      if (solved.length === 4) return end(true);
+    } else {
+      mistakes++;
+      hint.textContent = best === 3 ? 'One away.' : 'No.';
+      if (mistakes >= 4) return end(false);
+    }
+    paint();
+  });
+  shuffleB.addEventListener('click', () => { const idx = [...sel].map(i => tiles[i]); tiles = L.shuffle(tiles); sel.clear(); idx.forEach(x => sel.add(tiles.indexOf(x))); paint(); });
+  clear.addEventListener('click', () => { sel.clear(); paint(); });
+  function end(ok) {
+    over = true;
+    sel.clear();
+    controls.remove();
+    const old = P.r['W:' + w.id];
+    const rec = { ok: ok || !!(old && old.ok), m: ok ? Math.min(mistakes, old && old.ok && old.m != null ? old.m : 9) : (old && old.m != null ? old.m : null) };
+    put('W:' + w.id, rec);
+    paint();
+    hint.textContent = '';
+    after.append(h('p', { class: 'typed' }, h('span', { class: 'vword' }, ok ? 'Solved with ' + mistakes + (mistakes === 1 ? ' mistake.' : ' mistakes.') : 'Out of mistakes.')),
+      w.note ? h('p', { class: 'note' }, w.note) : '');
+    const again = h('button', { type: 'button', class: 'btn primary', id: 'fours-again' }, 'Play again');
+    again.addEventListener('click', route);
+    view.append(h('div', { class: 'dock' }, again, D.walls.length > 1 ? h('a', { href: '#fours', class: 'quiet' }, 'All walls') : null));
+  }
+  paint();
+}
+
+/* Boar on the Floor: the gauntlet ----------------------------------------- */
+const RUN_WEIGHTS = { fact: 50, quote: 10, poorly: 8, beat: 12, person: 8, list: 5, order: 7 };
+function gauntlet() {
+  view.append(modeHead('Boar on the Floor', 'Everything, mixed. Three misses and the run is over.'));
+  const status = h('p', { class: 'status', 'aria-live': 'polite' });
+  const host = h('div');
+  let run = 0, misses = 0, used = new Set();
+  const strip = settingsStrip(() => start(), { note: 'Seasons apply to every question. Depth and categories apply to facts. Changing anything starts a new run.' });
+  view.append(strip.el, status, host);
+  const best = () => (P.r.run && P.r.run.best) || 0;
+  const paint = () => { status.replaceChildren(h('span', {}, 'Run ', h('b', {}, String(run))), h('span', {}, 'Misses ' + misses + ' of 3'), h('span', {}, 'Best ' + best())); };
+  function pools() {
+    const s = S();
+    const inS = id => s.seasons.indexOf(seasonOf(id)) >= 0;
+    const beats = D.beats.filter(b => inS(b.ep));
+    return {
+      fact: factPool(s),
+      quote: D.quotes.filter(q => inS(q.ep)),
+      poorly: D.poorly.filter(p => p.who || inS(p.ep)),
+      beat: beats.filter(b => b.w >= 2),
+      person: D.people.filter(p => (p.role || p.clues.length) && (!p.eps.length || p.eps.some(inS))),
+      list: D.lists.filter(l => l.items.length >= 3 && (!l.ep || inS(l.ep))),
+      order: L.orderScopes(beats, 3).series ? beats : [],
+    };
+  }
+  function pick() {
+    const p = pools();
+    const kinds = Object.keys(RUN_WEIGHTS).filter(k => p[k].length);
+    if (!kinds.length) return null;
+    const total = kinds.reduce((a, k) => a + RUN_WEIGHTS[k], 0);
+    for (let n = 0; n < 40; n++) {
+      let r = Math.random() * total, kind = kinds[0];
+      for (const k of kinds) { r -= RUN_WEIGHTS[k]; if (r < 0) { kind = k; break; } }
+      if (kind === 'order') { const set = L.pickOrderSet(p.order, 'series', Math.random, 3); if (set) return { kind, set }; continue; }
+      const pool = p[kind].filter(x => !used.has(x.id));
+      if (!pool.length) continue;
+      const item = pool[Math.floor(Math.random() * pool.length)];
+      used.add(item.id);
+      return { kind, item };
+    }
+    return null;
+  }
+  function runOne(x, ctx) {
+    const s = S();
+    switch (x.kind) {
+      case 'fact': return runFact(x.item, ctx, { reg: s.reg, nameEp: s.nameEp });
+      case 'quote': return runQuote(x.item, ctx, { nameEp: s.nameEp });
+      case 'poorly': return runPoorly(x.item, ctx);
+      case 'beat': return runBeat(x.item, ctx);
+      case 'person': return runPerson(x.item, ctx, { reg: s.reg });
+      case 'list': return runListBit(x.item, ctx, { reg: s.reg });
+      case 'order': return runOrder(x.set, ctx, { scope: 'series', prompt: 'Three events. Earliest at the top.' });
+    }
+  }
+  function endRun() {
+    const prevBest = best();
+    const isBest = run > prevBest;
+    if (isBest) put('run', { best: run });
+    setSeason(null);
+    const line = isBest && prevBest > 0 ? 'A new best. Nobody will mention it.'
+      : run === 0 ? 'You are not a serious person.'
+      : run < 5 ? 'Back on the floor.'
+      : run < 15 ? 'Fine. Not good. Fine.'
+      : 'Respectable. Do not expect a toast.';
+    paint();
+    const again = h('button', { type: 'button', class: 'btn primary', id: 'run-again' }, 'Go again');
+    again.addEventListener('click', start);
+    host.replaceChildren(h('p', { class: 'end-line' }, line),
+      h('p', { class: 'note' }, 'The run ended at ' + run + '. Best ' + best() + '.'),
+      h('div', { class: 'dock' }, again));
+    const at = performance.now();
+    keyHandler = e => { if (e.key === 'Enter' && !e.repeat && performance.now() - at > 300 && !/^(BUTTON|A|INPUT)$/.test(e.target.tagName)) { e.preventDefault(); start(); } };
+  }
+  function start() {
+    run = 0; misses = 0; used = new Set();
+    host.replaceChildren();
+    paint();
+    playLoop(host, {
+      next: pick,
+      run: runOne,
+      onResult(res, prev) {
+        if (prev) { if (prev.right) run--; else misses--; }
+        if (res.right) run++; else misses++;
+        paint();
+        const label = misses >= 3 ? 'End of run' : 'Next';
+        const nx = document.getElementById('next');
+        if (nx && prev) nx.textContent = label;
+        return label;
+      },
+      beforeNext() { if (misses >= 3) { endRun(); return false; } return true; },
+      empty(body) { body.append(empty(run || misses ? 'Nothing left to ask with these settings.' : 'Nothing matches these settings. Widen them.')); },
+    });
+  }
+  start();
+}
+
+/* ==========================================================================
+   13. SERIES BIBLE, SEARCH, PROGRESS
+   ========================================================================== */
+function factRow(f, reg, open, withEp) {
+  const bars = f.answers.map(() => h('span', { class: 'redact', role: 'img', 'aria-label': 'Hidden answer' }));
+  const note = h('p', { class: 'note', hidden: true }, f.note);
+  const btn = h('button', { type: 'button', class: 'reveal', 'aria-expanded': 'false', title: 'Show the answer' }, bars);
+  let shown = false;
+  const showIt = () => {
+    if (shown) return;
+    shown = true;
+    f.answers.forEach((p, i) => openBar(bars[i], p.a + (i < f.answers.length - 1 ? ',' : '')));
+    btn.setAttribute('aria-expanded', 'true');
+    if (f.note) note.hidden = false;
+  };
+  btn.addEventListener('click', showIt);
+  if (open) showIt();
+  const r = P.r[f.id];
+  return h('li', {},
+    h('div', { class: 'scene-head' }, h('span', { class: 'slug' }, f.scene), withEp ? epTag(f.ep, true) : null),
+    h('p', { class: 'q' }, questionText(f, reg)), btn, note,
+    h('p', { class: 'meta' }, [CATS[f.cat] || f.cat, 'depth ' + f.niche, r ? 'seen ' + r.n + ', right ' + r.r : 'not seen yet'].join(' \u00b7 ')));
+}
+function dialogueBlock(q) {
+  return h('div', { class: 'dialogue script' }, h('p', { class: 'cue' }, q.by), q.to ? h('p', { class: 'paren' }, '(to ' + q.to + ')') : null, h('p', {}, q.q));
+}
+const epRight = id => D.byEp[id].facts.filter(f => P.r[f.id] && P.r[f.id].r > 0).length;
+
+let HAY = null;
+function buildHay() {
+  HAY = [];
+  const add = (kind, rec, parts) => HAY.push({ kind, rec, hay: ' ' + L.norm(parts.filter(Boolean).join(' ')) + ' ' });
+  D.eps.forEach(e => add('ep', e, [e.title]));
+  D.people.forEach(p => add('person', p, [p.name].concat(p.alt, [p.role], p.clues)));
+  D.facts.forEach(f => add('fact', f, [f.plain, f.oblique, f.cryptic, f.scene, f.note].concat(...f.answers.map(a => [a.a].concat(a.alt)))));
+  D.lists.forEach(l => add('list', l, [l.title, l.prompt, l.oblique].concat(l.items.map(i => i.a))));
+  D.quotes.forEach(q => add('quote', q, [q.q, q.by, q.to, q.ctx]));
+  D.beats.forEach(b => add('beat', b, [b.t]));
+  D.poorly.forEach(p => add('poorly', p, [p.text, p.why, p.who && p.who.a]));
+}
+const KIND_NAMES = { ep: 'Episodes', person: 'People', fact: 'Facts', list: 'Lists', quote: 'Lines', beat: 'Events', poorly: 'Explained poorly' };
+function renderResults(q, box) {
+  const toks = L.norm(q).split(' ').filter(Boolean);
+  box.replaceChildren();
+  if (!toks.length) return;
+  if (!HAY) buildHay();
+  const hits = HAY.filter(x => toks.every(t => x.hay.indexOf(t) >= 0));
+  if (!hits.length) { box.append(h('p', { class: 'hint' }, 'Nothing matches.')); return; }
+  box.append(h('p', { class: 'hint' }, hits.length + (hits.length === 1 ? ' match.' : ' matches.')));
+  for (const kind of Object.keys(KIND_NAMES)) {
+    const ks = hits.filter(x => x.kind === kind);
+    if (!ks.length) continue;
+    const shown = ks.slice(0, 30);
+    const ul = h(kind === 'fact' ? 'ol' : 'ul', { class: kind === 'fact' ? 'facts' : '' });
+    for (const { rec } of shown) {
+      if (kind === 'fact') { ul.append(factRow(rec, 'plain', false, true)); continue; }
+      let li;
+      if (kind === 'ep') li = h('li', {}, h('a', { href: '#bible-' + rec.id }, epLong(rec.id)));
+      else if (kind === 'person') li = h('li', {}, h('b', { class: 'slug' }, rec.name), ' ', h('span', { class: 'meta' }, rec.role), ' ', rec.eps.slice(0, 6).map(e => [epTag(e, true), ' ']));
+      else if (kind === 'list') li = h('li', {}, h('a', { href: '#' + rec.route }, rec.title), ' ', rec.ep ? epTag(rec.ep, true) : null, h('p', { class: 'meta' }, rec.prompt));
+      else if (kind === 'quote') li = h('li', {}, dialogueBlock(rec), epTag(rec.ep, true));
+      else if (kind === 'beat') li = h('li', {}, h('p', { class: 't' }, rec.t), epTag(rec.ep, true));
+      else li = h('li', {}, h('p', { class: 't' }, rec.text), rec.who ? h('p', { class: 'meta' }, 'A character: ' + rec.who.a) : epTag(rec.ep, true));
+      ul.append(li);
+    }
+    box.append(h('h3', {}, KIND_NAMES[kind]), ul);
+    if (ks.length > shown.length) box.append(h('p', { class: 'hint' }, 'And ' + (ks.length - shown.length) + ' more. Add a word to narrow it.'));
+  }
+}
+
+function bible() {
+  view.append(modeHead('Series Bible', 'Every episode and every fact. Answers stay hidden until you tap them.'));
+  const input = textInput('bible-search', 'Search everything', 'Search names, lines, places');
+  input.setAttribute('enterkeyhint', 'search');
+  const results = h('div', { class: 'results', 'aria-live': 'polite' });
+  const index = h('div');
+  view.append(h('div', { class: 'search' }, input), results, index);
+  for (let s = 1; s <= 4; s++) {
+    index.append(h('h2', { class: 'season-h', 'data-s': s }, h('span', { class: 'swatch', 'aria-hidden': 'true' }), 'Season ' + s));
+    index.append(h('ul', { class: 'eplist' }, D.seasons[s - 1].map(e => {
+      const n = D.byEp[e.id].facts.length;
+      return h('li', {}, h('a', { href: '#bible-' + e.id }, h('span', { class: 'n' }, String(e.e)), h('span', {}, e.title || 'Episode ' + e.e),
+        h('span', { class: 'c' }, n ? n + ' facts, ' + pct(epRight(e.id), n) : '')));
+    })));
+  }
+  index.append(h('p', { class: 'foot' }, h('a', { href: '#progress' }, 'Progress and reset')));
+  let timer = 0;
+  input.addEventListener('input', () => {
+    clearTimeout(timer);
+    timer = setTimeout(() => { const q = input.value.trim(); index.hidden = q.length >= 2; renderResults(q.length >= 2 ? q : '', results); }, 160);
+  });
+}
+
+function bibleEp(id) {
+  const e = D.ep[id], b = D.byEp[id];
+  setSeason(e.s);
+  view.append(h('p', { class: 'crumb' }, h('a', { href: '#bible' }, 'Series Bible')));
+  view.append(h('div', { class: 'scene-head script' }, h('span', { class: 'slug' }, 'Season ' + e.s + ', episode ' + e.e), h('span', { class: 'folio' }, epShort(id))));
+  view.append(modeHead(e.title || 'Episode ' + e.e, b.facts.length ? b.facts.length + ' facts. ' + epRight(id) + ' answered right at least once.' : 'No facts for this episode yet.'));
+  let reg = 'plain', open = false;
+  const factsBox = h('ol', { class: 'facts' });
+  const paintFacts = () => factsBox.replaceChildren(...b.facts.map(f => factRow(f, reg, open, false)));
+  const sec = (title, ...kids) => h('section', { class: 'sec' }, h('h2', {}, title), ...kids);
+  if (b.beats.length) view.append(sec('What happens',
+    h('ol', { class: 'beats' }, b.beats.map((x, i) => h('li', { class: 'w' + x.w }, h('span', { class: 'n' }, String(i + 1)), h('span', {}, x.t)))),
+    h('p', { class: 'meta' }, 'Bold: headline. Grey: a small moment.')));
+  if (b.people.length) view.append(sec('People',
+    h('ul', { class: 'ppl' }, b.people.map(p => h('li', {}, h('b', {}, p.name), ' ', h('span', {}, (p.kind === 'mentioned' ? 'Mentioned. ' : '') + p.role))))));
+  if (b.lists.length) view.append(sec('Lists', h('ul', { class: 'lists-index' }, b.lists.map(listItem))));
+  if (b.quotes.length) view.append(sec('Lines', h('ul', { class: 'quotes' }, b.quotes.map(q => h('li', {}, q.ctx ? h('p', { class: 'meta' }, q.ctx) : null, dialogueBlock(q))))));
+  if (b.poorly.length) view.append(sec('Explained poorly', h('ul', { class: 'quotes' }, b.poorly.map(p => h('li', {}, h('p', { class: 'script' }, p.text), p.why ? h('p', { class: 'meta' }, p.why) : null)))));
+  if (b.facts.length) {
+    paintFacts();
+    view.append(sec('Facts',
+      stripRow('Register', seg('bible-reg', [['plain', 'Plain'], ['oblique', 'Oblique'], ['cryptic', 'Cryptic']], reg, v => { reg = v; paintFacts(); }, 'Register')),
+      stripRow('Answers', seg('bible-showall', [['hidden', 'Tap to show'], ['all', 'Show all']], 'hidden', v => { open = v === 'all'; paintFacts(); }, 'Answers')),
+      factsBox));
+  }
+  const i = D.eps.indexOf(e);
+  const prev = D.eps[i - 1], next = D.eps[i + 1];
+  view.append(h('nav', { class: 'pager' },
+    prev ? h('a', { href: '#bible-' + prev.id }, '\u2190 ' + epShort(prev.id) + (prev.title ? ' ' + prev.title : '')) : h('span'),
+    next ? h('a', { href: '#bible-' + next.id }, epShort(next.id) + (next.title ? ' ' + next.title : '') + ' \u2192') : h('span')));
+}
+
+function progress() {
+  view.append(modeHead('Progress', 'What you have answered, by season.'));
+  const t = now();
+  const all = [].concat(D.facts, D.people, D.quotes, D.beats, D.poorly);
+  let seen = 0, n = 0, r = 0, due = 0;
+  for (const x of all) { const rec = P.r[x.id]; if (rec && rec.n) { seen++; n += rec.n; r += rec.r; if (L.isDue(rec, t)) due++; } }
+  view.append(h('ul', { class: 'stats' },
+    h('li', {}, fmtInt(seen) + ' of ' + fmtInt(all.length) + ' items seen. ' + fmtInt(due) + ' due now.'),
+    h('li', {}, n ? pct(r, n) + ' of ' + fmtInt(n) + ' answers right.' : 'No answers yet.')));
+  view.append(h('h2', {}, 'By season'));
+  const rows = [];
+  for (let s = 1; s <= 4; s++) {
+    const fs = D.facts.filter(f => seasonOf(f.ep) === s);
+    let fSeen = 0, fn = 0, fr = 0, pe = 0, px = 0, pn = 0;
+    for (const f of fs) { const rec = P.r[f.id]; if (rec && rec.n) { fSeen++; fn += rec.n; fr += rec.r; } }
+    for (const x of [].concat(D.facts, D.quotes, D.beats, D.poorly)) {
+      if (!x.ep || seasonOf(x.ep) !== s) continue;
+      const rec = P.r[x.id];
+      if (rec && rec.pe) { pe += rec.pe; px += rec.px || 0; pn += rec.pn || 0; }
+    }
+    rows.push(h('li', { 'data-s': s }, h('span', { class: 'swatch', 'aria-hidden': 'true' }), h('b', {}, 'Season ' + s + '. '),
+      fs.length ? fSeen + ' of ' + fs.length + ' facts seen' + (fn ? ', ' + pct(fr, fn) + ' right' : '') + '.' : 'No facts yet.',
+      pe ? ' Placed ' + pe + ': ' + px + ' exact, ' + pn + ' right season only, ' + (pe - px - pn) + ' wrong season.' : ''));
+  }
+  view.append(h('ul', { class: 'stats' }, rows));
+  const cont = P.r.cont;
+  const walls = D.walls.filter(w => P.r['W:' + w.id] && P.r['W:' + w.id].ok).length;
+  view.append(h('h2', {}, 'Elsewhere'), h('ul', { class: 'stats' },
+    D.lists.length ? h('li', {}, perfectLists() + ' of ' + D.lists.length + ' lists perfected.') : null,
+    h('li', {}, 'Best run on the floor: ' + ((P.r.run && P.r.run.best) || 0) + '.'),
+    cont ? h('li', {}, 'Continuity: ' + (cont.p || 0) + ' of ' + (cont.n || 0) + ' orders perfect.') : null,
+    D.walls.length ? h('li', {}, walls + ' of ' + D.walls.length + ' walls solved.') : null));
+  view.append(h('h2', {}, 'Sync'), h('p', { class: 'note', 'data-sync': '' }, SYNC_TEXT[Sync.state]));
+  view.append(h('h2', {}, 'Appearance'), seg('theme', [['auto', 'Match device'], ['light', 'Light'], ['dark', 'Dark']], getTheme(), v => setTheme(v), 'Theme'));
+  view.append(h('h2', {}, 'Reset'));
+  const resetBox = h('div');
+  const ask = h('button', { type: 'button', class: 'quiet', id: 'reset-ask' }, 'Reset progress');
+  resetBox.append(ask);
+  ask.addEventListener('click', () => {
+    const yes = h('button', { type: 'button', class: 'btn primary', id: 'reset-confirm' }, 'Reset everything');
+    const no = h('button', { type: 'button', class: 'quiet', id: 'reset-cancel' }, 'Keep it');
+    resetBox.replaceChildren(h('div', { class: 'confirm' },
+      h('p', {}, 'This clears every answer, list time, wall and best run, here and on your other devices. Settings stay. It cannot be undone.'),
+      h('div', { class: 'row' }, yes, no)));
+    no.addEventListener('click', () => resetBox.replaceChildren(ask));
+    yes.addEventListener('click', () => { resetProgress(); route(); });
+    if (!coarse) no.focus();
+  });
+  view.append(resetBox);
+}
+
+/* ==========================================================================
+   14. HOME: a contents page
+   ========================================================================== */
+function home() {
+  const t = now();
+  const withFacts = D.eps.filter(e => D.byEp[e.id].facts.length).length;
+  view.append(h('h1', {}, 'Boar on the Floor'),
+    h('p', { class: 'sub' }, 'A Succession trivia trainer. ' + (D.facts.length ? fmtInt(D.facts.length) + ' facts from ' + (withFacts === 1 ? 'one episode' : withFacts + ' episodes') + '.' : 'No facts loaded yet.')));
+  view.append(h('h2', {}, 'What you know'),
+    episodeGrid({ mode: 'map', mastery: id => ({ total: D.byEp[id].facts.length, right: epRight(id) }) }).el,
+    h('p', { class: 'legend' }, 'Shading is the share of each episode\u2019s facts you have answered right at least once. Tap an episode for its page. Season colours follow script revision paper: white, blue, pink, yellow.'));
+  const c = ids => L.queueCounts(ids, P.r, t);
+  const ids = a => a.map(x => x.id);
+  const dueText = k => k.due ? fmtInt(k.due) + ' due' : k.unseen ? fmtInt(k.unseen) + ' new' : 'Nothing due';
+  const cr = c(ids(factPool()));
+  const sd = c(ids(D.people).concat(ids(D.facts)));
+  const bc = c(ids(D.poorly)), ws = c(ids(D.quotes)), pl = c(ids(D.beats));
+  const cont = P.r.cont, best = (P.r.run && P.r.run.best) || 0;
+  const scopes = L.orderScopes(D.beats);
+  const modes = [
+    ['cold-read', 'Cold Read', 'One question at a time, typed answers.', D.facts.length, dueText(cr)],
+    ['roll-call', 'Roll Call', 'Name everything on a list, against the clock.', D.lists.length, perfectLists() + ' of ' + D.lists.length + ' perfected'],
+    ['sides', 'Sides', 'Flashcards for people and facts.', D.people.length + D.facts.length, dueText(sd)],
+    ['bad-coverage', 'Bad Coverage', 'Episodes and characters, explained poorly.', D.poorly.length, bc.right + ' of ' + bc.total],
+    ['who-said-it', 'Who Said It', 'A line of dialogue. Name the speaker.', D.quotes.length, ws.right + ' of ' + ws.total],
+    ['continuity', 'Continuity', 'Put five events in order.', scopes.episode || scopes.season || scopes.series, cont && cont.n ? (cont.p || 0) + ' of ' + cont.n + ' perfect' : 'Not played yet'],
+    ['placement', 'Placement', 'A moment from the show. Which episode?', D.beats.length, pl.right + ' of ' + pl.total + ' placed'],
+    D.walls.length ? ['fours', 'Fours', 'Sixteen tiles, four groups of four.', 1, D.walls.filter(w => P.r['W:' + w.id] && P.r['W:' + w.id].ok).length + ' of ' + D.walls.length + ' solved'] : null,
+    ['boar-on-the-floor', 'Boar on the Floor', 'Everything mixed. Three misses and you are out.', 1, best ? 'Best run ' + best : 'No runs yet'],
+    ['bible', 'Series Bible', 'Every episode, every fact. Search it.', 1, D.eps.length + ' episodes'],
+  ].filter(Boolean);
+  view.append(h('h2', {}, 'Contents'), h('ul', { class: 'contents' }, modes.map(([r, name, desc, has, stat]) =>
+    h('li', {}, h('a', { href: '#' + r, class: has ? null : 'off' }, h('span', { class: 'name' }, name), h('span', { class: 'desc' }, desc),
+      h('span', { class: 'stat' }, has ? stat : 'No data yet'))))));
+  view.append(h('p', { class: 'foot' }, h('a', { href: '#progress' }, 'Progress'), h('span', { 'data-sync': '' }, SYNC_TEXT[Sync.state])));
+}
+
+/* ==========================================================================
+   15. ROUTER AND BOOT. Plain #names only.
+   ========================================================================== */
+const ROUTES = { 'cold-read': coldRead, 'roll-call': rollCallIndex, sides, 'bad-coverage': badCoverage, 'who-said-it': whoSaidIt,
+  continuity, placement, fours: foursIndex, 'boar-on-the-floor': gauntlet, bible, progress };
+
+function route() {
+  if (!READY) return;
+  for (const f of cleanups.splice(0)) { try { f(); } catch (e) {} }
+  keyHandler = null;
+  setSeason(null);
+  const name = location.hash.replace(/^#/, '');
+  view.replaceChildren();
+  view.classList.toggle('home', !name);
+  const top = document.querySelector('.top');
+  top.classList.toggle('bare', !name);
+  document.getElementById('home-link').hidden = !name;
+  window.scrollTo(0, 0);
+  let m;
+  if (!name) home();
+  else if (Object.prototype.hasOwnProperty.call(ROUTES, name)) ROUTES[name]();
+  else if ((m = /^list-(.+)$/.exec(name)) && D.listRoute[m[1]]) rollCallList(D.listRoute[m[1]]);
+  else if ((m = /^bible-(.+)$/.exec(name)) && D.ep[m[1]]) bibleEp(m[1]);
+  else if ((m = /^fours-(.+)$/.exec(name)) && D.wallRoute[m[1]]) foursPlay(D.wallRoute[m[1]]);
+  else view.append(modeHead('Not in the script'), h('p', { class: 'note' }, h('a', { href: '#' }, 'Back to the contents')));
+}
+
+async function loadData() {
+  view.replaceChildren(h('p', { class: 'loading' }, 'Loading the script.'));
+  try {
+    const res = await fetch('data.json');
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    const rows = await res.json();
+    if (!Array.isArray(rows)) throw new Error('not a list');
+    indexData(rows);
+    READY = true;
+    route();
+  } catch (e) {
+    const retry = h('button', { type: 'button', class: 'btn primary', id: 'retry' }, 'Try again');
+    retry.addEventListener('click', loadData);
+    view.replaceChildren(modeHead('The script did not load', 'data.json could not be read (' + (e && e.message || 'unknown error') + ').'), retry);
+  }
+}
+
+applyTheme();
+loadLocal();
+window.addEventListener('hashchange', route);
+window.addEventListener('pagehide', saveLocalNow);
+startSync();
+loadData();
+</script>

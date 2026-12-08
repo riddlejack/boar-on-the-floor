@@ -1,0 +1,1656 @@
+{
+ "ep": "s03e08",
+ "title": "Chiantishire",
+ "body": {
+  "start": 1,
+  "end": 2145
+ },
+ "facts": [
+  {
+   "id": "s03e08-f01",
+   "scene": "Cold open: the GoJo briefing",
+   "cat": "number",
+   "niche": 5,
+   "plain": "Breaking the news of the GoJo talks to Stewy and Sandi, someone on the company side says the business has had its throat slit on advertising for how many years?",
+   "oblique": "Briefing the two dissident directors on a plan to buy a Swedish streamer, someone on the company side says the business has had its throat slit on advertising for how many years?",
+   "cryptic": "In the episode after \"Too Much Birthday\", two dissident directors are told the company has been bleeding out on advertising revenue. For how many years, by its own account?",
+   "answers": [
+    {
+     "a": "20 years",
+     "alt": [
+      "20",
+      "twenty",
+      "twenty years"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The same speaker adds that \"another five of cord-cutting\" and they'll be \"dead on the fucking carpet\", and calls GoJo \"a transformative deal\".",
+   "ev": "we've had our throats slit on ads for 20 years"
+  },
+  {
+   "id": "s03e08-f02",
+   "scene": "Cold open: the GoJo briefing",
+   "cat": "line",
+   "niche": 5,
+   "plain": "Explaining why Stewy and Sandi weren't told about the GoJo talks sooner, the company side says it didn't want to bother them until the deal had some what?",
+   "oblique": "Explaining why the dissident directors weren't told about the streamer talks sooner, the company side says it didn't want to bother them until the deal had some what?",
+   "cryptic": "Two dissident directors learn late of an acquisition plan and are told the deal wasn't yet worth mentioning because it lacked a certain dietary ingredient. Which one?",
+   "answers": [
+    {
+     "a": "Protein",
+     "alt": [
+      "some protein"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Stewy hears \"not that advanced\" and translates it as \"pretty fucking advanced\", then explains that hitting someone on the head while shouting \"I'm not ambushing you\" is still an ambush.",
+   "ev": "until we have some protein"
+  },
+  {
+   "id": "s03e08-f03",
+   "scene": "Cold open: the GoJo briefing",
+   "cat": "line",
+   "niche": 4,
+   "plain": "As the board heads in to discuss GoJo, one of the dissidents asks how everyone will feel if Matsson starts micro-dosing and tweeting about what again?",
+   "oblique": "As the board heads in to discuss the Swedish streamer, one of the dissidents asks how everyone will feel if its founder starts micro-dosing and tweeting about what again?",
+   "cryptic": "Before a board meeting, a dissident director warns that the founder of the acquisition target may start micro-dosing and tweeting again. About what?",
+   "answers": [
+    {
+     "a": "Angels",
+     "alt": [
+      "angel"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The defence is \"Matsson's a visionary\"; the reply is \"'Cause he's trippin' balls.\" The tweets that follow this weekend are about Macao instead.",
+   "ev": "tweeting about angels again"
+  },
+  {
+   "id": "s03e08-f04",
+   "scene": "Board meeting by phone",
+   "cat": "place",
+   "niche": 4,
+   "plain": "With Kendall listening in on the board meeting, someone in the room says it feels like taking a shit in which museum?",
+   "oblique": "With the estranged second son listening in on the board call, someone in the room says it feels like taking a shit in which New York museum?",
+   "cryptic": "When an estranged son dials into a board meeting he is barred from part of, one attendee says it feels like defecating in which museum?",
+   "answers": [
+    {
+     "a": "The Guggenheim",
+     "alt": [
+      "Guggenheim",
+      "Guggenheim Museum",
+      "the Guggenheim Museum"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The line ends with a \"y'all\" and is followed by a request to note in the minutes that he's watching. The captions do not label the speaker.",
+   "ev": "taking a shit in the Guggenheim"
+  },
+  {
+   "id": "s03e08-f05",
+   "scene": "The siblings arrive in Italy",
+   "cat": "org",
+   "niche": 4,
+   "plain": "Shiv mocks Roman for arriving at their mother's wedding without a date. Nobody on which app wanted to come to Italy with him?",
+   "oblique": "The only Roy daughter mocks her brother for arriving dateless in Tuscany. Nobody on which app wanted to come with him?",
+   "cryptic": "Arriving dateless at his mother's wedding, the youngest son is asked whether nobody on which members-only app would come along?",
+   "answers": [
+    {
+     "a": "Raya"
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman had opened with \"Didn't you used to be Siobhan Roy?\" and a jab about \"sock puppet girl-boss presidents\".",
+   "ev": "Did no one on Raya"
+  },
+  {
+   "id": "s03e08-f06",
+   "scene": "The siblings arrive in Italy",
+   "cat": "insult",
+   "niche": 3,
+   "plain": "Announcing that he has had his mother's fiancé \"rat-fucked\", what does Roman turn Peter's surname into?",
+   "oblique": "Announcing that he has had his future stepfather investigated, what does Roman turn the man's surname into?",
+   "cryptic": "The youngest son tells his sister he's had their mother's fiancé dug into, and mangles the man's surname into a vegetable. Which?",
+   "answers": [
+    {
+     "a": "Onions",
+     "alt": [
+      "Peter Onions",
+      "Onion"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Shiv calls the dossier \"a lovely wedding present\". Roman's verdict: a \"slime badger\" with three bankruptcies, two marriages, four children and five shell companies.",
+   "ev": "I had, uh, Peter Onions rat-fucked"
+  },
+  {
+   "id": "s03e08-f07",
+   "scene": "The siblings arrive in Italy",
+   "cat": "food",
+   "niche": 4,
+   "plain": "According to Roman's research on Peter's nursing homes, what is tipped down residents' gullets while they're told they've had a four-course dinner?",
+   "oblique": "According to the dossier on the groom's care-home business, what is tipped down residents' gullets while they're told they've had a four-course dinner?",
+   "cryptic": "A background check on a groom says his care homes serve the residents one thing and tell them it was four courses. What is it?",
+   "answers": [
+    {
+     "a": "Applesauce",
+     "alt": [
+      "apple sauce"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Shiv's response to the whole dossier is \"All the hits.\"",
+   "ev": "tipping applesauce down their gullets"
+  },
+  {
+   "id": "s03e08-f08",
+   "scene": "The siblings arrive in Italy",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Roman thinks his mother is rushing into marriage: it's only five months since which man was supposed to move in with her?",
+   "oblique": "Arguing that the bride is rushing, her youngest son says it's only five months since another man was supposed to move in with her. Name him.",
+   "cryptic": "Questioning his mother's haste to remarry, the youngest son notes that only five months earlier a different man was due to move in. Name him.",
+   "answers": [
+    {
+     "a": "Rory"
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman wants the two of them to talk to Caroline together, or at least check she's getting a prenup, given \"the holding company and everything\".",
+   "ev": "since Rory was supposed to move in"
+  },
+  {
+   "id": "s03e08-f09",
+   "scene": "The siblings arrive in Italy",
+   "cat": "object",
+   "niche": 5,
+   "plain": "When Shiv shrugs off the prenup worry, Roman sarcastically agrees they should just let Peter kill their mother for what?",
+   "oblique": "When his sister shrugs off the prenup worry, Roman sarcastically agrees they should just let the groom kill the bride for what?",
+   "cryptic": "The youngest son sarcastically suggests letting his mother's fiancé murder her for something she owns and screw them out of the firm. Murder her for what?",
+   "answers": [
+    {
+     "a": "Her emeralds",
+     "alt": [
+      "emeralds",
+      "emerald"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Shiv has just decided Caroline is \"in sexual thrall\" to Peter and his \"sugar dick\", so \"there's nothing that we can do\".",
+   "ev": "kill her for her emeralds"
+  },
+  {
+   "id": "s03e08-f10",
+   "scene": "Caroline greets Kendall",
+   "cat": "food",
+   "niche": 4,
+   "plain": "Introduced to Kendall, what does Peter say his name is like?",
+   "oblique": "On being introduced to the bride's second son, the groom compares his name to what?",
+   "cryptic": "Meeting his fiancée's estranged son for the first time, a groom compares the young man's name to a British confection. Which?",
+   "answers": [
+    {
+     "a": "Mint cake",
+     "alt": [
+      "Kendal mint cake",
+      "Kendall mint cake",
+      "the mint cake"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Moments earlier Caroline asked Kendall to \"divvy up\" the wedding events so Logan wouldn't have to be with him, blaming \"Bridezilla\".",
+   "ev": "Kendall, like the mint cake"
+  },
+  {
+   "id": "s03e08-f11",
+   "scene": "Arrivals at the villa",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Gerri introduces herself to a woman on arriving at the villa. What name does the woman give in return?",
+   "oblique": "On arriving at the wedding villa, the interim CEO introduces herself by her full name. What name does the woman greeting her give?",
+   "cryptic": "In the episode before \"All the Bells Say\", the interim chief executive introduces herself on arrival at an Italian villa. Name the woman she meets.",
+   "answers": [
+    {
+     "a": "Viola"
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Hello. I am Gerri Kellman.\" \"Viola. Nice to meet you.\" Gerri's verdict: \"This is very nice.\"",
+   "ev": "Viola. Nice to meet you."
+  },
+  {
+   "id": "s03e08-f12",
+   "scene": "Arrivals at the villa",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Connor says the pope he met with his father was \"a real full-fat pope\" and very religious. What does Willa say that pope really did?",
+   "oblique": "The eldest Roy son says the pope he once met was \"a real full-fat pope\" and very religious. What does his girlfriend say that pope really did?",
+   "cryptic": "A would-be president recalls meeting a very religious pope with his father a couple of popes back. His girlfriend replies that the pontiff must really have done what?",
+   "answers": [
+    {
+     "a": "Drank the Kool-Aid",
+     "alt": [
+      "drank the Kool Aid",
+      "the Kool-Aid",
+      "Kool-Aid",
+      "Kool Aid"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The exchange starts with \"Italy! Pizza, pasta, and popes!\" Connor met the pope \"couple of popes back, with Dad.\"",
+   "ev": "he really drank the Kool-Aid"
+  },
+  {
+   "id": "s03e08-f13",
+   "scene": "Roman and Gerri at the villa",
+   "cat": "line",
+   "niche": 5,
+   "plain": "Gerri tells Roman to stop sending her pictures. He suspects she secretly wants them and is just being typically what?",
+   "oblique": "The interim CEO asks the youngest Roy to stop sending her explicit pictures. He decides she secretly wants them and is just being typically what?",
+   "cryptic": "Asked by a senior colleague to stop sending explicit photos, the youngest son decides she's merely being coy. What adjective does he use, prefaced by \"typically\"?",
+   "answers": [
+    {
+     "a": "Minxy"
+    }
+   ],
+   "grade": "exact",
+   "note": "Gerri calls the pictures \"items\". Roman warns her not to \"open Pandora's Box. There's just more dicks in there.\"",
+   "ev": "kind of typically minxy"
+  },
+  {
+   "id": "s03e08-f14",
+   "scene": "Welcome drinks",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Meeting Peter at the welcome drinks, what does Roman call the nursing-home business he hears Peter is big in?",
+   "oblique": "Meeting his future stepfather, what does Roman call the care-home business he hears the man is big in?",
+   "cryptic": "The youngest son greets his future stepfather by saying he hears the man is big in what, his phrase for old people's homes?",
+   "answers": [
+    {
+     "a": "The old silvery gulags",
+     "alt": [
+      "silvery gulags",
+      "silvery gulag",
+      "the silvery gulags",
+      "old silvery gulags"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Peter calls it helping \"to turn around a nursing home group\" and says it's \"very rewarding\".",
+   "ev": "big in the old silvery gulags"
+  },
+  {
+   "id": "s03e08-f15",
+   "scene": "Welcome drinks",
+   "cat": "food",
+   "niche": 3,
+   "plain": "When Roman raises a prenup, Caroline asks what he expects her to survive on. Name the two things.",
+   "oblique": "When her youngest son raises a prenup, the bride asks what he expects her to survive on. Name the two things.",
+   "cryptic": "Asked whether there's a prenup, a bride asks her son whether he expects her to live on two alliterative things. Name both.",
+   "answers": [
+    {
+     "a": "Macaroni",
+     "alt": []
+    },
+    {
+     "a": "Memorial services",
+     "alt": [
+      "memorials",
+      "memorial service"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman reports it to Shiv in a posh accent; when he says the guy has four kids, Caroline answers \"He's got a lot more than that, my darling.\"",
+   "ev": "Macaroni and memorial services?"
+  },
+  {
+   "id": "s03e08-f16",
+   "scene": "Welcome drinks",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Told what her mother says she'd otherwise have to live on, which song character does Shiv call her?",
+   "oblique": "Told what her mother says she'd otherwise have to live on, which lonely Beatles character does the only Roy daughter compare her to?",
+   "cryptic": "Hearing her mother's complaint about having to survive without a rich husband, the only daughter calls her by the name of a lonely figure from a 1966 song. Who?",
+   "answers": [
+    {
+     "a": "Eleanor Rigby",
+     "alt": [
+      "Eleanor"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Shiv says this Eleanor Rigby \"wants to eat dick and drink champagne for the rest of her life instead\".",
+   "ev": "Poor old Eleanor Rigby"
+  },
+  {
+   "id": "s03e08-f17",
+   "scene": "Comfry briefs Kendall",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Comfry warns Kendall about a podcast \"deep dive\" modelled on the Kennedys. What is it called?",
+   "oblique": "Kendall's PR woman warns him of a podcast deep dive into the family's tragedies, modelled on the Kennedys. What is it called?",
+   "cryptic": "A PR aide warns her boss about a podcast series on his family modelled on the misfortunes of an American political dynasty. What is it called?",
+   "answers": [
+    {
+     "a": "Curse of the Roys",
+     "alt": [
+      "The Curse of the Roys"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Kendall's verdict: \"Fucking bottom feeders.\" He tells her to keep tabs on it, and she asks to clock off.",
+   "ev": "Curse of the Roys"
+  },
+  {
+   "id": "s03e08-f18",
+   "scene": "Comfry briefs Kendall",
+   "cat": "org",
+   "niche": 5,
+   "plain": "The journalists behind the \"deep dive\" podcast about the family's tragedies used to work for which paper?",
+   "oblique": "The podcasters spraying interview requests around the family used to work for which newspaper?",
+   "cryptic": "A podcast investigating a media dynasty's deaths and scandals is made by former staff of which newspaper?",
+   "answers": [
+    {
+     "a": "The Globe",
+     "alt": [
+      "Globe",
+      "Boston Globe",
+      "The Boston Globe"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "They are \"spraying requests around the whole family\". Their subjects include the caterer who drowned at Shiv's wedding.",
+   "ev": "like ex-Globe journalists"
+  },
+  {
+   "id": "s03e08-f19",
+   "scene": "Greg and his date",
+   "cat": "name",
+   "niche": 3,
+   "plain": "Who is Greg's date at the wedding?",
+   "oblique": "Greg's date at the Tuscan wedding works for his cousin Kendall. What is her name?",
+   "cryptic": "At an Italian wedding, the cousin's date is a member of the estranged second son's PR team. Name her.",
+   "answers": [
+    {
+     "a": "Comfry",
+     "alt": [
+      "Comfrey",
+      "Comfry Pellits",
+      "Comfrey Pellits",
+      "Pellits"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Tom: \"Punching above your weight?\" Greg wonders whether there is \"depth there\". The captions spell her \"Comfrey\"; the credits say Comfry.",
+   "ev": "Oh, Comfry? Mm-hmm."
+  },
+  {
+   "id": "s03e08-f20",
+   "scene": "Greg and his date",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "When Greg wonders whether his date has depth, he's told it's a shame which writer is no longer alive, so he could take her to the drive-through?",
+   "oblique": "When the cousin wonders whether his date has any substance, he's told it's a shame which late intellectual isn't around for a drive-through date?",
+   "cryptic": "Mocked for wanting intellectual depth in a date, a young man is told it's a pity which late American essayist can't be taken to a drive-through?",
+   "answers": [
+    {
+     "a": "Sontag",
+     "alt": [
+      "Susan Sontag"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "It follows \"The man dying of thirst is suddenly a mineral water critic?\" and \"Does Comfry not sate your lust for wisdom, Greg?\"",
+   "ev": "such a shame Sontag's not still alive"
+  },
+  {
+   "id": "s03e08-f21",
+   "scene": "Greg and his date",
+   "cat": "line",
+   "niche": 3,
+   "plain": "Tom and Shiv tell Greg his romance is useful even if it fails, because his date makes a great what?",
+   "oblique": "The married couple tell the cousin that even if his new romance fizzles, the woman will still be useful as a great what?",
+   "cryptic": "At a wedding, a married couple tell a young man that his surprisingly attractive date makes him look better to other women. What two-word term do they use for her?",
+   "answers": [
+    {
+     "a": "Date ladder",
+     "alt": [
+      "a date ladder",
+      "a great date ladder"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "People will wonder \"Why is he with her?\" Tom then urges him to \"Play the date ladder game!\" and Greg sets off towards a woman who is \"a princess or a duchess or something\".",
+   "ev": "she's a great date ladder"
+  },
+  {
+   "id": "s03e08-f22",
+   "scene": "Greg and his date",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "As Caroline approaches, what does Shiv call her mother before asking Tom to block her?",
+   "oblique": "As the bride approaches, what does her daughter call her before asking her husband to block her?",
+   "cryptic": "Seeing her mother heading her way, a daughter asks her husband to run interference and warns that someone \"is on maneuvers\". What nickname does she use?",
+   "answers": [
+    {
+     "a": "Scary Poppins"
+    }
+   ],
+   "grade": "exact",
+   "note": "Shiv expects \"How's your marriage going? Are you gonna have children?\", and Tom immediately asks her both questions himself.",
+   "ev": "Scary Poppins is on maneuvers"
+  },
+  {
+   "id": "s03e08-f23",
+   "scene": "Matsson's tweet",
+   "cat": "place",
+   "niche": 3,
+   "plain": "Matsson's tweet, spotted via Karolina, says he's going where and feeling lucky?",
+   "oblique": "The Swedish founder rattles the merger with a tweet saying he's going where and feeling lucky?",
+   "cryptic": "During a wedding weekend, a tech founder rattles a pending deal with a tweet announcing he is off somewhere and feeling lucky. Where?",
+   "answers": [
+    {
+     "a": "Macao",
+     "alt": [
+      "Macau"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Gerri asks if he's trying to boost his price; Roman calls him \"a trickster\"; Shiv asks whether he'll \"steal our watches and saw the fucking deal in half\".",
+   "ev": "Going to Macao, feeling lucky."
+  },
+  {
+   "id": "s03e08-f24",
+   "scene": "Matsson's tweet",
+   "cat": "food",
+   "niche": 4,
+   "plain": "In his voicemail asking Matsson to call back, what does Roman tell him to put down?",
+   "oblique": "In his voicemail to the Swedish founder, what does Roman tell him to put down?",
+   "cryptic": "Leaving a voicemail for a tweeting tech founder, the youngest son asks whether he's high and tells him to put down which oversized drink?",
+   "answers": [
+    {
+     "a": "The venti ayahuasca Big Gulp",
+     "alt": [
+      "venti ayahuasca Big Gulp",
+      "ayahuasca Big Gulp",
+      "ayahuasca",
+      "the ayahuasca Big Gulp"
+     ]
+    }
+   ],
+   "grade": "open",
+   "note": "Roman: \"Hey, Lukas! Call me! Are you high?\" He adds that they need to be \"inside track on these tweets, man\".",
+   "ev": "the venti ayahuasca Big Gulp"
+  },
+  {
+   "id": "s03e08-f25",
+   "scene": "Connor proposes",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Connor admits that the idea of proposing to Willa came from someone else. Whose idea was it?",
+   "oblique": "The presidential hopeful admits his marriage proposal was somebody else's idea. Whose?",
+   "cryptic": "A would-be president, planning for success, admits that his public proposal at a party was someone else's idea. Whose?",
+   "answers": [
+    {
+     "a": "Maxim"
+    }
+   ],
+   "grade": "exact",
+   "note": "Connor's first offer was going \"back underground\", him in his city apartment and Willa visiting. She says that doesn't work for her.",
+   "ev": "Maxim had an idea"
+  },
+  {
+   "id": "s03e08-f26",
+   "scene": "Connor proposes",
+   "cat": "line",
+   "niche": 3,
+   "plain": "Proposing to Willa, Connor asks her to make him the most happiest man \"slash\" the most what in the world?",
+   "oblique": "Proposing at the wedding party, the presidential hopeful asks his girlfriend to make him the most happiest man \"slash\" the most what in the world?",
+   "cryptic": "In the episode after \"Too Much Birthday\", a man proposes by asking to be made the happiest man in the world, \"slash\" the most what?",
+   "answers": [
+    {
+     "a": "Bulletproof candidate",
+     "alt": [
+      "bulletproof",
+      "most bulletproof candidate"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Willa asks for \"a little think on it\"; Connor says he'll keep smiling \"like you said yes\". Applause follows.",
+   "ev": "most bulletproof candidate"
+  },
+  {
+   "id": "s03e08-f27",
+   "scene": "Matsson's tweet",
+   "cat": "object",
+   "niche": 4,
+   "plain": "Matsson's follow-up tweet is read out as three emojis. Name them.",
+   "oblique": "The Swedish founder's second tweet of the weekend consists of three emojis. Name them.",
+   "cryptic": "As a merger wobbles, the target's founder sends a tweet made of three emojis, which the patriarch refuses to negotiate through. Name all three.",
+   "answers": [
+    {
+     "a": "Controller",
+     "alt": [
+      "game controller",
+      "games controller",
+      "video game controller"
+     ]
+    },
+    {
+     "a": "Fingers crossed",
+     "alt": [
+      "crossed fingers"
+     ]
+    },
+    {
+     "a": "Eggplant",
+     "alt": [
+      "aubergine"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman reads it as possibly \"a gaming site something\". Logan later: \"I'm not used to negotiating via eggplant.\"",
+   "ev": "controller, fingers crossed, eggplant"
+  },
+  {
+   "id": "s03e08-f28",
+   "scene": "Matsson's tweet",
+   "cat": "org",
+   "niche": 4,
+   "plain": "If Matsson blows the deal, Shiv imagines the company becoming a pan-American dial-up corporation hyphenated with which defunct video brand?",
+   "oblique": "If the Swedish founder blows the merger, the only Roy daughter imagines the company hyphenated with which defunct video brand?",
+   "cryptic": "Fearing a merger will collapse, a daughter imagines the family firm reduced to a pan-American dial-up corporation hyphenated with which defunct rental chain?",
+   "answers": [
+    {
+     "a": "Blockbuster",
+     "alt": [
+      "Blockbuster Video"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Shiv's full name for it: the \"Pan-American Waystar-Blockbuster Video dial-up Corporation\".",
+   "ev": "Pan-American Waystar-Blockbuster"
+  },
+  {
+   "id": "s03e08-f29",
+   "scene": "Logan arrives",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "As Logan's party arrives, Caroline sums them up as the skunk, the porcupine and the what?",
+   "oblique": "As her ex-husband's party arrives, the bride sums them up as the skunk, the porcupine and the what?",
+   "cryptic": "As her ex-husband's party arrives, a bride sums them up in a rhyming trio that begins with a skunk and a porcupine. What completes it?",
+   "answers": [
+    {
+     "a": "The concubine",
+     "alt": [
+      "concubine"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Caroline calls Logan's appearance \"probably the best wedding present I'll ever get. But so disgusting.\"",
+   "ev": "the porcupine, and the concubine"
+  },
+  {
+   "id": "s03e08-f30",
+   "scene": "Logan arrives",
+   "cat": "org",
+   "niche": 5,
+   "plain": "Peter greets Logan by asking whether he's staying ahead of what?",
+   "oblique": "The groom greets the bride's ex-husband by asking whether he's staying ahead of which body?",
+   "cryptic": "Greeting the bride's billionaire ex-husband, the groom asks if he's keeping ahead of an old-fashioned name for the British tax authority. Which?",
+   "answers": [
+    {
+     "a": "The Inland Revenue",
+     "alt": [
+      "Inland Revenue"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Peter then asks for \"a discreet word\" about Logan's \"contacts in the UK government\"; Logan translates this as wanting a peerage.",
+   "ev": "Staying ahead of the Inland Revenue?"
+  },
+  {
+   "id": "s03e08-f31",
+   "scene": "Caroline and Shiv",
+   "cat": "object",
+   "niche": 5,
+   "plain": "Peter's daughters offered to take photos at the bachelorette party. What does Shiv think they exported?",
+   "oblique": "The groom's two daughters, both said to be in interior design, offered to take photos. What does the bride's daughter think they exported?",
+   "cryptic": "The groom's daughters, described as both in interior design and both unemployed, offer to take photographs. What does the bride's daughter suspect they exported?",
+   "answers": [
+    {
+     "a": "Her address book",
+     "alt": [
+      "address book",
+      "my address book",
+      "contacts"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Caroline: \"They're both in interior design.\" Shiv: \"They're unemployed.\"",
+   "ev": "exported my address book"
+  },
+  {
+   "id": "s03e08-f32",
+   "scene": "Caroline and Shiv",
+   "cat": "culture",
+   "niche": 5,
+   "plain": "Asked if she has a watertight prenup, Caroline wonders if Peter is going to do her in for what?",
+   "oblique": "Asked if she has a watertight prenup, the bride wonders if her groom is going to murder her for which family heirloom?",
+   "cryptic": "Asked whether her prenup is watertight, a bride jokes that her groom might murder her for an inherited work of art. Which one, exactly?",
+   "answers": [
+    {
+     "a": "Granny's fake Rubens",
+     "alt": [
+      "fake Rubens",
+      "Rubens",
+      "a fake Rubens",
+      "Granny's Rubens"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Shiv says \"Rome is kinda concerned\". Caroline says she does at least have a good lawyer.",
+   "ev": "for Granny's fake Rubens"
+  },
+  {
+   "id": "s03e08-f33",
+   "scene": "Caroline and Shiv",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Caroline is reopening her divorce agreement with Logan because Peter loves which London flat?",
+   "oblique": "The bride must reopen her divorce settlement with the patriarch because her groom loves which London flat?",
+   "cryptic": "A bride must reopen her divorce settlement because her new husband has fallen for her flat in which Belgravia square?",
+   "answers": [
+    {
+     "a": "Eaton Square",
+     "alt": [
+      "Eaton Sq",
+      "the Eaton Square flat"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Shiv: \"Has he not got one of his own?\" Peter lost his own place after a business setback.",
+   "ev": "loves the Eaton Square flat"
+  },
+  {
+   "id": "s03e08-f34",
+   "scene": "Caroline and Shiv",
+   "cat": "food",
+   "niche": 4,
+   "plain": "What kind of business cost Peter his place in Pimlico?",
+   "oblique": "The groom has no London flat of his own because of bad luck in what kind of business?",
+   "cryptic": "A bride explains that her groom lost his London home through bad luck in what kind of business?",
+   "answers": [
+    {
+     "a": "Salmon smoking",
+     "alt": [
+      "salmon-smoking",
+      "smoked salmon",
+      "smoking salmon",
+      "salmon"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Shiv: \"Quite the business brain.\" Caroline: \"Got a very big heart.\" Shiv: \"Well, I suppose opposites attract.\"",
+   "ev": "with a salmon-smoking business"
+  },
+  {
+   "id": "s03e08-f35",
+   "scene": "Caroline and Shiv",
+   "cat": "food",
+   "niche": 4,
+   "plain": "Caroline mimics young Shiv choosing to live with her father as if ordering in a restaurant. What dish does she order before \"Daddy, please\"?",
+   "oblique": "The bride mimics her daughter choosing custody with her father as if ordering in a restaurant. What dish comes before \"Daddy, please\"?",
+   "cryptic": "A mother mimics her daughter choosing to live with her father as if ordering from a menu. Which dish comes first in the order?",
+   "answers": [
+    {
+     "a": "Carbonara",
+     "alt": [
+      "the carbonara",
+      "spaghetti carbonara"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Caroline says she gave Logan custody \"so you could keep your shares\". Shiv: \"I didn't choose anything.\"",
+   "ev": "I'll have the carbonara and Daddy"
+  },
+  {
+   "id": "s03e08-f36",
+   "scene": "Caroline and Shiv",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Shiv says she was ten when she ended up with her father. What age does Caroline correct her to?",
+   "oblique": "The only Roy daughter says she was ten when the custody choice was made. What age does her mother correct her to?",
+   "cryptic": "A daughter protests she was only ten when she chose her father over her mother. The mother corrects the age, and adds that she knew how to twist the knife. To what?",
+   "answers": [
+    {
+     "a": "13",
+     "alt": [
+      "thirteen"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "It leads to the onion exchange: \"You were my onion.\" \"You're my fucking onion.\" Caroline concludes she should have had dogs.",
+   "ev": "You were 13."
+  },
+  {
+   "id": "s03e08-f37",
+   "scene": "Roman reports to Gerri",
+   "cat": "org",
+   "niche": 5,
+   "plain": "According to Matsson's voice memo to Roman, his lawyers have given him which scares?",
+   "oblique": "According to the Swedish founder's voice memo, his lawyers have given him scares about which disclosure rule?",
+   "cryptic": "A tech founder's lawyers, he explains by voice memo, have frightened him with which American disclosure regulation?",
+   "answers": [
+    {
+     "a": "Reg FD",
+     "alt": [
+      "Regulation FD",
+      "Regulation Fair Disclosure",
+      "the Reg FD scares",
+      "Reg FD scares"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Matsson hates the phone. He is \"flying back to his Swiss place\" and \"There's clarification coming.\"",
+   "ev": "given him the Reg FD scares"
+  },
+  {
+   "id": "s03e08-f38",
+   "scene": "Kendall and Logan's dinner",
+   "cat": "name",
+   "niche": 4,
+   "plain": "Kendall has his own food brought to the dinner for health reasons. Which chef does Logan say it's a shame to miss?",
+   "oblique": "The estranged son brings his own food to dinner with his father. Which chef does the patriarch say it's a shame to miss?",
+   "cryptic": "A son brings his own food to dinner with his father on health grounds. The father names his own cook, saying it seems a shame. What is the cook's name?",
+   "answers": [
+    {
+     "a": "Marco"
+    }
+   ],
+   "grade": "exact",
+   "note": "Logan has heard Kendall was \"asking all about the menu and my chef\", and checked in with Kendall's doctor for the requirements.",
+   "ev": "Marco's a great chef"
+  },
+  {
+   "id": "s03e08-f39",
+   "scene": "Kendall and Logan's dinner",
+   "cat": "food",
+   "niche": 4,
+   "plain": "What does Logan get Iverson to try at the dinner?",
+   "oblique": "What does Logan get his grandson to try when the boy comes out to say hello at dinner?",
+   "cryptic": "At a tense dinner with his son, a grandfather calls his grandson over and makes him taste something from the table. What, specifically?",
+   "answers": [
+    {
+     "a": "Mozzarella"
+    }
+   ],
+   "grade": "exact",
+   "note": "The boy admits he doesn't like it much, then says \"It's okay.\" Logan sends him in to Kerry, who \"has got something for you\".",
+   "ev": "You like mozzarella?"
+  },
+  {
+   "id": "s03e08-f40",
+   "scene": "Kendall and Logan's dinner",
+   "cat": "number",
+   "niche": 3,
+   "plain": "How much does Kendall ask for as a premium payout from the holding company, plus a chunky asset?",
+   "oblique": "How much does the estranged son ask for as a premium payout from the family holding company, plus a chunky asset?",
+   "cryptic": "In the episode before \"All the Bells Say\", a son tells his father the price of his complete disinheritance. What cash sum does he ask for?",
+   "answers": [
+    {
+     "a": "$2 billion",
+     "alt": [
+      "2 billion",
+      "two billion",
+      "two-bill",
+      "two bill",
+      "2bn",
+      "$2bn",
+      "2 bill"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The asset should be something realisable \"without shareholder input\": outdoor advertising, podcasts. In return he'd leave the board and not speak at Logan's memorial.",
+   "ev": "Two-bill and a chunky asset."
+  },
+  {
+   "id": "s03e08-f41",
+   "scene": "Kendall and Logan's dinner",
+   "cat": "name",
+   "niche": 5,
+   "plain": "In his exit terms Kendall says he'd keep Jess and one other person. Who?",
+   "oblique": "Asking for a total exit, the estranged son names two people he'd take with him. One is his assistant; who is the other?",
+   "cryptic": "A son demanding to be bought out of the family firm names two staff he would keep. One is his assistant. Who is the other?",
+   "answers": [
+    {
+     "a": "Fikret"
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I keep Fikret, Jess, and I'm gone. I'm a ghost, divested, off the board, complete disinheritance.\"",
+   "ev": "I keep Fikret, Jess"
+  },
+  {
+   "id": "s03e08-f42",
+   "scene": "Shiv and Tom at night",
+   "cat": "name",
+   "niche": 3,
+   "plain": "In her bedtime battle plan, whom does Shiv say she'll get rid of before remaking ATN?",
+   "oblique": "In her bedtime battle plan for the company, whom does Shiv say she'll remove from the news network first?",
+   "cryptic": "A daughter tells her husband she'll fight for the top job and remake the family's news channel. Whom will she get rid of first?",
+   "answers": [
+    {
+     "a": "Cyd",
+     "alt": [
+      "Cyd Peach",
+      "Peach"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "She'll \"raze it to the ground\". Tom: \"I mean, except me.\" Shiv: \"Yeah! Yeah, except you!\"",
+   "ev": "Get rid of Cyd, remake ATN."
+  },
+  {
+   "id": "s03e08-f43",
+   "scene": "The morning after",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Told that frozen embryos are kept for ten years, Tom converts that into how many Olympics?",
+   "oblique": "Told that their banked embryos would be kept for a decade, the son-in-law converts that into how many Olympics?",
+   "cryptic": "A husband hears that frozen embryos are kept for ten years and restates the wait in terms of a sporting event. How many of them?",
+   "answers": [
+    {
+     "a": "Two and a half",
+     "alt": [
+      "2.5",
+      "two-and-a-half",
+      "2 and a half",
+      "two and a half Olympics",
+      "2.5 Olympics"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Shiv: \"Actually, when you put it like that...\" She has said \"embryos survive way better than eggs\" and later calls them \"baby popsicles\".",
+   "ev": "Ten years is like two-and-a-half Olympics"
+  },
+  {
+   "id": "s03e08-f44",
+   "scene": "Greg and the contessa",
+   "cat": "food",
+   "niche": 4,
+   "plain": "The contessa Greg is chatting to says she's an online brand ambassador for what?",
+   "oblique": "The titled woman the cousin is chatting up says she's an online brand ambassador. For what?",
+   "cryptic": "The titled young woman a tall man is chatting up says she is an online brand ambassador. For what product?",
+   "answers": [
+    {
+     "a": "A fermented yogurt drink",
+     "alt": [
+      "fermented yogurt drink",
+      "fermented yogurt",
+      "yogurt drink",
+      "fermented yoghurt drink",
+      "yoghurt drink"
+     ]
+    }
+   ],
+   "grade": "open",
+   "note": "Greg has had it: \"It's a gut-cleansing treat.\" Roman interrupts with \"Hey, dipshit? Hands off.\"",
+   "ev": "A fermented yogurt drink."
+  },
+  {
+   "id": "s03e08-f45",
+   "scene": "Roman visits Matsson",
+   "cat": "line",
+   "niche": 5,
+   "plain": "Matsson says success no longer interests him because anyone can do it. What three things does he add together to make it?",
+   "oblique": "The Swedish founder says success is too easy, a simple sum anyone can do. Name the three things added together.",
+   "cryptic": "A founder tells a visitor that success is boring, merely the sum of three things, and that the real secret is failure. Name the three.",
+   "answers": [
+    {
+     "a": "Analysis",
+     "alt": []
+    },
+    {
+     "a": "Capital",
+     "alt": []
+    },
+    {
+     "a": "Execution",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "The secret is failure: \"Just as much failure as possible as fast as possible.\" Roman refuses to name a single one of his weaknesses, ever.",
+   "ev": "analysis plus capital plus execution"
+  },
+  {
+   "id": "s03e08-f46",
+   "scene": "Before the bankers",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Before the bankers arrive, Logan asks whether Matsson is a serious person or a Twitter what?",
+   "oblique": "Before the bankers arrive, the patriarch asks whether the Swedish founder is a serious person or a Twitter what?",
+   "cryptic": "Before a meeting with bankers, the patriarch asks his children whether a tweeting tech founder is a serious person or an exhibitionist of a particular kind. What does he call it?",
+   "answers": [
+    {
+     "a": "Panty-flasher",
+     "alt": [
+      "panty flasher",
+      "Twitter panty-flasher",
+      "a Twitter panty-flasher"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Logan also asks whether Matsson is \"some big baby who shits for clicks\". Roman: \"He's on the snake.\"",
+   "ev": "a Twitter panty-flasher"
+  },
+  {
+   "id": "s03e08-f47",
+   "scene": "Before the bankers",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Roman says Matsson has signed up how many of the prime Asian sports leagues for GoJo?",
+   "oblique": "Pitching a merger of equals, Roman says the Swedish founder has signed up how many of the prime Asian sports leagues?",
+   "cryptic": "Pitching a merger of equals to his father, the youngest son says the other side has signed up how many prime Asian sports leagues?",
+   "answers": [
+    {
+     "a": "12",
+     "alt": [
+      "twelve"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Live sports, games, betting. It's a fucking growth bomb.\" Shiv's summary of the terms: \"Full 50-50 board, all stock.\"",
+   "ev": "he's got 12 of the prime Asian sports leagues"
+  },
+  {
+   "id": "s03e08-f48",
+   "scene": "Before the bankers",
+   "cat": "org",
+   "niche": 4,
+   "plain": "What combined name is floated for the merged company, on the principle that Matsson gets the logo and the family takes the wheel?",
+   "oblique": "What combined name is floated for the merged company, on the principle that the Swedes get the logo and the family takes the wheel?",
+   "cryptic": "Pitching a merger of equals, someone shrugs off which name goes first on the combined company. What two-word name is proposed?",
+   "answers": [
+    {
+     "a": "GoJo Royco",
+     "alt": [
+      "GoJo-Royco",
+      "Gojo Royco"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I mean, who gives a fuck? Let him have the logo, we take the wheel.\" Karl, on screen, offers: \"Merger's really a state of mind, right?\"",
+   "ev": "GoJo Royco. I mean,"
+  },
+  {
+   "id": "s03e08-f49",
+   "scene": "The photo",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Shiv tells Logan that Roman's photo was meant for Gerri and that it's \"a track record\". What does Logan call her as he thanks her?",
+   "oblique": "After his daughter explains who the explicit photo was meant for, what pet name does the patriarch use as he thanks her?",
+   "cryptic": "After his daughter tells him the explicit photo he received was meant for a colleague, a father thanks her using which pet name?",
+   "answers": [
+    {
+     "a": "Pinkie",
+     "alt": [
+      "Pinky"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Shiv's case includes the rumour that Roman \"used to get jerked off by his personal trainer\". Logan then yells for Roman.",
+   "ev": "Thank you, Pinkie."
+  },
+  {
+   "id": "s03e08-f50",
+   "scene": "Shiv and Gerri",
+   "cat": "deed",
+   "niche": 3,
+   "plain": "Shiv tells Gerri that unless she reports Roman to whom, it could be argued she welcomed the photos?",
+   "oblique": "The only Roy daughter tells the interim CEO that unless she reports the sender to whom, it could look as if she welcomed the photos?",
+   "cryptic": "A daughter, with concern for a colleague's \"well-being\", tells her to report the sender of explicit photos or it could be argued she welcomed them. Report him to whom?",
+   "answers": [
+    {
+     "a": "HR",
+     "alt": [
+      "human resources",
+      "H.R."
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Shiv also floats kicking it \"all the way up to the board\". Gerri: \"Well, that's for me to decide.\"",
+   "ev": "you should report him to HR"
+  }
+ ],
+ "lists": [
+  {
+   "id": "s03e08-l01",
+   "title": "Peter's record",
+   "prompt": "Roman's background check on Peter counts four things, from two up to five. Name the four things counted.",
+   "oblique": "The dossier on the groom counts four things in his past. Name them.",
+   "items": [
+    {
+     "a": "Bankruptcies",
+     "alt": [
+      "bankruptcy"
+     ],
+     "clue": "three"
+    },
+    {
+     "a": "Marriages",
+     "alt": [
+      "marriage",
+      "wives"
+     ],
+     "clue": "two"
+    },
+    {
+     "a": "Children",
+     "alt": [
+      "kids",
+      "child"
+     ],
+     "clue": "four"
+    },
+    {
+     "a": "Shell companies",
+     "alt": [
+      "shell company",
+      "shells"
+     ],
+     "clue": "five"
+    }
+   ],
+   "ordered": false,
+   "note": "Early, as Roman and Shiv arrive in Italy, right after he calls Peter a slime badger.",
+   "ev": "Three bankruptcies, two marriages, four children"
+  },
+  {
+   "id": "s03e08-l02",
+   "title": "Curse of the Roys",
+   "prompt": "Name the subjects Comfry says the podcast deep dive is covering.",
+   "oblique": "A podcast is preparing a deep dive into the family's misfortunes. Name the subjects it is covering.",
+   "items": [
+    {
+     "a": "Connor's mother",
+     "alt": [
+      "Connor's mom",
+      "Connor's mum",
+      "Logan's first wife"
+     ],
+     "clue": "a mother"
+    },
+    {
+     "a": "Logan",
+     "alt": [
+      "your dad",
+      "Kendall's dad",
+      "Logan Roy",
+      "the dad"
+     ],
+     "clue": "Kendall's father"
+    },
+    {
+     "a": "Rose",
+     "alt": [],
+     "clue": "someone Comfry knows only by first name"
+    },
+    {
+     "a": "The tabloid suicides",
+     "alt": [
+      "tabloid suicides",
+      "suicides"
+     ],
+     "clue": "plural, from the tabloids"
+    },
+    {
+     "a": "The caterer",
+     "alt": [
+      "the waiter",
+      "Andrew Dodds",
+      "the bullied kid",
+      "the kid who drowned",
+      "the kid"
+     ],
+     "clue": "a bullied kid from Shiv's wedding"
+    }
+   ],
+   "ordered": false,
+   "note": "Comfry briefs Kendall on the terrace before asking to clock off.",
+   "ev": "They're doing Connor's mom"
+  },
+  {
+   "id": "s03e08-l03",
+   "title": "The future, according to Roman",
+   "prompt": "Pitching the GoJo merger, Roman lists what \"the future\" is. Name the nine things before \"fucking everything, for everyone\".",
+   "oblique": "Pitching a merger of equals, the youngest Roy lists nine things that are the future. Name them.",
+   "items": [
+    {
+     "a": "Movies",
+     "alt": [
+      "films",
+      "movie"
+     ]
+    },
+    {
+     "a": "TV",
+     "alt": [
+      "television"
+     ]
+    },
+    {
+     "a": "Music",
+     "alt": []
+    },
+    {
+     "a": "Games",
+     "alt": [
+      "gaming"
+     ]
+    },
+    {
+     "a": "Sports",
+     "alt": [
+      "sport"
+     ]
+    },
+    {
+     "a": "eSports",
+     "alt": [
+      "esports",
+      "e-sports"
+     ]
+    },
+    {
+     "a": "VR",
+     "alt": [
+      "virtual reality"
+     ]
+    },
+    {
+     "a": "AR",
+     "alt": [
+      "augmented reality"
+     ]
+    },
+    {
+     "a": "Betting",
+     "alt": []
+    }
+   ],
+   "ordered": false,
+   "note": "In the Milan meeting room before the bankers come in.",
+   "ev": "movies, TV, music, games, sports, eSports, VR, AR, betting"
+  },
+  {
+   "id": "s03e08-l04",
+   "title": "What they call the groom",
+   "prompt": "Name the names, insults and mock titles aimed at Peter over the wedding weekend.",
+   "oblique": "Name the names, insults and mock titles aimed at the bride's new husband over the weekend.",
+   "items": [
+    {
+     "a": "Peter Onions",
+     "alt": [
+      "Onions"
+     ],
+     "clue": "Roman, with a vegetable"
+    },
+    {
+     "a": "Slime badger",
+     "alt": [],
+     "clue": "Roman, an animal"
+    },
+    {
+     "a": "Bridezilla",
+     "alt": [],
+     "clue": "Caroline, to Kendall"
+    },
+    {
+     "a": "Little tart",
+     "alt": [
+      "tart",
+      "such a little tart"
+     ],
+     "clue": "Caroline, straight after"
+    },
+    {
+     "a": "Posh English phony",
+     "alt": [
+      "post-dad posh English phony",
+      "English phony",
+      "phony"
+     ],
+     "clue": "Roman: another in the line"
+    },
+    {
+     "a": "Grasping little scholarship boy",
+     "alt": [
+      "scholarship boy"
+     ],
+     "clue": "Caroline, at the welcome drinks"
+    },
+    {
+     "a": "Lord Seat Sniffer Pantyhose",
+     "alt": [
+      "Lord Fucking Seat Sniffer Pantyhose",
+      "Seat Sniffer Pantyhose"
+     ],
+     "clue": "Logan, on the peerage he wants"
+    }
+   ],
+   "ordered": false,
+   "note": "Spread through the first half: arrival, welcome drinks and Logan's arrival.",
+   "ev": "He's such a little tart."
+  }
+ ],
+ "people": [
+  {
+   "name": "Peter Munion",
+   "alt": [
+    "Peter",
+    "Peter Onions",
+    "Munion"
+   ],
+   "kind": "seen",
+   "role": "Caroline's English fiancé, groom at the Tuscan wedding; nursing-home investor angling for a peerage.",
+   "clues": [
+    "His father is a doctor and he lost a place in Pimlico to a salmon-smoking venture.",
+    "He says the second son's name is like the mint cake.",
+    "He is marrying the siblings' mother in Tuscany."
+   ],
+   "ev": "Peter! Come and say hello to Kendall!"
+  },
+  {
+   "name": "Laurie",
+   "alt": [],
+   "kind": "seen",
+   "role": "Gerri's companion at the wedding, whom Roman threatens to get pally with.",
+   "clues": [
+    "Roman says he might try to sleep with him to see how he fits into their disgusting mess.",
+    "The youngest son chants his name three times, feigning jealousy.",
+    "He is the interim CEO's plus-one at the wedding."
+   ],
+   "ev": "check on Laurie"
+  },
+  {
+   "name": "Comfry Pellits",
+   "alt": [
+    "Comfry",
+    "Comfrey",
+    "Comfrey Pellits",
+    "Pellits"
+   ],
+   "kind": "seen",
+   "role": "Kendall's PR aide, who briefs him on the podcast and is Greg's date at the wedding.",
+   "clues": [
+    "She warns her boss about ex-Globe journalists making a podcast.",
+    "The cousin wonders aloud whether there's any depth there.",
+    "She is Greg's date at the wedding."
+   ],
+   "ev": "Oh, Comfry? Mm-hmm."
+  },
+  {
+   "name": "Sandi Furness",
+   "alt": [
+    "Sandi",
+    "Sandy's daughter"
+   ],
+   "kind": "seen",
+   "role": "Dissident board member, sitting in for her father, told about the GoJo talks before the board meets.",
+   "clues": [
+    "Tom reports that she is \"processing\" and wants Shiv's take.",
+    "She says her father hopes to make it in person to the next one.",
+    "She is the daughter of Logan's old rival on the board."
+   ],
+   "ev": "Sandi is processing"
+  },
+  {
+   "name": "Viola",
+   "alt": [],
+   "kind": "seen",
+   "role": "Woman who greets Gerri on her arrival at the villa.",
+   "clues": [
+    "She trades names with an American guest who says \"This is very nice.\"",
+    "Her name is also a string instrument.",
+    "She meets Gerri on arrival in Tuscany."
+   ],
+   "ev": "Viola. Nice to meet you."
+  },
+  {
+   "name": "Iverson Roy",
+   "alt": [
+    "Iverson"
+   ],
+   "kind": "seen",
+   "role": "Kendall's son, called over by Logan during dinner and made to taste mozzarella.",
+   "clues": [
+    "Kerry has something for him inside.",
+    "His grandfather asks if he likes mozzarella; he says not much.",
+    "Kendall's son, who goes inside with his sister at the very end."
+   ],
+   "ev": "Iverson! I'd like to say hello."
+  },
+  {
+   "name": "Sophie Roy",
+   "alt": [
+    "Sophie",
+    "Soph"
+   ],
+   "kind": "seen",
+   "role": "Kendall's daughter; her brother heads inside with her as the episode ends.",
+   "clues": [
+    "Her brother calls her by a shortened name in the last spoken line.",
+    "Kendall's father asks where his kids are earlier in the weekend.",
+    "Kendall's daughter."
+   ],
+   "ev": "head inside with Soph"
+  },
+  {
+   "name": "Marco",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "Logan's chef in Tuscany, whose cooking Kendall declines.",
+   "clues": [
+    "The estranged son was asking all about the menu and him.",
+    "The patriarch says it seems a shame to skip his food.",
+    "Logan's chef."
+   ],
+   "ev": "Marco's a great chef"
+  },
+  {
+   "name": "Fikret",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "Someone Kendall wants to keep, alongside Jess, in his proposed exit from the company.",
+   "clues": [
+    "He is named in a two-billion-dollar exit proposal.",
+    "He is listed just before the assistant.",
+    "Kendall wants to keep him when he leaves."
+   ],
+   "ev": "I keep Fikret, Jess"
+  },
+  {
+   "name": "Maxim",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "The person whose idea it was for Connor to propose to Willa.",
+   "clues": [
+    "His idea follows the rejected plan of going back underground.",
+    "Connor credits him with the proposal.",
+    "He thought Connor should get married."
+   ],
+   "ev": "Maxim had an idea"
+  },
+  {
+   "name": "Rory",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "A man who, by Roman's account, was supposed to move in with Caroline five months earlier.",
+   "clues": [
+    "His name comes up in an argument for checking the prenup.",
+    "Five months ago he was supposed to move in.",
+    "One of Caroline's men before the groom."
+   ],
+   "ev": "since Rory was supposed to move in"
+  },
+  {
+   "name": "Rose",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "One of the subjects of the \"Curse of the Roys\" podcast, named to Kendall as \"someone named Rose\".",
+   "clues": [
+    "She is listed after Connor's mom and Kendall's dad.",
+    "The PR aide does not seem to know who she is.",
+    "Subject of a podcast deep dive into the family."
+   ],
+   "ev": "someone named Rose"
+  },
+  {
+   "name": "Tabitha Hayes",
+   "alt": [
+    "Tabitha"
+   ],
+   "kind": "mentioned",
+   "role": "Roman's girlfriend, with whom he says he is having issues.",
+   "clues": [
+    "The patriarch calls her a nice piece of tail.",
+    "Her boyfriend says she's amazing but they're having issues.",
+    "Roman's girlfriend."
+   ],
+   "ev": "Tabitha? Yeah, she's amazing."
+  },
+  {
+   "name": "Cyd Peach",
+   "alt": [
+    "Cyd"
+   ],
+   "kind": "mentioned",
+   "role": "ATN's chief, whom Shiv plans to get rid of when she remakes the network.",
+   "clues": [
+    "The first name on a pillow-talk purge list.",
+    "Shiv would remove her before razing the network to the ground.",
+    "She runs ATN."
+   ],
+   "ev": "Get rid of Cyd, remake ATN."
+  }
+ ],
+ "beats": [
+  {
+   "t": "Logan's team tells Stewy and Sandi that the company is in talks to acquire GoJo, and Stewy calls it an ambush.",
+   "w": 2
+  },
+  {
+   "t": "Kendall dials into the board meeting and disputes the claim that he is absent through illness.",
+   "w": 1
+  },
+  {
+   "t": "Caroline asks Kendall to keep away from Logan during the wedding events and introduces him to Peter.",
+   "w": 2
+  },
+  {
+   "t": "Gerri asks Roman to stop sending her explicit photos, and he suspects she secretly wants them.",
+   "w": 2
+  },
+  {
+   "t": "Comfry tells Kendall that a podcast is preparing a deep dive into the family's tragedies, including the drowned caterer.",
+   "w": 1
+  },
+  {
+   "t": "Tom and Shiv encourage Greg to use his date as a ladder, and he goes after a titled woman instead.",
+   "w": 1
+  },
+  {
+   "t": "Connor proposes to Willa at the party; she asks for time to think and is still thinking the next morning.",
+   "w": 2
+  },
+  {
+   "t": "Shiv and Caroline argue over the custody choice Shiv made as a child and Caroline admits she should never have had children.",
+   "w": 2
+  },
+  {
+   "t": "At dinner Kendall asks Logan for a two-billion payout to leave for good, and Logan taunts him about the drowned waiter.",
+   "w": 3
+  },
+  {
+   "t": "Shiv tells Tom in bed that she will fight for the top job, and the next morning proposes freezing embryos.",
+   "w": 2
+  },
+  {
+   "t": "After Matsson's tweets move GoJo's price, Roman visits him at his lakeside house and returns saying he wants a merger of equals.",
+   "w": 2
+  },
+  {
+   "t": "Roman's explicit photo meant for Gerri goes to Logan, and Shiv urges Gerri to report him to HR.",
+   "w": 3
+  }
+ ],
+ "quotes": [
+  {
+   "q": "Life's not knights on horseback. It's a number on a piece of paper.",
+   "by": "Logan",
+   "to": "Kendall",
+   "ctx": "At their dinner, after Kendall says he thought he was a knight on horseback."
+  },
+  {
+   "q": "You've turned black bile into silver dollars.",
+   "by": "Kendall",
+   "to": "Logan",
+   "ctx": "At dinner, accusing him of monetising American resentments of class and race."
+  },
+  {
+   "q": "Because I can win any bout with a boxer fuck, but I don't know how to knock out a clown.",
+   "by": "Logan",
+   "to": "Roman",
+   "ctx": "In Milan, weighing whether Matsson is serious before the bankers come in."
+  },
+  {
+   "q": "I'm not used to negotiating via eggplant.",
+   "by": "Logan",
+   "to": "Roman",
+   "ctx": "After Matsson's emoji tweet."
+  },
+  {
+   "q": "That was pretty-- pretty spicy pillow talk last night.",
+   "by": "Tom",
+   "to": "Shiv",
+   "ctx": "The morning after their role-play."
+  },
+  {
+   "q": "I'm just a little Swedish, you know? I'm, uh, into equality.",
+   "by": "Lukas Matsson",
+   "to": "Roman",
+   "ctx": "At his lakeside house, signalling he wants a merger rather than an acquisition."
+  },
+  {
+   "q": "Well, we do publish a number of popular newspapers, so yes, son.",
+   "by": "Logan",
+   "to": "Roman",
+   "ctx": "Asked if he has heard of dick pics."
+  },
+  {
+   "q": "He never saw anything he loved that he didn't wanna kick it just to see if it would still come back.",
+   "by": "Caroline",
+   "to": "Shiv",
+   "ctx": "On why she couldn't have had dogs with Logan."
+  },
+  {
+   "q": "Don't open Pandora's Box. There's just more dicks in there.",
+   "by": "Roman",
+   "to": "Gerri",
+   "ctx": "After she asks him to stop sending pictures."
+  },
+  {
+   "q": "He was a real full-fat pope.",
+   "by": "Connor",
+   "to": "Willa",
+   "ctx": "Recalling the pope he met with Logan, a couple of popes back."
+  }
+ ],
+ "oddities": [
+  {
+   "t": "The groom's care homes are accused of tipping applesauce down residents' throats and telling them it was a four-course dinner.",
+   "ev": "tipping applesauce down their gullets"
+  },
+  {
+   "t": "The groom has no home of his own because a salmon-smoking business failed.",
+   "ev": "with a salmon-smoking business"
+  },
+  {
+   "t": "A son's buy-out offer includes a promise not to speak at his father's memorial.",
+   "ev": "Won't even speak at your memorial"
+  },
+  {
+   "t": "A tech billionaire with a lakeside mansion sleeps on a camping mat until he has researched the best mattress in the world.",
+   "ev": "sleeping on a camping mat"
+  },
+  {
+   "t": "Greg chats up a titled woman whose job is online brand ambassador for a fermented yogurt drink.",
+   "ev": "A fermented yogurt drink."
+  },
+  {
+   "t": "A media patriarch learns his son sends explicit selfies when one meant for the interim CEO lands on his own phone.",
+   "ev": "sent you a picture of his dick by mistake"
+  },
+  {
+   "t": "The groom's daughters are suspected of exporting a wedding guest's address book while offering to take photos.",
+   "ev": "I think they exported my address book"
+  },
+  {
+   "t": "A presidential hopeful proposes marriage hoping it will make him the most bulletproof candidate.",
+   "ev": "most bulletproof candidate"
+  },
+  {
+   "t": "A husband measures the shelf life of frozen embryos in Olympic Games.",
+   "ev": "Ten years is like two-and-a-half Olympics"
+  },
+  {
+   "t": "The groom uses his wedding to ask the bride's ex-husband to lobby Downing Street for a peerage.",
+   "ev": "the dipshits in Downing Street"
+  },
+  {
+   "t": "A senior executive attends a merger meeting on a television screen and declares that a merger is a state of mind.",
+   "ev": "Merger's really a state of mind"
+  }
+ ],
+ "poorly": [
+  {
+   "text": "Photograph sent to the wrong recipient; a coworker urges the intended recipient to report the sender to HR before it reflects badly on her.",
+   "why": "Roman's explicit photo meant for Gerri goes to Logan (wrong recipient); Shiv (coworker) tells Gerri (intended recipient) to report Roman to HR because otherwise it could be argued she welcomed the photos and it undermines her position.",
+   "target": "episode"
+  },
+  {
+   "text": "Nursing-home investor, formerly in smoked salmon, to marry in Italy; the bride's son has had him investigated.",
+   "why": "Peter Munion turns around a nursing-home group and lost his Pimlico place to a salmon-smoking business; he marries Caroline in Tuscany; Roman announces he had \"Peter Onions rat-fucked\".",
+   "target": "episode"
+  },
+  {
+   "text": "Tall man told to keep a fermented-yogurt influencer company, but not to look at her.",
+   "why": "Roman, leaving to see Matsson, tells Greg to keep the contessa company \"But don't look at her\"; she is an online brand ambassador for a fermented yogurt drink.",
+   "target": "episode"
+  },
+  {
+   "text": "Political candidate's marriage proposal, an adviser's idea, remains under consideration by the other party the following morning.",
+   "why": "Connor proposes to Willa at the party because \"Maxim had an idea\"; she asks for a little think, and next morning is \"still thinking\".",
+   "target": "episode"
+  }
+ ]
+}

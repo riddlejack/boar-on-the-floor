@@ -1,0 +1,1559 @@
+{
+ "ep": "s02e06",
+ "title": "Argestes",
+ "body": {
+  "start": 19,
+  "end": 1129
+ },
+ "facts": [
+  {
+   "id": "s02e06-f01",
+   "scene": "Cold open: Logan's jet circling",
+   "cat": "number",
+   "niche": 4,
+   "plain": "As Logan's jet circles waiting to land at the conference, how many jets are said to be fighting over 100 spaces?",
+   "oblique": "As the patriarch's plane circles above the mountain conference, the delay is blamed on slots. How many jets are fighting over 100 spaces?",
+   "cryptic": "In the episode after \"Tern Haven\", a private jet circles for an hour because of a shortage of landing slots. How many jets are said to be competing for 100 spaces?",
+   "answers": [
+    {
+     "a": "400",
+     "alt": [
+      "four hundred",
+      "400 jets"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'So, pilot apparently says another half hour.' Logan: 'If I find some tech fuck gets landed before us, I'm gonna kill 'em.'",
+   "ev": "400 jets fighting over 100 spaces"
+  },
+  {
+   "id": "s02e06-f02",
+   "scene": "Cold open: Logan's jet circling",
+   "cat": "deed",
+   "niche": 3,
+   "plain": "According to Jamie Laird on the plane, which term of the Pierce deal are the sellers entrenching on?",
+   "oblique": "According to the family's outside dealmaker on the circling jet, which term are the sellers 'very, very aggressive' about?",
+   "cryptic": "On a circling jet, an outside adviser reports that the sellers of a news empire are entrenching on one term of the deal. Which?",
+   "answers": [
+    {
+     "a": "The break fee",
+     "alt": [
+      "break fee",
+      "the break-up fee",
+      "breakup fee"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman: 'they're empty suits, they're not gonna walk away now.' Logan: 'Maybe we just give them what they want.' Later he tells Rhea: 'Tell your crowd if they push, we'll cave.'",
+   "ev": "they're entrenching on the break fee"
+  },
+  {
+   "id": "s02e06-f03",
+   "scene": "Cold open: Logan's jet circling",
+   "cat": "line",
+   "niche": 3,
+   "plain": "When Logan suggests simply giving the Pierces what they want on the break fee, what does Roman suggest has just happened to him?",
+   "oblique": "When the patriarch suggests caving to the sellers, his youngest asks to be excused and offers a medical explanation. What?",
+   "cryptic": "On a circling jet, a father suggests simply giving the sellers what they want. His youngest son offers a medical diagnosis. What?",
+   "answers": [
+    {
+     "a": "Another stroke",
+     "alt": [
+      "a stroke",
+      "stroke",
+      "he had another stroke"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'We just give 'em what they want? Excuse me, Dad, I think you just had another stroke.' Logan: 'I wanna sign here. Today.'",
+   "ev": "I think you just had another stroke."
+  },
+  {
+   "id": "s02e06-f04",
+   "scene": "Frank's audit committee",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Which poem does Frank say he recites internally while checking that they're GAAP compliant?",
+   "oblique": "Babysitting Shiv through the quarterly audit committee, Logan's oldest lieutenant names the poem he recites internally to numb the pain. Which?",
+   "cryptic": "In the episode after \"Tern Haven\", a veteran executive tells a reluctant trainee how he survives a GAAP compliance check: by silently reciting which poem?",
+   "answers": [
+    {
+     "a": "Prufrock",
+     "alt": [
+      "The Love Song of J. Alfred Prufrock",
+      "Love Song of J Alfred Prufrock",
+      "J. Alfred Prufrock"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "He calls the audit committee and 10-Q 'that most magical time of the quarter'. Shiv, left off the platinum-pass list, walks out: 'I'm making a call on this.'",
+   "ev": "I like to recite Prufrock internally"
+  },
+  {
+   "id": "s02e06-f05",
+   "scene": "Arrival at the conference",
+   "cat": "org",
+   "niche": 3,
+   "plain": "Which aircraft maker sponsors the 'culture hike' at the conference?",
+   "oblique": "Roman mocks the conference itinerary's culture hike as 'heart-breaking'. Which aircraft manufacturer's name is on it?",
+   "cryptic": "At a mountain conference for the rich, a guided 'Cultural and Leadership Walk' carries the name of which aircraft manufacturer?",
+   "answers": [
+    {
+     "a": "Airbus",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman: 'Cause I'm really hoping to get into some \"Airbus culture hike\".' Tom does go, and is in his element: 'It's like I've fallen into a barrel of deal tits.'",
+   "ev": "Airbus Cultural and Leadership Walk"
+  },
+  {
+   "id": "s02e06-f06",
+   "scene": "Arrival at the conference",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Roman tells Kendall he is scanning the conference crowd for influence like a yuppie what?",
+   "oblique": "On arrival, the youngest son accuses his brother of scanning the crowd for influence like a yuppie version of which film cyborg?",
+   "cryptic": "Arriving at a mountain conference, a younger brother says his older brother is scanning the crowd for influence like a yuppie what?",
+   "answers": [
+    {
+     "a": "Robocop",
+     "alt": [
+      "RoboCop",
+      "Robo Cop"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Then the panel wardrobe question, 'Jacket or no jacket?', and Roman's threat to go sockless: 'Rockin' some horny ankle cleavage.'",
+   "ev": "scanning for influence like a yuppie Robocop"
+  },
+  {
+   "id": "s02e06-f07",
+   "scene": "Arrival at the conference",
+   "cat": "culture",
+   "niche": 3,
+   "plain": "Greeting Tom at the conference, Greg says he might just have touched which billionaire?",
+   "oblique": "Starstruck at the mountain conference, Tom's assistant says he might just have touched which tech billionaire?",
+   "cryptic": "In the episode before \"Return\", a lanky assistant arrives at a mountain conference and reports possible physical contact with which tech billionaire?",
+   "answers": [
+    {
+     "a": "Bill Gates",
+     "alt": [
+      "Gates"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Tom greets him as 'my Sherpa'. Greg's next job is reporting on Tom's chalet gift.",
+   "ev": "Might've just touched Bill Gates."
+  },
+  {
+   "id": "s02e06-f08",
+   "scene": "Arrival at the conference",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "What does Tom call Greg when Greg greets him at the conference?",
+   "oblique": "At the mountain conference, what mountaineering title does Tom give his lanky assistant?",
+   "cryptic": "Arriving at a mountain conference, a cable news boss greets his lanky assistant with a title borrowed from Himalayan expeditions. What does he call him?",
+   "answers": [
+    {
+     "a": "My Sherpa",
+     "alt": [
+      "Sherpa"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'Hey, my Sherpa, what's cookin'?' Tom then quizzes him on the acoustics of his talk venue.",
+   "ev": "Hey, my Sherpa, what's cookin'?"
+  },
+  {
+   "id": "s02e06-f09",
+   "scene": "Arrival at the conference",
+   "cat": "object",
+   "niche": 5,
+   "plain": "Tom asks whether his chalet got the nut and fruit box or the other welcome gift. What was the other option?",
+   "oblique": "Arriving at the mountain conference, Tom asks his assistant which of two welcome gifts his chalet received. One was a nut and fruit box. What was the other?",
+   "cryptic": "In the episode after \"Tern Haven\", a guest at a mountain conference hopes his chalet got the better of two welcome gifts. The lesser was a nut and fruit box. What was the better?",
+   "answers": [
+    {
+     "a": "Champagne and a paperweight",
+     "alt": [
+      "champagne and paperweight",
+      "the champagne and paperweight",
+      "champagne"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "He got nuts. Greg consoles him: 'The cashews are the size of boomerangs.'",
+   "ev": "the nut and fruit box or the champagne and paperweight"
+  },
+  {
+   "id": "s02e06-f10",
+   "scene": "Arrival at the conference",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "As Logan arrives among his children at the conference, everyone is told to all rise for whom?",
+   "oblique": "As the patriarch makes his entrance at the mountain conference, someone mutters that all should rise for a mock pontiff. Which one?",
+   "cryptic": "As a media patriarch arrives among his family at a conference, someone announces that all should rise for which invented pontiff?",
+   "answers": [
+    {
+     "a": "Pope Big Dick",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "The captions do not label the speaker. Logan's first words to Rhea: 'You know what I need.'",
+   "ev": "All rise for Pope Big Dick."
+  },
+  {
+   "id": "s02e06-f11",
+   "scene": "Tom briefs Logan",
+   "cat": "line",
+   "niche": 3,
+   "plain": "What slogan has Tom settled on for the ATN strategy announcement, because it 'tested great'?",
+   "oblique": "What two-word slogan does the head of the cable channel bring to the conference for his strategy announcement, before he learns it is literally true?",
+   "cryptic": "In the episode before \"Return\", a cable news boss arrives at a conference with a slogan that 'tested great'. What is it, before it has to be dropped?",
+   "answers": [
+    {
+     "a": "We're listening",
+     "alt": [
+      "ATN: We're listening",
+      "We are listening"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'It tested great.' 'It tested fine.' Logan's mind is on someone across the room: 'Is that Sandy Furness?'",
+   "ev": "we settled on, \"We're listening."
+  },
+  {
+   "id": "s02e06-f12",
+   "scene": "Tom briefs Logan",
+   "cat": "org",
+   "niche": 4,
+   "plain": "Watching the conference crowd, someone near Logan calls syphilis 'very much the' what 'of STDs'?",
+   "oblique": "Gossiping that the patriarch's old rival looks enfeebled, someone calls the rumoured illness 'very much the' which defunct social network 'of STDs'?",
+   "cryptic": "Discussing a rival's rumoured illness, someone calls that disease 'very much the' which faded social network 'of STDs'?",
+   "answers": [
+    {
+     "a": "MySpace",
+     "alt": [
+      "Myspace",
+      "My Space",
+      "the MySpace"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Tom floats the diagnosis about Sandy: 'I heard, maybe maybe syphilis?' It's the rumour Logan planted at the Pierces' dinner. The captions do not label who makes the MySpace joke.",
+   "ev": "Very much the, uh the MySpace of STDs."
+  },
+  {
+   "id": "s02e06-f13",
+   "scene": "The crisis call",
+   "cat": "org",
+   "niche": 5,
+   "plain": "Which part of the company did the magazine contact directly about the cruise story?",
+   "oblique": "Which low-level office of the cruise division did the reporters approach, hoping to find someone who might spew?",
+   "cryptic": "Reporters investigating a cruise-abuse story go 'low on the food chain', contacting which regional office directly?",
+   "answers": [
+    {
+     "a": "Florida PR",
+     "alt": [
+      "Cruises Florida PR",
+      "the Florida PR team",
+      "Florida"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Hugo: 'Obviously, they thought they could get someone who might spew if they went low on the food chain, but I had 'em all briefed.' Logan's first instruction: 'Get a room. But slow. No ripples.'",
+   "ev": "Just Florida PR."
+  },
+  {
+   "id": "s02e06-f14",
+   "scene": "The crisis call",
+   "cat": "org",
+   "niche": 3,
+   "plain": "Which publication is working on the big piece about abuse on the company's cruises?",
+   "oblique": "Which publication has been working on the 'substantial piece' about the cruise division that threatens the deal with the sellers?",
+   "cryptic": "In the episode after \"Tern Haven\", a magazine named after a city is about to publish a muck-raking piece about a media company's cruise line. Which magazine?",
+   "answers": [
+    {
+     "a": "New York Magazine",
+     "alt": [
+      "New York",
+      "New York mag",
+      "NY Mag",
+      "New York magazine"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Gerri explains they had a tip-off some time ago. The magazine is 'only giving us limited allegations and asking for a response.'",
+   "ev": "New York Magazine working on a substantial piece."
+  },
+  {
+   "id": "s02e06-f15",
+   "scene": "The crisis call",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Karolina said they had two weeks. How long does Hugo say they have before the cruise piece goes online?",
+   "oblique": "The communications chief said they had two weeks. How long does the comms man for the parks and cruises division say they really have before the piece drops online?",
+   "cryptic": "The family's PR chief had promised two weeks. A divisional comms man says a damaging piece will be online much sooner. How soon?",
+   "answers": [
+    {
+     "a": "36 to 48 hours",
+     "alt": [
+      "36-48 hours",
+      "thirty-six to forty-eight hours",
+      "36 to 48",
+      "a day and a half to two days"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'Not two weeks. Again, I've no idea where that came from.' The next morning Karolina calls to say it 'might go up this morning. Print, Monday.'",
+   "ev": "online first, thirty-six to forty-eight hours."
+  },
+  {
+   "id": "s02e06-f16",
+   "scene": "The crisis call",
+   "cat": "line",
+   "niche": 4,
+   "plain": "On the crisis call, Shiv says the company's response 'stinks of' what, and that they need an outsider to advise?",
+   "oblique": "Told by the comms man to 'take a beat' because she's new, Logan's daughter says the response stinks of what three-word rhyme?",
+   "cryptic": "Told by a comms man that she's new to this, a woman on speakerphone says the old guard's approach stinks of a three-word rhyme. What is it?",
+   "answers": [
+    {
+     "a": "Stale, pale male",
+     "alt": [
+      "stale pale male",
+      "stale pale males",
+      "pale stale male"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Hugo's 'Respectfully, Shiv, take a beat. You're new to this, yeah?' gets 'Oh, yeah, and thank fuck for you I am.'",
+   "ev": "This stinks of stale, pale male"
+  },
+  {
+   "id": "s02e06-f17",
+   "scene": "The crisis call",
+   "cat": "culture",
+   "niche": 5,
+   "plain": "When Hugo suggests feeding the magazine a studio story in exchange for a delay, Shiv says cruise-abuse reporters won't get kissy for a plot twist on which film?",
+   "oblique": "When the comms man suggests trading a morsel from the studios for a postponement, Logan's daughter scoffs that the reporters won't care about a plot twist on which sequel?",
+   "cryptic": "Offered a scoop from the film studio in exchange for delaying an abuse story, a woman says the reporters won't get kissy over a twist in which comedy sequel?",
+   "answers": [
+    {
+     "a": "Frat Baby Two",
+     "alt": [
+      "Frat Baby 2",
+      "Frat Baby II",
+      "Frat Baby"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Her own advice: 'Bigger. Juicier.' Logan's choice is to accelerate the deal before the story breaks.",
+   "ev": "a plot twist - on frat baby two"
+  },
+  {
+   "id": "s02e06-f18",
+   "scene": "Gerri and Roman by the lodge",
+   "cat": "name",
+   "niche": 3,
+   "plain": "Which conference guest does Gerri point Roman towards as a possible white knight if the Pierce deal goes under?",
+   "oblique": "The general counsel points the youngest son towards a man with a 300-year investing horizon as a possible white knight. Who?",
+   "cryptic": "In the episode before \"Return\", a lawyer points the youngest son at a guest whose father 'has a hose attached to the central bank'. Name the guest.",
+   "answers": [
+    {
+     "a": "Eduard Asgarov",
+     "alt": [
+      "Asgarov",
+      "Eduard",
+      "Edward Asgarov"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Gerri: 'Your dad is intrigued by sounding out big money, in the event that the Pierce deal goes under.' She tells Roman that Logan 'wanted Tom on this. I said you.'",
+   "ev": "You see that guy? Asgarov."
+  },
+  {
+   "id": "s02e06-f19",
+   "scene": "Gerri and Roman by the lodge",
+   "cat": "number",
+   "niche": 4,
+   "plain": "How long an investing horizon is Asgarov said to be 'conceptualising'?",
+   "oblique": "How long is the investing horizon of the Azerbaijani billionaire the general counsel suggests as a white knight?",
+   "cryptic": "A potential white knight at a mountain conference is said to be conceptualising an investing horizon of how many years?",
+   "answers": [
+    {
+     "a": "300 years",
+     "alt": [
+      "300",
+      "three hundred years",
+      "three hundred"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Gerri also says his dad 'has a hose attached to the central bank'. Someone asks whether his loafers are made from the skin of 'human rights activists'.",
+   "ev": "conceptualising a 300-year investing horizon"
+  },
+  {
+   "id": "s02e06-f20",
+   "scene": "Logan and Rhea",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Worried about being seen talking to Logan, Rhea calls herself a flighty little sparrow and Logan an old what?",
+   "oblique": "The Pierce company's CEO, wary of being seen with the buyer, calls herself a flighty little sparrow and him an old what?",
+   "cryptic": "In the episode after \"Tern Haven\", a chief executive worried about being seen with a buyer calls herself a flighty little sparrow. What does she call him?",
+   "answers": [
+    {
+     "a": "Rhino",
+     "alt": [
+      "an old rhino",
+      "old rhino"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Logan: 'Oh, I can take a bit of tittle tattle.' Then: 'Tell your crowd if they push, we'll cave.' Rhea: 'Could you sue yourself?'",
+   "ev": "you're an old rhino"
+  },
+  {
+   "id": "s02e06-f21",
+   "scene": "Kendall and Stewy",
+   "cat": "number",
+   "niche": 4,
+   "plain": "How much does Stewy say the Cobb salad costs at the conference?",
+   "oblique": "Mocking the Roys' acquisition spree, Kendall's old friend points to a salad on the menu that Kendall should buy as a defence. What does it cost?",
+   "cryptic": "In the episode before \"Return\", an activist investor mocks an old friend's acquisition spree by suggesting he buy an overpriced salad as a defence. How much does it cost?",
+   "answers": [
+    {
+     "a": "$75",
+     "alt": [
+      "75",
+      "75 dollars",
+      "seventy-five dollars",
+      "seventy-five"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'Dude, you should buy that, use that as a defense.' He opens with 'Daddy's boy' and, later, compares Kendall's deal to 'some of the women that went on those cruises'.",
+   "ev": "There's a 75-dollar Cobb salad here."
+  },
+  {
+   "id": "s02e06-f22",
+   "scene": "Kendall and Stewy",
+   "cat": "org",
+   "niche": 4,
+   "plain": "When Kendall hints at a deal so big it will kill Stewy's approach, which defunct music service does Stewy guess he's buying?",
+   "oblique": "When the second son warns his old friend that a big acquisition is coming, the friend guesses a hamburger, calamari, and which defunct file-sharing service?",
+   "cryptic": "Warned that a huge deal is coming, an activist investor runs through guesses: a hamburger, calamari, and which defunct file-sharing service?",
+   "answers": [
+    {
+     "a": "Napster",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Kendall swears 'on my children's lives' it's real. Stewy: 'The thing is, Ken, and due respect I really don't trust you.'",
+   "ev": "Dude, is it Napster?"
+  },
+  {
+   "id": "s02e06-f23",
+   "scene": "Tom and Greg rename the slogan",
+   "cat": "line",
+   "niche": 3,
+   "plain": "After 'We're listening' is pulled and 'We hear you' fails, what slogan do Tom and Greg finally settle on?",
+   "oblique": "After the cable channel's first slogan turns out to be literally true, what nonsense replacement do Tom and his assistant settle on?",
+   "cryptic": "In the episode after \"Tern Haven\", a cable boss and his assistant settle on a deliberately muddled slogan because it gives 'lots of wiggle-room'. What is it?",
+   "answers": [
+    {
+     "a": "We hear for you",
+     "alt": [
+      "ATN: We hear for you",
+      "We hear for you."
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Greg's version 'We're hear for you', with 'here' spelled H-E-A-R, is dismissed as 'jibberish'. It's good, Greg argues, because 'it's not clear exactly what the hell it means.'",
+   "ev": "that is why we like to say, ATN: We hear for you."
+  },
+  {
+   "id": "s02e06-f24",
+   "scene": "Roman pitches Eduard",
+   "cat": "place",
+   "niche": 5,
+   "plain": "Asked if he knows where Eduard Asgarov is from, what is Roman's guess?",
+   "oblique": "When the would-be white knight asks the youngest son whether he knows where he's from, the son guesses which university?",
+   "cryptic": "A billionaire from Baku asks the youngest son whether he knows where he comes from. Which Californian university does the son guess?",
+   "answers": [
+    {
+     "a": "Stanford",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman admits: 'I do not know where you come from, and you know what? I'm embarrassed about it.' Asgarov mentions 'the shit happening in Baku'.",
+   "ev": "You know where I'm from? - Uh, Stanford?"
+  },
+  {
+   "id": "s02e06-f25",
+   "scene": "Roman pitches Eduard",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Asgarov suggests Roman sees him as which film character, 'the pipeline piece of shit'?",
+   "oblique": "The Azerbaijani billionaire suspects the youngest son has come to hit him up and sees him as which comic film character, 'the pipeline piece of shit'?",
+   "cryptic": "A billionaire at a conference suspects a visitor wants his 'big bag of swag' and thinks of him as which comedy character, the pipeline piece of shit?",
+   "answers": [
+    {
+     "a": "Borat",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman protests that he's 'a discerning fellow', 'like fucking Warhol of, you know...' Asgarov: 'What is it you're bringing to me? Other than a begging bowl?'",
+   "ev": "Borat the fucking pipeline piece of shit?"
+  },
+  {
+   "id": "s02e06-f26",
+   "scene": "Shiv arrives",
+   "cat": "name",
+   "niche": 4,
+   "plain": "Who is the woman Tom is talking to when Shiv arrives unannounced, and whom Shiv congratulates on her IPO?",
+   "oblique": "When Shiv turns up at the mountain conference without warning, her husband is deep in conversation with a recently listed founder. Name her.",
+   "cryptic": "In the episode before \"Return\", a wife arrives unannounced at a conference to find her husband chatting to a woman fresh from an IPO. Name the woman.",
+   "answers": [
+    {
+     "a": "Nia Bayton",
+     "alt": [
+      "Nia",
+      "Bayton"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Later: 'Were you trying to bang Nia Bayton?' Tom: 'if I was, uh that would actually be, under the arrangement, okay.'",
+   "ev": "Were you trying to bang Nia Bayton?"
+  },
+  {
+   "id": "s02e06-f27",
+   "scene": "Shiv arrives",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Panicking about the cruise piece, Tom says there's a trail from Mo to whom to himself?",
+   "oblique": "Panicking that he'll be scapegoated over the cruises, the son-in-law traces a trail from the late god-uncle to which retired cruise executive to himself?",
+   "cryptic": "Told a cruise-abuse story is coming, a frightened man traces a paper trail from a dead executive to a retired one to himself. Name the retired one.",
+   "answers": [
+    {
+     "a": "Bill",
+     "alt": [
+      "Bill Lockhart",
+      "Lockhart"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Bill is the cruise man who, at his retirement in season one, told Tom where 'some of the bodies were buried'. Shiv reassures him: 'Tom, the piece is not about you.'",
+   "ev": "a trail from Mo to Bill to me"
+  },
+  {
+   "id": "s02e06-f28",
+   "scene": "Shiv arrives",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Tom says Shiv spent the night with an actor in a play financed by her brother and didn't tell him for how many days?",
+   "oblique": "Accused of chasing the IPO founder, the son-in-law counters that his wife spent the night with an actor in her brother's play and kept quiet for how long?",
+   "cryptic": "Accused of flirting at a conference, a husband reminds his wife that she slept with an actor in a play her brother financed and kept it from him for how many days?",
+   "answers": [
+    {
+     "a": "Ten",
+     "alt": [
+      "10",
+      "ten days",
+      "10 days"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Shiv's reply: 'Nia's a real person. With a face.'",
+   "ev": "not telling me for ten days"
+  },
+  {
+   "id": "s02e06-f29",
+   "scene": "Roman and Gerri at night",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Pitching a team-up to Gerri, Roman describes himself as a kind of what, 'fronting things up and swinging through trees'?",
+   "oblique": "Pitching a joint takeover to the general counsel, the youngest son casts himself as a hybrid of a rock singer and a jungle hero. What is the hybrid?",
+   "cryptic": "In the episode after \"Tern Haven\", a son pitches a partnership in which he swings through the trees, singing and killing things, as a hyphenated rock-and-jungle hybrid. What does he call himself?",
+   "answers": [
+    {
+     "a": "Jagger-Tarzan",
+     "alt": [
+      "Jagger Tarzan",
+      "a Jagger-Tarzan"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'...swinging through trees with my little dick, singing and killing shit, and you, back home, cooking us soup, and making sure the numbers are right.'",
+   "ev": "a Jagger-Tarzan, fronting things up and swinging through trees"
+  },
+  {
+   "id": "s02e06-f30",
+   "scene": "Roman and Gerri at night",
+   "cat": "insult",
+   "niche": 3,
+   "plain": "Summing up Roman's pitch as 'Rockstar and the...' what, Gerri accepts the nickname he has given her?",
+   "oblique": "The general counsel sums up the youngest son's partnership pitch as 'Rockstar and the' what?",
+   "cryptic": "A late-night business pitch casts the man as a rockstar and the older woman as a burrowing creature. What does he end up calling her as he says goodnight?",
+   "answers": [
+    {
+     "a": "The mole woman",
+     "alt": [
+      "mole woman",
+      "mole"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'Thanks, mole woman.' 'Thanks, rockstar.' He promises she'll be 'I'm in New Zealand with my own private army' rich, not 'beach house on the Vineyard rich'.",
+   "ev": "Rockstar and the mole woman?"
+  },
+  {
+   "id": "s02e06-f31",
+   "scene": "Breakfast with Nan",
+   "cat": "name",
+   "niche": 4,
+   "plain": "Handing her a conference badge at breakfast, what fuller form of her name does Rhea call Nan?",
+   "oblique": "Handing the Pierce matriarch a lanyard she refuses to wear, her chief executive addresses her by what fuller name?",
+   "cryptic": "In the episode before \"Return\", an elderly newspaper owner is handed a conference lanyard by her CEO, who addresses her by her full first name. What is it?",
+   "answers": [
+    {
+     "a": "Nancy",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Nan: 'Oh, absolutely not.' Rhea: 'A show of false humility. Everyone wears one. Zuckerberg wears one.' Nan: 'Hand me a pen and I'll write my name across my face.' She is hailed as 'Nancy!' again after the roast.",
+   "ev": "You wear it, Nancy."
+  },
+  {
+   "id": "s02e06-f32",
+   "scene": "Breakfast with Nan",
+   "cat": "food",
+   "niche": 4,
+   "plain": "Nan complains she has been put in transit for grapefruit juice and what?",
+   "oblique": "Hurried to the mountain conference to sign, the matriarch complains she has been put in transit for grapefruit juice and what else?",
+   "cryptic": "An elderly seller complains that she was hurried across the country for nothing more than grapefruit juice and what?",
+   "answers": [
+    {
+     "a": "A plate of eggs",
+     "alt": [
+      "plate of eggs",
+      "eggs"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "At the table she baulks at the prices and orders only tap water. 'Every day a letter, a meeting, a call. I'm afraid my metabolism tends a little slower.'",
+   "ev": "for grapefruit juice - and a plate of eggs"
+  },
+  {
+   "id": "s02e06-f33",
+   "scene": "Breakfast with Nan",
+   "cat": "food",
+   "niche": 4,
+   "plain": "At breakfast, Nan tells Logan they're not going to agree to anything over which fruit?",
+   "oblique": "As the buyer pushes to sign at the breakfast table, the matriarch says they won't agree to anything over which fruit?",
+   "cryptic": "Pressed to sign at an open-air breakfast, an elderly seller says nothing will be agreed over which fruit?",
+   "answers": [
+    {
+     "a": "Watermelon",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "The Pierce side wants to explore 'a bonus based on PGM performance'; Logan offers to cover legal fees, 'outside counsel. The whole thing.'",
+   "ev": "we're not going to agree to anything over watermelon"
+  },
+  {
+   "id": "s02e06-f34",
+   "scene": "The magazine piece",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Asked by Roman whether the cruise piece is bad, Shiv says she is not his what?",
+   "oblique": "When the youngest son asks his sister to tell him whether the abuse story is bad, she says she is not his what?",
+   "cryptic": "Asked by her brother to explain why an abuse story is bad, a woman says she is not his what kind of measuring device?",
+   "answers": [
+    {
+     "a": "Grope Geiger counter",
+     "alt": [
+      "grope geiger counter",
+      "Geiger counter"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman's question: 'Is this one of those things that I need a woman to explain to me why it's bad?' His own verdict: 'it's not that fuckin' bad.'",
+   "ev": "I'm not your grope Geiger counter."
+  },
+  {
+   "id": "s02e06-f35",
+   "scene": "The magazine piece",
+   "cat": "name",
+   "niche": 5,
+   "plain": "What surname does Hugo give for the former cruise dancer at the centre of the magazine piece?",
+   "oblique": "What is the name of the woman who worked the cruises in the mid-'90s and refused to sign an NDA?",
+   "cryptic": "In the episode after \"Tern Haven\", a magazine finds a former cruise-ship dancer from the mid-'90s who refused to sign an NDA. What name is she given?",
+   "answers": [
+    {
+     "a": "Keerson",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "'They found a woman, Keerson.' She name-checks Lester McClintock and says Uncle Mo asked her and other dancers for sex to get their contracts renewed.",
+   "ev": "They found a woman, Keerson."
+  },
+  {
+   "id": "s02e06-f36",
+   "scene": "The magazine piece",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Gerri points out that the piece also revives an old story about a woman who jumped and drowned. Whose story?",
+   "oblique": "Beyond the dancer, the general counsel says the piece revives an older story about a woman who jumped and drowned. What name does she put on it?",
+   "cryptic": "A lawyer reading an abuse exposé points out that it revives an old story about a woman who jumped overboard and drowned. What name is attached to that story?",
+   "answers": [
+    {
+     "a": "Hewson",
+     "alt": [
+      "the Hewson story"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'what if something happened to her? It's just innuendo.' Gerri's summary: 'spooky words, you know, data wipes, NDAs, shadow logs.'",
+   "ev": "The old Hewson story, the woman that jumped and drowned"
+  },
+  {
+   "id": "s02e06-f37",
+   "scene": "The magazine piece",
+   "cat": "org",
+   "niche": 5,
+   "plain": "With Pinks having passed, which outside PR firm has the company hired over the cruise piece?",
+   "oblique": "One outside PR firm has passed on the cruise crisis. Which one did the company get instead, dismissed by Shiv as three disgusting old white dudes?",
+   "cryptic": "A firm called Pinks turns the job down, so the company hires which PR outfit, described by the patriarch's daughter as 'three disgusting, old, white dudes'?",
+   "answers": [
+    {
+     "a": "J Preston",
+     "alt": [
+      "J. Preston",
+      "Preston"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'They'll probably just say they're money-grubbing sluts. It's bad PR to hire them.' Logan's line wins out: 'Condemn and move on.'",
+   "ev": "Pinks passed. We've got J Preston."
+  },
+  {
+   "id": "s02e06-f38",
+   "scene": "Logan's diary empties",
+   "cat": "org",
+   "niche": 5,
+   "plain": "As Logan's evening appointments cancel, which money will now only meet him for coffee, being wary of dinner?",
+   "oblique": "As the cruise story spreads and the patriarch's 6 PM and 7:30 cancel, which Gulf money will now only meet for coffee?",
+   "cryptic": "After an abuse story breaks, a media patriarch's diary empties. Which Gulf state's money will only meet him for coffee?",
+   "answers": [
+    {
+     "a": "Qatari",
+     "alt": [
+      "Qatari money",
+      "Qatar",
+      "the Qataris"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'And Jack canceled dinner.' Logan: 'Playground bullshit. Everyone's waiting to see how it plays out.'",
+   "ev": "Qatari money? Uh, he said he'd meet for coffee."
+  },
+  {
+   "id": "s02e06-f39",
+   "scene": "Shiv and Rhea",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Rhea tells Shiv that after a scandal, for a few days people step away from you as if you had done what?",
+   "oblique": "The Pierce chief executive tells Logan's daughter how scandals feel: for a few days, people step away from you as if you'd done what?",
+   "cryptic": "In the episode before \"Return\", a chief executive reassures a newcomer about scandals: people step away from you for a few days, as if you'd done what?",
+   "answers": [
+    {
+     "a": "Farted on the dance floor",
+     "alt": [
+      "farted on the dancefloor",
+      "farted"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'...but you ride it out. It's no big deal.' Shiv: 'No, I I don't, actually' know how these things are. Rhea calls her 'The acceptable face.'",
+   "ev": "people step away from you like you farted on the dance floor"
+  },
+  {
+   "id": "s02e06-f40",
+   "scene": "Shiv and Rhea",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Rhea says the Pierce cousins are surprisingly still reading the piece, given they have views on whose new novel three days before it hits the shelf?",
+   "oblique": "The sellers' chief executive says the cousins are slow readers today, though they usually have views on which American novelist's new book three days before it hits the shelves?",
+   "cryptic": "A CEO says a family of slow-reading cousins usually have views on which American novelist's new book days before it's published?",
+   "answers": [
+    {
+     "a": "Jonathan Franzen",
+     "alt": [
+      "Franzen"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Rhea on Nan: 'she's quite unhappy. She doesn't like a muddle.' The cousins are 'Comfy on the fence'.",
+   "ev": "the new Jonathan Franzen three days before it fucking hits the shelf"
+  },
+  {
+   "id": "s02e06-f41",
+   "scene": "Shiv and Rhea",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Rhea tells Shiv her father worked in what kind of plant?",
+   "oblique": "Urging Logan's daughter to spend her capital on the panel, the sellers' CEO mentions that her own father worked in what kind of plant?",
+   "cryptic": "Telling a younger woman there is a time to accumulate capital and a time to spend it, a CEO mentions her father worked in what kind of plant?",
+   "answers": [
+    {
+     "a": "Asbestos",
+     "alt": [
+      "an asbestos plant",
+      "asbestos plant"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'So It's all gravy, right?' Shiv later borrows the phrase in her tantrum: 'it's all gravy, baby.'",
+   "ev": "My dad worked in an asbestos plant."
+  },
+  {
+   "id": "s02e06-f42",
+   "scene": "Panel prep",
+   "cat": "org",
+   "niche": 4,
+   "plain": "Shiv says sending only Kendall and Roman onto the panel means sending out the two cover stars of which magazine?",
+   "oblique": "Arguing she should join her brothers on stage, Logan's daughter calls them the two cover stars of which imaginary magazine?",
+   "cryptic": "Lobbying to join her two brothers on stage after an abuse story, a sister calls them the cover stars of which invented monthly magazine?",
+   "answers": [
+    {
+     "a": "Toxic Male Monthly",
+     "alt": [
+      "Toxic Male",
+      "Toxic Males Monthly"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'...and, uh, why don't we get Ted Bundy up there, make it a three-way?' The panel is 'Family ownership and corporate continuity in the digital age'.",
+   "ev": "two cover stars for Toxic Male Monthly"
+  },
+  {
+   "id": "s02e06-f43",
+   "scene": "Panel prep",
+   "cat": "object",
+   "niche": 4,
+   "plain": "When Hugo hedges with 'It's difficult', Logan asks whether he'd like a handjob and what?",
+   "oblique": "When the comms man won't take a side on the panel line-up, the patriarch mockingly offers him a sexual favour and which painkiller?",
+   "cryptic": "In the episode after \"Tern Haven\", a hedging comms man is offered a sexual favour and a painkiller by the patriarch. Which painkiller?",
+   "answers": [
+    {
+     "a": "An Advil",
+     "alt": [
+      "Advil",
+      "ibuprofen"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'Oh, I'm sorry, buddy. Would you like a handjob and an Advil? Fuck off then.' Hugo's earlier briefing was the three Rs: regret, responsibility, remedy.",
+   "ev": "Would you like a handjob and an Advil?"
+  },
+  {
+   "id": "s02e06-f44",
+   "scene": "Panel prep",
+   "cat": "food",
+   "niche": 4,
+   "plain": "If the family doesn't want her on the panel, what does Shiv say she'll go and eat instead?",
+   "oblique": "Threatening to walk away from the panel fight, Logan's daughter says she'll go and eat what while watching the roast?",
+   "cryptic": "A daughter not wanted on her family's panel says she'll go eat which seafood and watch the roast, because 'it's all gravy, baby'?",
+   "answers": [
+    {
+     "a": "Lobster",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "'I will go eat lobster and watch the fuckin' roast, because it's all it's all gravy, baby.' Logan puts her on the panel anyway.",
+   "ev": "I will go eat lobster and watch the fuckin' roast"
+  },
+  {
+   "id": "s02e06-f45",
+   "scene": "The panel",
+   "cat": "line",
+   "niche": 3,
+   "plain": "On the panel, what does Shiv say sometimes you just need a good old-fashioned one of?",
+   "oblique": "On stage beside her brothers, the patriarch's daughter says that sometimes you just need a good old-fashioned cull of what?",
+   "cryptic": "In the episode before \"Return\", a woman on a conference panel calls for a good old-fashioned cull. The moderator asks who the big T-Rex is. Cull of what?",
+   "answers": [
+    {
+     "a": "A dinosaur cull",
+     "alt": [
+      "dinosaur cull",
+      "dinosaurs",
+      "dinosaur"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Moderator: 'And who's the big T-Rex in your sights?' Shiv: 'No, I would never go after my dad. That's a sport others enjoy.'",
+   "ev": "you just need a good old fashioned dinosaur cull"
+  },
+  {
+   "id": "s02e06-f46",
+   "scene": "The roast",
+   "cat": "name",
+   "niche": 4,
+   "plain": "Who hosts the roast that traditionally closes the conference?",
+   "oblique": "Who is the comedian who hosts the closing roast, telling the Roys 'Permission to never board'?",
+   "cryptic": "In the episode after \"Tern Haven\", a comedian hosting a closing roast mocks a media family over a cruise scandal. Name him.",
+   "answers": [
+    {
+     "a": "Zell Simmons",
+     "alt": [
+      "Zell",
+      "Simmons"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'As it's traditional to roast us home ... it's the Argie awards.' Logan: 'Why do we come to be insulted? How is this entertainment?'",
+   "ev": "please welcome your host for this evening, Zell Simmons!"
+  },
+  {
+   "id": "s02e06-f47",
+   "scene": "The roast",
+   "cat": "org",
+   "niche": 4,
+   "plain": "The roast host opens by asking whether all the blazers in the audience come from which store?",
+   "oblique": "Before turning to the Roys, the closing comedian mocks the conference-goers' blazers as coming from which discount retailer?",
+   "cryptic": "A comedian roasting the world's richest people asks whether their blazers came from which discount clothing chain?",
+   "answers": [
+    {
+     "a": "Burlington Coat Factory",
+     "alt": [
+      "Burlington"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'That where y'all shop at?' He goes on to compare them to 'a guy sitting on a grain silo in the middle of a famine'.",
+   "ev": "coming from Burlington Coat Factory"
+  },
+  {
+   "id": "s02e06-f48",
+   "scene": "The roast",
+   "cat": "line",
+   "niche": 3,
+   "plain": "Spotting the Roys in the audience, the roast host shouts 'Ahoy there!' and then what?",
+   "oblique": "Spotting the media family behind the cruise scandal in the audience, the comedian opens with a nautical greeting and a request. What does he ask?",
+   "cryptic": "A comedian spots a cruise-owning family in the audience and greets them like a ship. After 'Ahoy there!', what does he ask?",
+   "answers": [
+    {
+     "a": "Permission to never board?",
+     "alt": [
+      "Permission to never fucking board",
+      "permission to never board"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Logan: 'I think this is going to be a long bit.' Later: 'at least nobody was forced to give a blowjob on the Hindenburg!'",
+   "ev": "Ahoy there! Permission to never fuckin' board?"
+  },
+  {
+   "id": "s02e06-f49",
+   "scene": "Nan fires Rhea",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Trying to stop Nan walking away, Logan says she's made of stronger stuff than which pricks?",
+   "oblique": "Trying to stop the matriarch walking away after the roast, the buyer says she's made of stronger stuff than the tech crowd from which Californian city?",
+   "cryptic": "Trying to stop a seller walking away after a comedy roast, a buyer says she's made of stronger stuff than the pricks from which Californian city?",
+   "answers": [
+    {
+     "a": "Palo Alto",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "'A few bad jokes, what, and you bend?' Nan: 'Oh, it's intolerable.'",
+   "ev": "than these Palo Alto pricks"
+  },
+  {
+   "id": "s02e06-f50",
+   "scene": "Nan fires Rhea",
+   "cat": "number",
+   "niche": 5,
+   "plain": "Nan confronts Rhea about a conversation with Logan on what date?",
+   "oblique": "Before demanding her resignation, the matriarch asks her chief executive about a conversation with the buyer on which day of the month?",
+   "cryptic": "In the episode before \"Return\", an elderly owner fires her CEO after asking about a call with the buyer on which date?",
+   "answers": [
+    {
+     "a": "The 13th",
+     "alt": [
+      "13th",
+      "13",
+      "thirteenth",
+      "the thirteenth"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'What was the nature of that discussion?' 'I do not recall.' 'I would like your resignation.' Then: 'Oh, horse potatoes.'",
+   "ev": "You spoke to Logan on the 13th."
+  }
+ ],
+ "lists": [
+  {
+   "id": "s02e06-l01",
+   "title": "From listening to hearing",
+   "prompt": "Name, in order, the four versions of the ATN slogan Tom considers at the conference.",
+   "oblique": "Name, in order, the four versions of the cable channel's slogan tried out at the mountain conference.",
+   "items": [
+    {
+     "a": "We're listening",
+     "alt": [
+      "ATN: We're listening"
+     ],
+     "clue": "tested great, but true"
+    },
+    {
+     "a": "We hear you",
+     "alt": [
+      "ATN: We hear you"
+     ],
+     "clue": "legal's suggestion"
+    },
+    {
+     "a": "We're hear for you",
+     "alt": [
+      "We're here for you"
+     ],
+     "clue": "'here' spelled H-E-A-R"
+    },
+    {
+     "a": "We hear for you",
+     "alt": [
+      "ATN: We hear for you"
+     ],
+     "clue": "the winner"
+    }
+   ],
+   "ordered": true,
+   "note": "Greg brings the bad news on the Airbus walk; the final version is settled by the waterfall and delivered in Tom's talk.",
+   "ev": "\"We're hear for you\"? That's just jibberish."
+  },
+  {
+   "id": "s02e06-l02",
+   "title": "Spooky words",
+   "prompt": "Gerri says the piece has few specifics, just 'spooky words'. Name the four she lists.",
+   "oblique": "The general counsel says the cruise piece is mostly 'spooky words'. Name the four she lists.",
+   "items": [
+    {
+     "a": "Data wipes",
+     "alt": [
+      "data wipe"
+     ],
+     "clue": "erasing records"
+    },
+    {
+     "a": "NDAs",
+     "alt": [
+      "NDA",
+      "non-disclosure agreements"
+     ],
+     "clue": "what the dancer refused to sign"
+    },
+    {
+     "a": "Shadow logs",
+     "alt": [
+      "shadow log"
+     ],
+     "clue": "a second set of books"
+    },
+    {
+     "a": "Hiding cruise malpractice",
+     "alt": [
+      "cruise malpractice",
+      "malpractice"
+     ],
+     "clue": "the overall charge"
+    }
+   ],
+   "ordered": false,
+   "note": "In the room as the piece breaks; Gerri adds it's 'one woman in the 1990s, not like 20 women four years ago'.",
+   "ev": "data wipes, NDAs, shadow logs, hiding cruise malpractice"
+  },
+  {
+   "id": "s02e06-l03",
+   "title": "Name-dropping in the mountains",
+   "prompt": "Name six real people mentioned during the conference, from tech billionaires to a serial killer.",
+   "oblique": "Name six real, famous people whose names come up at the mountain conference.",
+   "items": [
+    {
+     "a": "Bill Gates",
+     "alt": [
+      "Gates"
+     ],
+     "clue": "possibly touched by Greg"
+    },
+    {
+     "a": "Mark Zuckerberg",
+     "alt": [
+      "Zuckerberg"
+     ],
+     "clue": "wears a lanyard"
+    },
+    {
+     "a": "Andy Warhol",
+     "alt": [
+      "Warhol"
+     ],
+     "clue": "Roman's flattering comparison for Asgarov"
+    },
+    {
+     "a": "Jonathan Franzen",
+     "alt": [
+      "Franzen"
+     ],
+     "clue": "the cousins have views on his new novel"
+    },
+    {
+     "a": "Ted Bundy",
+     "alt": [
+      "Bundy"
+     ],
+     "clue": "Shiv's proposed third panellist"
+    },
+    {
+     "a": "Beyonce",
+     "alt": [
+      "Beyoncé"
+     ],
+     "clue": "who Shiv thinks she is, says a brother"
+    }
+   ],
+   "ordered": false,
+   "note": "Spread across the whole episode, from arrival to panel prep.",
+   "ev": "Someone thinks they're Beyonce."
+  }
+ ],
+ "people": [
+  {
+   "name": "Eduard Asgarov",
+   "alt": [
+    "Eduard",
+    "Asgarov",
+    "Edward Asgarov"
+   ],
+   "kind": "seen",
+   "role": "Billionaire from Baku sounded out by Roman as a white knight; wants a news outlet with 'a positive agenda for my region'.",
+   "clues": [
+    "My father, I'm told, has a hose attached to the central bank.",
+    "A visitor guessed I was from Stanford; I'm from Baku.",
+    "Roman Roy pitched me at a mountain conference, and I asked if he'd come with a begging bowl."
+   ],
+   "ev": "Excuse me, Eduard."
+  },
+  {
+   "name": "Nia Bayton",
+   "alt": [
+    "Nia",
+    "Bayton"
+   ],
+   "kind": "seen",
+   "role": "Founder fresh from an IPO, talking with Tom when Shiv arrives unannounced.",
+   "clues": [
+    "A husband insisted that flirting with me would be fine 'under the arrangement'.",
+    "A wife arriving unannounced congratulated me on my IPO, then asked for a moment alone with her husband.",
+    "Shiv asked Tom whether he was trying to bang me."
+   ],
+   "ev": "Were you trying to bang Nia Bayton?"
+  },
+  {
+   "name": "Zell Simmons",
+   "alt": [
+    "Zell",
+    "Simmons"
+   ],
+   "kind": "seen",
+   "role": "Comedian hosting the conference's closing roast, the Argie awards.",
+   "clues": [
+    "I compared buying into a scandal to signing up for hydrogen blimps after the Hindenburg.",
+    "I asked if the audience's blazers came from Burlington Coat Factory.",
+    "I greeted the Roys: 'Ahoy there! Permission to never fuckin' board?'"
+   ],
+   "ev": "please welcome your host for this evening, Zell Simmons!"
+  },
+  {
+   "name": "Sally-Anne Cordell",
+   "alt": [
+    "Sally-Anne",
+    "Sally Anne",
+    "Cordell"
+   ],
+   "kind": "seen",
+   "role": "Moderator of the Roy siblings' panel; named only in the caption speaker labels.",
+   "clues": [
+    "I asked who the big T-Rex in someone's sights was.",
+    "I told a panellist she doesn't do many of these.",
+    "I introduced Roman and Kendall Roy as joint chief operating officers and their sister as a political and corporate strategist."
+   ],
+   "ev": "Thank you for joining us. Next up, please give a warm"
+  },
+  {
+   "name": "Hugo Baker",
+   "alt": [
+    "Hugo",
+    "Baker"
+   ],
+   "kind": "seen",
+   "role": "Waystar's comms man for the parks and cruises division, who gives his full name and title to Shiv on the crisis call.",
+   "clues": [
+    "I briefed a family on the three Rs: regret, responsibility, remedy.",
+    "I told Shiv to 'take a beat' because she was new to this.",
+    "I introduced myself on speakerphone as Senior Vice President Comms for Parks and Cruises."
+   ],
+   "ev": "Hugo Baker, Senior Vice President Comms for Parks and Cruises."
+  },
+  {
+   "name": "Rhea Jarrell",
+   "alt": [
+    "Rhea",
+    "Jarrell",
+    "Rhea Jarell"
+   ],
+   "kind": "seen",
+   "role": "PGM chief executive, fired by Nan after the roast; Nan uses her surname to say whom she really works for.",
+   "clues": [
+    "My employer asked whether I'd spoken to the buyer on the 13th.",
+    "I called myself a flighty little sparrow and the buyer an old rhino.",
+    "Nan Pierce demanded my resignation, saying I work for myself."
+   ],
+   "ev": "You work for Rhea Jarell."
+  },
+  {
+   "name": "Nan Pierce",
+   "alt": [
+    "Nancy Pierce",
+    "Nancy",
+    "Nan"
+   ],
+   "kind": "seen",
+   "role": "Pierce matriarch, called 'Nancy' by Rhea and Logan; walks away from the deal after the roast.",
+   "clues": [
+    "I said the buyer and I weren't going to agree to anything over watermelon.",
+    "I refused to wear a conference lanyard, saying I'd rather write my name across my face.",
+    "I fired Rhea Jarrell and wished Logan Roy 'Good riddance to bad rubbish'."
+   ],
+   "ev": "You wear it, Nancy."
+  },
+  {
+   "name": "Jamie Laird",
+   "alt": [
+    "Laird",
+    "Jamie"
+   ],
+   "kind": "seen",
+   "role": "Logan's outside dealmaker on the Pierce acquisition, reporting from the plane on the break fee.",
+   "clues": [
+    "After the piece broke, I was told the deal was 'not good for the proxy fight' either.",
+    "Logan said only he and I may speak to Rhea.",
+    "On a circling jet I reported that the sellers were entrenching on the break fee."
+   ],
+   "ev": "Me, Laird, no one else."
+  },
+  {
+   "name": "Keerson",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "Former cruise dancer from the mid-'90s at the centre of the magazine piece; refused to sign an NDA.",
+   "clues": [
+    "I heard stories of dozens of other women who signed.",
+    "I say I was one of the only ones who refused to sign an NDA, and my career was derailed.",
+    "I worked the company's cruises in the mid-'90s and told New York Magazine what happened."
+   ],
+   "ev": "They found a woman, Keerson."
+  },
+  {
+   "name": "Lester McClintock",
+   "alt": [
+    "Lester",
+    "McClintock"
+   ],
+   "kind": "mentioned",
+   "role": "Former cruise executive named in the dancer's account.",
+   "clues": [
+    "My name surfaces alongside 'Uncle Mo' in a muck-raking magazine piece.",
+    "A woman who worked the cruises in the '90s name-checks me.",
+    "I am named by the dancer in the cruise piece that breaks at the mountain conference."
+   ],
+   "ev": "name-checks Lester McClintock"
+  },
+  {
+   "name": "Bill Lockhart",
+   "alt": [
+    "Bill",
+    "Lockhart"
+   ],
+   "kind": "mentioned",
+   "role": "Retired cruise executive, the middle link in the trail Tom fears runs from Mo to himself.",
+   "clues": [
+    "A panicking man asks his wife whether he's going red as he thinks of me.",
+    "I'm the middle name in a trail that ends with the head of ATN.",
+    "Tom fears a trail 'from Mo to' me 'to me'."
+   ],
+   "ev": "a trail from Mo to Bill to me"
+  },
+  {
+   "name": "Hewson",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "Name attached to an old cruise story of a woman who jumped and drowned, revived by the piece.",
+   "clues": [
+    "The lawyers call what's said about me 'just innuendo'.",
+    "Gerri says the new piece revives my 'old story'.",
+    "I am the woman from the cruises who jumped and drowned."
+   ],
+   "ev": "The old Hewson story, the woman that jumped and drowned"
+  },
+  {
+   "name": "Thomas Fisher",
+   "alt": [
+    "Fisher"
+   ],
+   "kind": "mentioned",
+   "role": "Conference speaker on Kendall's schedule for 11:00 AM the next day.",
+   "clues": [
+    "Jess Jordan reads my slot out from Kendall's schedule.",
+    "I am booked for 11:00 AM the next morning.",
+    "My conference talk is called 'Qualities of Inequality'."
+   ],
+   "ev": "we've got Thomas Fisher doing \"Qualities of Inequality\""
+  }
+ ],
+ "beats": [
+  {
+   "t": "Logan's jet circles over the conference while he insists on signing the Pierce deal there, and Kendall berates the deal team by phone.",
+   "w": 2
+  },
+  {
+   "t": "Left off the guest list, Shiv walks out of the audit committee Frank was told to take her through.",
+   "w": 1
+  },
+  {
+   "t": "The siblings learn on a call that New York Magazine is about to publish a piece on cruise abuses, and Logan orders the deal accelerated.",
+   "w": 3
+  },
+  {
+   "t": "On the Airbus walk, Greg tells Tom that ATN's set-top boxes really are listening to viewers, so the slogan must change.",
+   "w": 2
+  },
+  {
+   "t": "Gerri sends Roman to sound out Eduard Asgarov as a white knight, and Asgarov wants news with a positive agenda for his region.",
+   "w": 2
+  },
+  {
+   "t": "Stewy mocks Kendall over a 75-dollar Cobb salad, and Kendall warns him something is coming that will make Stewy's deal untenable.",
+   "w": 1
+  },
+  {
+   "t": "Shiv flies in at Rhea's and Gerri's request and finds Tom chatting to Nia Bayton.",
+   "w": 1
+  },
+  {
+   "t": "Roman pitches Gerri on teaming up as chair and CEO, rockstar and mole woman.",
+   "w": 2
+  },
+  {
+   "t": "Nan refuses to sign at breakfast as the cruise piece goes live, and the family settles on 'condemn and move on'.",
+   "w": 2
+  },
+  {
+   "t": "Shiv forces her way onto the panel with Kendall and Roman and calls for a dinosaur cull.",
+   "w": 2
+  },
+  {
+   "t": "When Roman mocks him over Shiv's dinosaur line, Logan lashes out and knocks out one of Roman's teeth.",
+   "w": 3
+  },
+  {
+   "t": "After the closing roast mocks the cruise scandal, Nan fires Rhea and walks away from the deal.",
+   "w": 3
+  }
+ ],
+ "quotes": [
+  {
+   "q": "Excuse me, Dad, I think you just had another stroke.",
+   "by": "Roman",
+   "to": "Logan",
+   "ctx": "On the circling jet, when Logan suggests caving on the break fee."
+  },
+  {
+   "q": "Now, I like to recite Prufrock internally while we check we're GAAP compliant",
+   "by": "Frank",
+   "to": "Shiv",
+   "ctx": "The audit committee meeting."
+  },
+  {
+   "q": "It's like I've fallen into a barrel of deal tits.",
+   "by": "Tom",
+   "to": "Greg",
+   "ctx": "On the Airbus walk."
+  },
+  {
+   "q": "Well, you're an old rhino. I'm just a flighty, little sparrow.",
+   "by": "Rhea",
+   "to": "Logan",
+   "ctx": "A quiet word at the conference."
+  },
+  {
+   "q": "I'm not your grope Geiger counter.",
+   "by": "Shiv",
+   "to": "Roman",
+   "ctx": "Reading the cruise piece."
+  },
+  {
+   "q": "people step away from you like you farted on the dance floor but you ride it out.",
+   "by": "Rhea",
+   "to": "Shiv",
+   "ctx": "Their meeting after the piece breaks."
+  },
+  {
+   "q": "Oh, I'm sorry, buddy. Would you like a handjob and an Advil?",
+   "by": "Logan",
+   "to": "Hugo",
+   "ctx": "Arguing over who should go on the panel."
+  },
+  {
+   "q": "It's important to remember two fundamental things about the news. One: it's new.",
+   "by": "Tom",
+   "to": "the conference audience",
+   "ctx": "Tom's ATN talk."
+  },
+  {
+   "q": "It's just a tooth. I'll get another one.",
+   "by": "Roman",
+   "to": "Shiv and Kendall",
+   "ctx": "After Logan strikes him."
+  },
+  {
+   "q": "Good night to you both. Good riddance to bad rubbish.",
+   "by": "Nan",
+   "to": "Logan and Rhea",
+   "ctx": "After the roast, having fired Rhea."
+  }
+ ],
+ "oddities": [
+  {
+   "t": "A billionaire's jet circles for an hour because 400 jets are fighting over 100 landing slots.",
+   "ev": "400 jets fighting over 100 spaces"
+  },
+  {
+   "t": "Conference chalets are graded by welcome gift: a nut and fruit box, or champagne and a paperweight.",
+   "ev": "the nut and fruit box or the champagne and paperweight"
+  },
+  {
+   "t": "A news channel drops its slogan 'We're listening' because its set-top boxes really are listening.",
+   "ev": "We actually are listening."
+  },
+  {
+   "t": "The replacement slogan is chosen because nobody can tell what it means.",
+   "ev": "it's not clear exactly what the hell it means"
+  },
+  {
+   "t": "The conference bathrooms have no paper towels because they've gone green.",
+   "ev": "They don't have paper towels."
+  },
+  {
+   "t": "A Cobb salad on the conference menu costs 75 dollars.",
+   "ev": "There's a 75-dollar Cobb salad here."
+  },
+  {
+   "t": "Someone asks whether a billionaire's loafers are made from the skin of human rights activists.",
+   "ev": "loafers made from the skin of"
+  },
+  {
+   "t": "Frank gets through quarterly audits by silently reciting Prufrock.",
+   "ev": "I like to recite Prufrock internally"
+  },
+  {
+   "t": "An elderly newspaper owner is asked to wear a conference lanyard because Zuckerberg wears one.",
+   "ev": "Zuckerberg wears one."
+  },
+  {
+   "t": "An ailing patriarch, short of breath at altitude, refuses a wheelchair and calls for sunglasses.",
+   "ev": "I'm not in a fucking wheelchair."
+  },
+  {
+   "t": "A comedy roast compares a cruise scandal to the Hindenburg.",
+   "ev": "at least nobody was forced to give a blowjob on the Hindenburg"
+  },
+  {
+   "t": "The newspaper matriarch's strongest expression of disbelief is 'horse potatoes'.",
+   "ev": "Oh, horse potatoes."
+  }
+ ],
+ "poorly": [
+  {
+   "text": "Television network scraps a new slogan after its lawyers warn that the slogan is literally true.",
+   "why": "Television network = ATN; new slogan = 'ATN: We're listening'; lawyers warn = 'legal and comms wanted you to be aware'; literally true = the set-top boxes' voice activation mode means 'We actually are listening.' It becomes 'We hear for you.'",
+   "target": "episode"
+  },
+  {
+   "text": "Private jet circles a mountain resort for an hour while a passenger orders junior staff, by phone, to put their snacks away.",
+   "why": "Private jet = Logan's plane waiting for a slot ('400 jets fighting over 100 spaces'; 'We've been circling for a fucking hour'); passenger = Kendall; junior staff = the deal team on the Pierce paperwork; 'Put the fucking snacks away.'",
+   "target": "episode"
+  },
+  {
+   "text": "Man proposes a business partnership in which he swings through trees and his older female colleague cooks soup. She sends him to bed.",
+   "why": "Man = Roman; business partnership = 'chair and CEO' with Gerri; swings through trees = 'a Jagger-Tarzan ... swinging through trees with my little dick'; cooks soup = 'you, back home, cooking us soup, and making sure the numbers are right'; sends him to bed = 'It's late. Off you go.'",
+   "target": "episode"
+  },
+  {
+   "text": "Elderly heiress leaves a comedy roast that likened her buyer to the Hindenburg, then fires her chief executive.",
+   "why": "Elderly heiress = Nan Pierce; comedy roast = Zell Simmons hosting the Argie awards; likened her buyer to the Hindenburg = buying into Waystar is like signing up for hydrogen blimps after the Hindenburg, plus the cruise blowjob line; leaves = Logan catches her outside with 'Hey, Nan'; fires her chief executive = 'I would like your resignation' to Rhea.",
+   "target": "episode"
+  }
+ ]
+}

@@ -1,0 +1,1694 @@
+{
+ "ep": "s03e06",
+ "title": "What It Takes",
+ "body": {
+  "start": 3,
+  "end": 2153
+ },
+ "facts": [
+  {
+   "id": "s03e06-f01",
+   "scene": "Cold open: Kendall's mock DOJ interview",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Before his first DOJ interview, Kendall reads Lisa his wish list: immunity for himself and a taskforce for Waystar. What, in his own coinage, does he want for his father?",
+   "oblique": "The night before he sits down with federal prosecutors, Kendall gives his lawyer a three-part wish list: immunity for himself, a taskforce for the company, and what for his father?",
+   "cryptic": "On the eve of his first session with federal prosecutors, the eldest son gives his lawyer a three-item wish list that ends with a made-up word for what should happen to his father. What is the word?",
+   "answers": [
+    {
+     "a": "Deaded",
+     "alt": [
+      "my dad deaded",
+      "dad deaded",
+      "dead"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"The wish list goes: immunity for yours truly, taskforce for Waystar, my dad deaded.\" Earlier in the same rehearsal he 'confesses' to the mock prosecutor that he approved the payments because he loves covering up sexual assault, and asks, \"Is that bad?\"",
+   "ev": "taskforce for Waystar, my dad deaded"
+  },
+  {
+   "id": "s03e06-f02",
+   "scene": "Cold open: Kendall's mock DOJ interview",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Handed Kendall's wish list, Lisa says she doesn't do requests. What does she say she isn't?",
+   "oblique": "Kendall's new lawyer, the 'best lawyer in town' by his account, hears his wish list and says she doesn't take requests. Why not?",
+   "cryptic": "A top defence lawyer, handed her client's wish list the night before he meets prosecutors, explains that she doesn't do requests. What job does she say she doesn't have?",
+   "answers": [
+    {
+     "a": "A DJ",
+     "alt": [
+      "DJ",
+      "disc jockey",
+      "a disc jockey"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Well, I don't do requests because I'm not a DJ. But I hear you.\" She then walks him in to see her team reassembling his documents.",
+   "ev": "I don't do requests because I'm not a DJ"
+  },
+  {
+   "id": "s03e06-f03",
+   "scene": "Cold open: Kendall's mock DOJ interview",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Kendall's legal team warns him that Waystar is now cooperating, hiring white-shoe former DOJ types and 'helpfully' offering up how many pages of documents?",
+   "oblique": "Kendall's lawyers warn that his father's company is now playing nice with prosecutors, offering employees for interviews and handing over how many pages of documents?",
+   "cryptic": "Briefing a whistleblower the night before his interview, his legal team says the company he is accusing is now 'helpfully' handing over an enormous number of pages. How many?",
+   "answers": [
+    {
+     "a": "One billion",
+     "alt": [
+      "1 billion",
+      "a billion",
+      "billion",
+      "1,000,000,000"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Plus an internal review 'that looks super scrupulous' and worker-safety protocols around Cruises. The verdict on Kendall's own papers: they 'lack some of the explosiveness it was suggested they might have.'",
+   "ev": "one billion pages of documents"
+  },
+  {
+   "id": "s03e06-f04",
+   "scene": "Cold open: Kendall's mock DOJ interview",
+   "cat": "line",
+   "niche": 5,
+   "plain": "Kendall walks into a room where Lisa's staff are 'jigsawing' his documents back together. What does he call them as he greets them?",
+   "oblique": "Walking in on his lawyer's staff reassembling the documents he took from his father's company, what does Kendall call them?",
+   "cryptic": "The night before his first interview with prosecutors, the eldest son walks in on a team reassembling shredded documents. What two-word collective name does he greet them with?",
+   "answers": [
+    {
+     "a": "Paper people",
+     "alt": [
+      "the paper people",
+      "hey paper people"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Hey, paper people!\" Two staffers answer \"Morning\" and \"Good morning\". Lisa had just said: \"They're jigsawing all the papers.\"",
+   "ev": "Hey, paper people!"
+  },
+  {
+   "id": "s03e06-f05",
+   "scene": "On the plane to Virginia",
+   "cat": "insult",
+   "niche": 3,
+   "plain": "What pet name does Logan use for Shiv when she asks to join him in the back of the plane, and again when he gives in to her at the closing photo?",
+   "oblique": "Flying south to the donors' summit, Logan uses the same pet name for Shiv when she joins him on the plane and when she refuses to stand next to the candidate he has backed. What is it?",
+   "cryptic": "In the episode after \"Retired Janitors of Idaho\", the patriarch uses one pet name for his daughter twice: when she asks to sit with him on the plane, and when she refuses to stand beside the man he has just backed. What is it?",
+   "answers": [
+    {
+     "a": "Pinkie",
+     "alt": [
+      "Pinky"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Uh-oh! Okay, Pinkie.\" and, at the end, \"You win, Pinkie. You win.\" On the plane she asks for the cabin to go 'up a degree in the back'.",
+   "ev": "You win, Pinkie. You win."
+  },
+  {
+   "id": "s03e06-f06",
+   "scene": "On the plane to Virginia",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Briefing the family on the plane, how does Hugo sum up Logan's anti-tech line for the weekend in three rhyming words?",
+   "oblique": "Briefing the siblings on the jet, Logan's head of communications boils the weekend's position on big tech down to three rhyming words. What are they?",
+   "cryptic": "On a flight to a conservative retreat, the family's PR chief reduces the patriarch's line on big tech to a three-word rhyme. What is it?",
+   "answers": [
+    {
+     "a": "Regulate and strangulate",
+     "alt": [
+      "regulate & strangulate"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Also on the briefing sheet: \"Stop tech eating our lunch,\" and putting in a new friend at the top 'who won't fire up Justice about our, um, boring old case.'",
+   "ev": "Regulate and strangulate."
+  },
+  {
+   "id": "s03e06-f07",
+   "scene": "On the plane to Virginia",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Arguing that Roman shouldn't be the family's mouthpiece, Shiv says the only solid thing he 'actioned' in LA was a film about a man who could talk to cars. What is it called?",
+   "oblique": "Arguing against letting her younger brother speak for the family, Shiv says the only solid thing he got done on his Los Angeles trip was which film, about a man who could talk to cars?",
+   "cryptic": "A sister trying to keep her younger brother away from the microphone says his one solid achievement on a West Coast trip was a film about a man who can talk to cars. Name it.",
+   "answers": [
+    {
+     "a": "Dr. Honk",
+     "alt": [
+      "Dr Honk",
+      "Doctor Honk",
+      "Honk"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Logan chuckles. Shiv's other charge: Roman 'fucked the phone call with the Raisin, that's an existential risk.' Logan: \"He's maturing.\"",
+   "ev": "was the movie Dr. Honk"
+  },
+  {
+   "id": "s03e06-f08",
+   "scene": "Welcome drinks: Connor, Willa and their fans",
+   "cat": "name",
+   "niche": 4,
+   "plain": "What alliterative nickname does Connor greet his superfan with, the man who calls himself the biggest 'Con-head' in Oklahoma?",
+   "oblique": "A fan tells Connor he is probably the biggest 'Con-head' in his state. What alliterative nickname does Connor greet him with?",
+   "cryptic": "At a conservative summit, a would-be presidential candidate introduces an Oklahoman supporter to his partner using an alliterative nickname. What is it?",
+   "answers": [
+    {
+     "a": "Panhandle Pete",
+     "alt": [
+      "Pete"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I'm probably the biggest Con-head in Oklahoma.\" \"Of course! Panhandle Pete!\" Later Pete pitches Connor to the summit's host: 'brand name, war chest, populist appeal, and he's a fighter.' Connor: \"Hey, thanks, Pete.\"",
+   "ev": "Of course! Panhandle Pete!"
+  },
+  {
+   "id": "s03e06-f09",
+   "scene": "Welcome drinks: Connor, Willa and their fans",
+   "cat": "insult",
+   "niche": 5,
+   "plain": "Connor introduces Maxim Pierce as his 'intellectual heft', then as his what?",
+   "oblique": "Connor introduces his political adviser at the summit first as his 'intellectual heft', then with what alliterative title?",
+   "cryptic": "A would-be candidate at a donors' summit introduces his adviser as his 'intellectual heft', then gives him an alliterative spiritual title. What is it?",
+   "answers": [
+    {
+     "a": "Beltway Buddha",
+     "alt": [
+      "my Beltway Buddha",
+      "the Beltway Buddha"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"You've met Maxim Pierce? He's my intellectual heft. My Beltway Buddha. I push him, he pushes me, and around and around we go!\"",
+   "ev": "My Beltway Buddha."
+  },
+  {
+   "id": "s03e06-f10",
+   "scene": "Welcome drinks: Connor, Willa and their fans",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Connor explains that 'Frowny Face' wanted to stay home and work on her play, but duty calls for his 'leggy' who?",
+   "oblique": "Explaining why his playwright partner came along to the summit, Connor calls her his 'leggy' version of which presidential wife?",
+   "cryptic": "A would-be candidate explains that his playwright partner wanted to stay home and write, but duty calls for his 'leggy' version of a presidential wife. Which one?",
+   "answers": [
+    {
+     "a": "Mary Todd",
+     "alt": [
+      "Mary Todd Lincoln",
+      "Mary Lincoln"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Frowny Face here wanted to stay home and work on her play, but duty calls for my leggy Mary Todd.\" Willa: \"I can totally just write the play on my phone.\"",
+   "ev": "for my leggy Mary Todd"
+  },
+  {
+   "id": "s03e06-f11",
+   "scene": "Welcome drinks: Connor, Willa and their fans",
+   "cat": "line",
+   "niche": 4,
+   "plain": "When Connor's Oklahoman superfan asks Connor and Willa how they met, what one word do they say in unison?",
+   "oblique": "Asked by a fan how they met, Connor and the former call girl he now lives with answer together in one word. What is it?",
+   "cryptic": "A presidential hopeful and his partner, who first met when he was paying her, are asked by a fan how they met. What one-word answer do they give together?",
+   "answers": [
+    {
+     "a": "Online",
+     "alt": [
+      "on line",
+      "the internet"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The caption marks it \"BOTH: Online.\" and it is repeated once more before a glass clinks for the host's welcome.",
+   "ev": "how did you two meet? Online."
+  },
+  {
+   "id": "s03e06-f12",
+   "scene": "The host's welcome speech",
+   "cat": "org",
+   "niche": 3,
+   "plain": "According to the host's welcome speech, what is the private conservative gathering in Virginia called?",
+   "oblique": "The family flies to a private conference where donors hope to choose the next Republican presidential nominee. What is the event called?",
+   "cryptic": "In the episode after \"Retired Janitors of Idaho\", the patriarch and three of his children attend a private conference of conservative donors and intellectuals. What is it called?",
+   "answers": [
+    {
+     "a": "Future Freedom Summit",
+     "alt": [
+      "the Future Freedom Summit",
+      "Future Freedom"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The host thanks everyone for coming 'on such short notice' and for 'keeping your attendance private'. Roman translates for Greg: 'AKA picking the next president.'",
+   "ev": "at the Future Freedom Summit"
+  },
+  {
+   "id": "s03e06-f13",
+   "scene": "The host's welcome speech",
+   "cat": "name",
+   "niche": 3,
+   "plain": "Who hosts the summit, thanking guests for keeping their attendance private and saying the next president is 'somewhere in this very room'?",
+   "oblique": "Which big-money conservative opens the Virginia summit by telling guests the next president is somewhere in the room?",
+   "cryptic": "The host of a private donors' conference tells the room the next president is 'somewhere in this very room'. Name him.",
+   "answers": [
+    {
+     "a": "Ron Petkus",
+     "alt": [
+      "Petkus",
+      "Ron"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Somebody calls out, \"He is, and he's hard as a rock.\" Gossip at the drinks has it that 'Ron Petkus blew his son's archery instructor. True story.' By the end 'Petkus has confirmed he's backing' the winner of the straw poll.",
+   "ev": "Ron Petkus blew his son's archery instructor"
+  },
+  {
+   "id": "s03e06-f14",
+   "scene": "The host's welcome speech",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Which donor raises the toast 'To the republic!' at the end of the host's welcome?",
+   "oblique": "A guest answers the host's prayer for the republic's health with a toast, and another quips 'And the health of my portfolio'. Who leads the toast?",
+   "cryptic": "At the welcome drinks of a season-three conservative donors' summit, who leads the toast 'To the republic!'?",
+   "answers": [
+    {
+     "a": "Michelle-Anne Vanderhoven",
+     "alt": [
+      "Michelle-Anne",
+      "Michelle Anne",
+      "Vanderhoven",
+      "Michelle Anne Vanderhoven"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Her name appears only in the caption label (MICHELLE-ANNE VANDERHOVEN), never spoken. She is with the group who meet the Roys, asking what they're hearing about the Raisin.",
+   "ev": "To the republic! To the republic! Thank you."
+  },
+  {
+   "id": "s03e06-f15",
+   "scene": "Welcome drinks: Greg and Tom",
+   "cat": "insult",
+   "niche": 3,
+   "plain": "At the welcome drinks, Greg reports that a man with an undercut has just called him what?",
+   "oblique": "At the conservative summit's welcome drinks, a stranger with an undercut insults Greg with which two words?",
+   "cryptic": "At a conservative donors' reception, a very tall young man complains that a stranger with an undercut has just insulted him. With what two words?",
+   "answers": [
+    {
+     "a": "Soy boy",
+     "alt": [
+      "soyboy",
+      "soy-boy"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Tom's comfort: it's 'a nice safe space where you don't have to pretend to like Hamilton.'",
+   "ev": "just called me \"soy boy.\""
+  },
+  {
+   "id": "s03e06-f16",
+   "scene": "Welcome drinks: Greg and Tom",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Tom tells Greg not to worry: the summit is a nice safe space where you don't have to pretend to like what?",
+   "oblique": "Reassuring Greg among the right-wing donors, Tom says this is a safe space where nobody has to pretend to like which show?",
+   "cryptic": "At a gathering of right-wing donors, a lanky young man is told he's in a safe space where no one has to pretend to like a certain Broadway hit, and admits he does like it. Which show?",
+   "answers": [
+    {
+     "a": "Hamilton",
+     "alt": [
+      "Hamilton the musical"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Greg: \"Well, I like Hamilton.\" Tom: \"Sure, you do. We all do.\" Greg then asks whether picking the president here is 'like, constitutional?'",
+   "ev": "pretend to like Hamilton"
+  },
+  {
+   "id": "s03e06-f17",
+   "scene": "Welcome drinks: gossip about Boyer",
+   "cat": "food",
+   "niche": 5,
+   "plain": "What rumour about Vice President Dave Boyer does a natural gas executive pass on: what has his daughter made him go?",
+   "oblique": "At the summit drinks, an energy executive claims the vice president's daughter has changed his diet. What has she made him go?",
+   "cryptic": "At a donors' summit, an energy executive claims the vice president's daughter has changed his diet. What has she supposedly turned him into?",
+   "answers": [
+    {
+     "a": "Vegetarian",
+     "alt": [
+      "a vegetarian",
+      "veggie",
+      "herbivore",
+      "a herbivore"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Someone protests 'I think I've seen him eat a meatball'; the reply: \"Secret herbivore. Right here.\" The talk moves on to Boyer's lip-licking.",
+   "ev": "has made him go vegetarian"
+  },
+  {
+   "id": "s03e06-f18",
+   "scene": "Welcome drinks: the wedding news",
+   "cat": "name",
+   "niche": 4,
+   "plain": "Who congratulates Roman on his mother's wedding, the first Roman has heard of it?",
+   "oblique": "At the summit drinks, a British guest who has just joked about the vice president's wet lips congratulates Roman on his mother's wedding. Name the guest.",
+   "cryptic": "At a conservative summit, a British guest who has just remarked on the vice president's wet lips congratulates the youngest son on a family wedding he knew nothing about. Name the guest.",
+   "answers": [
+    {
+     "a": "Glyn",
+     "alt": [
+      "Glynn"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Guy must have the wettest lips in North America.\" Then: \"For the wedding. Your mother.\" Roman has him forward the photo, then describes him to Shiv as 'the, uh, Brexit pervert'.",
+   "ev": "You know, Glyn, the, uh, Brexit pervert?"
+  },
+  {
+   "id": "s03e06-f19",
+   "scene": "Welcome drinks: the wedding news",
+   "cat": "name",
+   "niche": 4,
+   "plain": "Told his mother is marrying Peter Munion, Roman insists she is in a relationship with a 'canoe-shaped gentleman' named what?",
+   "oblique": "Told his mother is engaged, Roman protests that she is actually seeing a 'canoe-shaped gentleman'. What is his name?",
+   "cryptic": "In the episode after \"Retired Janitors of Idaho\", the youngest son is told his mother is engaged and protests that she is seeing a 'canoe-shaped gentleman'. Name him.",
+   "answers": [
+    {
+     "a": "Rory",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Kendall, on the phone, assumes the same man: \"You mean, uh, Rory?\" Shiv: \"She took the view, 'Fuck Rory.'\"",
+   "ev": "gentleman named Rory."
+  },
+  {
+   "id": "s03e06-f20",
+   "scene": "Welcome drinks: the wedding news",
+   "cat": "insult",
+   "niche": 5,
+   "plain": "When Roman tells her their mother is marrying 'a Peter Munion', what does Shiv call him?",
+   "oblique": "Told their mother is marrying a man none of them has heard of, Shiv asks who he is, getting his surname slightly wrong. What name does she say?",
+   "cryptic": "When the youngest son reports that their mother will marry a man the children have never heard of, his sister asks who he is, garbling the surname. What does she call him?",
+   "answers": [
+    {
+     "a": "Peter Onion",
+     "alt": [
+      "Onion"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"What? Who's Peter Onion?\" \"I don't fucking know.\" Roman then calls Kendall: 'new dad just dropped.'",
+   "ev": "Who's Peter Onion?"
+  },
+  {
+   "id": "s03e06-f21",
+   "scene": "Phone call to Kendall",
+   "cat": "place",
+   "niche": 4,
+   "plain": "On the phone, Kendall asks Shiv whether she's at the 'hate-fest fest', burning books and measuring skulls down in which mock-named town?",
+   "oblique": "Kendall mocks Shiv for attending the conservative summit by relocating a German city to Virginia. Which city?",
+   "cryptic": "From afar, the eldest son mocks his sister for attending a 'hate-fest fest', relocating a German city to the American state she is in. Which city?",
+   "answers": [
+    {
+     "a": "Nuremberg",
+     "alt": [
+      "Nuremberg, Virginia",
+      "Nurnberg",
+      "Nürnberg"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Burning books and measuring skulls down in Nuremberg, Virginia?\" Shiv: \"Yeah. What are you doing with your weekend? Planning to send us all to jail?\"",
+   "ev": "down in Nuremberg, Virginia?"
+  },
+  {
+   "id": "s03e06-f22",
+   "scene": "Greg asks Tom for prison advice",
+   "cat": "line",
+   "niche": 5,
+   "plain": "Tom tells Greg he prefers to think about prison all the time, so that when he stops for a moment it feels as if someone has loosened their icy grip on what?",
+   "oblique": "Asked by Greg how to stop obsessing over 'the prison of it all', Tom says he thinks about it constantly, so a moment's relief feels like someone loosening their icy grip on what?",
+   "cryptic": "A young man obsessing over 'the prison of it all' asks for advice; the man facing prison says he thinks about it constantly, so a moment off feels like someone loosening their icy grip on what?",
+   "answers": [
+    {
+     "a": "My innards",
+     "alt": [
+      "innards",
+      "his innards",
+      "the innards"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Greg came to him because 'Ken is saying he might burn me'. Tom's first response: \"Are you threatening me? You can't threaten me. I'm immune.\"",
+   "ev": "loosened their icy grip on my innards"
+  },
+  {
+   "id": "s03e06-f23",
+   "scene": "Tom and Shiv taste the family wine",
+   "cat": "food",
+   "niche": 5,
+   "plain": "What wine does Tom proudly pour for Shiv from 'our vineyard', only for the bottle to turn out to have a screw top? Give its German name.",
+   "oblique": "At the summit, Tom presents his wife with a bottle from the family's own vineyard, which turns out to be a screw top. What is the wine, by its German name?",
+   "cryptic": "At a conservative summit, a husband proudly pours his wife a bottle from their own vineyard, then finds it has a screw top. What is the wine, by its German name?",
+   "answers": [
+    {
+     "a": "Spätburgunder",
+     "alt": [
+      "Spatburgunder",
+      "Spaetburgunder"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Tom's tasting notes: 'biodynamic', 'quite a funk', 'Germanic', 'not floral', 'quite agricultural'. Shiv: 'It's not very nice, is it?'",
+   "ev": "It's the Spätburgunder. Our vineyard!"
+  },
+  {
+   "id": "s03e06-f24",
+   "scene": "Tom and Shiv in their hotel room",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Tom tells Shiv there's no point making love while she's still on contraception. It's just like throwing so much of what at a brick wall?",
+   "oblique": "Rebuffed in bed, Tom says there's no point anyway while Shiv is still on contraception: it's like throwing so much of what at a brick wall?",
+   "cryptic": "A man facing prison tells his wife there's no point making love while she is still on contraception. It's just like throwing so much of what at a brick wall?",
+   "answers": [
+    {
+     "a": "Cake batter",
+     "alt": [
+      "batter",
+      "so much cake batter"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Earlier in the scene: his prison consultant called and 'the place upstate might be full', and 'the food in jail is really bland'. Shiv: \"I can't keep going round and round, okay?\"",
+   "ev": "throwing so much cake batter at a brick wall"
+  },
+  {
+   "id": "s03e06-f25",
+   "scene": "Tom and Greg's training breakfast",
+   "cat": "name",
+   "niche": 5,
+   "plain": "What is the name of Tom's prison consultant, on whose advice Tom treats Greg to a breakfast of prison-style food?",
+   "oblique": "Tom treats Greg to a deliberately grim breakfast because his prison consultant says this is what the food is like inside. What is the consultant's first name?",
+   "cryptic": "A man facing prison takes a junior colleague to breakfast as 'training' for prison food, on his prison consultant's advice. What is the consultant's first name?",
+   "answers": [
+    {
+     "a": "Steven",
+     "alt": [
+      "Stephen",
+      "Steve"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"So, according to Steven, my prison consultant, this is... kind of what the food is like inside. I'm in training.\"",
+   "ev": "according to Steven, my prison consultant"
+  },
+  {
+   "id": "s03e06-f26",
+   "scene": "Tom and Greg's training breakfast",
+   "cat": "food",
+   "niche": 5,
+   "plain": "Tom tells Greg that prison food will taste 30 to 50 percent worse than the omelet he's eating, which Tom calls an endless salty what?",
+   "oblique": "During their prison-training breakfast, Tom says Greg must knock 30 to 50 percent off the taste of the omelet in front of him. What does he call the omelet?",
+   "answers": [
+    {
+     "a": "Gym mat",
+     "alt": [
+      "salty gym mat",
+      "endless salty gym mat",
+      "a gym mat"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"You have to take off 30 to 50 percent of the taste of that endless salty gym mat that you're eating.\" The omelet is also compared to Afghanistan: 'You have to start in the center there. You establish a base of operations.'",
+   "ev": "of that endless salty gym mat"
+  },
+  {
+   "id": "s03e06-f27",
+   "scene": "Tom and Greg's training breakfast",
+   "cat": "insult",
+   "niche": 3,
+   "plain": "What festive nickname have people around the office given Tom, as Greg and later Kendall both tell him?",
+   "oblique": "Greg explains that the office has a seasonal nickname for Tom, because crimes can be hung on him like ornaments. What is it?",
+   "cryptic": "In the episode before \"Too Much Birthday\", a husband learns the office has a seasonal nickname for him, because crimes can be hung from him like ornaments. What is it?",
+   "answers": [
+    {
+     "a": "The Christmas Tree",
+     "alt": [
+      "Christmas tree",
+      "Christmas Tree"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Tom agrees to take Greg's crimes too: 'Are you asking if you can hook your bauble of corporate wrongdoing on one of my branches, Greg? ... Load me up, you piece of shit.' To Kendall later: 'Perhaps that's because I'm tall and jolly.'",
+   "ev": "they're calling you the Christmas tree?"
+  },
+  {
+   "id": "s03e06-f28",
+   "scene": "Greg at the summit",
+   "cat": "org",
+   "niche": 3,
+   "plain": "Which organisation is Greg trying to sue for defamation over a comment on its website?",
+   "oblique": "Greg tells summit guests he is suing the group his grandfather left his inheritance to, over a website comment. Which group?",
+   "cryptic": "At a gathering of right-wing donors, a gangly young man is carried aloft by a chanting crowd after explaining that he is suing which organisation?",
+   "answers": [
+    {
+     "a": "Greenpeace",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "'My grandpa gave my inheritance to Greenpeace... my lawyer thinks that that's defamation.' Tom: 'Greenpeace stole your inheritance.' Later the crowd chants 'Greg! Greg!' and someone shouts 'Fuck Greenpeace!'",
+   "ev": "I'm trying to sue Greenpeace."
+  },
+  {
+   "id": "s03e06-f29",
+   "scene": "Kendall drops Lisa",
+   "cat": "line",
+   "niche": 4,
+   "plain": "After the DOJ interview goes badly, Kendall tells Comfry that Lisa is out. What kind of person does he say she turns out to be?",
+   "oblique": "After a bruising first session with prosecutors, Kendall drops the lawyer he'd called the best in town and tells his publicist to brief that she turned out to be what kind of person?",
+   "cryptic": "After a bruising first session with federal prosecutors, the eldest son drops his lawyer and tells his publicist to put out that she 'turns out' to be what kind of person?",
+   "answers": [
+    {
+     "a": "Toxic",
+     "alt": [
+      "a toxic person",
+      "toxic person"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Comfrey, Lisa's out. Turns out she's a toxic person.\" It's 'an opportunity... We just flip a big name. Boom!' Lisa's verdict on him had been 'high-handed and defensive', then 'wildly over-familiar and glib'.",
+   "ev": "Turns out she's a toxic person."
+  },
+  {
+   "id": "s03e06-f30",
+   "scene": "Kendall's birthday planning",
+   "cat": "culture",
+   "niche": 5,
+   "plain": "Kendall worries his apocalyptic birthday theme won't suit three hoped-for guests. Besides the tech billionaire, name the novelist and the rapper.",
+   "oblique": "Planning his fortieth, Kendall asks whether a superbug-themed party is really one that a celebrated British novelist and a Public Enemy frontman will come to. Name both.",
+   "cryptic": "Planning his fortieth, the eldest son wonders whether a tech billionaire, a British novelist and an American rapper will come to an 'antibiotics party'. Name the novelist and the rapper.",
+   "answers": [
+    {
+     "a": "Zadie Smith",
+     "alt": [
+      "Zadie",
+      "Smith"
+     ]
+    },
+    {
+     "a": "Chuck D",
+     "alt": [
+      "Chuck D.",
+      "Chuck"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Aren't Zadie Smith and fucking Chuck D and Lucas Madsen gonna come to my antibiotics party?\" The third name is the captions' spelling of Lukas Matsson.",
+   "ev": "Zadie Smith and fucking Chuck D"
+  },
+  {
+   "id": "s03e06-f31",
+   "scene": "Shiv and Rick Salgado",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Asked by Rick Salgado whether she's finally come to her senses, Shiv says she's just shopping where?",
+   "oblique": "A Republican hopeful asks Shiv whether attending the summit means she's finally come to her senses. She says she's just shopping where?",
+   "cryptic": "A left-leaning daughter at a conservative summit tells a Republican hopeful she hasn't converted: she's just shopping where?",
+   "answers": [
+    {
+     "a": "The marketplace of ideas",
+     "alt": [
+      "marketplace of ideas",
+      "in the marketplace of ideas"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Salgado: \"Step on in, Shiv. The water's fine.\" He wants to stand apart from 'the total fucking whack jobs' and bring 'traditional conservatives to a more diverse dialogue'.",
+   "ev": "Just shopping in the marketplace of ideas."
+  },
+  {
+   "id": "s03e06-f32",
+   "scene": "Shiv and Rick Salgado",
+   "cat": "deed",
+   "niche": 3,
+   "plain": "What does Rick Salgado promise Shiv in return for getting her father to make him president?",
+   "oblique": "A presidential hopeful tells Shiv that if her father puts him in the White House, he'll see she gets which job, even if he has to send her dad to prison?",
+   "cryptic": "A presidential hopeful tells a media heiress that if her father makes him president, he'll see she gets which job, 'even if I have to send your dad to prison'?",
+   "answers": [
+    {
+     "a": "CEO",
+     "alt": [
+      "chief executive",
+      "CEO of Waystar",
+      "she becomes CEO"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"If I was in the White House and you were in the C-suite, we could mold.\" Shiv: \"Sir, you are very forward.\" The exchange ends: \"Clean kill, baby.\"",
+   "ev": "I'll see to it that you become CEO"
+  },
+  {
+   "id": "s03e06-f33",
+   "scene": "Prison advice at the summit",
+   "cat": "food",
+   "niche": 4,
+   "plain": "At the summit, Tom gets prison advice that sounds funny but is meant seriously: what should he hoard, for bartering?",
+   "oblique": "A guest at the donors' summit gives Shiv's husband one tip for prison that 'sounds funny': hoard what, for bartering?",
+   "cryptic": "A man facing prison gets advice at a donors' summit: hoard what, because he'll need it for bartering?",
+   "answers": [
+    {
+     "a": "Mackerel tins",
+     "alt": [
+      "mackerel",
+      "tins of mackerel",
+      "tinned mackerel",
+      "canned mackerel"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Tom asks Greg to keep a note. The adviser, never named in the captions, then moves on to the toilet, which 'could be a perfect gentleman. Could also be a terrible bastard.'",
+   "ev": "Hoard mackerel tins."
+  },
+  {
+   "id": "s03e06-f34",
+   "scene": "The candidates spar",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "After Rick Salgado doffs his cap to Dave Boyer's years of loyal service, what presidential pun does Boyer say Salgado used to call him?",
+   "oblique": "A rival for the nomination doffs his cap to the vice president's years of loyal service. What presidential pun does the vice president remind him he used to call him?",
+   "cryptic": "At a donors' summit, a rival praises the vice president's years of loyal service, and the vice president reminds him of the presidential pun he used to be called. What was it?",
+   "answers": [
+    {
+     "a": "Martin Van Boring",
+     "alt": [
+      "Van Boring"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I believe you used to call me 'Martin Van Boring.'\" The answer: \"No, I still call you that.\"",
+   "ev": "\"Martin Van Boring.\""
+  },
+  {
+   "id": "s03e06-f35",
+   "scene": "The candidates spar",
+   "cat": "culture",
+   "niche": 5,
+   "plain": "Rick Salgado is mocked for having revered Reagan's headshot for 30 years and now posing as which Steinbeck hero?",
+   "oblique": "A Reagan-worshipping candidate's sudden talk of 'populist solutions for working families' gets him compared to which fictional Dust Bowl migrant?",
+   "cryptic": "A Reagan-worshipping candidate who suddenly talks up 'populist solutions for working families' is mocked as having become which Steinbeck character?",
+   "answers": [
+    {
+     "a": "Tom Joad",
+     "alt": [
+      "Joad"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"You jerked off to Reagan's headshot for 30 years, and now you're Tom Joad?\" The captions do not label the speaker; it comes in the Mencken-Salgado sparring.",
+   "ev": "and now you're Tom Joad?"
+  },
+  {
+   "id": "s03e06-f36",
+   "scene": "Mencken and Shiv",
+   "cat": "food",
+   "niche": 4,
+   "plain": "Mencken tells Shiv ATN is dead: basically what, served at 5 p.m. in the nursing home?",
+   "oblique": "Jeryd Mencken dismisses the Roys' news network as status quo bedtime stories, basically what at 5 p.m. in a nursing home?",
+   "cryptic": "A populist congressman tells a media heiress her family's news network is dead: basically what, served at 5 p.m. in a nursing home?",
+   "answers": [
+    {
+     "a": "A pudding cup",
+     "alt": [
+      "pudding cup",
+      "pudding"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"It is status quo bedtime stories to maximize shareholder value... Logan Roy was an icon, but... he's no longer relevant.\" He also tells Shiv, 'Read Plato.'",
+   "ev": "a pudding cup at 5:00 p.m."
+  },
+  {
+   "id": "s03e06-f37",
+   "scene": "Logan's suite: choosing a candidate",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Shiv says Mencken's idea of diplomacy is shooting roe deer with whom, then starting a trade war with China?",
+   "oblique": "Warning her father off the populist congressman, Shiv says his idea of diplomacy is shooting roe deer with which European leader?",
+   "cryptic": "Warning her father off a populist candidate, a daughter says his idea of diplomacy is shooting roe deer with which European leader, then starting a trade war with China?",
+   "answers": [
+    {
+     "a": "Viktor Orban",
+     "alt": [
+      "Orban",
+      "Orbán",
+      "Viktor Orbán"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Her full charge sheet: 'integralist, nativist fuckhead', 'Medicare for all, abortions for none', burning Korans and licensing press credentials.",
+   "ev": "with Viktor Orban"
+  },
+  {
+   "id": "s03e06-f38",
+   "scene": "Logan's suite: choosing a candidate",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Shiv fears America could slide into a 'Russian ___ Brazilian fuck pile', turning which Italian leader's name into a verb?",
+   "oblique": "Arguing against the populist candidate, Shiv coins a verb from the surname of which Italian prime minister?",
+   "cryptic": "Arguing against a populist candidate in her father's suite, a daughter coins a verb from the surname of which Italian prime minister?",
+   "answers": [
+    {
+     "a": "Berlusconi",
+     "alt": [
+      "Silvio Berlusconi",
+      "Berlusconied"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I'm not saying it's going to be the full Third Reich, but... we could slide into a Russian Berlusconied Brazilian fuck pile.\" The reply: 'You have a trophy husband and several fur coats. I think you're gonna be fine.'",
+   "ev": "a Russian Berlusconied Brazilian fuck pile"
+  },
+  {
+   "id": "s03e06-f39",
+   "scene": "Logan's suite: choosing a candidate",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Asked whom he likes, Tom says Shiv talks sense but he also does what with Salgado, a verb Roman is 'pretty sure' is racist?",
+   "oblique": "Pressed for his pick, Shiv's husband uses a verb about the Latino candidate that Roman says is 'pretty sure' racist. Which verb?",
+   "cryptic": "Pressed for his choice of nominee, a husband backs his wife but uses a verb about the Latino candidate that the youngest son is 'pretty sure' is racist. What verb?",
+   "answers": [
+    {
+     "a": "Jibe",
+     "alt": [
+      "jive",
+      "jibes"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"But I also jibe with Salgado.\" \"Oh, you 'jibe' with him? Pretty sure that's racist, Tom.\"",
+   "ev": "I also jibe with Salgado"
+  },
+  {
+   "id": "s03e06-f40",
+   "scene": "Logan's suite: choosing a candidate",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "When Greg suggests he might get 'a bigger vote in here', what does Roman call him?",
+   "oblique": "When the family's junior relative asks whether he gets a vote on the nominee, Roman tells him to take it easy, calling him the name of which revolutionary?",
+   "cryptic": "When a junior relative asks whether he gets a vote on whom the network backs for president, the youngest son tells him to take it easy, using the surname of which Cuban leader?",
+   "answers": [
+    {
+     "a": "Castro",
+     "alt": [
+      "Fidel Castro",
+      "Fidel"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman first: 'Sure you do, buddy. You get to vote at the election with all the other folks.' Then: 'Easy, Castro.'",
+   "ev": "in here. Easy, Castro."
+  },
+  {
+   "id": "s03e06-f41",
+   "scene": "Logan's suite: choosing a candidate",
+   "cat": "name",
+   "niche": 5,
+   "plain": "When Kendall phones him secretly during the meeting in Logan's suite, whose name does Tom give as he steps out?",
+   "oblique": "Slipping out of Logan's suite to take a call from Kendall, Tom pretends the call is from the head of the family's news network. Whom does he name?",
+   "cryptic": "Slipping out of the meeting to choose a nominee to take a call from his brother-in-law, a husband claims the caller is someone else. Whom does he name?",
+   "answers": [
+    {
+     "a": "Cyd",
+     "alt": [
+      "Cyd Peach",
+      "Peach",
+      "Sid"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Uh, Cyd. Sorry. Duty calls.\" On the line, Kendall asks where he is. 'Uh, Virginia.' 'No, where are you in the building?' The captions leave the cover line unlabelled, but Tom answers the call immediately after it.",
+   "ev": "Uh Cyd. Sorry. Duty calls."
+  },
+  {
+   "id": "s03e06-f42",
+   "scene": "Logan's suite: the wedding news",
+   "cat": "culture",
+   "niche": 5,
+   "plain": "When Roman announces that Mom is getting remarried, what name does Logan guess for the groom before he's told it's Peter Munion?",
+   "oblique": "Told his ex-wife is remarrying, Logan sneers a guess at the groom, using a slightly mangled P. G. Wodehouse name. What does he say?",
+   "cryptic": "Told by his youngest son that his ex-wife is remarrying, the patriarch guesses at the groom with a slightly mangled name out of P. G. Wodehouse. What name does he say?",
+   "answers": [
+    {
+     "a": "Bertie Woofter",
+     "alt": [
+      "Woofter",
+      "Bertie"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Told it's Peter Munion: 'The seat sniffer? He's been hanging around for forty years.' The couple would love Logan to come to 'their big Tuscan wedding'.",
+   "ev": "To Bertie Woofter?"
+  },
+  {
+   "id": "s03e06-f43",
+   "scene": "Kendall and Tom at the diner",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Over his huge breakfast with Kendall, Tom cites which historical figure as taking a dose of arsenic every morning to build up his tolerance?",
+   "oblique": "Ordering an enormous breakfast while his brother-in-law watches, Tom recalls which historical figure's daily arsenic habit?",
+   "cryptic": "Ordering an enormous diner breakfast while his brother-in-law only watches, a man facing prison cites which historical figure's daily dose of arsenic?",
+   "answers": [
+    {
+     "a": "Rasputin",
+     "alt": [
+      "Grigori Rasputin"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"You know that Rasputin would take a dose of arsenic, uh, with breakfast each morning to build up his tolerance?\" Kendall had told the server, 'I might just watch him.'",
+   "ev": "You know that Rasputin would"
+  },
+  {
+   "id": "s03e06-f44",
+   "scene": "Kendall and Tom at the diner",
+   "cat": "insult",
+   "niche": 5,
+   "plain": "Kendall sums up Tom and Shiv's romance as 'the country mouse and' what?",
+   "oblique": "Trying to turn Tom against the family, Kendall sums up his sister's marriage as 'the country mouse and' what?",
+   "cryptic": "Trying to flip his brother-in-law over breakfast, the eldest son sums up his sister's marriage as 'the country mouse' and what?",
+   "answers": [
+    {
+     "a": "The hot tamale",
+     "alt": [
+      "hot tamale",
+      "a hot tamale"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Tom's version: 'I fell in love with your sister. That's what happened.' Kendall then calls Tom 'just a long glass of water. No agenda?'",
+   "ev": "The country mouse and the hot tamale."
+  },
+  {
+   "id": "s03e06-f45",
+   "scene": "Logan's suite: the Connor option",
+   "cat": "line",
+   "niche": 5,
+   "plain": "Told he 'pisses pretty straight', what does Connor say he pisses?",
+   "oblique": "As Logan floats him as a presidential candidate, Connor is told he 'pisses pretty straight'. He goes further: he pisses what?",
+   "cryptic": "In a hotel-suite debate about running the eldest son for president, he is told he 'pisses pretty straight'. He goes further: what does he say he pisses?",
+   "answers": [
+    {
+     "a": "Policy laser",
+     "alt": [
+      "a policy laser"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Pretty damn straight. I piss policy laser.\" Moments earlier: 'I'm a clean skin.' Roman's verdict on the idea: 'Crap pants!'",
+   "ev": "I piss policy laser."
+  },
+  {
+   "id": "s03e06-f46",
+   "scene": "Logan's suite: the Connor option",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Asked honestly by Logan whether he'd vote for Connor, Greg says he could see himself doing what 'in his favor'?",
+   "oblique": "Put on the spot about Connor's candidacy, Greg says that, depending on the opposition, he could see himself doing what in Connor's favour?",
+   "answers": [
+    {
+     "a": "Spoiling his ballot",
+     "alt": [
+      "spoiling my ballot",
+      "spoil his ballot",
+      "spoil my ballot",
+      "spoiling the ballot"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I think I could see myself, uh, spoiling my ballot in his favor. Depending on the opposition.\" As he's sent out he adds: 'I owe it to my country to say I don't think you should crown... or make Connor president.'",
+   "ev": "spoiling my ballot in his favor"
+  },
+  {
+   "id": "s03e06-f47",
+   "scene": "Logan calls the vice president",
+   "cat": "food",
+   "niche": 3,
+   "plain": "Phoning Dave Boyer on speaker late at night, what does Logan ask him to run over to the suite because his fridge is bare?",
+   "oblique": "Late at night, Logan invites the sitting vice president to his suite on speakerphone and asks him to bring something over. What?",
+   "cryptic": "Late at night, the patriarch phones the sitting vice president on speaker and asks him to bring something over because the fridge is bare. What?",
+   "answers": [
+    {
+     "a": "A Coke",
+     "alt": [
+      "Coke",
+      "Coca-Cola",
+      "a can of Coke"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Boyer: 'Did you mean to call room service?' Logan's alternative request: 'Could you fire the deputy attorney general? ... I'm kidding.' Later someone remarks, 'Anointed with a Coke.'",
+   "ev": "run me over a Coke?"
+  },
+  {
+   "id": "s03e06-f48",
+   "scene": "Roman and Mencken in Logan's bathroom",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Roman concedes to Mencken: 'You're fucking 6G, and we're' what?",
+   "oblique": "Pitching ATN's support to the populist congressman, Roman concedes the politician is cutting-edge and the network is which obsolete format?",
+   "cryptic": "Pitching a populist congressman, the youngest son concedes the politician is the latest mobile network while the family's channel is which obsolete format?",
+   "answers": [
+    {
+     "a": "Betamax",
+     "alt": [
+      "Beta"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"...but, you know, you need us. Our news, our viewers, those fucking almost-deads, that's a big slice of pie.\"",
+   "ev": "You're fucking 6G, and we're Betamax"
+  },
+  {
+   "id": "s03e06-f49",
+   "scene": "Logan's suite: the decision",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Roman tells Logan they came to the market to buy him a nice milk cow but found themselves what?",
+   "oblique": "Selling his father on the populist congressman, Roman says they came to market for a milk cow and found what instead?",
+   "cryptic": "Selling his father on a populist congressman, the youngest son says they came to market to buy a nice milk cow and found themselves what instead?",
+   "answers": [
+    {
+     "a": "A T-rex",
+     "alt": [
+      "T-rex",
+      "T. rex",
+      "Tyrannosaurus",
+      "Tyrannosaurus rex"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"He's box office. The guy is fucking diesel.\" Shiv: 'Let's just invade Poland, Dad. No downside.' She adds that his chief of staff 'broke a kid's jaw at a rally!'",
+   "ev": "we found ourselves a fucking T-rex"
+  },
+  {
+   "id": "s03e06-f50",
+   "scene": "Mencken and Roman, first meeting",
+   "cat": "insult",
+   "niche": 5,
+   "plain": "Mencken asks Roman when they'll send 'the old battle toad' off to the hoosegow, then clarifies with what nautical nickname for Logan?",
+   "oblique": "At their first meeting, the populist congressman asks Roman when his father will go to the hoosegow, calling him 'the old battle toad' and then by what naval title?",
+   "cryptic": "At their first meeting, a populist congressman asks the youngest son when his father will be sent to the hoosegow, calling him first an old amphibian and then by a naval rank. What is the second nickname?",
+   "answers": [
+    {
+     "a": "Admiral Grope Boat",
+     "alt": [
+      "Grope Boat",
+      "Admiral Gropeboat"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman insists 'That's actually not happening'; Mencken: 'That's the line. Stick to the line.' His opener: 'Most people here wanna fuck me or kill me.'",
+   "ev": "Your dad? Admiral Grope Boat?"
+  }
+ ],
+ "lists": [
+  {
+   "id": "s03e06-l01",
+   "title": "Mencken's borrowings",
+   "prompt": "In Logan's bathroom, Jeryd Mencken tells Roman he doesn't have a lot of boundaries and will borrow from anyone. Name the six figures he lists.",
+   "oblique": "A populist congressman, asked whether he's a fascist, says he'll borrow from anyone with a good pitch. Name the six he lists.",
+   "items": [
+    {
+     "a": "St. Augustine",
+     "alt": [
+      "Saint Augustine",
+      "Augustine",
+      "St Augustine"
+     ],
+     "clue": "Bishop of Hippo"
+    },
+    {
+     "a": "Thomas Aquinas",
+     "alt": [
+      "Aquinas",
+      "St Thomas Aquinas"
+     ],
+     "clue": "Summa Theologica"
+    },
+    {
+     "a": "Schumacher",
+     "alt": [
+      "E. F. Schumacher",
+      "EF Schumacher"
+     ],
+     "clue": "Surname only"
+    },
+    {
+     "a": "Franco",
+     "alt": [
+      "Francisco Franco",
+      "General Franco"
+     ],
+     "clue": "Spanish dictator"
+    },
+    {
+     "a": "H",
+     "alt": [
+      "Hitler"
+     ],
+     "clue": "'A very naughty boy'"
+    },
+    {
+     "a": "Travis Bickle",
+     "alt": [
+      "Bickle"
+     ],
+     "clue": "Taxi Driver"
+    }
+   ],
+   "ordered": false,
+   "note": "Late in the episode, Roman's private talk with Mencken. Roman asks, 'Mm-hmm. \"H\"?' Mencken: 'there was a very naughty boy named \"H\"... I'm a man for all seasons.'",
+   "ev": "if Franco or H or Travis Bickle"
+  },
+  {
+   "id": "s03e06-l02",
+   "title": "What your toilet is",
+   "prompt": "Tom's prison adviser at the summit says that inside, your toilet is seven things. Name them.",
+   "oblique": "A man facing prison is told at a donors' summit that a cell toilet does seven jobs. Name them.",
+   "items": [
+    {
+     "a": "Stair machine",
+     "alt": [
+      "stairmaster",
+      "stair master"
+     ],
+     "clue": "Cardio"
+    },
+    {
+     "a": "Bench",
+     "alt": [
+      "your bench"
+     ],
+     "clue": "Weights"
+    },
+    {
+     "a": "Fridge",
+     "alt": [
+      "refrigerator"
+     ],
+     "clue": "Kitchen"
+    },
+    {
+     "a": "Lover",
+     "alt": [],
+     "clue": "Said with a chuckle"
+    },
+    {
+     "a": "Brother",
+     "alt": [],
+     "clue": "Family"
+    },
+    {
+     "a": "Priest",
+     "alt": [],
+     "clue": "Confession"
+    },
+    {
+     "a": "Toilet",
+     "alt": [],
+     "clue": "'Most importantly'"
+    }
+   ],
+   "ordered": false,
+   "note": "Mid-episode, after the mackerel tip. 'It could be a perfect gentleman. Could also be a terrible bastard.' Greg: 'Your toilet can be a bastard?'",
+   "ev": "Your toilet is your stair machine"
+  },
+  {
+   "id": "s03e06-l03",
+   "title": "Tom's diner order",
+   "prompt": "Meeting Kendall at a diner, Tom places a large order. Name the four things he asks for.",
+   "oblique": "A man facing prison orders breakfast while his brother-in-law, who is about to offer him immunity, only watches. Name the four items.",
+   "items": [
+    {
+     "a": "Griddle Hero special",
+     "alt": [
+      "Griddle Hero",
+      "the Griddle Hero special"
+     ],
+     "clue": "The house special"
+    },
+    {
+     "a": "Double hash browns",
+     "alt": [
+      "hash browns",
+      "hash brown"
+     ],
+     "clue": "Fully loaded"
+    },
+    {
+     "a": "Plain waffle",
+     "alt": [
+      "waffle",
+      "a plain waffle"
+     ],
+     "clue": "Unadorned"
+    },
+    {
+     "a": "Room-temperature water",
+     "alt": [
+      "water",
+      "large cup of room-temperature water",
+      "room temperature water"
+     ],
+     "clue": "A large cup of it"
+    }
+   ],
+   "ordered": false,
+   "note": "Two-thirds through. Kendall tells the server, 'I might just watch him.' Tom then brings up Rasputin's arsenic.",
+   "ev": "Griddle Hero special, please. With double hash browns."
+  },
+  {
+   "id": "s03e06-l04",
+   "title": "The party concept",
+   "prompt": "Planning his fortieth, Kendall is reminded of the party concept he liked. Name the five things it is said to combine.",
+   "oblique": "A man about to turn forty is told his favourite party concept is one thing 'meets' another. Name the five ingredients.",
+   "items": [
+    {
+     "a": "Weimar",
+     "alt": [
+      "Weimar Republic"
+     ],
+     "clue": "Interwar Germany"
+    },
+    {
+     "a": "Carthage",
+     "alt": [],
+     "clue": "Destroyed by Rome"
+    },
+    {
+     "a": "Dante",
+     "alt": [
+      "Dante's Inferno",
+      "Inferno"
+     ],
+     "clue": "Circles of hell"
+    },
+    {
+     "a": "AI",
+     "alt": [
+      "artificial intelligence"
+     ],
+     "clue": "Two letters"
+    },
+    {
+     "a": "Antibiotic-resistant superbugs",
+     "alt": [
+      "superbugs",
+      "antibiotic resistant superbugs",
+      "antibiotic resistance"
+     ],
+     "clue": "Medical"
+    }
+   ],
+   "ordered": false,
+   "note": "Halfway through, as Kendall announces 'B-day! Big, big, big four-oh.' The concept is 'End times'; a planner's verdict: 'Shit slaps!'",
+   "ev": "Weimar meets Carthage meets Dante meets AI"
+  }
+ ],
+ "people": [
+  {
+   "name": "Lisa Arthur",
+   "alt": [
+    "Lisa",
+    "Arthur"
+   ],
+   "kind": "seen",
+   "role": "Kendall's lawyer, who preps him for and sits in on his first DOJ interview, then is fired.",
+   "clues": [
+    "I told my client his behaviour oscillated from high-handed to wildly over-familiar and glib.",
+    "I don't do requests because I'm not a DJ.",
+    "Kendall Roy dropped me as 'a toxic person' after his first interview with prosecutors."
+   ],
+   "ev": "at my dad's tempo, Lisa."
+  },
+  {
+   "name": "Keith Zigler",
+   "alt": [
+    "Keith",
+    "Zigler"
+   ],
+   "kind": "seen",
+   "role": "Member of Lisa's team who plays the prosecutor in Kendall's mock interview (named only in the caption label).",
+   "clues": [
+    "I asked how the illegal payments were made, approved, and by whom.",
+    "My client's answer was that he loved covering up sexual assault. It was a rehearsal.",
+    "I played the Justice Department in Kendall's practice session."
+   ],
+   "ev": "move on to the matter of these illegal payments"
+  },
+  {
+   "name": "Ron Petkus",
+   "alt": [
+    "Petkus",
+    "Ron"
+   ],
+   "kind": "seen",
+   "role": "Host of the Future Freedom Summit and big-money Republican donor who ends up backing Mencken.",
+   "clues": [
+    "Gossip says I once blew my son's archery instructor.",
+    "I told my guests the next president was somewhere in the room.",
+    "I hosted the Future Freedom Summit and said I could pool the big money."
+   ],
+   "ev": "Ron Petkus blew his son's archery instructor"
+  },
+  {
+   "name": "Michelle-Anne Vanderhoven",
+   "alt": [
+    "Michelle-Anne",
+    "Vanderhoven"
+   ],
+   "kind": "seen",
+   "role": "Conservative donor at the summit who leads the toast 'To the republic!' (named only in the caption label).",
+   "clues": [
+    "I raised my glass to the republic.",
+    "I asked the Roys what they were hearing about the Raisin.",
+    "A conservative donor who toasts at the Future Freedom Summit."
+   ],
+   "ev": "To the republic! To the republic!"
+  },
+  {
+   "name": "Dave Boyer",
+   "alt": [
+    "Boyer",
+    "Dave",
+    "Vice President Boyer"
+   ],
+   "kind": "seen",
+   "role": "The vice president and presumed front-runner, who is passed over for the nomination.",
+   "clues": [
+    "A rival once called me 'Martin Van Boring'.",
+    "Logan Roy asked me to bring him a Coke late at night.",
+    "I am the vice president hoping to replace the Raisin."
+   ],
+   "ev": "You're scared of Dave Boyer?"
+  },
+  {
+   "name": "Rick Salgado",
+   "alt": [
+    "Salgado",
+    "Rick"
+   ],
+   "kind": "seen",
+   "role": "Republican presidential hopeful who courts Shiv, offering to make her CEO.",
+   "clues": [
+    "Connor called me Señor Dickless, captain of the Tampa Bay Cuckaneers.",
+    "I promised a media heiress the top job, even if her father had to go to prison.",
+    "Shiv's preferred Republican at the Future Freedom Summit."
+   ],
+   "ev": "Oh, Mr. Salgado."
+  },
+  {
+   "name": "Jeryd Mencken",
+   "alt": [
+    "Mencken",
+    "Jeryd",
+    "Congressman Mencken"
+   ],
+   "kind": "seen",
+   "role": "Populist congressman who wins the Roys' backing at the summit; his first appearance and the first time his first name is spoken.",
+   "clues": [
+    "I listed St. Augustine, Thomas Aquinas and Travis Bickle among my influences in a hotel bathroom.",
+    "I called ATN a pudding cup at 5 p.m. in the nursing home.",
+    "Roman sold me to his father as a T-rex; I won the weekend straw poll."
+   ],
+   "ev": "President Jeryd Mencken."
+  },
+  {
+   "name": "Pete",
+   "alt": [
+    "Panhandle Pete"
+   ],
+   "kind": "seen",
+   "role": "Connor's Oklahoman superfan, who pitches Connor to the summit's host as a candidate.",
+   "clues": [
+    "I asked a candidate and his partner how they met.",
+    "I told the summit's host about a candidate with a brand name, a war chest and populist appeal.",
+    "I'm probably the biggest Con-head in Oklahoma."
+   ],
+   "ev": "Of course! Panhandle Pete!"
+  },
+  {
+   "name": "Maxim Pierce",
+   "alt": [
+    "Maxim"
+   ],
+   "kind": "seen",
+   "role": "Connor's political adviser at the summit.",
+   "clues": [
+    "My candidate says I push him and he pushes me.",
+    "I was introduced as someone's 'intellectual heft'.",
+    "Connor Roy calls me his Beltway Buddha."
+   ],
+   "ev": "You've met Maxim Pierce?"
+  },
+  {
+   "name": "Glyn",
+   "alt": [
+    "Glynn"
+   ],
+   "kind": "seen",
+   "role": "British guest at the summit who breaks the news of Caroline's wedding to Roman.",
+   "clues": [
+    "I said the vice president must have the wettest lips in North America.",
+    "I forwarded a photograph of a wedding announcement.",
+    "Roman calls me 'the Brexit pervert'."
+   ],
+   "ev": "You know, Glyn, the, uh, Brexit pervert?"
+  },
+  {
+   "name": "Peter Munion",
+   "alt": [
+    "Munion",
+    "Peter Onion"
+   ],
+   "kind": "mentioned",
+   "role": "The man Caroline Collingwood is to marry, in a big Tuscan wedding.",
+   "clues": [
+    "Logan says I've been hanging around for forty years.",
+    "Logan calls me 'the seat sniffer'; Roman calls me a crooked-toothed turnip man.",
+    "I'm marrying the Roy children's mother."
+   ],
+   "ev": "is marrying a Peter Munion."
+  },
+  {
+   "name": "Rory",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "Caroline's previous boyfriend, whom Roman and Kendall assumed she was still with.",
+   "clues": [
+    "Shiv says our mother's view of me was summed up in two words, the first unprintable.",
+    "Roman describes me as canoe-shaped.",
+    "Caroline's boyfriend before Peter Munion."
+   ],
+   "ev": "gentleman named Rory."
+  },
+  {
+   "name": "Steven",
+   "alt": [
+    "Stephen",
+    "Steve"
+   ],
+   "kind": "mentioned",
+   "role": "Tom's prison consultant, whose advice shapes Tom's 'training' breakfast.",
+   "clues": [
+    "I told a client the place upstate might be full.",
+    "I advised a client on what the food is like inside.",
+    "Tom Wambsgans's prison consultant."
+   ],
+   "ev": "according to Steven, my prison consultant"
+  },
+  {
+   "name": "Comfry Pellits",
+   "alt": [
+    "Comfry",
+    "Comfrey",
+    "Pellits"
+   ],
+   "kind": "seen",
+   "role": "Kendall's publicist, told to put out that Lisa is 'a toxic person'.",
+   "clues": [
+    "I was told to put the news out 'with the right context'.",
+    "I said I would tell Barry.",
+    "Kendall Roy's publicist."
+   ],
+   "ev": "Comfrey, Lisa's out."
+  },
+  {
+   "name": "Berry Schneider",
+   "alt": [
+    "Berry",
+    "Barry",
+    "Schneider"
+   ],
+   "kind": "mentioned",
+   "role": "Member of Kendall's PR team who is to be told about Lisa's departure.",
+   "clues": [
+    "A colleague promised to tell me the news.",
+    "The captions spell my first name like a common name, not the credits.",
+    "One of Kendall Roy's PR people."
+   ],
+   "ev": "I will tell Barry."
+  },
+  {
+   "name": "Cyd Peach",
+   "alt": [
+    "Cyd",
+    "Peach"
+   ],
+   "kind": "mentioned",
+   "role": "Head of ATN, whose name Tom uses as cover for Kendall's call.",
+   "clues": [
+    "My name was a cover story for a secret phone call.",
+    "Tom said 'Duty calls' after saying my name.",
+    "I run ATN."
+   ],
+   "ev": "Uh Cyd. Sorry."
+  }
+ ],
+ "beats": [
+  {
+   "t": "Lisa's team rehearses Kendall for his first DOJ interview, and he jokingly confesses to approving the illegal payments.",
+   "w": 2
+  },
+  {
+   "t": "On the plane to Virginia, Shiv tries to reconnect with Logan and argues Roman should not speak for the family.",
+   "w": 2
+  },
+  {
+   "t": "At the Future Freedom Summit, a British guest congratulates Roman on his mother's engagement to Peter Munion, news to all the siblings.",
+   "w": 2
+  },
+  {
+   "t": "Tom pours Shiv a screw-top Spätburgunder from their vineyard and later says there's no point in sex while she's on contraception.",
+   "w": 1
+  },
+  {
+   "t": "Over a prison-training breakfast, Tom agrees to let Greg hang his crimes on him.",
+   "w": 2
+  },
+  {
+   "t": "Kendall's interview with prosecutors goes badly and he drops Lisa, telling Comfry to call her toxic.",
+   "w": 2
+  },
+  {
+   "t": "Rick Salgado offers to make Shiv CEO if Logan helps make him president.",
+   "w": 2
+  },
+  {
+   "t": "In Logan's suite the family argues over Boyer, Salgado, Mencken and Connor, and Logan floats Connor for president.",
+   "w": 2
+  },
+  {
+   "t": "Kendall meets Tom at a diner and offers him immunity to turn on Logan; Tom turns him down.",
+   "w": 3
+  },
+  {
+   "t": "Greg is carried aloft by a chanting crowd after telling the story of his lawsuit against Greenpeace.",
+   "w": 1
+  },
+  {
+   "t": "Roman talks to Mencken in Logan's bathroom and pitches a revamped ATN with Mencken as its star.",
+   "w": 1
+  },
+  {
+   "t": "Logan backs Mencken over Shiv's objections, and Shiv refuses to stand next to him in the family photo.",
+   "w": 3
+  }
+ ],
+ "quotes": [
+  {
+   "q": "Well, I don't do requests because I'm not a DJ.",
+   "by": "Lisa",
+   "to": "Kendall",
+   "ctx": "Hearing his wish list the night before his DOJ interview."
+  },
+  {
+   "q": "Nothing's more dangerous than a second-rate individual who sees his chance.",
+   "by": "Logan",
+   "to": "Shiv",
+   "ctx": "On the plane, about Vice President Boyer."
+  },
+  {
+   "q": "Fine, okay. Load me up, you piece of shit.",
+   "by": "Tom",
+   "to": "Greg",
+   "ctx": "Agreeing to take on Greg's crimes at their training breakfast."
+  },
+  {
+   "q": "They don't do cuddles, Ken.",
+   "by": "Lisa",
+   "to": "Kendall",
+   "ctx": "After his first session with prosecutors."
+  },
+  {
+   "q": "It's basically a pudding cup at 5:00 p.m. in the nursing home.",
+   "by": "Mencken",
+   "to": "Shiv and Salgado",
+   "ctx": "Dismissing ATN at the summit."
+  },
+  {
+   "q": "Stop being a dirty little pixie whispering swastikas in Dad's ear.",
+   "by": "Shiv",
+   "to": "Roman",
+   "ctx": "Logan's suite, arguing over Mencken."
+  },
+  {
+   "q": "Perhaps that's because I'm tall and jolly.",
+   "by": "Tom",
+   "to": "Kendall",
+   "ctx": "At the diner, on being called the Christmas tree."
+  },
+  {
+   "q": "I fell in love with your sister. That's what happened.",
+   "by": "Tom",
+   "to": "Kendall",
+   "ctx": "At the diner, when Kendall praises how far he has come."
+  },
+  {
+   "q": "we came to the market to buy you a nice milk cow but we found ourselves a fucking T-rex",
+   "by": "Roman",
+   "to": "Logan",
+   "ctx": "Selling his father on Mencken."
+  },
+  {
+   "q": "Climate said I was going down. Climate said I should just step aside. I guess I'm a climate denier.",
+   "by": "Logan",
+   "to": "Shiv",
+   "ctx": "Ending the argument over Mencken."
+  }
+ ],
+ "oddities": [
+  {
+   "t": "A defence lawyer's staff spend the night before an interview with prosecutors piecing shredded documents back together.",
+   "ev": "They're jigsawing all the papers."
+  },
+  {
+   "t": "A presidential front-runner is rumoured to have been made vegetarian by his daughter, and a guest claims to have seen him eat a meatball.",
+   "ev": "I've seen him eat a meatball"
+  },
+  {
+   "t": "A wine from the family's own vineyard turns out to have a screw top.",
+   "ev": "Our vineyard! Oh, screw top."
+  },
+  {
+   "t": "A man facing prison takes a younger colleague to breakfast as 'training' for prison food.",
+   "ev": "what the food is like inside. I'm in training."
+  },
+  {
+   "t": "Both a media mogul and the vice president believe the deputy attorney general has their face on her dartboard.",
+   "ev": "has a dartboard with my face on it"
+  },
+  {
+   "t": "Prison advice given at a political summit holds that your toilet is also your lover, your brother and your priest.",
+   "ev": "it's your brother, it's your priest"
+  },
+  {
+   "t": "A young man is hoisted aloft by a chanting crowd of right-wingers because he is suing Greenpeace.",
+   "ev": "Greg! Greg! Greg! Greg! Greg!"
+  },
+  {
+   "t": "A billionaire asks the vice president of the United States to bring him a Coke.",
+   "ev": "run me over a Coke?"
+  },
+  {
+   "t": "A congressman lists Saint Augustine, Franco and Travis Bickle among his influences in another man's hotel bathroom.",
+   "ev": "if Franco or H or Travis Bickle"
+  },
+  {
+   "t": "A man learns his mother is getting married from a photo a Brexit-supporting acquaintance forwards him at a political conference.",
+   "ev": "Apparently, our mother is marrying a Peter Munion."
+  },
+  {
+   "t": "A playwright's partner introduces her to a fan from the Oklahoma panhandle as his 'leggy Mary Todd'.",
+   "ev": "for my leggy Mary Todd"
+  }
+ ],
+ "poorly": [
+  {
+   "text": "Man suing an environmental charity over a comment on its website is hoisted aloft by a chanting crowd at a political retreat.",
+   "why": "Man = Greg; suing an environmental charity over a website comment = his defamation suit against Greenpeace, which got his inheritance; hoisted aloft by a chanting crowd = the 'Greg! Greg!' chant and 'Fuck Greenpeace!', later described as being hoisted 'like the Stanley Cup'; political retreat = the Future Freedom Summit.",
+   "target": "episode"
+  },
+  {
+   "text": "Hotel guest with a bare fridge asks the vice president to bring him a Coke; next morning his TV channel promotes a congressman.",
+   "why": "Hotel guest = Logan in his suite ('my fridge is bare'); vice president = Dave Boyer, phoned on speaker and asked to 'run me over a Coke'; next morning his TV channel promotes a congressman = 'Sunday show pushed him this morning', ATN backing Mencken instead of Boyer.",
+   "target": "episode"
+  },
+  {
+   "text": "Man who expects his meals to be free soon won't let a younger relative pay for a breakfast he calls a salty gym mat.",
+   "why": "Man = Tom, expecting prison ('all my meals will be free soon'); younger relative = Greg, who asks 'Can I get this?' and is refused; breakfast he calls a salty gym mat = the training omelet, 'that endless salty gym mat that you're eating'.",
+   "target": "episode"
+  },
+  {
+   "text": "A media proprietor and the vice president each separately confide that their face is on the deputy attorney general's dartboard.",
+   "why": "Media proprietor = Logan on the plane ('the deputy AG has a picture of me on her dartboard'); vice president = Dave Boyer, telling Logan the same rumour about himself at the summit ('a dartboard with my face on it').",
+   "target": "episode"
+  }
+ ]
+}

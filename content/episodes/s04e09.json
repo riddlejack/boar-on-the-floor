@@ -1,0 +1,1601 @@
+{
+ "ep": "s04e09",
+ "title": "Church and State",
+ "body": {
+  "start": 3,
+  "end": 1945
+ },
+ "facts": [
+  {
+   "id": "s04e09-f01",
+   "scene": "Roman rehearses the eulogy in the mirror",
+   "cat": "org",
+   "niche": 5,
+   "plain": "Rehearsing his eulogy in the mirror, Roman reads a newspaper and a year off his father's CV as though they made a sentence. Which newspaper?",
+   "oblique": "Practising alone for the funeral, the son who has been given the eulogy reads a newspaper and a two-digit year straight off the dead man's résumé. Which newspaper?",
+   "cryptic": "On the morning of the patriarch's funeral, the youngest son rehearses in a mirror and recites a newspaper and a two-digit year from his notes, deadpan. Which paper?",
+   "answers": [
+    {
+     "a": "Chicago Daily",
+     "alt": [
+      "The Chicago Daily"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Chicago Daily, '81.\" Next: \"Launches The Correspondent.\" Just before, he judges his own delivery \"A little dry.\"",
+   "ev": "Chicago Daily, '81."
+  },
+  {
+   "id": "s04e09-f02",
+   "scene": "Roman rehearses the eulogy in the mirror",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Midway through his mirror rehearsal, Roman crowns himself with a vulgar title and orders his audience to bow down. What is the title?",
+   "oblique": "Practising the speech he will not get through, the youngest son crowns himself with a vulgar royal title and orders the room to bow. What title?",
+   "cryptic": "Alone before a mirror on the morning of his father's funeral, a son proclaims himself a monarch with a smutty title and demands that everyone bow. What does he call himself?",
+   "answers": [
+    {
+     "a": "King Dong",
+     "alt": [
+      "King of Dong",
+      "the King of Dong",
+      "Dong"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I am King Dong. I am the King of Dong. Bow down to me.\" He then switches to a British accent to claim he \"selected the president\".",
+   "ev": "I am King Dong. I am the King of Dong."
+  },
+  {
+   "id": "s04e09-f03",
+   "scene": "Roman rehearses the eulogy in the mirror",
+   "cat": "line",
+   "niche": 4,
+   "plain": "In his mirror rehearsal Roman chants 'See Shivy cry, see Kenny lie.' What rhyming name does he give himself in the next line?",
+   "oblique": "The youngest son's rehearsal turns into a nursery rhyme in which his sister cries and his brother lies. What rhyming name does he give himself?",
+   "cryptic": "Rehearsing alone, the youngest son chants that his sister will cry and his brother will lie. What rhyming nickname does he give himself, the one who will light up the sky?",
+   "answers": [
+    {
+     "a": "Roman the Showman",
+     "alt": [
+      "the Showman",
+      "Showman"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"See Roman the Showman light up the sky!\" Earlier in the same take: \"end of the first marriage, it's very sad, saddy, saddy, sad.\"",
+   "ev": "See Roman the Showman light up the sky!"
+  },
+  {
+   "id": "s04e09-f04",
+   "scene": "The brothers' phone call",
+   "cat": "insult",
+   "niche": 5,
+   "plain": "On the morning phone call, Kendall wonders whether they could get Mencken to turn the volume down for the funeral. What cartoonish name is his squeamishness given?",
+   "oblique": "On the brothers' morning call, the elder wonders whether the far-right candidate could be asked to tone it down on the day of the funeral. What cartoonish name is his squeamishness given?",
+   "cryptic": "On the morning of the patriarch's funeral, one son asks another whether the incoming president could keep it down for the day. His nerves get a nickname borrowed from a cartoon mouse. What is it?",
+   "answers": [
+    {
+     "a": "Queasy Gonzales",
+     "alt": [
+      "Queasy Gonzalez",
+      "Queasey Gonzales"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The captions split the line awkwardly: \"Just a little / Queasy Gonzales?\" Roman's position: \"Discord makes my dick hard\" and their father \"would fucking love it.\"",
+   "ev": "Just a little Queasy Gonzales?"
+  },
+  {
+   "id": "s04e09-f05",
+   "scene": "The brothers' phone call",
+   "cat": "place",
+   "niche": 5,
+   "plain": "Ending the morning call, where does Roman say he'll see Kendall?",
+   "oblique": "The youngest son signs off a call to his brother by naming the meeting point, using a Russian-sounding version of their sister's name. What does he call it?",
+   "cryptic": "On the morning of the patriarch's funeral, the youngest son turns his sister's name into something Russian-sounding to name the meeting point. What does he say?",
+   "answers": [
+    {
+     "a": "Shivsky's",
+     "alt": [
+      "Shivskys",
+      "Shivsky"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Well, see you at, uh, Shivsky's, right?\" He hangs up with \"Roll deep.\"",
+   "ev": "see you at, uh, Shivsky's, right?"
+  },
+  {
+   "id": "s04e09-f06",
+   "scene": "Rava leaves town",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Kendall tells his driver he wants to be at Rava's in three minutes and he'll figure out any fines and violations himself. What is the driver's name?",
+   "oblique": "Hearing that his ex-wife is taking the children out of the city, Kendall orders his driver across town in three minutes, fines be damned. Name the driver.",
+   "cryptic": "On the morning of the patriarch's funeral, a son orders his driver to get him to his ex-wife's in three minutes and promises to sort out any fines. What is the driver called?",
+   "answers": [
+    {
+     "a": "Fikret",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Kendall had told Rava a moment earlier, \"I'm with Fikret... he'll pick you guys up.\" Then: \"I'll figure out fines and violations. Just get us there now.\"",
+   "ev": "Fikret, I want to be at"
+  },
+  {
+   "id": "s04e09-f07",
+   "scene": "Rava leaves town",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Rava says the city doesn't feel safe and she is taking the children upstate for the day. Whose place are they going to?",
+   "oblique": "Kendall's ex-wife decides the post-election protests make the funeral too dangerous. Name the two friends upstate she plans to take the children to.",
+   "cryptic": "On the day of a funeral, a mother decides the protests are too dangerous and heads upstate with the children. Name the two men whose house they are going to.",
+   "answers": [
+    {
+     "a": "Travis",
+     "alt": []
+    },
+    {
+     "a": "Robert",
+     "alt": [
+      "Rob",
+      "Bob"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Um, we're gonna go to Travis and Robert's.\" Kendall: \"What are you even talking about?\"",
+   "ev": "we're gonna go to Travis and Robert's"
+  },
+  {
+   "id": "s04e09-f08",
+   "scene": "Rava leaves town",
+   "cat": "deed",
+   "niche": 4,
+   "plain": "Trying to keep Rava and the children in the city, what legal step does Kendall threaten before saying he'll lie in front of her car?",
+   "oblique": "Kendall's ex-wife is driving the children out of town on the day of his father's funeral. What legal step does he threaten before offering to lie in front of the car?",
+   "cryptic": "Denied his children's company at his father's funeral, a man threatens to lie in front of a car. What legal step does he threaten first?",
+   "answers": [
+    {
+     "a": "An emergency court order",
+     "alt": [
+      "emergency court order",
+      "a court order",
+      "court order",
+      "an emergency order",
+      "emergency order"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I'm gonna go to court to get an emergency court order to stop you leaving the city.\" Rava: \"Okay. Go do that.\" She tells him he's \"too online\"; he calls her worry \"Pretext.\"",
+   "ev": "get an emergency court order"
+  },
+  {
+   "id": "s04e09-f09",
+   "scene": "Shiv and Matsson on the phone",
+   "cat": "line",
+   "niche": 4,
+   "plain": "When Shiv urges Matsson to release his bad subscriber numbers while the riots dominate the news, he hesitates with an analogy: if you have a little dicky, maybe you don't go where?",
+   "oblique": "When the Swedish buyer is urged to slip out his dodgy figures on the morning of the riots, he hesitates by way of a man with a small penis. Where does that man normally stay away from?",
+   "cryptic": "A tech founder, told that a day of riots is perfect for releasing bad figures, hesitates with an analogy about a man with a small penis. Where would that man usually not go?",
+   "answers": [
+    {
+     "a": "The nudist beach",
+     "alt": [
+      "nudist beach",
+      "a nudist beach",
+      "nude beach",
+      "the nude beach"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Shiv's reply: \"A tsunami just came and washed everything away. No one is checking the dicks.\" She'd called it \"an amazing day to bury bad news.\" Matsson: \"You're so forceful.\"",
+   "ev": "maybe you don't go to the nudist beach"
+  },
+  {
+   "id": "s04e09-f10",
+   "scene": "Shiv and Matsson on the phone",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Matsson needles Shiv that the United States is nearly as mature a democracy as which country?",
+   "oblique": "On the morning of the riots, the Swedish founder tells his American ally that her country is nearly as mature a democracy as which other nation?",
+   "cryptic": "Watching American election chaos, a foreign billionaire tells his American ally that her country is nearly as mature a democracy as where?",
+   "answers": [
+    {
+     "a": "Botswana",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "He dates American democracy to \"like 50 years\": \"Oh, not unless you don't count Black people?\" Shiv: \"it's a little more complicated than that.\"",
+   "ev": "nearly as mature a democracy as Botswana"
+  },
+  {
+   "id": "s04e09-f11",
+   "scene": "Tom and Greg at ATN",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Tom tells Greg that, being tarred with the Mencken brush, he may as well get his goodies, because there's no point joining the party unless you get your little what?",
+   "oblique": "Having called the election for the far-right candidate, the news chief reasons he might as well collect his reward: there's no point joining the party unless you get what?",
+   "cryptic": "In the episode after the disputed election call, a network chief says he may as well get his goodies, since there's no point joining the party without your own little what?",
+   "answers": [
+    {
+     "a": "Dacha",
+     "alt": [
+      "a dacha",
+      "little dacha",
+      "your little dacha"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Tom is sore that the coverage features \"a great, big graphic of Darwin\" which \"diminishes my role\", and that people leaked the timeline because they \"don't wanna go to the Hague for war crimes.\"",
+   "ev": "unless you get your little dacha"
+  },
+  {
+   "id": "s04e09-f12",
+   "scene": "Tom and Greg at ATN",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Tom insists that he too wants to grieve: he's a casket wheelman. Which position on the coffin is his?",
+   "oblique": "The news chief, stuck in the newsroom on funeral morning, protests that he too is a 'casket wheelman'. Which corner of the coffin is his?",
+   "cryptic": "A son-in-law stuck in a newsroom insists he wants to grieve as much as anyone, since he is a 'casket wheelman'. Which position?",
+   "answers": [
+    {
+     "a": "Front right",
+     "alt": [
+      "front-right",
+      "right front",
+      "the front right"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Tom asks Greg to save him a place in the \"Second row\". Later Greg tries to claim the slot himself (\"Can I inquire about front right\"), and Peter Munion volunteers instead.",
+   "ev": "I'm a casket wheelman. I'm front right."
+  },
+  {
+   "id": "s04e09-f13",
+   "scene": "The siblings' car to the church",
+   "cat": "place",
+   "niche": 5,
+   "plain": "In the car to the funeral, the siblings mention their mother's invitation to an 'air clear'. In which region is it to be held?",
+   "oblique": "On the drive to the funeral, the siblings mock an invitation from their mother in England to clear the air. Where does she want to do it?",
+   "cryptic": "On the drive to the patriarch's funeral, his children mock their mother's invitation to an 'air clear'. Where?",
+   "answers": [
+    {
+     "a": "The Caribbean",
+     "alt": [
+      "Caribbean"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"You guys get Mom's invitation for a 'Caribbean air clear?'\" The reply: \"Oh, Mom just suddenly wants to mom now? Yeah, I'm a hard no.\"",
+   "ev": "for a \"Caribbean air clear?\""
+  },
+  {
+   "id": "s04e09-f14",
+   "scene": "The siblings' car to the church",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Told that the baby is Tom's, one of Shiv's brothers asks if she's having a what, a coinage built from Tom's surname?",
+   "oblique": "When their sister reveals she is pregnant by her estranged husband, one brother coins a word for the baby out of the husband's surname. What is it?",
+   "cryptic": "In a car on the way to a funeral, a woman reveals her pregnancy, and a brother turns the father's surname into something that sounds like a country. What does he say she's having?",
+   "answers": [
+    {
+     "a": "A Wambsgland",
+     "alt": [
+      "Wambsgland",
+      "Wambsglands"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I thought you'd just been eating your feelings.\" Roman's first response to the news had been \"Is it mine?\"",
+   "ev": "you're having a Wambsgland?"
+  },
+  {
+   "id": "s04e09-f15",
+   "scene": "Arriving at the church",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Seeing Kendall's sunglasses outside the church, one sibling says he can cry in secret, hide all his emotions and so emerge victorious as what?",
+   "oblique": "Arriving at the church, the brother in dark glasses is told they let him cry in secret and thus emerge victorious as what?",
+   "cryptic": "Outside the church on the day of the patriarch's funeral, one sibling admires another's sunglasses: they let you cry in secret and emerge victorious as what?",
+   "answers": [
+    {
+     "a": "The winner of the funeral",
+     "alt": [
+      "winner of the funeral",
+      "the funeral winner",
+      "funeral winner"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Glasses. That's smart.\" The speaker is unlabelled in the captions. Minutes later Jess tells Kendall she is leaving.",
+   "ev": "as the winner of the funeral"
+  },
+  {
+   "id": "s04e09-f16",
+   "scene": "Arriving at the church",
+   "cat": "place",
+   "niche": 4,
+   "plain": "At the church, Hugo tells Kendall that Matsson has slipped out deeply bullshit subscriber numbers. For which region?",
+   "oblique": "On the church steps, the company's PR chief warns Kendall that the Swedish buyer has quietly released dodgy subscriber figures. Covering which region?",
+   "cryptic": "Just before the patriarch's funeral, the company's spin doctor reports that the buyer has slipped out fake subscriber figures. For which part of the world?",
+   "answers": [
+    {
+     "a": "South Asia",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Hugo: \"But that's not for now... it's not for you to engage.\" Then, of all things: \"Weather could've been a lot worse for this, huh?\"",
+   "ev": "subscriber numbers all across South Asia."
+  },
+  {
+   "id": "s04e09-f17",
+   "scene": "Connor's eulogy draft",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Connor's siblings complain that his eulogy draft is long and hard to follow. In what two words is it defended?",
+   "oblique": "The eldest son wants to speak too, but his draft is called long and hard to follow. How is it defended?",
+   "cryptic": "The patriarch's eldest son has written a eulogy his siblings find long and hard to follow. In what two words is it defended?",
+   "answers": [
+    {
+     "a": "Formally inventive",
+     "alt": [
+      "formally-inventive"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"That's one of the things that we like most about it.\" The next objection is that it could \"leave us open to legal action\": \"All right, so who have you hit?\"",
+   "ev": "Well, it's formally inventive."
+  },
+  {
+   "id": "s04e09-f18",
+   "scene": "Greg asks Roman for an introduction",
+   "cat": "line",
+   "niche": 5,
+   "plain": "Asking Roman for an introduction to Mencken, Greg claims to have been amongst which committee?",
+   "oblique": "Angling for an introduction to the president-elect, the Hirsch cousin says he was one of the members of which committee?",
+   "cryptic": "At his great-uncle's funeral, a junior news executive asks for an introduction to the president-elect on the grounds that he sat on which committee?",
+   "answers": [
+    {
+     "a": "The crowning committee",
+     "alt": [
+      "crowning committee"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman: \"Uh, yeah, maybe. Later.\" In exchange Greg goes \"on Ewan watch\", licensed to act if his grandfather starts \"unfurling a banner\" or \"singing union songs\". Greg: \"Nice trade.\"",
+   "ev": "amongst the crowning committee"
+  },
+  {
+   "id": "s04e09-f19",
+   "scene": "The old guard before the service",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Karl admits that despite their fights he misses Logan. Gerri diagnoses Stockholm syndrome. Which other syndrome is it said to be crossed with?",
+   "oblique": "The finance chief admits he misses the old man; the general counsel calls it Stockholm syndrome. Crossed with a little bit of what?",
+   "cryptic": "At the patriarch's funeral, one veteran executive says he misses the man; another diagnoses Stockholm syndrome crossed with a little bit of which other syndrome?",
+   "answers": [
+    {
+     "a": "China syndrome",
+     "alt": [
+      "The China Syndrome",
+      "China"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The question that started it: \"How much of you is glad?\" Then Caroline arrives.",
+   "ev": "Crossed with a little bit of China syndrome."
+  },
+  {
+   "id": "s04e09-f20",
+   "scene": "The old guard before the service",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "As Caroline arrives at the funeral, someone among Logan's veteran executives says he thought he could hear the sound of what howling?",
+   "oblique": "As the late chairman's second wife sweeps in, one of his old guard says he thought he could hear what howling?",
+   "cryptic": "As the patriarch's English ex-wife arrives at his funeral, a veteran executive greets her with a Cruella joke about the sound of what howling?",
+   "answers": [
+    {
+     "a": "Dalmatians",
+     "alt": [
+      "Dalmatian",
+      "dalmations"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "They debate freezing her out or being nice \"in case she drops dead of a broken heart?\" The rejoinder: \"Or not having a heart.\"",
+   "ev": "sound of Dalmatians howling"
+  },
+  {
+   "id": "s04e09-f21",
+   "scene": "Caroline and Peter arrive",
+   "cat": "object",
+   "niche": 4,
+   "plain": "Peter Munion is 'incredibly excited' to be at Logan's funeral. What is it suggested he has brought along?",
+   "oblique": "The children's English stepfather is said to be thrilled to be at the funeral. What does the family suspect he has brought?",
+   "cryptic": "At the patriarch's funeral, the ex-wife's new husband is so excited that he has supposedly brought what?",
+   "answers": [
+    {
+     "a": "His autograph book",
+     "alt": [
+      "autograph book",
+      "an autograph book"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Peter: \"So sad... he spoke of you often.\" Shiv: \"You were one of his favorites.\" Roman snickers.",
+   "ev": "I think he's brought his autograph book."
+  },
+  {
+   "id": "s04e09-f22",
+   "scene": "Caroline and Peter arrive",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "When Peter excuses himself, Roman says he's off to roll around like a Labrador in a lovely pile of what?",
+   "oblique": "When their mother's new husband slips away into the crowd, the youngest son says he's going to roll like a Labrador in a lovely pile of what?",
+   "cryptic": "As his mother's husband slips off at the funeral, the youngest son says he's going to roll around like a Labrador in a lovely pile of what?",
+   "answers": [
+    {
+     "a": "Senators",
+     "alt": [
+      "senator",
+      "a pile of senators"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The answer: \"Mm. How respectful.\" A Labrador also turns up in season two, when Logan tells Kendall not to sit in the car like one.",
+   "ev": "in a lovely pile of senators."
+  },
+  {
+   "id": "s04e09-f23",
+   "scene": "The GoJo huddle at the funeral",
+   "cat": "insult",
+   "niche": 5,
+   "plain": "Ebba reports that the bad-numbers stories are coming out without significant blowback. Under what nickname is she awarded a gold star?",
+   "oblique": "The Swedish firm's communications woman reports that the dodgy-numbers stories are landing quietly. Under what nickname does she get a gold star?",
+   "cryptic": "At the funeral, a tech company's communications chief is praised for burying bad numbers and handed a gold star under what nickname?",
+   "answers": [
+    {
+     "a": "The red devil",
+     "alt": [
+      "red devil"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The captions do not label who hands out the gold star. Matsson adds, \"Good job.\"",
+   "ev": "gold star for the red devil."
+  },
+  {
+   "id": "s04e09-f24",
+   "scene": "The GoJo huddle at the funeral",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "In the GoJo huddle at the funeral, how is Mencken referred to when the question comes up of whether he'll win?",
+   "oblique": "At the funeral, the far-right candidate is pointed out across the church to the Swedish buyer. What is he called?",
+   "cryptic": "At the patriarch's funeral, a foreign tech firm's huddle wonders whether the man across the room will win, and whether that would be bad for tall, blond White guys. What is that man called?",
+   "answers": [
+    {
+     "a": "The handsome Nazi",
+     "alt": [
+      "handsome Nazi"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"...would that be bad for a tall, blond, White guy?\" Matsson: \"The whole thing is unimaginable.\" Shiv then floats her American-CEO idea.",
+   "ev": "the handsome Nazi over there?"
+  },
+  {
+   "id": "s04e09-f25",
+   "scene": "The GoJo huddle at the funeral",
+   "cat": "number",
+   "niche": 4,
+   "plain": "In the conversation where Shiv's own name comes up as a possible US CEO, how much maternity leave is she predicted to take?",
+   "oblique": "When the dead man's daughter is floated to the Swedish buyer as an American chief executive, she is dismissed as a hard case who would take how much maternity leave?",
+   "cryptic": "A pregnant woman is discussed, in her presence, as a possible chief executive, and is predicted to take how much maternity leave?",
+   "answers": [
+    {
+     "a": "36 hours",
+     "alt": [
+      "thirty-six hours",
+      "thirty six hours",
+      "36",
+      "thirty-six"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Emailing through her vanity cesarean. Poor kid will never see her.\" The candidate is also \"Lukas Matsson's total puppet\", and she and Mencken are \"very hatey-hatey\".",
+   "ev": "thirty-six hours of maternity leave"
+  },
+  {
+   "id": "s04e09-f26",
+   "scene": "Caroline seats Kerry",
+   "cat": "name",
+   "niche": 4,
+   "plain": "Caroline invites Kerry to sit with the family. What wrong name does she first check Kerry isn't called?",
+   "oblique": "The late chairman's English ex-wife beckons his last companion to the family pew, first checking she isn't called what?",
+   "cryptic": "At the funeral, the patriarch's ex-wife invites his young assistant-girlfriend to sit with the family, first double-checking that she isn't called what?",
+   "answers": [
+    {
+     "a": "Kelly",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Kerry? It is Kerry, isn't it?\" Kerry has come with her brother and \"my friend, who's a lawyer\" in case of \"an issue in terms of entry\". Caroline: \"She'll be safe with me.\"",
+   "ev": "Not Kelly? Yeah. Um, why don't you come"
+  },
+  {
+   "id": "s04e09-f27",
+   "scene": "Caroline seats Kerry",
+   "cat": "name",
+   "niche": 4,
+   "plain": "Caroline introduces Kerry to a woman she calls 'my Kerry, so to speak'. What is her name?",
+   "oblique": "The late chairman's English ex-wife introduces his last girlfriend to a woman who once filled the same role in her own marriage. Name her.",
+   "cryptic": "At the patriarch's funeral, his ex-wife introduces his last young companion to the woman who once played that part in her own life. Name the woman.",
+   "answers": [
+    {
+     "a": "Sally-Anne",
+     "alt": [
+      "Sally Anne",
+      "Sallyanne",
+      "Sally"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"So, it's all water under the bridge now, innit?\" Marcia greets her with \"Bonjour.\" Soon a mourner asks, \"What is Kerry doing in the front row?\"",
+   "ev": "Sally-Anne was my Kerry, so to speak."
+  },
+  {
+   "id": "s04e09-f28",
+   "scene": "Tom on the phone from ATN",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Greg calls Tom with a final call: 'Logan is boxed and ready to be delivered.' Which city does Tom say is on fire?",
+   "oblique": "Told by phone that the coffin is ready to go, the news chief says he can't leave the newsroom because there are fires in which city?",
+   "cryptic": "On the morning of the patriarch's funeral, a newsroom boss says he can't leave because fires have broken out in which American city?",
+   "answers": [
+    {
+     "a": "Baltimore",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Darwin might resign. Online is peaking.\" He signs off with \"tell them it was me.\" Asked where Tom is, the reply to Matsson is that he's \"in the grindhouse\".",
+   "ev": "there are fires in Baltimore."
+  },
+  {
+   "id": "s04e09-f29",
+   "scene": "Ewan's eulogy",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Ewan says that on their wartime crossing their ship's engines failed and the children had to stay silent in the hold. For how long?",
+   "oblique": "The dead man's brother recalls a wartime crossing on which the convoy sailed on without them and the children kept silent below deck. How long for?",
+   "cryptic": "In an uninvited eulogy, an old man recalls a wartime crossing on which the children kept silent for fear of U-boats. For how long?",
+   "answers": [
+    {
+     "a": "Three nights and two days",
+     "alt": [
+      "3 nights and 2 days",
+      "three nights, two days",
+      "two days and three nights",
+      "3 nights 2 days"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "They were told that if they spoke, coughed or moved, \"the U-boats would catch the vibrations through the hull\".",
+   "ev": "Three nights and two days, we stayed quiet."
+  },
+  {
+   "id": "s04e09-f30",
+   "scene": "Ewan's eulogy",
+   "cat": "number",
+   "niche": 4,
+   "plain": "In his eulogy, how old does Ewan say the two brothers were as they lay silent in the ship's hold?",
+   "oblique": "The dead man's brother recalls two boys speaking only with their eyes in the hold of a drifting ship. What ages does he give?",
+   "cryptic": "An uninvited eulogy recalls two small boys speaking only with their eyes in a ship's hold. What ages are given?",
+   "answers": [
+    {
+     "a": "4",
+     "alt": [
+      "four"
+     ]
+    },
+    {
+     "a": "5½",
+     "alt": [
+      "5 and a half",
+      "five and a half",
+      "5.5",
+      "five-and-a-half"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"A four-year-old and a five-and-a-half-year-old speaking with our eyes. So there's a little sob story.\"",
+   "ev": "A four-year-old and a five-and-a-half-year-old"
+  },
+  {
+   "id": "s04e09-f31",
+   "scene": "Ewan's eulogy",
+   "cat": "culture",
+   "niche": 3,
+   "plain": "According to Ewan, which illness did Logan always believe he brought home from school, killing their baby sister?",
+   "oblique": "The dead man's brother reveals that their little sister died of an illness the dead man believed he had carried home from the school he hated. Which illness?",
+   "cryptic": "An uninvited eulogy reveals that the dead man blamed himself for bringing home the illness that killed his baby sister. Which illness?",
+   "answers": [
+    {
+     "a": "Polio",
+     "alt": [
+      "the polio",
+      "poliomyelitis"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I don't even know if that's true. But our aunt and uncle certainly did nothing to disabuse him of that notion.\"",
+   "ev": "he brought home the polio with him"
+  },
+  {
+   "id": "s04e09-f32",
+   "scene": "Roman goes to the lectern",
+   "cat": "line",
+   "niche": 4,
+   "plain": "As Roman heads to the lectern, Frank asks, 'You okay, son?' What does Roman say he has already done?",
+   "oblique": "Heading up to give the eulogy, the youngest son is asked by his father's oldest lieutenant whether he's okay, 'son'. What does he say he has already done?",
+   "cryptic": "As the youngest son goes up to speak at his father's funeral, an old executive asks if he's okay. He says he's fine because he has done what in advance, and adds that he's not the man's son?",
+   "answers": [
+    {
+     "a": "Pre-grieved",
+     "alt": [
+      "pregrieved",
+      "pre grieved",
+      "I pre-grieved"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Uh, yeah. I pre-grieved. Not your son.\" Moments later he breaks down after \"sense of the world word\" and asks whether their father is \"in there\".",
+   "ev": "pre-grieved. Not your son."
+  },
+  {
+   "id": "s04e09-f33",
+   "scene": "Kendall's eulogy",
+   "cat": "line",
+   "niche": 5,
+   "plain": "In Kendall's eulogy, money is the lifeblood and oxygen of civilisation. What does he call the parts of it gushing around the nation?",
+   "oblique": "Standing in for his collapsed brother, Kendall praises money as the lifeblood of a civilisation built from the mud. What does he say gushes around the world?",
+   "cryptic": "Taking the lectern from a brother who has broken down, a son calls money the lifeblood of civilisation and describes what gushing around the world?",
+   "answers": [
+    {
+     "a": "Corpuscles",
+     "alt": [
+      "the corpuscles of life",
+      "corpuscles of life",
+      "corpuscle"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"The money, the corpuscles of life gushing around this nation, this world, filling men and women all around with desire.\" It follows \"And the money\" and scattered laughter.",
+   "ev": "corpuscles of life gushing"
+  },
+  {
+   "id": "s04e09-f34",
+   "scene": "Kendall's eulogy",
+   "cat": "line",
+   "niche": 5,
+   "plain": "Kendall warns the mourners that the future will be sluggish and gray unless they can match his father's what?",
+   "oblique": "Kendall's eulogy ends in a warning: unless the next generation can match the old man's what, the future will be sluggish and gray?",
+   "cryptic": "A son tells his father's funeral that the future will be sluggish and gray unless they can match the old man's what? One short word.",
+   "answers": [
+    {
+     "a": "Vim",
+     "alt": [
+      "his vim"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"...but my God, I hope it's in me. Because if we can't match his vim, then God knows the future will be sluggish and gray.\"",
+   "ev": "if we can't match his vim"
+  },
+  {
+   "id": "s04e09-f35",
+   "scene": "Shiv's eulogy",
+   "cat": "line",
+   "niche": 4,
+   "plain": "In her eulogy, Shiv admits her father was hard on women. What does she say he couldn't fit in his head?",
+   "oblique": "The only daughter tells the mourners that her father was hard on women. What, she says, could he not fit in his head?",
+   "cryptic": "The patriarch's only daughter tells his mourners he was hard on women: he couldn't fit what in his head?",
+   "answers": [
+    {
+     "a": "A whole woman",
+     "alt": [
+      "whole woman"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"But he did okay. You did okay, Dad.\" She ends: \"goodbye, my dear, dear world of a father.\"",
+   "ev": "fit a whole woman in his head"
+  },
+  {
+   "id": "s04e09-f36",
+   "scene": "The mausoleum",
+   "cat": "name",
+   "niche": 4,
+   "plain": "Shown the mausoleum, the siblings learn Logan got it on a deal. Who originally had it built?",
+   "oblique": "The family tomb was bought at auction after its original builder decided against using it. Who was he?",
+   "cryptic": "After the patriarch's funeral, his children tour the tomb he bought at auction. Who had it built before deciding against it?",
+   "answers": [
+    {
+     "a": "A dot-com pet supply guy",
+     "alt": [
+      "pet supply guy",
+      "dot-com pet supply guy",
+      "a dot com pet supply guy",
+      "a pet supplies guy",
+      "a dot-com pet supplies entrepreneur"
+     ]
+    }
+   ],
+   "grade": "open",
+   "note": "Connor: \"I think it was five mil all in. But that's forever.\" One sibling christens it \"Cat food Ozymandias\"; Shiv notes it's a tax write-off \"'cause it's technically a residence.\"",
+   "ev": "It was a dot-com pet supply guy"
+  },
+  {
+   "id": "s04e09-f37",
+   "scene": "The mausoleum",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Told that Logan bought his mausoleum at auction, one sibling asks whether he was in a bidding war with which two famous dead men?",
+   "oblique": "Learning the family tomb came from an auction, one of the children asks if there was a bidding war, and names two famous dead rivals. Who?",
+   "cryptic": "Touring their father's tomb, bought at auction, one of his children asks whether he had to outbid two famous dead men. Name both.",
+   "answers": [
+    {
+     "a": "Stalin",
+     "alt": [
+      "Joseph Stalin",
+      "Josef Stalin"
+     ]
+    },
+    {
+     "a": "Liberace",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "The explanation offered for the purchase: he \"didn't wanna go in the ground\" and \"didn't wanna think about it too much\".",
+   "ev": "with Stalin and Liberace?"
+  },
+  {
+   "id": "s04e09-f38",
+   "scene": "The mausoleum",
+   "cat": "deed",
+   "niche": 4,
+   "plain": "Asked whether he'd like a place in the mausoleum, Connor says he'll have to talk to Willa and admits he used to be crazy for what?",
+   "oblique": "Offered a future berth in the family tomb, the eldest son says he'll have to consult his wife, and confesses he had been crazy for what?",
+   "cryptic": "Shown a berth in his father's tomb, the eldest son says he wouldn't say no to a top bunk, though he'd previously been crazy for what?",
+   "answers": [
+    {
+     "a": "Cryogenics",
+     "alt": [
+      "cryonics",
+      "being frozen",
+      "cryogenic freezing"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I was crazy for cryogenics, but yeah! I wouldn't say no to a top bunk.\" Another sibling demurs: \"I had trouble finishing a scotch with him.\"",
+   "ev": "I was crazy for cryogenics"
+  },
+  {
+   "id": "s04e09-f39",
+   "scene": "Kendall briefs Hugo at the wake",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "When Kendall says he wants Hugo to brief the media on background, Hugo agrees with a twisted line from which film?",
+   "oblique": "Asked to brief the press off the record against the deal, the PR man signs up with a misquoted movie line. Which film?",
+   "cryptic": "At the wake, the company's spin doctor accepts an off-the-record briefing job with a misquoted line from which film?",
+   "answers": [
+    {
+     "a": "Star Wars",
+     "alt": [
+      "Star Wars: A New Hope",
+      "A New Hope",
+      "Star Wars Episode IV"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Then I am the droid you are looking for.\" Kendall's line to push: \"Matsson's trying to steal the company for a song\" and \"Premium's too low.\" Hugo ends the scene with \"Woof, woof.\"",
+   "ev": "I am the droid you are looking for."
+  },
+  {
+   "id": "s04e09-f40",
+   "scene": "Kendall confronts Mencken at the wake",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Kendall has heard Mencken is 'harvesting names' for his administration. To whom does Mencken say they should be given?",
+   "oblique": "At the wake, the president-elect says anyone with names to put forward should hand them to which aide?",
+   "cryptic": "At the wake, the president-elect is said to be 'harvesting names'. Which aide is to receive them?",
+   "answers": [
+    {
+     "a": "Kenton",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Give them to Kenton. Many thanks.\" Kendall opened with \"congratulations, pending a grueling jurisdictional knife fight.\"",
+   "ev": "Give them to Kenton."
+  },
+  {
+   "id": "s04e09-f41",
+   "scene": "Kendall confronts Mencken at the wake",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "After his collapse at the lectern, Roman is greeted at the wake with two nicknames before a quick 'Kidding'. Name both.",
+   "oblique": "After the youngest son's breakdown in the pulpit, he is greeted at the reception with two mocking nicknames. Name both.",
+   "cryptic": "After a son collapses at his father's lectern, he is greeted at the wake with a pun on death's hooded figure and the name of a crying doll. Name both.",
+   "answers": [
+    {
+     "a": "The Grim Weeper",
+     "alt": [
+      "Grim Weeper"
+     ]
+    },
+    {
+     "a": "Tiny Tears",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"It's the Grim Weeper. Tiny Tears. Kidding. You good?\" The captions do not label the speaker; it comes as Roman joins Kendall and Mencken.",
+   "ev": "It's the Grim Weeper. Tiny Tears."
+  },
+  {
+   "id": "s04e09-f42",
+   "scene": "Connor corners Mencken",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Connor greets Mencken as 'J-man' and asks for five minutes to talk 'micro travel budget' and 'macro' which country?",
+   "oblique": "The would-be ambassador corners the president-elect at the wake for five minutes on 'micro travel budget' and 'macro' which country?",
+   "cryptic": "At the wake, the eldest son corners the president-elect for five minutes on 'micro travel budget' and 'macro' which country?",
+   "answers": [
+    {
+     "a": "Slovenia",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"What if I said to you, Pan-Hapsburg American-led EU alternative?\" Shiv steps in: \"Uh, excuse me, Mr. President? ... I'm your extraction team.\"",
+   "ev": "talk macro Slovenia"
+  },
+  {
+   "id": "s04e09-f43",
+   "scene": "Shiv steers Mencken to Matsson",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "As Shiv steers Mencken toward Matsson, what nickname is used for her when someone asks whether the others know about her plan?",
+   "oblique": "At the wake, the newly pregnant sister's scheme with the Swedish buyer is discussed behind her back. What is she called?",
+   "cryptic": "At the patriarch's wake, the newly pregnant daughter is given what nickname when her scheme is discussed behind her back?",
+   "answers": [
+    {
+     "a": "Supermom",
+     "alt": [
+      "Super mom",
+      "Super-mom"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"You know about Supermom's plan?\" ... \"I need you to find out where this goes and how it lands, okay?\" The speakers are unlabelled.",
+   "ev": "You know about Supermom's plan?"
+  },
+  {
+   "id": "s04e09-f44",
+   "scene": "Matsson meets Mencken",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Mencken asks Matsson what his philosophy is, exactly. Name the three things Matsson lists.",
+   "oblique": "Asked by the president-elect to state his philosophy, the Swedish founder answers with three words that start with the same letter. Name them.",
+   "cryptic": "At the wake, a foreign tech founder is asked his philosophy by a far-right politician and answers with three alliterative nouns. Name them.",
+   "answers": [
+    {
+     "a": "Privacy",
+     "alt": []
+    },
+    {
+     "a": "Pussy",
+     "alt": []
+    },
+    {
+     "a": "Pasta",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "He sums it up as \"Anarcho-capitalist parmigiana.\" Mencken had opened with \"A blonde, a brunette, and a redhead walk into the bar.\"",
+   "ev": "Privacy, pussy, pasta."
+  },
+  {
+   "id": "s04e09-f45",
+   "scene": "Matsson meets Mencken",
+   "cat": "culture",
+   "niche": 5,
+   "plain": "When Matsson floats an American CEO, Mencken teases Shiv with which three-word German phrase, adding 'I thought you hated me'?",
+   "oblique": "When the Swedish buyer floats an American chief executive, the president-elect teases the late chairman's daughter with a three-word German slogan. What is it?",
+   "cryptic": "At the wake, a foreign buyer floats an American chief executive, and the president-elect needles the dead man's daughter with a three-word German phrase. What is it?",
+   "answers": [
+    {
+     "a": "Kinder, Küche, Kirche",
+     "alt": [
+      "Kinder Kuche Kirche",
+      "Kinder Kueche Kirche",
+      "Kinder Küche Kirche",
+      "children kitchen church"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Kinder Küche Kirche over here? I thought you hated me.\" Her answer: \"My dad was flexible. I'm flexible.\" An aide ends the chat by calling \"Ohio.\"",
+   "ev": "Kinder Küche Kirche over here?"
+  },
+  {
+   "id": "s04e09-f46",
+   "scene": "Tom arrives at the wake",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Tom finally turns up at the wake saying he can only stay for 20 minutes because it's getting a bit what out there?",
+   "oblique": "Arriving late at the wake, the daughter's estranged husband says he can only stay twenty minutes, since things outside are getting a bit what?",
+   "cryptic": "Arriving late at his father-in-law's wake, a news chief says he can stay only twenty minutes because things outside are getting a bit what?",
+   "answers": [
+    {
+     "a": "Tiananmen-y",
+     "alt": [
+      "Tiananmeny",
+      "Tiananmen",
+      "Tiananmen-ish"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Shiv: \"Oh! Ballsy. Whole new Tom. You would never have dared not come to his funeral when he was alive.\"",
+   "ev": "It's getting a bit Tiananmen-y out there."
+  },
+  {
+   "id": "s04e09-f47",
+   "scene": "Matsson calls Shiv",
+   "cat": "food",
+   "niche": 5,
+   "plain": "When Matsson rings to say Mencken's people are interested and he can make a US CEO work, how does Shiv sign off? Let's make a what?",
+   "oblique": "When the Swedish buyer reports that the president-elect's people like the American-CEO idea, the daughter signs off with a food-based flourish. What does she propose they make?",
+   "cryptic": "After her chief-executive gambit lands, the patriarch's daughter tells the foreign buyer that they should make what together?",
+   "answers": [
+    {
+     "a": "A meatball burger",
+     "alt": [
+      "meatball burger"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Matsson: \"It's a yes... They think they're interested.\" Shiv: \"Great move. Smart.\"",
+   "ev": "let's make a meatball burger."
+  },
+  {
+   "id": "s04e09-f48",
+   "scene": "Kendall recruits Roman",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Recruiting Roman to fight Shiv at the board, how does Kendall bill the contest? Name both sides.",
+   "oblique": "Recruiting his brother for a board fight against their sister, Kendall bills it like a wrestling card. Name both sides.",
+   "cryptic": "Two brothers resolve to fight their sister at the board. How is the bout billed? Name both sides.",
+   "answers": [
+    {
+     "a": "The Roy Boys",
+     "alt": [
+      "Roy Boys"
+     ]
+    },
+    {
+     "a": "Shiv the Shiv",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Kendall also tells Roman \"you fucked it with Jeryd\": \"You thought you were Dad, tried to Dad it.\"",
+   "ev": "The Roy Boys versus Shiv the Shiv."
+  },
+  {
+   "id": "s04e09-f49",
+   "scene": "The video at the wake",
+   "cat": "insult",
+   "niche": 5,
+   "plain": "At the wake, executives pass round a video of Roman's breakdown. Which animal, about to get the stun gun and aware of it, does someone say he sounds like?",
+   "oblique": "At the reception, a phone video of the youngest son's collapse circulates among the executives. What animal at the slaughterhouse is he compared to?",
+   "cryptic": "At a wake, a phone video of a son's breakdown circulates among his father's executives. He is said to sound like which animal that knows the stun gun is coming?",
+   "answers": [
+    {
+     "a": "A sow",
+     "alt": [
+      "sow",
+      "a pig",
+      "pig"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Asked who recorded it: \"I think it was Ray.\" Hugo: \"Don't play that.\" Karl: \"Oh, a show of strength. It's circulating!\"",
+   "ev": "He sounds like a sow"
+  },
+  {
+   "id": "s04e09-f50",
+   "scene": "Roman walks into the protest",
+   "cat": "place",
+   "niche": 5,
+   "plain": "As Roman sets off on foot from the wake, he is warned not to go that way because it's a bull run over on which avenue?",
+   "oblique": "As the youngest son walks out into the post-election protests, he is warned of a 'bull run' on which Manhattan avenue?",
+   "cryptic": "As the youngest son walks out into the post-election riots, a passer-by warns him of a 'bull run' on which Manhattan avenue?",
+   "answers": [
+    {
+     "a": "Fifth",
+     "alt": [
+      "Fifth Avenue",
+      "5th",
+      "5th Avenue"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman: \"Okay. Well, keep up the good work, okay?\" He walks into the crowd anyway, shouting \"Morons!\"",
+   "ev": "It's a bull run over on Fifth."
+  }
+ ],
+ "lists": [
+  {
+   "id": "s04e09-l01",
+   "title": "Matsson's shopping list",
+   "prompt": "At the wake, Matsson tells Mencken which parts of Waystar he wants. Name the six things he lists.",
+   "oblique": "The Swedish buyer tells the president-elect exactly what he wants from the company. Name the six things.",
+   "items": [
+    {
+     "a": "News",
+     "alt": [
+      "a piece of the news"
+     ],
+     "clue": "Only 'a piece of' it"
+    },
+    {
+     "a": "Sports",
+     "alt": [
+      "sport"
+     ],
+     "clue": "Games and rights"
+    },
+    {
+     "a": "Archive",
+     "alt": [
+      "the archive"
+     ],
+     "clue": "The old footage"
+    },
+    {
+     "a": "Library",
+     "alt": [
+      "the library"
+     ],
+     "clue": "Films and shows already made"
+    },
+    {
+     "a": "IP",
+     "alt": [
+      "intellectual property"
+     ],
+     "clue": "Two letters"
+    },
+    {
+     "a": "Talent",
+     "alt": [
+      "the talent"
+     ],
+     "clue": "The people on screen"
+    }
+   ],
+   "ordered": false,
+   "note": "Late in the wake: \"I want a piece of the news. I want sports, uh archive, library, IP, talent, all that good stuff.\"",
+   "ev": "archive, library, IP, talent, all that good stuff."
+  },
+  {
+   "id": "s04e09-l02",
+   "title": "Behind the office door",
+   "prompt": "In her eulogy, Shiv lists the important people her father was dealing with while the children played outside his office. Name all six.",
+   "oblique": "The only daughter's eulogy recalls the children being shushed outside the office while their father dealt with six kinds of powerful people. Name them.",
+   "items": [
+    {
+     "a": "Presidents",
+     "alt": [
+      "president"
+     ],
+     "clue": "Heads of state"
+    },
+    {
+     "a": "Kings",
+     "alt": [
+      "king"
+     ],
+     "clue": "Crowned"
+    },
+    {
+     "a": "Queens",
+     "alt": [
+      "queen"
+     ],
+     "clue": "Also crowned"
+    },
+    {
+     "a": "Diplomats",
+     "alt": [
+      "diplomat"
+     ],
+     "clue": "Embassy folk"
+    },
+    {
+     "a": "Prime ministers",
+     "alt": [
+      "prime minister",
+      "PMs"
+     ],
+     "clue": "Heads of government"
+    },
+    {
+     "a": "World bankers",
+     "alt": [
+      "world banker",
+      "bankers"
+     ],
+     "clue": "Money at the global scale"
+    }
+   ],
+   "ordered": false,
+   "note": "Shiv's eulogy, after he would yell \"Silence!\" at them: \"presidents, and kings, and queens, and diplomats, and prime ministers, and world bankers.\"",
+   "ev": "and diplomats, and prime ministers, and world bankers."
+  },
+  {
+   "id": "s04e09-l03",
+   "title": "What he made",
+   "prompt": "In Kendall's eulogy, after 'great geysers of life he willed', he lists what his father made. Name six of the things.",
+   "oblique": "Standing in for his collapsed brother, Kendall lists what the old man built and launched. Name six.",
+   "items": [
+    {
+     "a": "Buildings",
+     "alt": [
+      "building"
+     ],
+     "clue": "Made to stand"
+    },
+    {
+     "a": "Ships",
+     "alt": [
+      "ship",
+      "steel hulls"
+     ],
+     "clue": "Steel hulls"
+    },
+    {
+     "a": "Amusements",
+     "alt": [
+      "amusement",
+      "parks"
+     ],
+     "clue": "The parks business"
+    },
+    {
+     "a": "Newspapers",
+     "alt": [
+      "newspaper",
+      "papers"
+     ],
+     "clue": "Where it started"
+    },
+    {
+     "a": "Shows",
+     "alt": [
+      "show",
+      "TV shows"
+     ],
+     "clue": "Television"
+    },
+    {
+     "a": "Films",
+     "alt": [
+      "film",
+      "movies"
+     ],
+     "clue": "Cinema"
+    }
+   ],
+   "ordered": false,
+   "note": "\"Of buildings he made stand. Of ships, steel hulls. Amusements, newspapers, shows, and films, and life.\"",
+   "ev": "Amusements, newspapers, shows, and films, and life."
+  }
+ ],
+ "people": [
+  {
+   "name": "Fikret",
+   "alt": [],
+   "kind": "seen",
+   "role": "Kendall's driver on the morning of the funeral.",
+   "clues": [
+    "I was told to get my passenger to his ex-wife's in three minutes and not worry about fines and violations.",
+    "I was supposed to pick up the children while my boss rode with his siblings.",
+    "I drive Kendall Roy."
+   ],
+   "ev": "I'm with Fikret."
+  },
+  {
+   "name": "Travis",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "Friend upstate; Rava takes the children to Travis and Robert's to avoid the funeral-day protests.",
+   "clues": [
+    "My house upstate became a refuge on the day of the riots.",
+    "My partner and I were named as the reason two children missed their grandfather's funeral.",
+    "Rava took the kids to my place, which I share with Robert."
+   ],
+   "ev": "Travis and Robert's"
+  },
+  {
+   "name": "Robert",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "Friend upstate; Rava takes the children to Travis and Robert's to avoid the funeral-day protests.",
+   "clues": [
+    "My house upstate became a refuge on the day of the riots.",
+    "My partner and I were named as the reason two children missed their grandfather's funeral.",
+    "Rava took the kids to my place, which I share with Travis."
+   ],
+   "ev": "Travis and Robert's"
+  },
+  {
+   "name": "Sophie Roy",
+   "alt": [
+    "Sophie",
+    "Soph"
+   ],
+   "kind": "seen",
+   "role": "Kendall and Rava's daughter, in the car Rava is taking upstate; Kendall bangs on the window for her.",
+   "clues": [
+    "My mother says I am 'not fine' and drives me out of the city.",
+    "My father knocked on the car window and told me to open up.",
+    "I'm Kendall's daughter."
+   ],
+   "ev": "Hey, guys? Soph? Open up."
+  },
+  {
+   "name": "Daniel Jimenez",
+   "alt": [
+    "Jimenez",
+    "Daniel"
+   ],
+   "kind": "mentioned",
+   "role": "The Democratic candidate whose supporters are protesting; Rava reminds Kendall he said Daniel would win.",
+   "clues": [
+    "My supporters marched on a news network's Manhattan offices.",
+    "A woman reminded her ex-husband that he had promised I would win.",
+    "I lost an election that ATN called for Mencken."
+   ],
+   "ev": "You said that Daniel would win."
+  },
+  {
+   "name": "Darwin Perry",
+   "alt": [
+    "Darwin"
+   ],
+   "kind": "mentioned",
+   "role": "ATN's election-night numbers man; Tom resents 'a great, big graphic' of him and hears he 'might resign'.",
+   "clues": [
+    "A news chief complained that a big graphic of me diminished his own role.",
+    "By funeral morning it was said I might resign.",
+    "I ran the numbers on ATN's election night."
+   ],
+   "ev": "a great, big graphic of Darwin."
+  },
+  {
+   "name": "Peter Munion",
+   "alt": [
+    "Peter",
+    "Munion"
+   ],
+   "kind": "seen",
+   "role": "Caroline's husband, 'incredibly excited' at the funeral; volunteers to take a wheel of the casket.",
+   "clues": [
+    "I misunderstood a conversation about a free wheel and volunteered to push a coffin.",
+    "I was accused of bringing my autograph book to a funeral.",
+    "I'm married to Caroline Collingwood."
+   ],
+   "ev": "Peter's incredibly excited."
+  },
+  {
+   "name": "Sally-Anne",
+   "alt": [
+    "Sally Anne",
+    "Sally"
+   ],
+   "kind": "seen",
+   "role": "Old acquaintance of Caroline's, introduced to Kerry as 'my Kerry, so to speak'.",
+   "clues": [
+    "Marcia said 'Bonjour' to me.",
+    "I was introduced to a young woman as her equivalent from another era; all water under the bridge.",
+    "Caroline called me 'my Kerry, so to speak'."
+   ],
+   "ev": "This is Kerry. Sally-Anne."
+  },
+  {
+   "name": "Ebba",
+   "alt": [],
+   "kind": "seen",
+   "role": "GoJo communications chief, told to bury the bad subscriber numbers on the day of the riots.",
+   "clues": [
+    "I was awarded a gold star at a funeral.",
+    "I reported that the numbers stories were landing without significant blowback.",
+    "Shiv told Matsson to get me to bury the numbers."
+   ],
+   "ev": "get Ebba to bury those numbers."
+  },
+  {
+   "name": "Kenton",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "Mencken aide who is to receive the names being 'harvested' for the new administration.",
+   "clues": [
+    "Anyone with names for the new administration was to bring them to me.",
+    "A president-elect said 'Many thanks' after naming me.",
+    "I work for Jeryd Mencken."
+   ],
+   "ev": "Give them to Kenton."
+  },
+  {
+   "name": "Ray Kennedy",
+   "alt": [
+    "Ray",
+    "Kennedy"
+   ],
+   "kind": "mentioned",
+   "role": "Waystar executive thought to have recorded Roman's breakdown at the lectern.",
+   "clues": [
+    "A video of a man sobbing in a pulpit is thought to have come from my phone.",
+    "My footage circulated round the wake while the press office begged people not to play it.",
+    "I'm a long-serving Waystar executive."
+   ],
+   "ev": "I think it was Ray."
+  },
+  {
+   "name": "Hugo Baker",
+   "alt": [
+    "Hugo",
+    "Big H"
+   ],
+   "kind": "seen",
+   "role": "Waystar comms chief; Kendall calls him 'Big H' and enlists him to brief media against the deal.",
+   "clues": [
+    "I quoted Star Wars when asked to brief on background.",
+    "I was promised that the scraps from the table would be millions, and I barked.",
+    "Kendall calls me 'Big H'."
+   ],
+   "ev": "Big H, how you doing?"
+  }
+ ],
+ "beats": [
+  {
+   "t": "Roman rehearses the eulogy in front of a mirror, drifting into self-crowned nonsense.",
+   "w": 1
+  },
+  {
+   "t": "Rava decides to take the children upstate because of the post-election protests, and Kendall tries to stop her car.",
+   "w": 2
+  },
+  {
+   "t": "Tom stays at ATN to manage the election fallout and sends Greg on to the funeral.",
+   "w": 1
+  },
+  {
+   "t": "In the car to the church, Shiv tells her brothers she is pregnant with Tom's child.",
+   "w": 2
+  },
+  {
+   "t": "Jess tells Kendall she is leaving for another position.",
+   "w": 2
+  },
+  {
+   "t": "Shiv suggests Matsson offer Mencken an American CEO for the US business, and is floated for the job herself.",
+   "w": 3
+  },
+  {
+   "t": "Ewan gets up uninvited and delivers a damning eulogy for his brother.",
+   "w": 3
+  },
+  {
+   "t": "Roman breaks down at the lectern; Kendall speaks in his place, and Shiv follows.",
+   "w": 3
+  },
+  {
+   "t": "The siblings tour the mausoleum their father bought at auction.",
+   "w": 1
+  },
+  {
+   "t": "After the burial, Kendall enlists Hugo to brief the press against the deal and offers Colin a job.",
+   "w": 2
+  },
+  {
+   "t": "Shiv and Matsson pitch Mencken on an American CEO, and Matsson later calls to say it's a yes.",
+   "w": 3
+  },
+  {
+   "t": "Roman walks out into the street protests and provokes the crowd.",
+   "w": 2
+  }
+ ],
+ "quotes": [
+  {
+   "q": "There's no point joining the party unless you get your little dacha.",
+   "by": "Tom",
+   "to": "Greg",
+   "ctx": "At ATN on funeral morning, about cashing in with Mencken."
+  },
+  {
+   "q": "You are nearly as mature a democracy as Botswana.",
+   "by": "Matsson",
+   "to": "Shiv",
+   "ctx": "Phone call on the morning of the funeral."
+  },
+  {
+   "q": "He's now going to go roll around like a Labrador in a lovely pile of senators.",
+   "by": "Roman",
+   "to": "his siblings",
+   "ctx": "As Peter Munion excuses himself at the church."
+  },
+  {
+   "q": "I can do fucking anything. My dad just died.",
+   "by": "Shiv",
+   "to": "Matsson",
+   "ctx": "Asked whether she can introduce him to Mencken."
+  },
+  {
+   "q": "But I can't help but say he has wrought the most terrible things.",
+   "by": "Ewan",
+   "to": "the congregation",
+   "ctx": "His uninvited eulogy."
+  },
+  {
+   "q": "Oh, I thought you were the sound system. Now you wanna choose the track?",
+   "by": "Mencken",
+   "to": "Kendall",
+   "ctx": "At the wake, when Kendall asks for something in return."
+  },
+  {
+   "q": "Privacy, pussy, pasta. Anarcho-capitalist parmigiana.",
+   "by": "Matsson",
+   "to": "Mencken",
+   "ctx": "Asked what his philosophy is, exactly."
+  },
+  {
+   "q": "Well, if it wasn't such a total fuckin' disaster, it would be a dream come true.",
+   "by": "Tom",
+   "to": "Caroline",
+   "ctx": "Congratulated on the pregnancy at the wake."
+  },
+  {
+   "q": "But it won't be a collaboration, okay? You'll be my dog.",
+   "by": "Kendall",
+   "to": "Hugo",
+   "ctx": "Enlisting him to brief media against the deal."
+  },
+  {
+   "q": "You thought you were Dad, tried to Dad it.",
+   "by": "Kendall",
+   "to": "Roman",
+   "ctx": "Telling him he blew it with Mencken."
+  }
+ ],
+ "oddities": [
+  {
+   "t": "Roman, rehearsing a eulogy in a mirror, does a British accent to boast that he selected the president.",
+   "ev": "selected the president."
+  },
+  {
+   "t": "A tech billionaire, urged to release bad figures during riots, worries about a man with a small penis at a nudist beach.",
+   "ev": "maybe you don't go to the nudist beach"
+  },
+  {
+   "t": "Kendall threatens to lie in front of his ex-wife's car so his children can attend a funeral.",
+   "ev": "I'm gonna lie in front of your fucking car."
+  },
+  {
+   "t": "Kerry brings a lawyer friend to the funeral in case there is an issue getting in.",
+   "ev": "issue in terms of entry"
+  },
+  {
+   "t": "Caroline's husband is said to have brought his autograph book to his wife's ex-husband's funeral.",
+   "ev": "he's brought his autograph book"
+  },
+  {
+   "t": "Caroline introduces Kerry to another woman as 'my Kerry, so to speak', and calls it all water under the bridge.",
+   "ev": "Sally-Anne was my Kerry, so to speak."
+  },
+  {
+   "t": "Greg tries to claim Tom's place on the coffin; Caroline volunteers her husband instead.",
+   "ev": "Peter could take a wheel?"
+  },
+  {
+   "t": "The Roy mausoleum was built by a dot-com pet supply man who then decided not to use it.",
+   "ev": "a dot-com pet supply guy"
+  },
+  {
+   "t": "Shiv notes the mausoleum is a tax write-off because it is technically a residence.",
+   "ev": "it's technically a residence"
+  },
+  {
+   "t": "Connor uses his father's wake to pitch the president-elect on a 'Pan-Hapsburg' alternative to the EU.",
+   "ev": "Pan-Hapsburg American-led EU alternative?"
+  },
+  {
+   "t": "Executives pass round a phone video of Roman sobbing at the lectern and compare him to a sow.",
+   "ev": "He sounds like a sow"
+  },
+  {
+   "t": "A pregnant woman's prospective boss is told she would email through her 'vanity cesarean'.",
+   "ev": "Emailing through her vanity cesarean."
+  }
+ ],
+ "poorly": [
+  {
+   "text": "Pet-supply entrepreneur's unused tomb sells at auction; buyer's eldest son, formerly keen on cryogenics, would accept a top bunk.",
+   "why": "Pet-supply entrepreneur = the 'dot-com pet supply guy' who built the mausoleum and 'decided against'; sells at auction = Logan 'went in for it at auction', five mil all in; eldest son = Connor; formerly keen on cryogenics = 'I was crazy for cryogenics'; top bunk = 'I wouldn't say no to a top bunk.'",
+   "target": "episode"
+  },
+  {
+   "text": "Assistant gives notice at her employer's father's funeral, moments after being asked to set up meetings with custody lawyers.",
+   "why": "Assistant = Jess; employer's father's funeral = Logan's; custody lawyers = Kendall asks her to book family lawyers 'early next week' because 'I want custody' after Rava takes the kids upstate; Jess then says it's 'time for me to move on to another position'.",
+   "target": "episode"
+  },
+  {
+   "text": "Ex-wife volunteers her current husband to help wheel her former husband's coffin.",
+   "why": "Ex-wife = Caroline; current husband = Peter Munion; Tom can't leave ATN so there's 'a wheel free on the casket'; Greg wants it, but Caroline says 'Peter could take a wheel?' and Peter replies 'A wheel? Yes, certainly.'",
+   "target": "episode"
+  },
+  {
+   "text": "Grieving daughter advises a foreign tech founder that street riots make it a good day to publish unflattering subscriber numbers.",
+   "why": "Grieving daughter = Shiv on the morning of Logan's funeral; foreign tech founder = Matsson; street riots = the post-election protests; 'amazing day to bury bad news'; the unflattering numbers = GoJo's 'deeply bullshit' South Asia subscriber figures, which Ebba then buries.",
+   "target": "episode"
+  }
+ ]
+}

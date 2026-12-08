@@ -1,0 +1,4710 @@
+[
+ {
+  "k": "person",
+  "id": "p-fikret",
+  "name": "Fikret",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s01e01",
+   "s03e08",
+   "s04e05",
+   "s04e09"
+  ],
+  "role": "Kendall's regular driver, from the morning he expects to be made CEO to the morning of his father's funeral.",
+  "clues": [
+   "When my boss drafted a two-billion-dollar exit from the company, he wanted to keep me, along with his assistant.",
+   "I told my passenger twice that he was the man while he rapped along in the back of my car.",
+   "I drive Kendall: to the Vaulter meeting at the very start, and to his ex-wife's on funeral morning."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-marianne-roy-hirsch",
+  "name": "Marianne Roy Hirsch",
+  "alt": [
+   "Marianne",
+   "Marianne Hirsch"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e01",
+   "s01e02"
+  ],
+  "role": "Greg's mother, who sends him to New York for Logan's 80th after the theme-park fiasco, then refuses to send him more money.",
+  "clues": [
+   "I told my son 'fuck the slippers' and to strategize.",
+   "I promised to call Marcia so my boy could get into the party, and told him to buy a gift and a grown-up blazer.",
+   "Greg used my name to stop Colin hauling him away from the birthday."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-doderick",
+  "name": "Doderick",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s01e01"
+  ],
+  "role": "Theme-park mascot costume Greg is wearing when he throws up through the eyeholes.",
+  "clues": [
+   "Children were told not to pull my tail.",
+   "Someone was sick out of my eyeholes.",
+   "Greg was inside me at the company theme park."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-richard-martins",
+  "name": "Richard Martins",
+  "alt": [
+   "Richard"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e01",
+   "s01e06",
+   "s02e02",
+   "s02e05",
+   "s03e05"
+  ],
+  "role": "Member of Logan's household staff, there from the surprise birthday party to the morning of the shareholder meeting.",
+  "clues": [
+   "In a closing scene I greet a lanky cousin by his short name and am told he goes by something longer now.",
+   "Off wasn't good enough: I was supposed to have unplugged the smart speaker before the old man talked succession.",
+   "At the 80th birthday my only line was 'Of course', when told to get Logan his coat."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-rennie",
+  "name": "Rennie",
+  "alt": [
+   "Renny"
+  ],
+  "kind": "mentioned",
+  "eps": [
+   "s01e01"
+  ],
+  "role": "Shiv's political colleague, handed the poll numbers she won't look at before her father's birthday weekend.",
+  "clues": [
+   "The candidate's office wanted my numbers by the preekend.",
+   "Shiv handed me work so she could go to her father's birthday.",
+   "I was told to look at the poll numbers."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-alessandro-daniels",
+  "name": "Alessandro Daniels",
+  "alt": [
+   "Alessandro",
+   "Daniels"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e01"
+  ],
+  "role": "Kendall's deal adviser, who calls during the birthday party with news that a bank may back a rival bid for Vaulter.",
+  "clues": [
+   "\"Word's out. We gotta move.\"",
+   "I warned that a bank had its nose in the deal.",
+   "I called Kendall at Logan's birthday about Vaulter."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-isla",
+  "name": "Isla",
+  "alt": [
+   "Islay"
+  ],
+  "kind": "mentioned",
+  "eps": [
+   "s01e01"
+  ],
+  "role": "Friend of Kendall's children, upstairs at Logan's 80th birthday party.",
+  "clues": [
+   "I was upstairs at an 80th birthday party.",
+   "Two children were sent to find me and draw a picture.",
+   "I'm the friend Kendall's kids are sent to see at their grandfather's party."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-joyce-miller",
+  "name": "Joyce Miller",
+  "alt": [
+   "Joyce",
+   "Miller",
+   "Senator Miller"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e01",
+   "s01e03",
+   "s01e04",
+   "s01e05",
+   "s01e06",
+   "s01e07"
+  ],
+  "role": "Shiv's Senate candidate, whose husband's explicit photo ATN runs; she wins anyway, and Shiv leaves her to work for Gil Eavis.",
+  "clues": [
+   "Nate called me a tall glass of tepid water from Albany.",
+   "Shiv asked whether my husband's dirty pink asshole would go with the White House.",
+   "Shiv said I had 'that Air Force One look' before she defected to Gil's campaign."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-lawrence-yee",
+  "name": "Lawrence Yee",
+  "alt": [
+   "Lawrence",
+   "Yee",
+   "Larry Yee",
+   "Larry"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e02",
+   "s01e06",
+   "s02e02",
+   "s03e07",
+   "s04e10"
+  ],
+  "role": "Founder of the digital outlet Waystar buys and later guts, a recurring thorn for Kendall; the card wants his full name, surname included.",
+  "clues": [
+   "What I sent to the hospital was 'not fucking appreciated'.",
+   "Roman hailed me as 'King of New York' shortly before Kendall fired me and my whole staff.",
+   "I founded Vaulter, and late in the game I'm one of the names Matsson is 'talking to' for US CEO."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-aziz-kahn",
+  "name": "Aziz Kahn",
+  "alt": [
+   "Kahn",
+   "Aziz Khan"
+  ],
+  "kind": "mentioned",
+  "eps": [
+   "s01e02"
+  ],
+  "role": "Specialist at the Mayo Clinic recommended by PJ as 'the best there is' after Logan's stroke.",
+  "clues": [
+   "PJ thinks I'm the best there is.",
+   "I work in Minnesota, not New York.",
+   "I'm the Mayo Clinic specialist on the family's list after the stroke."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-ann-wieman",
+  "name": "Ann Wieman",
+  "alt": [
+   "Wieman",
+   "Ann Weiman"
+  ],
+  "kind": "mentioned",
+  "eps": [
+   "s01e02"
+  ],
+  "role": "NYU specialist recommended after Logan's stroke; Kendall wants to move his father to her, and Marcia says no.",
+  "clues": [
+   "Sarah recommended me.",
+   "Kendall wanted to move his father to my hospital, and Marcia said no.",
+   "I'm the NYU specialist on the family's list after the stroke."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-pj",
+  "name": "PJ",
+  "alt": [],
+  "kind": "mentioned",
+  "eps": [
+   "s01e02"
+  ],
+  "role": "Family contact who recommends the Mayo Clinic specialist after Logan's stroke.",
+  "clues": [
+   "I'm known only by two initials.",
+   "My pick for the best doctor works in Minnesota, not New York.",
+   "I recommended Aziz Kahn at the Mayo Clinic."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-sarah-doctor-tip",
+  "name": "Sarah",
+  "alt": [],
+  "kind": "mentioned",
+  "eps": [
+   "s01e02"
+  ],
+  "role": "Family contact who recommends the NYU specialist after Logan's stroke and is asked to call her.",
+  "clues": [
+   "I was asked to make a phone call to a doctor.",
+   "My recommendation was in Manhattan, while the other was in Minnesota.",
+   "I suggested Ann Wieman at NYU."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-dewi-swann",
+  "name": "Dewi Swann",
+  "alt": [
+   "Dewi",
+   "Swann"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e02",
+   "s01e06",
+   "s04e10"
+  ],
+  "role": "Long-serving Waystar director: on the nominating committee after the stroke, 'old guard' in the no-confidence vote, and a no vote on the GoJo sale.",
+  "clues": [
+   "On the speakerphone after the stroke, I told Kendall he would be acting CEO, with Frank staying on as COO.",
+   "Kendall's plotters lumped me in with the old guard, between a Paul and a Datu.",
+   "At the final board vote I said 'First, do no harm' and voted no."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-asha-kahn",
+  "name": "Asha Kahn",
+  "alt": [
+   "Asha",
+   "Kahn"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e02",
+   "s01e05",
+   "s01e06"
+  ],
+  "role": "Waystar director on the nominating committee, counted 'rock solid' by Kendall's plotters, who votes against Logan and is fired on the spot.",
+  "clues": [
+   "My entire contribution to the condolences on the board call was 'Likewise.'",
+   "Frank saw me at the vote, and I told the chairman, 'And I see you.'",
+   "I'm one of the directors fired with immediate effect, along with Frank and Ilona, after the no-confidence vote."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-eva",
+  "name": "Eva",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s01e02",
+   "s01e04"
+  ],
+  "role": "Senior Waystar and ATN executive, floated as a stopgap CEO after the stroke, who refuses Shiv's request to kill the story about her candidate's husband.",
+  "clues": [
+   "On the board call I called the final arrangement 'all very exciting'.",
+   "I told a strategist she was only in the building because of the name carved on it.",
+   "I sent an ATN anchor to the charity ball as Kendall's date."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-dr-judith",
+  "name": "Dr. Judith",
+  "alt": [
+   "Judith",
+   "Doctor Judith"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e02",
+   "s04e03"
+  ],
+  "role": "Logan's doctor, at the hospital after his first collapse and the physician Kendall screams for when his father dies on the plane.",
+  "clues": [
+   "When the family pushed back on the no-surgery plan, I said it was an excellent department.",
+   "Kendall called me a 'lazy fucking bastard' when I couldn't be reached during the CPR.",
+   "I'm the Roy patriarch's own physician, known by my first name."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-baird",
+  "name": "Baird",
+  "alt": [],
+  "kind": "mentioned",
+  "eps": [
+   "s01e02"
+  ],
+  "role": "Gerri's late husband and Shiv's godfather, who was brought to the same hospital as Logan.",
+  "clues": [
+   "Roman remembers me by an animal.",
+   "My goddaughter is Shiv.",
+   "I was Gerri's husband."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-luanne",
+  "name": "Luanne",
+  "alt": [
+   "Luann"
+  ],
+  "kind": "mentioned",
+  "eps": [
+   "s01e03"
+  ],
+  "role": "Helper in Rava's household, called on to get the children out of the door while Kendall tries to talk about the bank.",
+  "clues": [
+   "I was summoned mid-sentence just after a husband asked for thirty seconds.",
+   "I was asked to help get the kids out of the door.",
+   "Rava called on me while Kendall tried to talk about the bank."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-pax",
+  "name": "Pax",
+  "alt": [],
+  "kind": "mentioned",
+  "eps": [
+   "s01e03"
+  ],
+  "role": "Friend of Roman's who recommended his new personal trainer.",
+  "clues": [
+   "My word is the reason someone now gets up for 5:30 sessions.",
+   "I said this trainer was the best.",
+   "Roman hired Brex because he trusts me."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-brex",
+  "name": "Brex",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s01e03"
+  ],
+  "role": "Roman's new personal trainer, signed up for 5:30 sessions.",
+  "clues": [
+   "I offered to drive my client to the park so we could parkour it.",
+   "I was threatened with three or four dozen white-shoe lawyers over a sore back.",
+   "I promised to get Roman tight as a drum, every day at 5:30."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-mr-polk",
+  "name": "Mr. Polk",
+  "alt": [
+   "Polk"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e03"
+  ],
+  "role": "Banker at the lender behind Logan's secret $3.25 billion loan, heard on the speakerphone demanding his money back.",
+  "clues": [
+   "I don't like foul language, and I round up.",
+   "I told the acting CEO that if the stock dropped below 130 we wanted our money back.",
+   "Kendall told me to fuck off, and later, after promising to repay, 'And fuck you.'"
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-fiona",
+  "name": "Fiona",
+  "alt": [
+   "Fi"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e03"
+  ],
+  "role": "Kendall's assistant while he is acting CEO, told flowers should smell like flowers, not desperation.",
+  "clues": [
+   "I was told flowers should smell like flowers, not desperation.",
+   "I was to talk to Jess about a documentary on Gilgamesh.",
+   "Kendall's assistant, told to 'walk with me' after his all-hands."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-paul-rava-guess",
+  "name": "Paul",
+  "alt": [],
+  "kind": "mentioned",
+  "eps": [
+   "s01e03"
+  ],
+  "role": "Man Kendall guesses is the 'mutual friend' asking Stewy whether he still has feelings for Rava.",
+  "clues": [
+   "My name came up over a second burger.",
+   "A husband guessed I was the one asking whether he still had feelings for his wife.",
+   "Kendall's first guess when Stewy asks about Rava on behalf of 'a pal'."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-lucinda",
+  "name": "Lucinda",
+  "alt": [],
+  "kind": "mentioned",
+  "eps": [
+   "s01e03"
+  ],
+  "role": "Member of Tom's staff asked to find a place for 'the talented Mr. Greg'.",
+  "clues": [
+   "I was handed a problem straight after an order for cap-toe Oxfords.",
+   "I had to find somewhere to put a new arrival.",
+   "Tom asked me where to put 'the talented Mr. Greg'."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-joan",
+  "name": "Joan",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s01e03",
+   "s01e04",
+   "s02e04"
+  ],
+  "role": "Logan's nurse after his stroke, who takes him through physiotherapy and later misses a dose of his medication.",
+  "clues": [
+   "I took a call meant for the lady of the house, and Marcia made sure everyone knew it wasn't her.",
+   "I told my patient 'That is good' and he told me not to patronise him.",
+   "I missed a dose of Logan's pills, so Kendall took over the medication 'till we have a system'."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-malaya",
+  "name": "Malaya",
+  "alt": [],
+  "kind": "mentioned",
+  "eps": [
+   "s01e03"
+  ],
+  "role": "Helper Kendall suggests could look after the children; Rava refuses because their son would freak out.",
+  "clues": [
+   "I was suggested the morning after a night that didn't fix a marriage.",
+   "A boy would freak out if it were me.",
+   "Kendall's suggestion for the morning, vetoed by Rava because Iverson would freak out."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-iverson-roy",
+  "name": "Iverson Roy",
+  "alt": [
+   "Iverson",
+   "Ivy",
+   "Ivey"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e03",
+   "s01e05",
+   "s01e07",
+   "s02e01",
+   "s03e04",
+   "s03e07",
+   "s03e08",
+   "s04e08"
+  ],
+  "role": "Kendall and Rava's son, who spoils Thanksgiving by telling his grandfather he has lost the market game.",
+  "clues": [
+   "I'm searching for the world's biggest carrot for our new giant rabbit.",
+   "Sandy's PR team kept a story about my grandfather hitting me for background.",
+   "My mother says transitions are hard for me; at Thanksgiving I told Logan he lost, and he grabbed hold of me."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-nathaniel-sofrelli",
+  "name": "Nathaniel Sofrelli",
+  "alt": [
+   "Nate",
+   "Nate Sofrelli",
+   "Sofrelli",
+   "Nathaniel"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e03",
+   "s01e09",
+   "s04e07"
+  ],
+  "role": "Shiv's ex and political operative, strategist to Gil Eavis and later adviser to Jimenez; the card wants his full first name.",
+  "clues": [
+   "I arranged a background check on Marcia for Shiv.",
+   "At the wedding I introduced myself to the groom by my surname and told him the best man won.",
+   "Shiv's ex, whom Tom greets by his full first name at the election-eve party."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-lance",
+  "name": "Lance",
+  "alt": [],
+  "kind": "mentioned",
+  "eps": [
+   "s01e04"
+  ],
+  "role": "Presumed speechwriter Kendall wants Jess to chase about his speech for the charity ball.",
+  "clues": [
+   "I was to be chased the day before a charity ball.",
+   "My job concerned the traditional address at RECNY.",
+   "Kendall asked Jess to get onto me about his speech."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-grace",
+  "name": "Grace",
+  "alt": [
+   "Gracie"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e04",
+   "s01e05"
+  ],
+  "role": "Roman's early girlfriend, made to give her number to a waiter at the charity ball and dumped at Thanksgiving for liking a family film.",
+  "clues": [
+   "I was told there are five bathrooms and I was in the wrong one.",
+   "I offered Shiv condolences on a Senate race her candidate had actually won.",
+   "Roman dumped me for saying the kids' film was actually pretty good."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-karen",
+  "name": "Karen",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s01e04"
+  ],
+  "role": "ATN on-air presenter teased in the newsroom about sleeping on her face.",
+  "clues": [
+   "Someone said I needed to get more sleep.",
+   "I was asked whether I was sleeping on my face.",
+   "I'm the ATN presenter teased in the newsroom just before the star anchor asks how he looks."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-mark-ravenhead",
+  "name": "Mark Ravenhead",
+  "alt": [
+   "Ravenhead",
+   "Mark",
+   "Walmart Mussolini"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e04",
+   "s02e04",
+   "s03e03",
+   "s03e04",
+   "s04e02",
+   "s04e04",
+   "s04e07",
+   "s04e08"
+  ],
+  "role": "ATN's star right-wing anchor: host of the charity ball, vetted by Tom over a far-right past, and the name on the shirt of the man who shoves Kendall's daughter.",
+  "clues": [
+   "I've read a certain dictator's book 'a couple of times', then said I'd only skimmed it.",
+   "Asked how I looked before going on, I was told 'Fuckable in an emergency.'",
+   "Logan calls me 'the fucking greatest'; Tom is vetting me when the gunshot goes off in the newsroom."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-joseph",
+  "name": "Joseph",
+  "alt": [
+   "Joe"
+  ],
+  "kind": "mentioned",
+  "eps": [
+   "s01e04"
+  ],
+  "role": "Logan's helper, shouted for across the Waystar floor to bring the wheelchair.",
+  "clues": [
+   "I was yelled for across an office floor.",
+   "My job was to bring the chair because a man needed to take a leak.",
+   "Logan shouted for me to bring the wheelchair."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-bill-lockhart",
+  "name": "Bill Lockhart",
+  "alt": [
+   "Bill",
+   "Lockhart",
+   "Billy boy",
+   "Bill Lockheart"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e04",
+   "s02e06",
+   "s02e07",
+   "s02e09",
+   "s03e03",
+   "s03e05"
+  ],
+  "role": "Retiring head of parks and cruises who hands Tom the buried cruise files and is later picked as the family's scapegoat for the scandal.",
+  "clues": [
+   "A colleague said I was what you'd get if Mandela and Santa had a child.",
+   "Tom called me 'the big sperm whale, the legend', and fears a trail running from Mo to me to him.",
+   "I air-gapped my computer, printed the cruise files and gave Tom two viable options and a death pit."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-kelly-photographer-call",
+  "name": "Kelly",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s01e04"
+  ],
+  "role": "Staffer who knocks to announce the photographer for the retiring cruise chief's farewell shoot.",
+  "clues": [
+   "I knocked at the worst or best possible moment.",
+   "I announced a photographer.",
+   "Bill thanked me just before hitting print."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-anna-newman",
+  "name": "Anna Newman",
+  "alt": [
+   "Anna",
+   "Newman"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e04"
+  ],
+  "role": "ATN anchor sent to the charity ball as Kendall's date.",
+  "clues": [
+   "I said I'm just seeing someone, but you're the boss.",
+   "My date compared me to a date with an app, with invisible bubble wrap.",
+   "Kendall's date at the ball, sent by Eva."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-lester-mcclintock",
+  "name": "Lester McClintock",
+  "alt": [
+   "Mo",
+   "Mo Lester",
+   "Lester",
+   "McClintock",
+   "Uncle Mo",
+   "Mo McClintock"
+  ],
+  "kind": "mentioned",
+  "eps": [
+   "s01e04",
+   "s02e03",
+   "s02e04",
+   "s02e06",
+   "s02e08",
+   "s02e09",
+   "s02e10",
+   "s03e02"
+  ],
+  "role": "Late head of the cruise division and serial predator, whose nickname is a pun on what he was; the dying source behind Logan's unauthorised biography.",
+  "clues": [
+   "At my funeral Connor got my name wrong and my widow corrected him.",
+   "A senator noted I was called by my nickname over 30 times in emails, but never to my face, not even during my illness.",
+   "The cruise cover-ups were filed as my 'aftermaths', and I talked to the biographer from a hospice."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-stephanie",
+  "name": "Stephanie",
+  "alt": [
+   "Steph"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e04"
+  ],
+  "role": "Event staffer working with Connor on the charity ball, later called a rock.",
+  "clues": [
+   "I was told the evening was congealing.",
+   "I was later called a rock.",
+   "I'm Connor's right hand at the RECNY ball."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-juno-hernandez",
+  "name": "Juno Hernandez",
+  "alt": [
+   "Juno",
+   "Hernandez"
+  ],
+  "kind": "mentioned",
+  "eps": [
+   "s01e04"
+  ],
+  "role": "Honoree introduced at the charity ball for revolutionizing internet radio.",
+  "clues": [
+   "I was introduced while a son was asking his father about his own job title.",
+   "I revolutionized internet radio and work with local children.",
+   "I'm the honoree welcomed on stage at the RECNY ball."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-stewart-hosseini",
+  "name": "Stewart Hosseini",
+  "alt": [
+   "Stewy",
+   "Stewy Hosseini",
+   "Hosseini",
+   "Stewart",
+   "Stewpot",
+   "Stew"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e04",
+   "s01e06",
+   "s04e10"
+  ],
+  "role": "Kendall's private-equity friend, Sandy's partner in the proxy fight, whose full first name Logan insists on using.",
+  "clues": [
+   "I guessed Scientology before I heard the real secret, a vote against the chairman.",
+   "Logan called me 'the little schmuck who owns such a big chunk of me'.",
+   "At the final board vote I was offered the non-exec chair and voted 'Team Ken'."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-sylvester",
+  "name": "Sylvester",
+  "alt": [],
+  "kind": "mentioned",
+  "eps": [
+   "s01e05"
+  ],
+  "role": "Contractor Tom hires to shred the cruise-line documents over Thanksgiving.",
+  "clues": [
+   "My name alone made a general counsel ask whether I had used a fake one.",
+   "I asked a lot about the 'digital deep clean' and suggested we move right away, on the holiday.",
+   "Tom pays me, calls me 'legit', and says I'll shred the cruise problem away."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-carla",
+  "name": "Carla",
+  "alt": [],
+  "kind": "mentioned",
+  "eps": [
+   "s01e05"
+  ],
+  "role": "Member of Kendall's household staff shouted for in a hunt for coffee beans, with only a skeleton staff in for Thanksgiving.",
+  "clues": [
+   "I was shouted for on a day most of us had been given off.",
+   "Somebody needed to know where the coffee beans were kept.",
+   "My name was yelled in Kendall's kitchen while he and Frank counted board votes."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-amir",
+  "name": "Amir",
+  "alt": [
+   "Ameer"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e05",
+   "s01e10",
+   "s03e02"
+  ],
+  "role": "Marcia's son, who arrives late to Thanksgiving as the new head of Animation in Europe.",
+  "clues": [
+   "Logan says I saw Kendall 'rather damp' on the night of the crash.",
+   "My prospects were one of my mother's conditions for coming back to Logan.",
+   "I apologised for my lateness in French, and Greg had to ask who I was."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-ilona-shinoy",
+  "name": "Ilona Shinoy",
+  "alt": [
+   "Ilona",
+   "Shinoya",
+   "Ms. Shinoya"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e06"
+  ],
+  "role": "Ailing Waystar director whom Kendall tries to keep out of the vote; she dials in and votes for the motion, and is fired.",
+  "clues": [
+   "I asked whether it was true that someone didn't want me voting, then said I'd be dialling in.",
+   "After consulting with my family I voted in favour, and was sent best wishes for my cancer.",
+   "The sick board member Kendall goes out to Long Island to see."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-sarita-shenoy",
+  "name": "Sarita Shenoy",
+  "alt": [
+   "Sarita"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e06"
+  ],
+  "role": "Ilona's daughter, whom Kendall phones late at night to check her mother won't make the board meeting.",
+  "clues": [
+   "A late call made me say 'I have to go' and hang up.",
+   "I told my mother that someone didn't want her voting.",
+   "Kendall phoned me to 'check in on your mom' the night before the vote."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-datu-kassma",
+  "name": "Datu Kassma",
+  "alt": [
+   "Datu",
+   "Kassma"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e06",
+   "s02e10"
+  ],
+  "role": "Old-guard Waystar director who wants to wait until all parties are present, then backs Logan in the no-confidence vote.",
+  "clues": [
+   "Logan later name-dropped me as 'very bullish' and claimed to be on his way to see me in Venice.",
+   "Told 'we're voting now', I said, 'In which case, Logan.'",
+   "Kendall's plotters wrote me off as old guard, alongside Paul and Dewi."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-paul-chambers",
+  "name": "Paul Chambers",
+  "alt": [
+   "Paul",
+   "Chambers"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e06",
+   "s04e10"
+  ],
+  "role": "Old-guard Waystar director who sticks with Logan in the no-confidence vote and, years later, ties the GoJo vote at six to six.",
+  "clues": [
+   "At the roll call I said I was happy to be there.",
+   "Kendall's camp counted me as 'rock' because I don't trust tech.",
+   "First-named of the old-guard trio, with Dewi and Datu, who will 'go Logan'."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-noah-board-meeting",
+  "name": "Noah",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s01e06"
+  ],
+  "role": "Official at the no-confidence board meeting whom Frank cites on procedure for the roll call.",
+  "clues": [
+   "I sat in on a board meeting that held a roll call for the first time anyone could remember.",
+   "The general counsel and I were asked whether proceedings could be halted.",
+   "Frank appeals to me by name to justify the roll call."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-romulus-roy",
+  "name": "Romulus Roy",
+  "alt": [
+   "Roman Roy",
+   "Roman",
+   "Romulus",
+   "Rome",
+   "Romey"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e06",
+   "s02e04"
+  ],
+  "role": "Logan's youngest son; the card wants the full Latin given name his father reminds him of before the no-confidence vote.",
+  "clues": [
+   "At theme-park management training I went by the alias Ron Rockstone.",
+   "I said I look like a matador, then wavered with my hand half up.",
+   "My father used my full given name as a warning when my hand went up."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-gerri-kellman",
+  "name": "Gerri Kellman",
+  "alt": [
+   "Gerri",
+   "Kellman",
+   "Gerri Killman",
+   "Killman"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e06"
+  ],
+  "role": "Waystar's general counsel and Shiv's godmother; the card wants her surname, spoken when Frank welcomes her to the no-confidence vote.",
+  "clues": [
+   "My late husband, Shiv's godfather, was brought to the same hospital as Logan.",
+   "I said I was an independent observer, non-voting, and it might not be appropriate to speak.",
+   "Frank welcomed me to the board meeting as 'our esteemed general counsel'."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-francis-vernon",
+  "name": "Francis Vernon",
+  "alt": [
+   "Frank",
+   "Frank Vernon",
+   "Vernon",
+   "Franky",
+   "Francis"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e06",
+   "s01e09",
+   "s02e03",
+   "s04e07"
+  ],
+  "role": "Logan's veteran lieutenant and Kendall's near-godfather, fired after the no-confidence vote and brought back more than once; the card wants his full name.",
+  "clues": [
+   "I used to give a future CEO flying lessons in my Cessna.",
+   "I've been called Old Bore Vidal and Sir Talky of Fuckchester.",
+   "I raised my hand 'more in sorrow than in anger' and was fired without an exit package."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-alon-parfit",
+  "name": "Alon Parfit",
+  "alt": [
+   "Dr. Alon Parfit",
+   "Parfit",
+   "Alon"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e07"
+  ],
+  "role": "Corporate therapist hired to run the family therapy weekend at Connor's ranch.",
+  "clues": [
+   "Gerri sold me as Harvard Business School, a former Fortune 500 CFO, fresh from a royal client in Brunei.",
+   "I opened my first session with a Larkin poem I called 'a little prayer'.",
+   "I dived into the shallow end of Connor's pool and smashed my teeth."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-randall-pierce",
+  "name": "Randall Pierce",
+  "alt": [
+   "Randall",
+   "Mr. Poison"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e07"
+  ],
+  "role": "Connor's New Mexico neighbour, who owns the next ranch over and drops in for cocktails during the therapy weekend.",
+  "clues": [
+   "I was told that three bunches of grapes in every hundred break the legal limit.",
+   "I'm very big in pesticides.",
+   "I was shooed out of Connor's living room because Elvis was in the building."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-janelle",
+  "name": "Janelle",
+  "alt": [
+   "Janell"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e07"
+  ],
+  "role": "Bartender in the New Mexico bar where Kendall stops on the therapy weekend.",
+  "clues": [
+   "I had no non-alcoholic beer and found sparkling water 'fancy'.",
+   "I recognised Kendall and asked if he was visiting his brother.",
+   "I tell Kendall the story of the dog with cancer and the man who shot her for three grand."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-tanner",
+  "name": "Tanner",
+  "alt": [
+   "Skunkhead"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e07"
+  ],
+  "role": "Bar regular who once took Connor's money to deal with his dying dog, and later smokes meth with Kendall.",
+  "clues": [
+   "I argued that you won't crash if you stay high.",
+   "I took three grand from Connor and shot his dog in the parking lot.",
+   "I'm the bar regular who ends up smoking meth with Kendall."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-chang",
+  "name": "Chang",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s01e07"
+  ],
+  "role": "Man with a wolf tattoo at the wolf-decorated house where Kendall smokes meth in New Mexico.",
+  "clues": [
+   "My mom says I was a wolf child.",
+   "A friend calls my mother's story 'salesmanship of her neglect'.",
+   "Kendall asks me to do the howl."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-mac",
+  "name": "Mac",
+  "alt": [
+   "Mack"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e07"
+  ],
+  "role": "The third man at the New Mexico meth house, introduced to Roman by Kendall.",
+  "clues": [
+   "I'm the last of three names Kendall reels off when Roman arrives.",
+   "Kendall introduces me with 'that's ...'.",
+   "I'm at the New Mexico house full of wolf art."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-leo-lorenzetti",
+  "name": "Leo Lorenzetti",
+  "alt": [
+   "Lorenzetti",
+   "Leo"
+  ],
+  "kind": "mentioned",
+  "eps": [
+   "s01e07"
+  ],
+  "role": "Journalist booked to write the 'family reunited' piece about the therapy weekend.",
+  "clues": [
+   "My angle: 'After the turmoil, the coming together.'",
+   "I'd tell 'a family, a dynasty, an American story'.",
+   "Gerri lined me up to write about the family weekend at Connor's ranch."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-sophie-roy",
+  "name": "Sophie Roy",
+  "alt": [
+   "Sophie",
+   "Soph"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e07",
+   "s02e02",
+   "s03e02",
+   "s03e05",
+   "s03e07",
+   "s03e08",
+   "s04e07",
+   "s04e08",
+   "s04e09"
+  ],
+  "role": "Kendall and Rava's daughter, whose birthday is held in a closed-down theme park and who is later shoved in the street by a man in an ATN shirt.",
+  "clues": [
+   "My father calls me Wild Honeypie, and I wanted to share my bagel with Megathump.",
+   "Four adults argued about their father in my bedroom and were told not to touch my things.",
+   "My grandfather closed a theme park so the costumed snowman could be woken for my birthday."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-noah-uncle",
+  "name": "Noah",
+  "alt": [
+   "Uncle Noah",
+   "evil Uncle Noah"
+  ],
+  "kind": "mentioned",
+  "eps": [
+   "s01e07"
+  ],
+  "role": "Logan's uncle, invoked by Logan at the therapy weekend and thrown back at him by Kendall.",
+  "clues": [
+   "Logan began to say what would have happened if anyone had spoken to me like that.",
+   "My great-nephew calls me evil.",
+   "I'm the Roy patriarch's uncle, brought up at the ranch therapy weekend."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-bob-galpin",
+  "name": "Bob Galpin",
+  "alt": [
+   "Galpin",
+   "Bob"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e08"
+  ],
+  "role": "Owner selling Logan a block of local TV stations in the opening scene before Prague.",
+  "clues": [
+   "Logan had me walked to the elevator with a lower number.",
+   "I called 5.3 'a fair price'.",
+   "I said of Roman: 'The kid knows. The kid's smart.'"
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-angela-dust",
+  "name": "Angela",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s01e08"
+  ],
+  "role": "Co-founder of the art start-up Dust, who turns Kendall down at the party.",
+  "clues": [
+   "I was asked to 'spin us through the pitch deck'.",
+   "Kendall found me sniffing at Rhomboid.",
+   "I said taking his money would be like marrying Hitler."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-ilhan",
+  "name": "Ilhan",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s01e08"
+  ],
+  "role": "Member of the Dust team who introduces the start-up to Kendall and Frank.",
+  "clues": [
+   "Offered Kendall's sneakers, I said 'I'll trade you.'",
+   "I suggested we talk about funding cycles.",
+   "I introduce our art start-up: 'This is Dust.'"
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-sharon-peters",
+  "name": "Sharon Peters",
+  "alt": [
+   "Sharon"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e08"
+  ],
+  "role": "ATN anchor who interviews Gil Eavis and raises his wife's suicide.",
+  "clues": [
+   "Shiv called my opener 'The warmest of ATN welcomes'.",
+   "My interviewee called it a hack job set up by Logan.",
+   "Gil's reply to my welcome was 'Happy to be here.'"
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-charlotte",
+  "name": "Charlotte",
+  "alt": [
+   "the wedding planner"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e09"
+  ],
+  "role": "Wedding planner Tom blames when the guests' coach won't cross the estate bridge.",
+  "clues": [
+   "My story about the bridge kept changing: weight limit, then mirrors.",
+   "The groom told me he works in hospitality and can smell bullshit.",
+   "I plan the Roy-Wambsgans wedding in England."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-mrs-wambsgans",
+  "name": "Mrs. Wambsgans",
+  "alt": [
+   "Tom's mother",
+   "Tom's mom"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e09"
+  ],
+  "role": "Tom's mother, who arrives happy to have spent a couple of hours watching planes and asks whether Arthur Laffer is coming.",
+  "clues": [
+   "I'm a little thirsty, but I don't want to be a trouble.",
+   "I wondered whether the economist with the curve was coming.",
+   "My son, the groom, calls me Mom and I call him Honey."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-mr-wambsgans",
+  "name": "Mr. Wambsgans",
+  "alt": [
+   "Tom's father",
+   "Tom's dad"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e09"
+  ],
+  "role": "Tom's father, who thinks he saw the man from U2 and paid for the wedding wine.",
+  "clues": [
+   "I think I might have seen the man from U2.",
+   "My wife and I paid for the wine, and the bride's mother jibed that we were letting every single person know.",
+   "My son, the groom, greets me as Daddy."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-caroline-alexandra-helena-st-john-collingwood",
+  "name": "Caroline Alexandra Helena St. John Collingwood",
+  "alt": [
+   "Caroline Collingwood",
+   "Lady Caroline Collingwood",
+   "Lady Caroline",
+   "Caroline",
+   "Collingwood"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e09",
+   "s03e09"
+  ],
+  "role": "Logan's ex-wife and the mother of Kendall, Roman and Shiv; the card wants the full name, three middle names and all, read out at her Tuscan wedding.",
+  "clues": [
+   "I asked wedding guests how long they gave the marriage, as a cheeky icebreaker.",
+   "I greet my ex-husband's gangly great-nephew as Greg the Egg.",
+   "Shiv's wedding is held at my family's estate in England, and at my own wedding I trade away my children's veto."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-tabitha-hayes",
+  "name": "Tabitha Hayes",
+  "alt": [
+   "Tabitha",
+   "Tabs"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e09",
+   "s02e02",
+   "s02e04",
+   "s02e08",
+   "s03e07",
+   "s03e08"
+  ],
+  "role": "Roman's girlfriend, first seen at Tom's bachelor party, who turns down his proposal at the wedding rehearsal.",
+  "clues": [
+   "I'm pathologically incurious.",
+   "I've had more sexual contact with the groom than with my boyfriend.",
+   "Roman shortens my name to one syllable, and Greg recognises me from the bachelor party."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-patrick",
+  "name": "Patrick",
+  "alt": [
+   "the vicar"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e09"
+  ],
+  "role": "The vicar running Shiv and Tom's wedding rehearsal at the family church.",
+  "clues": [
+   "I'm told everyone has gathered.",
+   "I want to get straight what's happening with the father of the bride.",
+   "I'm the clergyman at the rehearsal."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-yves",
+  "name": "Yves",
+  "alt": [],
+  "kind": "mentioned",
+  "eps": [
+   "s01e09"
+  ],
+  "role": "One of the Canadian pension-fund co-investors in Kendall's buyout.",
+  "clues": [
+   "My colleagues and I make hard jokes.",
+   "We are said to have called a would-be CEO the calamari cock ring.",
+   "I am one of the Canadian pension-fund guys."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-denis-linton",
+  "name": "Denis Linton",
+  "alt": [
+   "Dennis Linton",
+   "Denis",
+   "Linton",
+   "Denny"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e10"
+  ],
+  "role": "Police and Crime Commissioner, an old acquaintance of Caroline and Logan, introduced to Roman at the wedding reception.",
+  "clues": [
+   "I knew the bride's parents back when I was doing something even more boring.",
+   "The bride's mother uses a pet form of my first name.",
+   "I'm the local Police and Crime Commissioner at the wedding."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-colin-stiles",
+  "name": "Colin Stiles",
+  "alt": [
+   "Colin",
+   "Col",
+   "Stiles"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s01e10",
+   "s03e09"
+  ],
+  "role": "Logan's bodyman and fixer; his surname only ever appears in a caption, and his first name is the last thing Logan says after forgiving Kendall the morning after the crash.",
+  "clues": [
+   "The patriarch thanks me with a one-syllable nickname.",
+   "I fetch the son for his talk with his father the morning after the crash.",
+   "After telling Kendall he is his number one boy, Logan calls out my first name, and the credits roll."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-ragnar-magnusson",
+  "name": "Ragnar Magnusson",
+  "alt": [
+   "Ragnar",
+   "Magnusson",
+   "Ragnar Magnússon"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s02e01"
+  ],
+  "role": "Icelandic fixer who pulls Kendall out of the spa and gets him on TV to withdraw from the bid.",
+  "clues": [
+   "I talk to the driver in a language the passenger doesn't speak.",
+   "I interrupt a silica mud treatment on instructions from New York, via a London PR firm.",
+   "I collect the prodigal son from an Icelandic spa so he can recant on television."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-sacha",
+  "name": "Sacha",
+  "alt": [
+   "Sasha",
+   "Sascha"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s02e01"
+  ],
+  "role": "TV presenter in Iceland who interviews Kendall about why he backed out of the bid.",
+  "clues": [
+   "I chuckle when my guest mentions unstable personalities.",
+   "I ask what the plan is if a father is hit by a bus.",
+   "I host the eldest son's televised climbdown from an affiliate studio in Iceland."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-jamie-laird",
+  "name": "Jamie Laird",
+  "alt": [
+   "Laird",
+   "Jamie",
+   "Jaime Laird"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s02e01",
+   "s02e06",
+   "s02e08",
+   "s02e09",
+   "s02e10",
+   "s03e09",
+   "s04e10"
+  ],
+  "role": "Logan's outside banker and dealmaker, held hostage with Roman in Turkey and later the bitter banker shut out of the GoJo deal.",
+  "clues": [
+   "As a hostage, playing marry, fuck, kill, I'd marry the general counsel.",
+   "I left a yacht quoting Ophelia: 'Goodnight sweet ladies.'",
+   "Roman calls me 'the fucking master of leverage'; after the bear hug I advised Logan to sell."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-sarah-kilmartin",
+  "name": "Sarah Kilmartin",
+  "alt": [
+   "Sarah",
+   "Kilmartin",
+   "Killmartin",
+   "Sarah Killmartin"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s02e01"
+  ],
+  "role": "Reporter at the press conference in Japan who questions Roman about liability for the launch accident.",
+  "clues": [
+   "I ask whether there will be a financial settlement for victims' families.",
+   "I ask when the investigation will start and what the likely causes are.",
+   "I'm the reporter told that the executive in front of me is not a rocket scientist."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-director-sato",
+  "name": "Director Sato",
+  "alt": [
+   "Sato",
+   "Mr. Sato"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s02e01"
+  ],
+  "role": "Japanese official sharing the press-conference table with Roman, asked whether the company will accept liability.",
+  "clues": [
+   "I speak through an interpreter.",
+   "A reporter asks me whether the company is ready to accept liability.",
+   "I share a press-conference table in Japan with the youngest son."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-paul-pr-team",
+  "name": "Paul",
+  "alt": [],
+  "kind": "mentioned",
+  "eps": [
+   "s02e01"
+  ],
+  "role": "Member of Karolina's team who holds the top-ten shareholder list for Kendall's calls.",
+  "clues": [
+   "I'll talk the caller through all the lines.",
+   "I hold the top ten shareholders list.",
+   "I'm the staffer the head of PR assigns to the disgraced son's investor calls."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-nick",
+  "name": "Nick",
+  "alt": [],
+  "kind": "mentioned",
+  "eps": [
+   "s02e01"
+  ],
+  "role": "Kendall's friend who 'sources' for him; normally Jess speaks to him.",
+  "clues": [
+   "I'm reached through an assistant.",
+   "I 'source' for a friend.",
+   "The eldest son needs a straightener and wonders whether his assistant can call me."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-andrew-dodds",
+  "name": "Andrew Dodds",
+  "alt": [
+   "Andrew",
+   "Doddy",
+   "Dodds"
+  ],
+  "kind": "mentioned",
+  "eps": [
+   "s02e01",
+   "s02e07"
+  ],
+  "role": "The cater-waiter who drowns in the car Kendall crashes on the night of Shiv's wedding.",
+  "clues": [
+   "A UK coroner is expected to rule my death a misadventure.",
+   "A tabloid claims I was punched before the car went into the river; Logan says my family knew I was 'a druggie'.",
+   "I unclipped my seatbelt and drowned in Kendall's car after the wedding."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-marianne-summer-house",
+  "name": "Marianne",
+  "alt": [],
+  "kind": "mentioned",
+  "eps": [
+   "s02e01"
+  ],
+  "role": "Member of the household staff at the summer house whom Marcia sends for candles.",
+  "clues": [
+   "I'm asked to come up.",
+   "I'm put in charge of candles against a smell.",
+   "The lady of the house calls me while greeting her stepson at the summer house."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-cyd-peach",
+  "name": "Cyd Peach",
+  "alt": [
+   "Cyd",
+   "Peach",
+   "Syd",
+   "Sid",
+   "the Peach"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s02e01",
+   "s02e02",
+   "s02e03",
+   "s02e05",
+   "s02e08",
+   "s03e04",
+   "s03e06",
+   "s03e08",
+   "s04e01",
+   "s04e03",
+   "s04e04",
+   "s04e05",
+   "s04e08"
+  ],
+  "role": "Long-time head of ATN, Tom's boss and then his ousted predecessor, whom the family keeps offering up as a scapegoat.",
+  "clues": [
+   "I'm said to wear slip-ons with a padded sock on long nights, and allegedly I have cloven hooves.",
+   "At the Hungary retreat breakfast I offered to eat Tom's sausage.",
+   "I run ATN until Shiv has Tom push me out over the network's closeness to Mencken."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-snow-joe",
+  "name": "Snow Joe",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s02e02"
+  ],
+  "role": "Costumed character at the Waystar theme park whom the children wake at Sophie's birthday.",
+  "clues": [
+   "A head of guest relations leads the chant to rouse me.",
+   "I'm the highlight of a birthday in an emptied park.",
+   "Children shout at me to wake up at the eldest son's daughter's party."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-steve-cox",
+  "name": "Steve Cox",
+  "alt": [
+   "Steve",
+   "Cox"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s02e02",
+   "s03e05"
+  ],
+  "role": "TV news anchor who interviews Stewy as he launches the proxy fight and covers the morning of the shareholder vote.",
+  "clues": [
+   "I call it the media giant's fiftieth anniversary.",
+   "I assume a poison pill was waved in my guest's face.",
+   "Stewy announces the proxy battle on my show."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-kelly-gil-staffer",
+  "name": "Kelly",
+  "alt": [],
+  "kind": "mentioned",
+  "eps": [
+   "s02e02"
+  ],
+  "role": "Gil's campaign staffer who co-wrote a draft with Shiv that won out over Nate's.",
+  "clues": [
+   "My draft had more 'goodness'.",
+   "A sidebar about me leads to a conversation about an affair.",
+   "The daughter and I wrote the version that beat her ex-lover's draft."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-deb",
+  "name": "Deb",
+  "alt": [
+   "Debbie"
+  ],
+  "kind": "mentioned",
+  "eps": [
+   "s02e02"
+  ],
+  "role": "Friend of Tom's mother, cited to the head of ATN as proof he understands the audience.",
+  "clues": [
+   "I'm pissed about practically everything.",
+   "I weigh about 300 pounds, by one account.",
+   "The son-in-law cites me to the head of ATN as proof he's 'down'."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-stanley",
+  "name": "Stanley",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s02e02"
+  ],
+  "role": "Man showing Greg a cramped flat with a mezzanine bed.",
+  "clues": [
+   "I say 'You're overthinking it.'",
+   "I call a mezzanine 'just a bonus'.",
+   "I show the cousin a flat before his other cousin gives him one."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-laurie-vaulter",
+  "name": "Laurie",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s02e02"
+  ],
+  "role": "Vaulter staffer who calls Kendall a piece of shit during the mass firing; named only in the caption label.",
+  "clues": [
+   "I have 15 minutes to leave.",
+   "I've just been told my health benefits end this month.",
+   "I insult the eldest son as he fires the start-up's staff."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-scott-vaulter",
+  "name": "Scott",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s02e02"
+  ],
+  "role": "Vaulter staffer who swears at Kendall during the mass firing; named only in the caption label.",
+  "clues": [
+   "I answer 'Is that all you got?'",
+   "My laptop stays where it is.",
+   "I curse the eldest son twice as he fires the start-up."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-michelle-pantsil",
+  "name": "Michelle Pantsil",
+  "alt": [
+   "Pantsil",
+   "Michelle",
+   "Pencil"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s02e03",
+   "s02e04"
+  ],
+  "role": "Author of an unauthorised biography of Logan, whose secret source is a dying cruise-division veteran.",
+  "clues": [
+   "Logan wondered whether I could be kept busy writing a movie for the next decade.",
+   "At a funeral, Connor offered me one line about his early interest in politics.",
+   "Greg's cold-open 'pre-meet' is with me, and I offer to keep it on background."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-maria",
+  "name": "Maria",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s02e03",
+   "s02e04"
+  ],
+  "role": "Widow of the dying cruise-division veteran, who keeps Logan's office informed and corrects Connor about her husband's name at the funeral.",
+  "clues": [
+   "Logan asked for his condolences to be passed on to me.",
+   "I wondered whether Logan would like to visit a hospice.",
+   "At the funeral I told Connor my husband was asking for Logan before he died."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-sam",
+  "name": "Sam",
+  "alt": [
+   "Rat-fucker Sam",
+   "Ratfucker Sam"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s02e03",
+   "s02e08",
+   "s03e03",
+   "s04e05",
+   "s04e10"
+  ],
+  "role": "Waystar's in-house investigator and dirty-tricks man, flown to the Hungary retreat to hunt for whoever talked to the biographer.",
+  "clues": [
+   "I background-checked Tom before he started dating Shiv.",
+   "I was to give the spooked cruise accountant 'the talk': endless resources, destroy your life.",
+   "Logan names me with a rodent-themed prefix."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-eric-schulman",
+  "name": "Eric Schulman",
+  "alt": [
+   "Schulman",
+   "Eric"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s02e03"
+  ],
+  "role": "Political consultant Connor hires for his presidential run, whom Shiv greets by first name in surprise.",
+  "clues": [
+   "Shiv called me and my colleague 'serious guys'.",
+   "Connor introduced me in his penthouse with a blender running.",
+   "I'm one of Connor's two new consultants; the other is Bud Henley."
+  ],
+  "pair": "s02e03-f29"
+ },
+ {
+  "k": "person",
+  "id": "p-bud-henley",
+  "name": "Bud Henley",
+  "alt": [
+   "Henley",
+   "Bud"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s02e03"
+  ],
+  "role": "The second of the two big-name political consultants Connor hires for his presidential run.",
+  "clues": [
+   "Shiv warned Willa that consultants like me will 'suck ten million' out of Connor.",
+   "I was introduced to Shiv in Connor's penthouse.",
+   "I'm one of Connor's two new consultants; the other is Eric Schulman."
+  ],
+  "pair": "s02e03-f29"
+ },
+ {
+  "k": "person",
+  "id": "p-chris",
+  "name": "Chris",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s02e03"
+  ],
+  "role": "Actor in the cast of Willa's play, whom Shiv meets at the bar and goes home with.",
+  "clues": [
+   "I get my news from comedians and have no screens.",
+   "I offered Shiv the resin left in the downpipe.",
+   "Shiv told me her relationship is open."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-ray-kennedy",
+  "name": "Ray Kennedy",
+  "alt": [
+   "Ray",
+   "Kennedy"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s02e03",
+   "s02e09",
+   "s02e10",
+   "s03e03",
+   "s03e04",
+   "s04e05",
+   "s04e06",
+   "s04e09"
+  ],
+  "role": "Long-serving Waystar executive in parks, the old guard's punchline, and the first name on GoJo's leaked severance list.",
+  "clues": [
+   "Told to piss in a bucket, I picked the bucket up.",
+   "Connor offered me as a sacrifice to go with Elmo and Big Bird.",
+   "The video of Roman sobbing at the funeral lectern is thought to have come from my phone."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-brian",
+  "name": "Brian",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s02e04"
+  ],
+  "role": "Roman's eager partner at theme-park management training.",
+  "clues": [
+   "I own several high-end racing drones.",
+   "I rate the program in the top one or two percent of jobs on Earth.",
+   "I know my training partner only as Ron Rockstone."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-jonah",
+  "name": "Jonah",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s02e04"
+  ],
+  "role": "ATN staffer serving as Tom's footstool after losing a bet.",
+  "clues": [
+   "Tom asks me to confirm that 'we all hate Cyd'.",
+   "It will be my turn to do it to Tom one day.",
+   "I lost a bet and became furniture."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-karyn",
+  "name": "Karyn",
+  "alt": [
+   "Karen"
+  ],
+  "kind": "mentioned",
+  "eps": [
+   "s02e04"
+  ],
+  "role": "The person who warns the ATN anchor that Tom wants 'the full colonoscopy'.",
+  "clues": [
+   "I'm named once, by an anchor about to be vetted.",
+   "My warning concerned a colonoscopy.",
+   "I tipped off Ravenhead about Tom's questions."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-lucy",
+  "name": "Lucy",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s02e04"
+  ],
+  "role": "Logan's assistant, asked to find Shiv somewhere to sit on her first day at Waystar.",
+  "clues": [
+   "Right after giving me a job, Logan preps with Kendall for twenty minutes.",
+   "I'm asked to solve the problem of Shiv's desk.",
+   "I'm Logan's assistant on Shiv's first day."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-david-stanton",
+  "name": "David Stanton",
+  "alt": [
+   "Stanton"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s02e04"
+  ],
+  "role": "Pierce News contributor discussing how to explain the ATN gunshot tragedy to children.",
+  "clues": [
+   "I come on just as Roman rings Gerri.",
+   "I appear on the rival network's coverage of the ATN gunshot.",
+   "I'm a Pierce News contributor."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-maxim-pierce",
+  "name": "Maxim Pierce",
+  "alt": [
+   "Maxim"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s02e05",
+   "s03e06",
+   "s03e07",
+   "s03e08"
+  ],
+  "role": "Member of the family that owns PGM, a Brookings man who becomes Connor's political adviser.",
+  "clues": [
+   "It was my idea that Connor should propose to Willa.",
+   "I greeted Connor as the 'Don Quixote of Iowa, tilting at straw polls'.",
+   "Connor calls me his Beltway Buddha and his 'intellectual heft'."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-marnie-pierce",
+  "name": "Marnie Pierce",
+  "alt": [
+   "Marnie"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s02e05"
+  ],
+  "role": "Member of the PGM-owning family who welcomes the Roys at Tern Haven and is thought to be leaning 'sell'.",
+  "clues": [
+   "Someone hailed me across the room: 'You, me and a martini, now!'",
+   "In the Roys' huddle I was judged to be 'leaning sell', so 'not a problem'.",
+   "I introduced myself to Connor on arrival at the estate."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-mark-pierce",
+  "name": "Mark Pierce",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s02e05"
+  ],
+  "role": "Member of the PGM-owning family with a Columbia PhD, studying for a second, who leads the after-dinner stargaze at Tern Haven.",
+  "clues": [
+   "I insist I'm not what Whitman would call a 'learned astronomer'.",
+   "A guest joked my studies would save me twelve seconds on Wikipedia; I called it 'a very palpable hit'.",
+   "I'm working on a second PhD, in Africana Studies at Brown."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-peter-pierce",
+  "name": "Peter Pierce",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s02e05"
+  ],
+  "role": "Member of the PGM-owning family whom Kendall is assigned to win over at Tern Haven; worried the Roys are barbarians.",
+  "clues": [
+   "At dinner I suggested the evening might have been 'a little bit premature'.",
+   "Logan recommended 'a bit of Lincoln Center chat' to win me over.",
+   "Kendall was told to shove a bar of gold down my throat."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-rosa",
+  "name": "Rosa",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s02e05"
+  ],
+  "role": "Cook at Tern Haven who is pressed into having a drink before dinner.",
+  "clues": [
+   "I'm told I 'never treat myself'.",
+   "I protest that I have to finish the dinner, Miss.",
+   "I'm the cook at the estate who is talked into one drink before dinner."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-hank-pierce",
+  "name": "Hank Pierce",
+  "alt": [
+   "Hank"
+  ],
+  "kind": "mentioned",
+  "eps": [
+   "s02e05"
+  ],
+  "role": "Forebear of the PGM-owning family whose name is on the house cocktail at Tern Haven.",
+  "clues": [
+   "Connor threatened to piss in the drink that carries my name.",
+   "My recipe supposedly came from the wallet of Teddy Roosevelt's valet.",
+   "My Break Bumper is served to the Roys on arrival."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-timothy-lipton",
+  "name": "Timothy Lipton",
+  "alt": [
+   "Lipton"
+  ],
+  "kind": "mentioned",
+  "eps": [
+   "s02e05"
+  ],
+  "role": "Supposed author of The Electric Circus, a novel recommended at the Tern Haven dinner that nobody can find on Google.",
+  "clues": [
+   "Roman explained my book's circus as a metaphor for the anxiety of modern life.",
+   "My name came out only after 'Oh, gosh. I wanna say ... Shit. Who was it?'",
+   "I am credited with writing 'The Electric Circus'."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-eduard-asgarov",
+  "name": "Eduard Asgarov",
+  "alt": [
+   "Eduard",
+   "Asgarov",
+   "Edward Asgarov"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s02e06",
+   "s02e08",
+   "s02e09",
+   "s02e10"
+  ],
+  "role": "Azerbaijani heir sounded out by Roman as a white knight, who buys a Scottish football club with him and lures him to the ill-fated meeting in Turkey.",
+  "clues": [
+   "A visitor guessed I was from Stanford; I'm from Baku.",
+   "I suspected a caller was after my 'big bag of swag'.",
+   "Roman and I bought Hearts as a present for Logan."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-nia-bayton",
+  "name": "Nia Bayton",
+  "alt": [
+   "Nia",
+   "Bayton"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s02e06"
+  ],
+  "role": "Founder fresh from an IPO, flirting with Tom at Argestes when Shiv arrives unannounced.",
+  "clues": [
+   "A husband insisted that flirting with me would be fine 'under the arrangement'.",
+   "A wife arriving unannounced congratulated me on my IPO, then asked for a moment alone with her husband.",
+   "Shiv asked Tom whether he was trying to bang me."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-zell-simmons",
+  "name": "Zell Simmons",
+  "alt": [
+   "Zell",
+   "Simmons"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s02e06"
+  ],
+  "role": "Comedian hosting the closing roast at Argestes.",
+  "clues": [
+   "I compared buying into a scandal to signing up for hydrogen blimps after the Hindenburg.",
+   "I asked if the audience's blazers came from Burlington Coat Factory.",
+   "I greeted the Roys: 'Ahoy there! Permission to never fuckin' board?'"
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-sally-anne-cordell",
+  "name": "Sally-Anne Cordell",
+  "alt": [
+   "Sally-Anne",
+   "Sally Anne",
+   "Cordell"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s02e06"
+  ],
+  "role": "Moderator of the Roy siblings' panel at Argestes; named only in the caption speaker labels.",
+  "clues": [
+   "I asked who the big T-Rex in someone's sights was.",
+   "I told a panellist she doesn't do many of these.",
+   "I introduced Roman and Kendall Roy as joint chief operating officers and their sister as a political and corporate strategist."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-hugo-baker",
+  "name": "Hugo Baker",
+  "alt": [
+   "Hugo",
+   "Baker",
+   "Big H"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s02e06",
+   "s04e09"
+  ],
+  "role": "Waystar's comms man for parks and cruises, later head of comms; the card wants the full name he gives on the cruise crisis call.",
+  "clues": [
+   "I briefed a family on the three Rs: regret, responsibility, remedy.",
+   "Promised the scraps from the table would be millions, I barked.",
+   "Kendall calls me 'Big H'."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-rhea-jarrell",
+  "name": "Rhea Jarrell",
+  "alt": [
+   "Rhea",
+   "Jarrell",
+   "Rhea Jarell"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s02e06"
+  ],
+  "role": "PGM's chief executive and Logan's would-be successor; the card wants her surname, which Nan uses as she fires her.",
+  "clues": [
+   "My employer asked whether I'd spoken to the buyer on the 13th.",
+   "I called myself a flighty little sparrow and the buyer an old rhino.",
+   "Nan Pierce demanded my resignation, saying I work for myself."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-nancy-pierce",
+  "name": "Nancy Pierce",
+  "alt": [
+   "Nan",
+   "Nan Pierce",
+   "Nancy"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s02e06"
+  ],
+  "role": "Matriarch of the family that owns PGM; the card wants the formal first name Rhea and Logan call her.",
+  "clues": [
+   "I said the buyer and I weren't going to agree to anything over watermelon.",
+   "I refused to wear a conference lanyard, saying I'd rather write my name across my face.",
+   "I fired Rhea Jarrell and wished Logan Roy 'Good riddance to bad rubbish'."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-keerson",
+  "name": "Keerson",
+  "alt": [],
+  "kind": "mentioned",
+  "eps": [
+   "s02e06"
+  ],
+  "role": "Former cruise dancer from the mid-'90s at the centre of the magazine piece; she refused to sign an NDA.",
+  "clues": [
+   "I heard stories of dozens of other women who signed.",
+   "I say I was one of the only ones who refused to sign an NDA, and my career was derailed.",
+   "I worked the company's cruises in the mid-'90s and told New York Magazine what happened."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-hewson",
+  "name": "Hewson",
+  "alt": [],
+  "kind": "mentioned",
+  "eps": [
+   "s02e06",
+   "s02e09"
+  ],
+  "role": "Woman who went overboard from a company cruise ship and was not rescued because she was taken for a stowaway.",
+  "clues": [
+   "The lawyers call what's said about me 'just innuendo'.",
+   "My case is summed up by the phrase 'No real person involved.'",
+   "The witness Shiv talks out of the hearings wanted my story told."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-thomas-fisher",
+  "name": "Thomas Fisher",
+  "alt": [
+   "Fisher"
+  ],
+  "kind": "mentioned",
+  "eps": [
+   "s02e06"
+  ],
+  "role": "Argestes speaker booked on Kendall's schedule for 11 the next morning.",
+  "clues": [
+   "Jess Jordan reads my slot out from Kendall's schedule.",
+   "I am booked for 11:00 AM the next morning.",
+   "My conference talk is called 'Qualities of Inequality'."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-philip-cleave",
+  "name": "Philip Cleave",
+  "alt": [
+   "Phillip Cleave",
+   "Cleave"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s02e07"
+  ],
+  "role": "Photographer brought along to shoot Logan's condolence visit to the family of the waiter who drowned.",
+  "clues": [
+   "I came to a grieving family's house in England to work, not to grieve.",
+   "A PR fixer introduced me on the doorstep: 'He'll take a few photographs.'",
+   "I photographed Logan Roy apologising to the parents of the waiter who drowned."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-max",
+  "name": "Max",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s02e07"
+  ],
+  "role": "PR fixer who meets the Roys outside the drowned waiter's family home and drafts press comments.",
+  "clues": [
+   "I briefed a billionaire on who was waiting inside: mother, father and the boy's uncle.",
+   "Colin introduced himself to me on a doorstep in England.",
+   "I brought the photographer to the Dodds house and promised to put together press comments."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-paul-dodds-uncle",
+  "name": "Paul Dodds",
+  "alt": [
+   "Paul"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s02e07"
+  ],
+  "role": "Uncle of the drowned waiter, who shows Logan and Kendall into the lounge and makes the teas.",
+  "clues": [
+   "I asked a visiting American whether he was staying at his mother's.",
+   "I offered teas and settled for fetching a glass of water.",
+   "I'm the drowned waiter's uncle, and I showed Logan and Kendall through to the lounge."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-steve-dodds",
+  "name": "Steve Dodds",
+  "alt": [
+   "Steven Dodds",
+   "Steven",
+   "Steve",
+   "Stephen"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s02e07"
+  ],
+  "role": "Father of the drowned waiter, who receives Logan's apology in his lounge.",
+  "clues": [
+   "My answer to a billionaire's 'terrible tragedy' was 'Of course.'",
+   "I was waiting in the lounge with my wife when the photographer's camera started clicking.",
+   "My son drowned after Shiv's wedding, and Logan Roy came to my house to say sorry."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-theresa-dodds",
+  "name": "Theresa Dodds",
+  "alt": [
+   "Theresa",
+   "Teresa"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s02e07"
+  ],
+  "role": "Mother of the drowned waiter, who offers Logan tea or coffee during his apology visit.",
+  "clues": [
+   "I asked a visitor to take a seat in my own lounge.",
+   "I offered Logan Roy 'a tea or a coffee', and he declined.",
+   "I am the mother of the waiter who drowned on the night of Shiv's wedding."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-kenneth-chan",
+  "name": "Kenneth Chan",
+  "alt": [
+   "Chan",
+   "Kenneth"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s02e07"
+  ],
+  "role": "Outside lawyer leading Tom's interview about the cruise scandal.",
+  "clues": [
+   "I asked whether anyone was aware of document destruction that might hinder our inquiries.",
+   "My witness said he had a pathetically weak bladder and left the room.",
+   "I introduced my colleague Stefan Strauss before questioning Tom Wambsgans."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-stefan-strauss",
+  "name": "Stefan Strauss",
+  "alt": [
+   "Strauss",
+   "Stefan"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s02e07"
+  ],
+  "role": "The quieter of the two outside lawyers who interview Tom about the cruise scandal.",
+  "clues": [
+   "I sat in on an interview that ended with the witness needing to pee.",
+   "My colleague introduced me before he introduced himself.",
+   "I'm the quieter of the two outside lawyers who interviewed Tom about Brightstar Cruises."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-serge",
+  "name": "Serge",
+  "alt": [],
+  "kind": "mentioned",
+  "eps": [
+   "s02e07"
+  ],
+  "role": "A pilot on Logan's roster, off rotation for the London flight.",
+  "clues": [
+   "My employer prefers 'a boring bastard' at the controls.",
+   "He says I always look as if I'm about to recommend a good pinot.",
+   "Logan was relieved I wasn't flying him to London."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-leo-greg-desk",
+  "name": "Leo",
+  "alt": [],
+  "kind": "mentioned",
+  "eps": [
+   "s02e07"
+  ],
+  "role": "Greg's desk neighbour at the office, cited in his bid for a corner office.",
+  "clues": [
+   "I was cited in a last-minute bid for a corner office.",
+   "I sneeze like a cartoon character, apparently.",
+   "Greg Hirsch sits next to me."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-rory",
+  "name": "Rory",
+  "alt": [],
+  "kind": "mentioned",
+  "eps": [
+   "s02e07",
+   "s03e06",
+   "s03e08"
+  ],
+  "role": "Caroline's partner before her second marriage, whom Roman describes as canoe-shaped.",
+  "clues": [
+   "My partner's children say I roll 'tobacco and hash monstrosities'.",
+   "I was supposed to move in with their mother five months before she announced another wedding.",
+   "Caroline consulted me on her vote and insists I'm actually rather clever."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-sally-anne-logan-ex",
+  "name": "Sally-Anne",
+  "alt": [
+   "Sally Anne",
+   "Sally"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s02e07",
+   "s02e08",
+   "s04e09"
+  ],
+  "role": "Logan's former girlfriend from 'the summer of the horses', for whom he bought a harp; she turns up at his funeral.",
+  "clues": [
+   "Roman cites me as proof that his father's crushes pass.",
+   "I was given a harp I didn't know how to play.",
+   "At the funeral, Caroline introduced me to Marcia as 'my Kerry, so to speak'."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-jack-ulsterman",
+  "name": "Jack",
+  "alt": [
+   "the Ulsterman",
+   "Jack the Ulsterman"
+  ],
+  "kind": "mentioned",
+  "eps": [
+   "s02e07"
+  ],
+  "role": "Wavering four-percent shareholder Logan courts at Cheltenham races.",
+  "clues": [
+   "My four percent is suddenly in play.",
+   "I'm courted at the races, where Logan expects to watch me 'eat a fucking horse'.",
+   "Everyone calls me by where I'm from in Northern Ireland."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-edward",
+  "name": "Edward",
+  "alt": [],
+  "kind": "mentioned",
+  "eps": [
+   "s02e07"
+  ],
+  "role": "Owner of the Mayfair 'hell hole' where one of the Roy brothers spent the evening in London.",
+  "clues": [
+   "A Roy came home late from my place the night the tabloid story broke.",
+   "My place is in Mayfair.",
+   "One of the brothers calls my place a 'hell hole'."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-jennifer",
+  "name": "Jennifer",
+  "alt": [
+   "Jen"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s02e08"
+  ],
+  "role": "Actress in Willa's play whom Kendall picks up after the preview and flies to Scotland.",
+  "clues": [
+   "I interrupted the meeting of a media patriarch to say 'awesome' quite a lot.",
+   "I skipped two nights of a play in previews to fly on a private jet to a city I had to look up on my phone.",
+   "Kendall took me home after his half-brother's girlfriend's preview and then put me on the first flight out."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-james-weissel",
+  "name": "James Weissel",
+  "alt": [
+   "Weissel",
+   "Jim Weasel",
+   "the weasel",
+   "Mr. Weaselman",
+   "James Wiesel"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s02e08",
+   "s02e09"
+  ],
+  "role": "Former cruise-division accountant who refuses every offer to stay quiet and goes on TV as the whistleblower.",
+  "clues": [
+   "I turned down five, ten and then twenty million dollars without flinching.",
+   "I explained on television what 'No Real Person Involved' meant.",
+   "Logan's people mangle my surname into an animal."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-helen-elspeth-roy",
+  "name": "Helen Elspeth Roy",
+  "alt": [
+   "Helen",
+   "Helen Roy"
+  ],
+  "kind": "mentioned",
+  "eps": [
+   "s02e08"
+  ],
+  "role": "Logan and Ewan's late mother, toasted by Rhea in Dundee and honoured in the name of the college unveiled there.",
+  "clues": [
+   "My sons last saw me when they were small boys.",
+   "Rhea raises a glass to me 'in absentia' on Kendall's advice.",
+   "The college unveiled in Dundee carries my full name."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-rose",
+  "name": "Rose",
+  "alt": [
+   "Rose Roy"
+  ],
+  "kind": "mentioned",
+  "eps": [
+   "s02e08",
+   "s03e05",
+   "s03e08"
+  ],
+  "role": "Logan's late little sister, whose name Shiv and Kendall feed into Rhea's toast to unsettle him.",
+  "clues": [
+   "Delirious with an infection, Logan didn't want me to see the dead cat.",
+   "A podcast about the family's curse names me, and Kendall's PR aide doesn't know who I am.",
+   "Ewan tells my brother that all those years blaming himself for me were misplaced."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-peter-magillan",
+  "name": "Peter Magillan",
+  "alt": [
+   "Magillan"
+  ],
+  "kind": "mentioned",
+  "eps": [
+   "s02e08"
+  ],
+  "role": "Old acquaintance Logan is startled to spot among his surprise-party guests in Dundee.",
+  "clues": [
+   "Logan drops an expletive between my first and last names.",
+   "Mine is the first name Logan sputters when the lights come up.",
+   "Logan spots me at the party alongside Cyd and Jeff Greenway."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-jeff-greenway",
+  "name": "Jeff Greenway",
+  "alt": [
+   "Greenway"
+  ],
+  "kind": "mentioned",
+  "eps": [
+   "s02e08"
+  ],
+  "role": "Guest Logan spots at his surprise party in Dundee.",
+  "clues": [
+   "I'm the third name in a list of shocked recognitions.",
+   "I was there for what the guest of honour thought would be 'a steak and a chat'.",
+   "Logan spots me right after Peter Magillan and Cyd."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-susan-vardy",
+  "name": "Susan Vardy",
+  "alt": [
+   "Vardy",
+   "Susan"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s02e09"
+  ],
+  "role": "TV interviewer who hosts the cruise whistleblower's exclusive.",
+  "clues": [
+   "My guest alleged crimes hidden 'to avoid damaging headlines' as viewers in a Waystar office booed.",
+   "I asked my guest what disturbed him most, and someone in the room answered in a mocking voice for him.",
+   "I host the exclusive with the Brightstar whistleblower."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-katherine-gilliard",
+  "name": "Katherine Gilliard",
+  "alt": [
+   "Gilliard",
+   "Senator Gilliard"
+  ],
+  "kind": "mentioned",
+  "eps": [
+   "s02e09"
+  ],
+  "role": "Senator who, with Gil Eavis, may call the cruise hearings, and through whom the committee finds the surprise witness.",
+  "clues": [
+   "Hugo asks Rhea whether she knows me.",
+   "The surprise witness came to the committee through me.",
+   "Shiv says either Gil or I will call for hearings."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-ed-roberts",
+  "name": "Ed Roberts",
+  "alt": [
+   "Roberts",
+   "Senator Roberts"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s02e09"
+  ],
+  "role": "Friendly senator on the cruise committee who praises a cruise he took with his wife.",
+  "clues": [
+   "The witnesses compared my turn to slipping into a warm bath.",
+   "I'd like to have a drink with both of the witnesses.",
+   "I took one of the company's cruises with my wife and found it delightful."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-kira-mason",
+  "name": "Kira Mason",
+  "alt": [
+   "Kira",
+   "Keira",
+   "Keira Mason",
+   "Mason"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s02e09",
+   "s03e05"
+  ],
+  "role": "Former cruise entertainment manager and victim whom Shiv talks out of testifying at the Senate hearings.",
+  "clues": [
+   "I wanted the stowaway story told.",
+   "I expected an unofficial chat with the incoming CEO and got the chairman's daughter instead.",
+   "Mine is the first victim's name Kendall reads out in his hijacked moment of silence."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-dave-security",
+  "name": "Dave",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s02e09"
+  ],
+  "role": "Roman's security man in Turkey, who walks out just before the delegation is taken at gunpoint.",
+  "clues": [
+   "Eduard says there's 'a concern' about me.",
+   "I'm downstairs while my client is escorted to a 'party'.",
+   "Roman's security guy who just walked out."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-kadir",
+  "name": "Kadir",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s02e09"
+  ],
+  "role": "Turkish associate who tells Roman's party to go with the armed men; named only in a caption speaker label.",
+  "clues": [
+   "I speak in another language to the men with guns.",
+   "I tell the Americans, 'We'll go with them, it's fine.'",
+   "I'm at the Bursa meeting where Roman's pitch is interrupted."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-zeynal",
+  "name": "Zeynal",
+  "alt": [],
+  "kind": "mentioned",
+  "eps": [
+   "s02e09",
+   "s02e10"
+  ],
+  "role": "The Azerbaijani president's son-in-law, the real power behind the sovereign wealth fund Roman pitches in Turkey.",
+  "clues": [
+   "Roman pictured me with a 3 a.m. scotch, saying 'see you in the morning'.",
+   "During the raid there is still 'some interest in the deal' because I am here.",
+   "I married the president's daughter and now matter more than Eduard."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-elsa",
+  "name": "Elsa",
+  "alt": [],
+  "kind": "mentioned",
+  "eps": [
+   "s02e09"
+  ],
+  "role": "Member of the Waystar executive floor whom Laird would 'fuck' in a hostage game of marry, fuck, kill.",
+  "clues": [
+   "I work on the executive floor in New York.",
+   "I come between a colleague who'd be killed and Gerri.",
+   "Laird picks me for the middle option in a hostage parlour game."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-paddy",
+  "name": "Paddy",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s02e09"
+  ],
+  "role": "Hearts player praised at the training session Roman addresses.",
+  "clues": [
+   "I heard an American owner say a team can't physically be beaten.",
+   "I trained in Edinburgh the day the new owners came to speak.",
+   "The sideline shouts 'Nice!' at me."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-don-grundham",
+  "name": "Don Grundham",
+  "alt": [
+   "Grundham"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s02e09"
+  ],
+  "role": "Man from the Institute for a Competitive America who greets Connor in Washington.",
+  "clues": [
+   "I greet Connor with 'God bless you, sir.'",
+   "I coined 'Con-heads'.",
+   "I work for the Institute for a Competitive America."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-philippe-layton",
+  "name": "Philippe Layton",
+  "alt": [
+   "Phillipe Layton",
+   "Philippe",
+   "Phillipe",
+   "Layton"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s02e10"
+  ],
+  "role": "Major Waystar shareholder who phones Logan during Greg's testimony and says the sacrifice should probably be Logan himself.",
+  "clues": [
+   "I called during a Senate hearing to say I wanted to vote his ticket 'on the fundamentals'.",
+   "I said you can't just flog the donkey for a few more laps and then let it die.",
+   "Offered Gerri, Karl or Frank, I told Logan Roy it should probably be him."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-michelle-publicist",
+  "name": "Michelle",
+  "alt": [
+   "PR Michelle"
+  ],
+  "kind": "mentioned",
+  "eps": [
+   "s02e10"
+  ],
+  "role": "Publicist who sends Connor the roundup of reviews for Willa's play.",
+  "clues": [
+   "My bundle arrived on a tablet on the deck of a yacht.",
+   "Connor had to read what I sent to find out whether he was financially ruined.",
+   "I'm the PR who sends the reviews of Willa's play."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-julius",
+  "name": "Julius",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s02e10"
+  ],
+  "role": "Crewman driving Tom and Shiv's boat in search of the perfect cove.",
+  "clues": [
+   "I was told there are infinite coves.",
+   "A sea urchin cost me one stop.",
+   "Tom Wambsgans told me: next cove, please."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-lisa-arthur",
+  "name": "Lisa Arthur",
+  "alt": [
+   "Lisa",
+   "Arthur",
+   "Lis"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s03e01",
+   "s03e02",
+   "s03e03",
+   "s03e05",
+   "s03e06"
+  ],
+  "role": "Celebrated lawyer who turns down Shiv and represents Kendall in his whistleblower case until he fires her.",
+  "clues": [
+   "I don't do requests because I'm not a DJ.",
+   "I'm working on a 'Queen for a Day' situation, and my client calls me the Regal Legal Eagle.",
+   "Kendall dropped me as 'a toxic person' after his first interview with prosecutors."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-keith-zigler",
+  "name": "Keith Zigler",
+  "alt": [
+   "Keith",
+   "Zigler"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s03e01",
+   "s03e06"
+  ],
+  "role": "Member of Kendall's star lawyer's team, who plays the prosecutor in his mock interview.",
+  "clues": [
+   "My one word before my boss cleared the room was 'Eminently.'",
+   "Kendall greeted me and my colleague as 'Team Genius'.",
+   "In the rehearsal I asked how the illegal payments were made, approved and by whom."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-berry-schneider",
+  "name": "Berry Schneider",
+  "alt": [
+   "Berry",
+   "Barry",
+   "Schneider"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s03e01",
+   "s03e03",
+   "s03e06",
+   "s03e07"
+  ],
+  "role": "High-profile publicist who pitches to Kendall in Rava's living room and runs his PR during his rebellion.",
+  "clues": [
+   "At Kendall's birthday party my one-word answer to his siblings was 'VIP'.",
+   "I said some jobs are money jobs and some are heart jobs.",
+   "I came to Rava's apartment with five points and barely got to make them."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-comfry-pellits",
+  "name": "Comfry Pellits",
+  "alt": [
+   "Comfry",
+   "Comfrey",
+   "Comfrey Pellits",
+   "Pellits",
+   "Comf"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s03e01",
+   "s03e03",
+   "s03e06",
+   "s03e07",
+   "s03e08",
+   "s03e09"
+  ],
+  "role": "Kendall's publicist during his rebellion, who takes over his media monitoring from Greg and becomes Greg's date at the Tuscan wedding.",
+  "clues": [
+   "I spent a week sourcing He-Man lunchboxes that were then cancelled.",
+   "I told a nervous young man he has normal wrists.",
+   "I warned Greg I might have to brief against him, 'targeted rather than terminal'."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-michelle-anne-vanderhoven",
+  "name": "Michelle-Anne Vanderhoven",
+  "alt": [
+   "Michelle-Anne",
+   "Michelle Anne",
+   "Vanderhoven"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s03e01",
+   "s03e03",
+   "s03e04",
+   "s03e05",
+   "s03e06"
+  ],
+  "role": "White House aide offered to the Roys in place of the President, whom Logan calls 'the babysitter'.",
+  "clues": [
+   "I raised a toast 'To the republic!' at the Future Freedom Summit.",
+   "I said the President worries a turd in Wisconsin will hurt him in Iowa.",
+   "Logan called me the pantsuit barnacle."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-remi",
+  "name": "Remi",
+  "alt": [
+   "Remy"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s03e01",
+   "s03e02",
+   "s03e03"
+  ],
+  "role": "Hanger-on in Kendall's entourage during his rebellion, who arrives promising 'Big things'.",
+  "clues": [
+   "I warned that Kendall's Waystar access pass might be cancelled.",
+   "I was airdropped a little shopping list and told to come back stat.",
+   "Kendall threatened to hurdle the Waystar gates and have me film it."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-layo-upton",
+  "name": "Layo Upton",
+  "alt": [
+   "Layo",
+   "Upton"
+  ],
+  "kind": "mentioned",
+  "eps": [
+   "s03e01"
+  ],
+  "role": "Aggressive lawyer floated as the 'scorched earth' choice; Logan settles on him.",
+  "clues": [
+   "Hiring me would tell people the client was going scorched earth.",
+   "I was the 'tough bastard' alternative to a famous woman lawyer.",
+   "In a season premiere's last seconds Logan says 'Let's get' me."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-bhavick",
+  "name": "Bhavick",
+  "alt": [
+   "Bhavik"
+  ],
+  "kind": "mentioned",
+  "eps": [
+   "s03e01"
+  ],
+  "role": "The U.S. Attorney General, whom Gerri says 'we all love'.",
+  "clues": [
+   "A presidential aide said I was very smart.",
+   "Gerri Kellman said 'we all love' me.",
+   "I'm the Attorney General."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-marilyn",
+  "name": "Marilyn",
+  "alt": [],
+  "kind": "mentioned",
+  "eps": [
+   "s03e01"
+  ],
+  "role": "The 'prickly' Deputy Attorney General who likes to think she's a straight-shooter.",
+  "clues": [
+   "Someone shouted that the White House should just fire me.",
+   "I like to think I'm something of a straight-shooter.",
+   "I'm the prickly Deputy Attorney General."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-josh-aaronson",
+  "name": "Josh Aaronson",
+  "alt": [
+   "Josh",
+   "Aaronson",
+   "Arenson",
+   "Josh Arenson"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s03e01",
+   "s03e04",
+   "s03e09"
+  ],
+  "role": "Activist investor whose stake decides the proxy fight; he hosts Logan and Kendall on his island, where Logan nearly collapses.",
+  "clues": [
+   "My daughter's fever moved the meeting to my island.",
+   "I've lost ten percent of my stake: $350 million.",
+   "Kendall's planned birthday guests included me and Henry Kissinger."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-simon-edgerton",
+  "name": "Simon Edgerton",
+  "alt": [
+   "Simon",
+   "Edgerton"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s03e01",
+   "s04e03",
+   "s04e10"
+  ],
+  "role": "Waystar director whom Shiv counts as locked for the GoJo sale.",
+  "clues": [
+   "Hugo suggested the family's statement after the death could come from Frank, from me, or from the board.",
+   "Logan's people had me lined up on the board as the news of the interim CEO leaked.",
+   "I was first on Shiv's list of locked votes after herself."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-lia",
+  "name": "Lia",
+  "alt": [
+   "Leah"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s03e02"
+  ],
+  "role": "Law-student friend Greg asks for advice in his borrowed apartment.",
+  "clues": [
+   "I haven't even finished first semester.",
+   "I offered to text my professor about the man at the door.",
+   "Greg asked me whether a lawyer at his door was 'probably my lawyer'."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-oliver-noonan",
+  "name": "Oliver Noonan",
+  "alt": [
+   "Noonan",
+   "Oliver"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s03e02"
+  ],
+  "role": "Lawyer paid by Waystar who turns up to represent Greg on Gerri's say-so.",
+  "clues": [
+   "I say we met at the hill hearings.",
+   "My fees are paid by the company, but I insist I'm from an outside firm.",
+   "Gerri Kellman sent me to tell Greg I'm his lawyer."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-sandi-furness",
+  "name": "Sandi Furness",
+  "alt": [
+   "Sandi",
+   "Sandy's daughter"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s03e02",
+   "s03e05",
+   "s03e08",
+   "s04e10"
+  ],
+  "role": "Sandy's daughter, his mouthpiece in the proxy fight and later a Waystar director voting with him for the sale.",
+  "clues": [
+   "Stewy thought a little tug might make me 'somewhat foldable'.",
+   "Visiting Kendall's apartment 'wasn't terribly convenient'.",
+   "I'm 'the one who can talk', and Shiv offers me a fourth seat on the board."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-celeste",
+  "name": "Celeste",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s03e02"
+  ],
+  "role": "Marcia's adviser, who handles the money side of her terms for returning to Logan.",
+  "clues": [
+   "I warned that my numbers would sound very, very large.",
+   "I argued that an acrimonious divorce before a shareholder vote would cost Mr. Roy far more.",
+   "Marcia told the Waystar side I would deal with the details."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-roger-pugh",
+  "name": "Roger Pugh",
+  "alt": [
+   "Pugh",
+   "Roger"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s03e02",
+   "s03e04",
+   "s03e05"
+  ],
+  "role": "Ewan's anti-capitalist lawyer and friend of 55 years, lent to Greg and later dropped by him.",
+  "clues": [
+   "My priority two: expose the structural contradictions of capitalism.",
+   "I told my new client he was 'our little wedge'.",
+   "I'm helping Ewan leave his estate to Greenpeace."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-tana",
+  "name": "Tana",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s03e03"
+  ],
+  "role": "Journalist who records Kendall's lunch interview in a cold open; named only in the caption labels.",
+  "clues": [
+   "I was told 'All that's on background' before I switched on my recorder.",
+   "My subject asked whether his fennel salad would make the piece.",
+   "I interviewed Kendall Roy over lunch about planting a flag."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-sophie-iwobi",
+  "name": "Sophie Iwobi",
+  "alt": [
+   "Iwobi",
+   "Sophie"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s03e03"
+  ],
+  "role": "Late-night comedian whose show mocks Kendall and whom he is booked to appear with.",
+  "clues": [
+   "I diagnosed a guest with Caucasian Rich Brain.",
+   "I read his sister's open letter aloud: 'and she's the fucking nice one.'",
+   "I called Kendall Roy 'Oedipussy', and he ghosted my show."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-reece",
+  "name": "Reece",
+  "alt": [
+   "Reese"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s03e03",
+   "s03e07"
+  ],
+  "role": "Fixer in Kendall's entourage who can get anything, from wristwatches to drugs.",
+  "clues": [
+   "I told a man his phone was a widget any janitor has.",
+   "Kendall sent Matsson to my 'candy store'.",
+   "I talked Greg into the $40,000 watch."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-davis",
+  "name": "Davis",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s03e03"
+  ],
+  "role": "ATN Business producer prepping Roman for an interview with 'family stuff' at the end.",
+  "clues": [
+   "I couldn't disclose the questions because of our policies.",
+   "My first suggestion was 'something special that you and your dad enjoy doing together'.",
+   "I got Roman Roy to offer up fly-fishing in Montana."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-dylan",
+  "name": "Dylan",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s03e03"
+  ],
+  "role": "Writer on the late-night comedian's show whom Kendall seeks out backstage.",
+  "clues": [
+   "A guest found me through a friend from the Lampoon.",
+   "Kendall Roy called my colleagues and me 'the geniuses at work'.",
+   "He asked my room to 'hurt me'."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-pat",
+  "name": "Pat",
+  "alt": [],
+  "kind": "mentioned",
+  "eps": [
+   "s03e03"
+  ],
+  "role": "Lampoon acquaintance of Kendall's who knows the comedy writer Dylan.",
+  "clues": [
+   "I'm the connection that got Kendall into a writers' room.",
+   "I apparently say Dylan is 'a super funny dude'.",
+   "Kendall knew me at the Lampoon."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-noah-jokes",
+  "name": "Noah",
+  "alt": [],
+  "kind": "mentioned",
+  "eps": [
+   "s03e03"
+  ],
+  "role": "Someone Kendall wants called to write him jokes for his late-night appearance.",
+  "clues": [
+   "I'm wanted for 'funny as fuck shit, but not in a stupid jokey way'.",
+   "Kendall decided to commit to a late-night appearance and sent for me.",
+   "Kendall's instruction: call me and get some jokes."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-dave-boyer",
+  "name": "Dave Boyer",
+  "alt": [
+   "Boyer",
+   "Vice President Boyer"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s03e03",
+   "s03e06"
+  ],
+  "role": "The vice president and presumed front-runner, passed over at the Future Freedom Summit.",
+  "clues": [
+   "The President's aide mentioned my ATN appearance while crediting the network with reaching Latino voters.",
+   "A rival once called me 'Martin Van Boring'.",
+   "Logan asked me to bring him a Coke late at night."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-rex-hendon",
+  "name": "Rex Hendon",
+  "alt": [
+   "Hendon",
+   "Rex"
+  ],
+  "kind": "mentioned",
+  "eps": [
+   "s03e03",
+   "s03e09"
+  ],
+  "role": "Lawyer whose number is passed to a panicking Tom, and who later handles Caroline's revision of her divorce deal with Logan.",
+  "clues": [
+   "My number was passed on 'by a friend', and the caller broke off to take Greg's call.",
+   "My firm's receptionist answers with three surnames, one of them mine.",
+   "I'm Caroline's lawyer, handling the antiquated arrangements that sink her children's coup."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-kitty",
+  "name": "Kitty",
+  "alt": [
+   "Kitty Aaronson"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s03e04"
+  ],
+  "role": "The activist investor's young daughter, whose fever is the reason for the island meeting.",
+  "clues": [
+   "I was in bed an hour before I was heard giggling.",
+   "My fever meant the visitors had to come to my father.",
+   "I'm the daughter of the investor whose vote decides the proxy fight."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-justin-albescu",
+  "name": "Justin Albescu",
+  "alt": [
+   "Albescu",
+   "Mr. Albescu",
+   "tattoo man"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s03e04"
+  ],
+  "role": "'Tattoo man', who had Kendall's initials tattooed on his forehead at Kendall's New Orleans bachelor party and asks a million dollars for photos.",
+  "clues": [
+   "After four years I had the design removed to improve my employment potential.",
+   "I met a bachelor party on Bourbon Street.",
+   "Logan says he has me 'in the tank'."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-wanda",
+  "name": "Wanda",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s03e04"
+  ],
+  "role": "Colleague in Ravenhead's story meeting who tells Shiv he only discusses editorial with Cyd or Logan.",
+  "clues": [
+   "I floated a story about a school bus.",
+   "I police who may talk editorial with the anchor.",
+   "I'm in Ravenhead's story meeting when Shiv comes in."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-laurie-gerri-date",
+  "name": "Laurie",
+  "alt": [
+   "Lawrie",
+   "Lori"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s03e04",
+   "s03e07",
+   "s03e08"
+  ],
+  "role": "Gerri's date and companion at the Tuscan wedding, an ex-DOJ man who worked the Arthur Andersen prosecution.",
+  "clues": [
+   "Roman imagined me firing up a motorized bath chair.",
+   "I was floated as the source of good news from the Justice Department.",
+   "Roman chanted my name three times at the wedding, feigning jealousy."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-bianca",
+  "name": "Bianca",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s03e05"
+  ],
+  "role": "Nanny to Kendall's children, overruled on whether the rabbit can eat a bagel.",
+  "clues": [
+   "I pointed out that the doctor does people.",
+   "I looked it up: rabbits aren't supposed to eat bagels.",
+   "I'm Kendall's nanny, and I report that the rabbit is sick."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-maya-bernard",
+  "name": "Maya Bernard",
+  "alt": [
+   "Maya"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s03e05"
+  ],
+  "role": "Waystar's proxy solicitor, who reports the shareholder vote too close to call and urges a settlement.",
+  "clues": [
+   "Some shareholders won't vote until they hear from the founder.",
+   "I 'would strongly urge' a settlement.",
+   "I'm the proxy solicitor on the morning of the vote."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-kelly-robinson-kellis",
+  "name": "Kelly Robinson-Kellis",
+  "alt": [
+   "Kelly",
+   "Robinson-Kellis"
+  ],
+  "kind": "mentioned",
+  "eps": [
+   "s03e05"
+  ],
+  "role": "Cruise victim whose name Kendall shouts after his microphone is cut at the shareholder meeting.",
+  "clues": [
+   "My surname is double-barrelled.",
+   "I'm the third victim Kendall names.",
+   "Kendall shouted my name without a microphone."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-iris-versppuci",
+  "name": "Iris Versppuci",
+  "alt": [
+   "Iris",
+   "Iris Vespucci",
+   "Vespucci"
+  ],
+  "kind": "mentioned",
+  "eps": [
+   "s03e05"
+  ],
+  "role": "Cruise victim named by Kendall in his moment of silence at the shareholder meeting, between two others (caption spelling).",
+  "clues": [
+   "The captions spell my surname oddly.",
+   "I was the last name heard whole before the mic screeched.",
+   "I'm the second victim Kendall names."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-ron-petkus",
+  "name": "Ron Petkus",
+  "alt": [
+   "Petkus",
+   "Ron"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s03e06",
+   "s04e04"
+  ],
+  "role": "Big-money Republican donor who hosts the Future Freedom Summit and gives an impromptu eulogy at Logan's wake.",
+  "clues": [
+   "Gossip says I once blew my son's archery instructor.",
+   "Roman calls me a kids' entertainer.",
+   "I told my summit guests the next president was somewhere in the room."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-rick-salgado",
+  "name": "Rick Salgado",
+  "alt": [
+   "Salgado",
+   "Rick"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s03e06"
+  ],
+  "role": "Republican presidential hopeful at the Future Freedom Summit who courts Shiv by offering to make her CEO.",
+  "clues": [
+   "Connor called me Señor Dickless, captain of the Tampa Bay Cuckaneers.",
+   "I promised a media heiress the top job, even if her father had to go to prison.",
+   "Shiv's preferred Republican at the Future Freedom Summit."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-jeryd-mencken",
+  "name": "Jeryd Mencken",
+  "alt": [
+   "Mencken",
+   "Jeryd",
+   "Congressman Mencken"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s03e06"
+  ],
+  "role": "Populist congressman who wins the Roys' backing at the Future Freedom Summit; the card wants the unusual first name first spoken there.",
+  "clues": [
+   "I listed St. Augustine, Thomas Aquinas and Travis Bickle among my influences in a hotel bathroom.",
+   "I called ATN a pudding cup at 5 p.m. in the nursing home.",
+   "Roman sold me to his father as a T-rex; I won the weekend straw poll."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-pete-panhandle",
+  "name": "Pete",
+  "alt": [
+   "Panhandle Pete"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s03e06"
+  ],
+  "role": "Connor's Oklahoman superfan, who pitches Connor to the summit's host as a candidate.",
+  "clues": [
+   "I asked a candidate and his partner how they met.",
+   "I told the summit's host about a candidate with a brand name, a war chest and populist appeal.",
+   "I'm probably the biggest Con-head in Oklahoma."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-glyn",
+  "name": "Glyn",
+  "alt": [
+   "Glynn"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s03e06"
+  ],
+  "role": "British guest at the Future Freedom Summit who breaks the news of Caroline's wedding to Roman.",
+  "clues": [
+   "I said the vice president must have the wettest lips in North America.",
+   "I was asked to forward what I had just shown.",
+   "Roman calls me 'the Brexit pervert'."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-peter-timothy-munga-munion",
+  "name": "Peter Timothy Munga Munion",
+  "alt": [
+   "Peter Munion",
+   "Munion",
+   "Peter",
+   "Peter Onion",
+   "Peter Onions"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s03e06",
+   "s03e08",
+   "s03e09",
+   "s04e04",
+   "s04e09",
+   "s04e10"
+  ],
+  "role": "Caroline's English second husband, a care-home investor angling for a peerage, married in Tuscany.",
+  "clues": [
+   "My two middle names were read out by the officiant.",
+   "I misunderstood a conversation about a free wheel and agreed to push the coffin.",
+   "Logan calls me 'the seat sniffer'; Roman calls me a crooked-toothed turnip man."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-steven-prison-consultant",
+  "name": "Steven",
+  "alt": [
+   "Stephen",
+   "Steve"
+  ],
+  "kind": "mentioned",
+  "eps": [
+   "s03e06"
+  ],
+  "role": "Tom's prison consultant, whose advice shapes his 'training' breakfast.",
+  "clues": [
+   "I told a client the place upstate might be full.",
+   "I advised a client on what the food is like inside.",
+   "I'm Tom's prison consultant."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-gregory-john-hirsch",
+  "name": "Gregory John Hirsch",
+  "alt": [
+   "Greg",
+   "Greg Hirsch",
+   "Gregory Hirsch",
+   "Gregory"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s03e07",
+   "s04e08"
+  ],
+  "role": "Logan's gangly great-nephew and Tom's sidekick; the card wants the full name, middle name included, that Tom uses when he spots a crush.",
+  "clues": [
+   "Matsson gives me a rhyming nickname on election night.",
+   "I introduced myself at a party as 'not going to prison'.",
+   "I asked out Kendall's publicist and she said yes."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-gary",
+  "name": "Gary",
+  "alt": [],
+  "kind": "mentioned",
+  "eps": [
+   "s03e07"
+  ],
+  "role": "Rava's new partner, whom Kendall deliberately calls Kevin.",
+  "clues": [
+   "The birthday boy called me a nice little poseable action figure.",
+   "I had to be fresh for 'the big meet'.",
+   "Rava's boyfriend, whom Kendall calls Kevin."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-marco",
+  "name": "Marco",
+  "alt": [],
+  "kind": "mentioned",
+  "eps": [
+   "s03e08"
+  ],
+  "role": "Logan's chef at the Tuscan villa, whose cooking Kendall declines.",
+  "clues": [
+   "The estranged son was asking all about the menu and me.",
+   "The patriarch says it seems a shame to skip my food.",
+   "I'm Logan's chef in Tuscany."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-larry-vansitart",
+  "name": "Larry Vansitart",
+  "alt": [
+   "Vansitart",
+   "Vansittart",
+   "Larry"
+  ],
+  "kind": "mentioned",
+  "eps": [
+   "s03e09"
+  ],
+  "role": "Financier whose private jet lands near the Tuscan wedding, signalling that Matsson is looking for financing.",
+  "clues": [
+   "My plane landed at La Dante.",
+   "My presence suggests an all-stock deal needs financing.",
+   "Shiv says I'm in Switzerland with Matsson."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-bridget",
+  "name": "Bridget",
+  "alt": [
+   "Bridget Random-fuck"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s04e01"
+  ],
+  "role": "Greg's date at Logan's last birthday party, removed after a guest-bedroom encounter and a social-media post.",
+  "clues": [
+   "I asked the birthday boy for a selfie and said 'Ka-ching'.",
+   "My bag was called ludicrously capacious and I was said to eat canapés like a warthog.",
+   "Greg brought me as his plus-one and lost me to Colin's phone search."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-cyrus-tellis",
+  "name": "Cyrus Tellis",
+  "alt": [
+   "Tellis",
+   "Telly",
+   "Telly Bear",
+   "Cyrus"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s04e01",
+   "s04e02",
+   "s04e06",
+   "s04e10"
+  ],
+  "role": "The siblings' banker and strategy adviser, from their bid for PGN to the fight over the GoJo sale.",
+  "clues": [
+   "I'm accused of jerking it to my yacht catalog and of going to Harvard Business School.",
+   "I'm cited as saying the buyer can't go above 192.",
+   "I'm greeted with 'jelly, belly'."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-bun-pierce",
+  "name": "Bun Pierce",
+  "alt": [
+   "Bun",
+   "Bun Mountford"
+  ],
+  "kind": "mentioned",
+  "eps": [
+   "s04e01"
+  ],
+  "role": "Member of the PGN-owning family tagged on Instagram at Logan's birthday, tipping the siblings off to Logan's deal.",
+  "clues": [
+   "Some girl's Insta gave me away.",
+   "I was spotted at the wrong family's birthday party.",
+   "My family owns PGN."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-daniel-jimenez",
+  "name": "Daniel Jimenez",
+  "alt": [
+   "Jimenez",
+   "Dan",
+   "Daniel"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s04e01",
+   "s04e05",
+   "s04e07",
+   "s04e08",
+   "s04e09"
+  ],
+  "role": "The Democratic presidential nominee whose defeat ATN calls for Mencken on election night.",
+  "clues": [
+   "I'm said to expect to be tap dancing across a Great Lake.",
+   "Shiv is accused of snaking with my transition team.",
+   "On election night my camp said I was 'confident, but terrified'."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-marlinda",
+  "name": "Marlinda",
+  "alt": [
+   "Malinda"
+  ],
+  "kind": "mentioned",
+  "eps": [
+   "s04e01"
+  ],
+  "role": "Acquaintance Tom bumped into, whose questions push him to tell Shiv about his drink with Naomi.",
+  "clues": [
+   "I got my little beak in.",
+   "Tom had to tell me it wasn't business.",
+   "Because of me, Shiv heard about Tom and Naomi."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-gillian",
+  "name": "Gillian",
+  "alt": [
+   "Jillian"
+  ],
+  "kind": "mentioned",
+  "eps": [
+   "s04e01"
+  ],
+  "role": "Guest at Logan's last birthday offered by Kerry as consolation for the absent cardinal.",
+  "clues": [
+   "My presence earns a 'whoop-de-doop'.",
+   "I'm no churchman.",
+   "Kerry points me out when Mencken hasn't come."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-jamie-pierce",
+  "name": "Jamie Pierce",
+  "alt": [
+   "Jamie"
+  ],
+  "kind": "mentioned",
+  "eps": [
+   "s04e01"
+  ],
+  "role": "Member of the PGN-owning family whose divorce Nan cites as a reason to sell for the best price.",
+  "clues": [
+   "My divorce is a line item in a takeover.",
+   "My relative Anne had a disaster in Maine.",
+   "Nan mentions me to justify selling."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-anne-pierce",
+  "name": "Anne Pierce",
+  "alt": [
+   "Anne"
+  ],
+  "kind": "mentioned",
+  "eps": [
+   "s04e01"
+  ],
+  "role": "Member of the PGN-owning family whose 'disaster in Maine' Nan cites as a reason to sell.",
+  "clues": [
+   "My trouble happened in New England.",
+   "My relative Jamie is getting divorced.",
+   "Nan names my disaster in Maine."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-kerry-castellabate",
+  "name": "Kerry Castellabate",
+  "alt": [
+   "Kerry",
+   "Castellabate"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s04e02"
+  ],
+  "role": "Logan's assistant and girlfriend, whose anchor audition tape is watched for laughs; the card wants the surname she says on the tape.",
+  "clues": [
+   "A focus group, I am told, thinks my arms aren't right.",
+   "My audition opens with a Missouri AMBER Alert and ends with a storm in the Carolinas.",
+   "I'm Logan's 'friend, assistant, and advisor' and I want to read the news."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-gretchen-yung",
+  "name": "Gretchen Yung",
+  "alt": [
+   "Gretchen",
+   "Yung"
+  ],
+  "kind": "mentioned",
+  "eps": [
+   "s04e02"
+  ],
+  "role": "Top divorce lawyer Tom retains, leaving Shiv's first choice conflicted out.",
+  "clues": [
+   "I'm first on a list of five, and none of us is available.",
+   "The husband went with me.",
+   "Shiv wanted me for her divorce."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-sara-tom-assistant",
+  "name": "Sara",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s04e02"
+  ],
+  "role": "Assistant on Tom's side who confirms all five of Shiv's divorce lawyers are tied up; Tom blames her for 'a mistake'.",
+  "clues": [
+   "I confirm all five are tied up.",
+   "I'm blamed for an overreach when the wife calls.",
+   "Tom says I 'made a mistake'."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-sergio",
+  "name": "Sergio",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s04e02"
+  ],
+  "role": "Tom's driver, ordered to halt the car when Greg reports Logan is on the ATN floor.",
+  "clues": [
+   "My passenger cancels the rest of his afternoon.",
+   "I'm told to halt twice.",
+   "I drive the head of ATN."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-sylvia",
+  "name": "Sylvia",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s04e02"
+  ],
+  "role": "Willa's mother, at the wedding rehearsal while Willa is missing.",
+  "clues": [
+   "My daughter spent 40 minutes in a bathroom.",
+   "The groom asks if I've had any luck.",
+   "I'm Willa's mom."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-martyn",
+  "name": "Martyn",
+  "alt": [
+   "Martin"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s04e03"
+  ],
+  "role": "Gerri's companion at Connor's wedding, who excuses himself just before Roman tells her she's out.",
+  "clues": [
+   "The youngest son ostentatiously declined to make jokes about me.",
+   "I excused myself the moment he came over.",
+   "I brought the general counsel to Connor's wedding on the day she was fired."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-beth",
+  "name": "Beth",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s04e03"
+  ],
+  "role": "Staffer at Connor's wedding told the cake may be displayed but not served.",
+  "clues": [
+   "My only words were 'Okay', twice.",
+   "I was told the wedding cake was inadequate.",
+   "Connor didn't want me letting anyone see the cake's internal qualities."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-julie",
+  "name": "Julie",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s04e03"
+  ],
+  "role": "Staffer at Connor's wedding whom Willa asks to take the siblings to the private area upstairs.",
+  "clues": [
+   "Roman asked if I was the one being talked about.",
+   "I was told to help three guests get upstairs.",
+   "The bride asked me to hide the groom's siblings on the second floor."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-olivia",
+  "name": "Olivia",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s04e03"
+  ],
+  "role": "Greg's date at Connor's wedding, who asks whether his great-uncle will make it.",
+  "clues": [
+   "I asked 'Everything all right?' after a phone call.",
+   "My question about whether his uncle was 'making it' landed at the worst moment.",
+   "I'm Greg's companion at Connor's wedding."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-dr-sharon-hasford",
+  "name": "Dr. Sharon Hasford",
+  "alt": [
+   "Sharon",
+   "Dr. Hasford",
+   "Hasford"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s04e04"
+  ],
+  "role": "Shiv's obstetrician, who phones with good amniocentesis results the morning after Logan's death.",
+  "clues": [
+   "I asked about spotting and bleeding.",
+   "I said I was thinking of my patient 'at this time'.",
+   "I call the patriarch's daughter with her pregnancy results."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-davina",
+  "name": "Davina",
+  "alt": [],
+  "kind": "mentioned",
+  "eps": [
+   "s04e04"
+  ],
+  "role": "Someone at Shiv's obstetrician's practice who will book her 20-week scan.",
+  "clues": [
+   "I'm mentioned once, on the phone, on the day of the wake.",
+   "I'll reach out to make an appointment.",
+   "I'm booking Shiv's 20-week scan."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-juliet",
+  "name": "Juliet",
+  "alt": [],
+  "kind": "mentioned",
+  "eps": [
+   "s04e04"
+  ],
+  "role": "Hugo's estranged daughter, who sold Waystar stock just before Logan's death was public.",
+  "clues": [
+   "My father says we hardly talk.",
+   "My father's furious voicemail accuses me of using a strap-on on him.",
+   "I'm Hugo's daughter, and my stock sale was suspiciously well timed."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-penelope",
+  "name": "Penelope",
+  "alt": [
+   "Penny"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s04e04"
+  ],
+  "role": "Mourner who offers Kendall condolences at the door of Logan's wake.",
+  "clues": [
+   "I'm thanked by a nickname.",
+   "I said 'So sorry, Kendall.'",
+   "I arrive at the wake just as an ATN anchor pays his respects."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-oskar-gudjohnsen",
+  "name": "Oskar Guðjohnsen",
+  "alt": [
+   "Oskar",
+   "Oskar Gudjohnsen",
+   "Gudjohnsen",
+   "Guðjohnsen",
+   "Gudjohnson"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s04e04",
+   "s04e05",
+   "s04e07",
+   "s04e08",
+   "s04e10"
+  ],
+  "role": "Matsson's number two at GoJo, who leads the sauna chant and talks loudly through a moment of silence.",
+  "clues": [
+   "I was said to be 'moon-beamed on edibles', and loved it when the boss threatened to fire me.",
+   "Some say I keep the list of names; some say the comms chief does.",
+   "I chanted 'Sauna! Sauna!' until the Americans went in."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-bastian",
+  "name": "Bastian",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s04e05"
+  ],
+  "role": "Member of Roman's new 'Romey A-Team', sent to fetch Shiv.",
+  "clues": [
+   "I work for a new co-CEO who is camping out early to get briefed.",
+   "My boss's brother calls us the A-Team.",
+   "I'm the one sent to get the sister."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-ebba",
+  "name": "Ebba",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s04e05",
+   "s04e07",
+   "s04e09",
+   "s04e10"
+  ],
+  "role": "GoJo's head of comms, the ex to whom Matsson sent frozen blood, who leaks the inflated India subscriber numbers.",
+  "clues": [
+   "My boss called me an estrogen air freshener.",
+   "I'm 'the only PR person in the world who hates talking to people'.",
+   "Matsson repeatedly sent me bricks of his frozen blood."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-andreas-bloc",
+  "name": "Andreas Bloc",
+  "alt": [
+   "Andreas",
+   "Bloc",
+   "Andreas Block"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s04e05",
+   "s04e07"
+  ],
+  "role": "GoJo's deputy of comms, a former Olympic ski jumper mocked by the Waystar side.",
+  "clues": [
+   "The comms chief says lobbying is more my arena.",
+   "Hugo says I blew a seven-point lead.",
+   "A Waystar man said I nearly got bronze at Sochi and shouted 'Tuck!'"
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-mark-rosenstock",
+  "name": "Mark Rosenstock",
+  "alt": [
+   "Mark",
+   "Rosenstock"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s04e05"
+  ],
+  "role": "Waystar executive who calls GoJo 'insular, weird, brutal' and is second on the leaked severance list.",
+  "clues": [
+   "I call the buyers \"Incredibly meritocratic.\"",
+   "\"And we're dead,\" I conclude on the plane.",
+   "I'm read second off the leaked severance list."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-angela-promo-shoot",
+  "name": "Angela",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s04e06"
+  ],
+  "role": "Crew member on an old promo shoot, called over in the footage to take the shine off Logan's face.",
+  "clues": [
+   "I'm only heard about in old footage.",
+   "A director asks whether I'm nearby.",
+   "My job is to take the shine off the patriarch's face."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-sarah-shiv-assistant",
+  "name": "Sarah",
+  "alt": [
+   "Sara"
+  ],
+  "kind": "mentioned",
+  "eps": [
+   "s04e06"
+  ],
+  "role": "Shiv's assistant, who books her empty rooms so she can cry.",
+  "clues": [
+   "I find somewhere quiet for my boss.",
+   "My boss is too busy to grieve without me.",
+   "I schedule the only daughter's crying."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-joy-palmer",
+  "name": "Joy Palmer",
+  "alt": [
+   "Joy",
+   "Palmer"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s04e06"
+  ],
+  "role": "Head of the film studio, fired by Roman at their first meeting after raising ATN's coverage of Mencken.",
+  "clues": [
+   "I offer sincere condolences, which are refused.",
+   "I raise the rightward lean of the news network.",
+   "The youngest co-CEO fires me in our first meeting."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-jade",
+  "name": "Jade",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s04e06"
+  ],
+  "role": "Producer of the Living+ launch, taking Kendall's orders about analysts, softballs and lighting.",
+  "clues": [
+   "I'm told to pass some lines to the youngest son.",
+   "I ask about lighting cues for the AV team.",
+   "I'm the first name the elder co-CEO calls as he plans the launch."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-lana",
+  "name": "Lana",
+  "alt": [],
+  "kind": "mentioned",
+  "eps": [
+   "s04e06"
+  ],
+  "role": "Staffer put with Hugo on the analyst double check before the Living+ launch.",
+  "clues": [
+   "I'm paired with the PR chief.",
+   "My job is checking who's confirmed.",
+   "Analysts are my beat before the launch."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-raj",
+  "name": "Raj",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s04e06"
+  ],
+  "role": "Friendly analyst Kendall wants primed with softballs, who instead asks about Matsson's tweet.",
+  "clues": [
+   "I congratulate the presenter on a great presentation.",
+   "I was supposed to lob softballs.",
+   "I ask about the buyer's tweet in the Q and A."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-denny",
+  "name": "Denny",
+  "alt": [
+   "Danny"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s04e06"
+  ],
+  "role": "Production lead asked to build a stage house overnight for the Living+ launch.",
+  "clues": [
+   "I call a plan \"an exciting vision, but\".",
+   "A colleague turns to me over whether the team can build a plywood house.",
+   "\"Don't say no\" is said to me twice."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-peter-parks-finance",
+  "name": "Peter",
+  "alt": [
+   "Pete"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s04e06"
+  ],
+  "role": "Parks finance man pushed by Kendall to inflate the Living+ projections.",
+  "clues": [
+   "I say numbers aren't just numbers, they're numbers.",
+   "I ask if I can talk to the CFO.",
+   "I'm told to go explosive on the first-wave units."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-john-cloud-cue",
+  "name": "John",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s04e06"
+  ],
+  "role": "Technician told to cue the cloud effect on the Living+ launch morning.",
+  "clues": [
+   "I'm addressed only on launch morning.",
+   "What I project is not what was wanted.",
+   "I'm told to hit the clouds."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-tomas",
+  "name": "Tomas",
+  "alt": [
+   "Tomás",
+   "Thomas"
+  ],
+  "kind": "mentioned",
+  "eps": [
+   "s04e07"
+  ],
+  "role": "Researcher commissioned to dig up dirt on Matsson.",
+  "clues": [
+   "I was asked for 'undue diligence'.",
+   "I was told objecting to my job title was 'unbecoming'.",
+   "I'm the 'deputy rat-fucker' on the Matsson job."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-len",
+  "name": "Len",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s04e07"
+  ],
+  "role": "Media figure at Shiv and Tom's election-eve party who trades insults with Tom.",
+  "clues": [
+   "Kendall's toast says I giveth and I taketh away.",
+   "I call the host a 'foul news demon'.",
+   "Tom calls me an asshole the moment I've gone."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-carly-flight",
+  "name": "Carly Flight",
+  "alt": [
+   "Carly",
+   "Flight"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s04e07"
+  ],
+  "role": "Podcaster at the election-eve party.",
+  "clues": [
+   "Guests should be careful what they say around me.",
+   "Shiv reports that I loved Matsson.",
+   "I'm the Pod Goddess."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-scott-sailer",
+  "name": "Scott Sailer",
+  "alt": [
+   "Scott",
+   "Sailer"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s04e07"
+  ],
+  "role": "Guest at the election-eve party who needles Tom about his future after the deal.",
+  "clues": [
+   "'Maybe I heard wrong.'",
+   "I asked the host where he's headed.",
+   "I heard Tom may be headed elsewhere after the sale."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-coop",
+  "name": "Coop",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s04e07"
+  ],
+  "role": "Guest at the election-eve party who 'likes to yap', joining Tom and Shiv on the Phoenix news.",
+  "clues": [
+   "I called the Phoenix attack 'scary shit'.",
+   "A Democrat leaves early partly because of me.",
+   "I 'like to yap'."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-pam-thompson",
+  "name": "Pam Thompson",
+  "alt": [
+   "Pam"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s04e07",
+   "s04e08"
+  ],
+  "role": "ATN producer running the election-night floor with Tom.",
+  "clues": [
+   "Shiv tells Tom to call me about the 'misinformation plot' chyron.",
+   "I tracked down the woman who voted 40 times.",
+   "I run ATN's floor with Tom on election night."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-darwin-perry",
+  "name": "Darwin Perry",
+  "alt": [
+   "Darwin",
+   "Dar",
+   "Decision Desk Darwin"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s04e08",
+   "s04e09"
+  ],
+  "role": "Head of ATN's decision desk, pressured into calling Wisconsin on election night.",
+  "clues": [
+   "I get wasabi in my eyes.",
+   "Tom complained that a big graphic of me diminished his own role.",
+   "I said 'We do know' about the burnt ballots."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-samson",
+  "name": "Samson",
+  "alt": [],
+  "kind": "mentioned",
+  "eps": [
+   "s04e08"
+  ],
+  "role": "Greg's own assistant, blamed for ordering bodega sushi on election night.",
+  "clues": [
+   "Tom says 'not' me.",
+   "I ordered food 'for folks'.",
+   "I'm Greg's Greg."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-dave-atn",
+  "name": "Dave",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s04e08"
+  ],
+  "role": "ATN control-room staffer who loses his touchscreen on election night.",
+  "clues": [
+   "I'm told 'Don't lose it tonight.'",
+   "I'm told we're five out from calling Wisconsin.",
+   "'Where is my touchscreen? Find me a desk.'"
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-peter-sampino",
+  "name": "Peter Sampino",
+  "alt": [
+   "Sampino"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s04e08"
+  ],
+  "role": "ATN anchor who calls the states, and finally the election, on election night.",
+  "clues": [
+   "I announce Kentucky and Indiana at 7 p.m.",
+   "I say 'there goes the blue wall'.",
+   "I declare Arizona and the presidency on ATN."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-tracy-levings",
+  "name": "Tracy Levings",
+  "alt": [
+   "Levings"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s04e08"
+  ],
+  "role": "ATN co-anchor on election night.",
+  "clues": [
+   "I call Vermont: 'no big surprises there'.",
+   "I suggest harassing the decision desk over Arizona.",
+   "I co-anchor ATN's election night beside Sampino."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-craig-hamilton",
+  "name": "Craig Hamilton",
+  "alt": [
+   "Hamilton"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s04e08"
+  ],
+  "role": "ATN's on-air analyst on election night.",
+  "clues": [
+   "I predict 'a dog fight'.",
+   "I call the tie 'A dead heat'.",
+   "I list the five swing states on ATN."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-lydia",
+  "name": "Lydia",
+  "alt": [],
+  "kind": "mentioned",
+  "eps": [
+   "s04e08"
+  ],
+  "role": "ATN graphics staffer told to get the 'Mencken wins' graphic up.",
+  "clues": [
+   "The order that gets the race called comes to me.",
+   "I work the graphics.",
+   "I'm told 'Get me Mencken wins.'"
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-lyle",
+  "name": "Lyle",
+  "alt": [],
+  "kind": "mentioned",
+  "eps": [
+   "s04e08"
+  ],
+  "role": "Canadian politician brought down by Logan's one-fax send, as Roman tells it.",
+  "clues": [
+   "I was taken out by a fax.",
+   "Roman cites me as proof Logan did whatever he wanted.",
+   "The fax that finished me had two words, the second my name."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-kenton",
+  "name": "Kenton",
+  "alt": [],
+  "kind": "mentioned",
+  "eps": [
+   "s04e09"
+  ],
+  "role": "Mencken aide who is to receive the names being 'harvested' for the new administration.",
+  "clues": [
+   "Anyone with names for the new administration was to bring them to me.",
+   "A president-elect said 'Many thanks' after naming me.",
+   "I work for Jeryd Mencken."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-klein",
+  "name": "Klein",
+  "alt": [],
+  "kind": "mentioned",
+  "eps": [
+   "s04e10"
+  ],
+  "role": "Named by Kendall as another candidate Matsson is interviewing for US CEO.",
+  "clues": [
+   "My name came up only once, after Lawrence's.",
+   "One brother told the other I was being interviewed for their sister's job.",
+   "Kendall's sources had me on Matsson's list."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-jonathan",
+  "name": "Jonathan",
+  "alt": [],
+  "kind": "seen",
+  "eps": [
+   "s04e10"
+  ],
+  "role": "Friend from Monaco co-pitching a care-home scheme at dinner at Caroline's house.",
+  "clues": [
+   "I came all the way from Monaco and had to watch my days.",
+   "I promised a scheme that skated close to the wind but that no one could 'get us' on.",
+   "Peter's friend; Caroline calls me 'an absolute wiz'."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-diane-liu",
+  "name": "Diane Liu",
+  "alt": [
+   "Diane",
+   "Liu"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s04e10"
+  ],
+  "role": "Waystar director who votes yes to the GoJo sale at the final board meeting.",
+  "clues": [
+   "Shiv counted me by my full name.",
+   "I said one word when Frank called my name.",
+   "I voted yes to the sale right after Sonya."
+  ]
+ },
+ {
+  "k": "person",
+  "id": "p-sonya-adeyemi",
+  "name": "Sonya Adeyemi",
+  "alt": [
+   "Sonya",
+   "Adeyemi"
+  ],
+  "kind": "seen",
+  "eps": [
+   "s04e10"
+  ],
+  "role": "Waystar director counted by both camps, a Kendall 'maybe' who votes yes to the GoJo sale.",
+  "clues": [
+   "Both sides counted me.",
+   "Kendall thought 'maybe' I'd be with him.",
+   "I was the first director to vote yes after Frank."
+  ]
+ }
+]

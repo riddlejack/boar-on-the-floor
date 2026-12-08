@@ -1,0 +1,941 @@
+{
+ "ep": "s01e06",
+ "title": "Which Side Are You On?",
+ "body": {"start": 24, "end": 948},
+ "facts": [
+  {
+   "id": "s01e06-f01",
+   "scene": "Cold open: backstage at the rap show",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Backstage after a rap show, Kendall's party flatters the rapper by naming his best album. Which album?",
+   "oblique": "Backstage after a set by an artist on a label the family's company ultimately owns, the rapper is told which of his albums is his best?",
+   "cryptic": "In the episode after \"I Went to Market\", a rapper is told backstage that he's 'fuckin' imperial right now' and which of his albums is his best. Which?",
+   "answers": [{"a": "American Diablo"}],
+   "grade": "exact",
+   "note": "The rapper: \"Thanks, guys. Much obliged.\" Later he is said to be \"decompressing\", mocked (unlabelled) as a voyage \"to the bottom of the fuckin' rap ocean\".",
+   "ev": "I think American Diablo is your best album."
+  },
+  {
+   "id": "s01e06-f02",
+   "scene": "Cold open: the green room",
+   "cat": "food",
+   "niche": 4,
+   "plain": "Waiting in the label's green room, which buffet food is mocked as 'warmed in this airless box' for about six hours?",
+   "oblique": "Waiting for a rapper who is 'decompressing', the visitors mock which buffet item as warmed in an airless box for six hours and served with goo?",
+   "cryptic": "In a record label's green room, a guest marvels at a buffet item warmed for about six hours in an airless box and served with 'delicious fucking goo'. What food?",
+   "answers": [{"a": "Shrimp", "alt": ["prawns", "the shrimp", "prawn"]}],
+   "grade": "exact",
+   "note": "Someone asks for the rapper to be reminded that Kendall is \"the guy that owns the company that owns the company that owns the label\". Then Kendall tells Stewy he has something delicate to say.",
+   "ev": "Shrimp. Huh? Look at this."
+  },
+  {
+   "id": "s01e06-f03",
+   "scene": "Cold open: the green room",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Kendall warns Stewy he has something delicate to say. Stewy's first guess is that he has fucked the company. What is his second?",
+   "oblique": "Told by an old friend that he has something delicate to confess, the financier first guesses that he has 'fucked the company'. What's the second guess?",
+   "cryptic": "Told by his old college friend that he has something delicate to say, a financier first guesses he has 'fucked the company', then names which church?",
+   "answers": [{"a": "Scientology"}],
+   "grade": "exact",
+   "note": "The real news is the vote of no confidence. Stewy: \"You're fucking with my money, Ken.\"",
+   "ev": "Scientology? What is it?"
+  },
+  {
+   "id": "s01e06-f04",
+   "scene": "Cold open: the green room",
+   "cat": "line",
+   "niche": 4,
+   "plain": "After telling Stewy about the vote, Kendall asks if he can count on his vote for which team?",
+   "oblique": "After telling the financier about his plan to oust his father, the eldest son asks for his vote for which team?",
+   "cryptic": "A son who insists he is 'informing you, not courting you' asks an old friend for his vote in a boardroom coup. For which team?",
+   "answers": [{"a": "Team Future"}],
+   "grade": "exact",
+   "note": "Stewy's answer is that he is \"spiritually and emotionally and ethically and morally behind whoever wins.\"",
+   "ev": "Can I count on your vote for Team Future?"
+  },
+  {
+   "id": "s01e06-f05",
+   "scene": "Logan and Karl in Washington",
+   "cat": "org",
+   "niche": 4,
+   "plain": "Logan is pissed off that he has to go down to the president like a what?",
+   "oblique": "Summoned to the White House about his local TV deal, the patriarch complains he must go to the president like what kind of worker?",
+   "cryptic": "A media mogul resents having to visit the president in person, saying it makes him feel like a delivery man from which company?",
+   "answers": [{"a": "A FedEx guy", "alt": ["FedEx guy", "FedEx", "FedEx man", "FedEx delivery man"]}],
+   "grade": "exact",
+   "note": "\"Why can't he come to us?\" Karl: \"Well, I guess he's the president.\"",
+   "ev": "come down to him like a fuckin' FedEx guy"
+  },
+  {
+   "id": "s01e06-f06",
+   "scene": "Logan and Karl in Washington",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "On the way to see him, Logan calls the president a Californian shrunken little what?",
+   "oblique": "Heading to a White House meeting, the patriarch dismisses the president as a Californian shrunken little what?",
+   "cryptic": "A mogul who says he has 'seen ten of 'em' dismisses the current president as a Californian shrunken little what?",
+   "answers": [{"a": "Raisin", "alt": ["a raisin"]}],
+   "grade": "exact",
+   "note": "\"I've seen ten of 'em. He's basically a fuckin' intern.\"",
+   "ev": "Fuckin' Californian shrunken little raisin."
+  },
+  {
+   "id": "s01e06-f07",
+   "scene": "Logan and Karl in Washington",
+   "cat": "food",
+   "niche": 5,
+   "plain": "In the Washington scene with Logan and Karl, which coffee order does someone fear will make them look like a jerk, before asking for a black coffee instead?",
+   "oblique": "Travelling with the patriarch to see the president, someone decides against which coffee order, for fear of looking like a jerk?",
+   "cryptic": "On a trip to see the president, someone in the patriarch's party decides that ordering which coffee would make him look like a jerk, and asks for black?",
+   "answers": [{"a": "Cortado with almond", "alt": ["almond cortado", "cortado", "cortado with almond milk"]}],
+   "grade": "exact",
+   "note": "Unlabelled in the captions. It follows Logan telling Karl he wishes Gerri were there \"and not you\" (\"It was a joke, Karl\"). The order ends \"please and thank you\".",
+   "ev": "if I say cortado with almond"
+  },
+  {
+   "id": "s01e06-f08",
+   "scene": "Kendall, Roman and Frank count votes",
+   "cat": "line",
+   "niche": 4,
+   "plain": "At the plotters' secret meeting, the count is run one more time before they open their what in public?",
+   "oblique": "Meeting out of sight to count heads, the plotters run the numbers once more before they open their what in public?",
+   "cryptic": "Three plotters meet somewhere they won't 'bump into anyone' and run the count once more before opening what in public?",
+   "answers": [{"a": "Kimonos", "alt": ["kimono", "our kimonos", "their kimonos"]}],
+   "grade": "exact",
+   "note": "The count starts with Logan recused, then Kendall, Roman, Frank: three in favour. The captions label one line here \"GIVENS\", which looks like a caption error.",
+   "ev": "before we open our kimonos in public"
+  },
+  {
+   "id": "s01e06-f09",
+   "scene": "Kendall, Roman and Frank count votes",
+   "cat": "name",
+   "niche": 4,
+   "plain": "Counting votes for the coup, which three board members do the plotters write off as old guard who'll go Logan?",
+   "oblique": "Counting heads for the no-confidence vote, the eldest son, the youngest son and the old lieutenant write off which three directors as old guard?",
+   "cryptic": "Three plotters counting heads for a boardroom coup write off three directors as 'old guard'. Name all three.",
+   "answers": [
+    {"a": "Paul Chambers", "alt": ["Paul", "Chambers"]},
+    {"a": "Dewi Swann", "alt": ["Dewi", "Swann", "Swan"]},
+    {"a": "Datu Kassma", "alt": ["Datu", "Kassma"]}
+   ],
+   "grade": "exact",
+   "note": "Only first names are used here; surnames come at the roll call. Asha is counted as \"Rock solid. Already floated and noted.\"",
+   "ev": "Paul, Dewi, Datu they're old guard, they'll go Logan."
+  },
+  {
+   "id": "s01e06-f10",
+   "scene": "Kendall, Roman and Frank count votes",
+   "cat": "insult",
+   "niche": 3,
+   "plain": "When it's suggested that Uncle Ewan's old resentments could be stoked, what does Roman call the person suggesting it?",
+   "oblique": "When someone proposes stoking the estranged uncle's old grudges, the youngest son mocks the schemer with which literary nickname?",
+   "cryptic": "Told that an estranged uncle's old resentments could be stoked, the youngest of three plotters gives the schemer which literary nickname?",
+   "answers": [{"a": "Lady Macbeth", "alt": ["Macbeth"]}],
+   "grade": "exact",
+   "note": "\"...gettin' your little fuckin' screwdriver in.\" The reply: \"It's not a fucking teddy bear's picnic, Roman, it's a massacre.\"",
+   "ev": "Lady Macbeth, gettin' your little fuckin' screwdriver in."
+  },
+  {
+   "id": "s01e06-f11",
+   "scene": "Kendall, Roman and Frank count votes",
+   "cat": "org",
+   "niche": 3,
+   "plain": "Why does Kendall reckon Lawrence would be crazy not to vote with him? What would Logan sell for parts?",
+   "oblique": "The eldest son reckons the tech founder will back him because the patriarch would sell the founder's company for parts. Which company?",
+   "cryptic": "Counting votes against his father, a son reckons one director would be crazy not to back him, because the father would sell that director's old company for parts. Which company?",
+   "answers": [{"a": "Vaulter"}],
+   "grade": "exact",
+   "note": "The objection: \"Except Lawrence hates you.\" The tally stands at three for Logan, five against, three unknowns.",
+   "ev": "Dad would sell Vaulter for parts."
+  },
+  {
+   "id": "s01e06-f12",
+   "scene": "Tom gets the all-clear",
+   "cat": "line",
+   "niche": 5,
+   "plain": "Tom's all-clear on the cruise documents arrives in code over the phone. What does the caller say has been sealed off?",
+   "oblique": "The groom-to-be learns by coded phone call that the cruise papers are gone. What does the caller say has been sealed off?",
+   "cryptic": "After a holiday document purge, a coded phone call reports that 'the infected have been shot' and something has been sealed off. What?",
+   "answers": [{"a": "The nuclear reactor", "alt": ["nuclear reactor", "the reactor", "reactor"]}],
+   "grade": "exact",
+   "note": "Tom: \"Goodbye forever.\" Caller: \"Hope so.\" Tom then says it's like a 900-pound gorilla \"has finally stopped fucking me.\"",
+   "ev": "The nuclear reactor is sealed off."
+  },
+  {
+   "id": "s01e06-f13",
+   "scene": "Tom gets the all-clear",
+   "cat": "insult",
+   "niche": 3,
+   "plain": "Telling Gerri that only he and Greg know about the shredding, Tom calls Greg his little what?",
+   "oblique": "Assuring the general counsel that 'the circle's tight', the groom-to-be calls the cousin his little what?",
+   "cryptic": "Asked who knows about a document purge, an executive says the circle is tight, just him and his junior, whom he calls his little what?",
+   "answers": [{"a": "R2 unit", "alt": ["R2-D2", "R2", "R2 D2", "little R2 unit", "an R2 unit"]}],
+   "grade": "exact",
+   "note": "\"Greg. Me. The circle's tight.\" The question \"is this the thing I don't want to know about?\" is unlabelled but fits Gerri.",
+   "ev": "He's my little R2 unit."
+  },
+  {
+   "id": "s01e06-f14",
+   "scene": "Tom and Shiv plan the wedding",
+   "cat": "line",
+   "niche": 3,
+   "plain": "Raising wedding menus with Shiv, Tom says he doesn't want to be what?",
+   "oblique": "Raising the reception menus with his distracted fiancée, the groom-to-be begs leave not to be what?",
+   "cryptic": "A husband-to-be raises wedding menus while promising not to be which monster-movie hybrid?",
+   "answers": [{"a": "Groomzilla", "alt": ["a groomzilla"]}],
+   "grade": "exact",
+   "note": "Shiv is watching footage and wondering \"Should I stick with her? Is that a president?\"",
+   "ev": "Now, not to be Groomzilla"
+  },
+  {
+   "id": "s01e06-f15",
+   "scene": "Tom and Shiv plan the wedding",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Which wedding venue does Tom say he really, really loves, though he's worried about the fog?",
+   "oblique": "The groom-to-be's favourite venue for the wedding has one drawback: fog. Which venue?",
+   "cryptic": "In the episode before \"Austerlitz\", a groom-to-be confesses love for a foggy Italian venue for his wedding. Which?",
+   "answers": [{"a": "Lake Como", "alt": ["Como"]}],
+   "grade": "exact",
+   "note": "Next he floats \"very old New York classy\", before Shiv reveals what she told her mother.",
+   "ev": "I really, really love Lake Como"
+  },
+  {
+   "id": "s01e06-f16",
+   "scene": "Tom and Shiv plan the wedding",
+   "cat": "place",
+   "niche": 3,
+   "plain": "To smooth things over after a shitty phone call with her mom, where did Shiv say the wedding might be held?",
+   "oblique": "To make peace with her mother after a bad phone call, the bride-to-be said the wedding might be held where?",
+   "cryptic": "A bride who 'can't get into all the details' admits she told her mother the wedding might be held in which country?",
+   "answers": [{"a": "England", "alt": ["in England", "back in England", "the UK", "Britain"]}],
+   "grade": "exact",
+   "note": "Tom: \"Is that a biggie for you?\" Shiv: \"Tom, it's just a wedding.\" Tom: \"It's our wedding!\"",
+   "ev": "we might have the wedding back in England"
+  },
+  {
+   "id": "s01e06-f17",
+   "scene": "Roman insists on taking Lawrence",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Insisting he can handle Lawrence, Roman says the two of them are like two peas in a what?",
+   "oblique": "Volunteering to win over the founder of the digital company his father bought, the youngest son says they are two peas in a what?",
+   "cryptic": "A son who sees a tech founder at 'every fucking fakers party' says the two of them are like two peas in a what?",
+   "answers": [{"a": "A metrosexual think pod", "alt": ["metrosexual think pod", "think pod"]}],
+   "grade": "exact",
+   "note": "\"Just 'cause I like a joke doesn't mean I'm a fucking clown.\" Kendall warns him it's delicate.",
+   "ev": "We're like two peas in a metrosexual think pod."
+  },
+  {
+   "id": "s01e06-f18",
+   "scene": "Roman insists on taking Lawrence",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Told that Lawrence hates Kendall, Roman insists people like him, because he looks like what?",
+   "oblique": "Insisting the tech founder likes him, the youngest son says everyone wants to fuck him because he looks like what?",
+   "cryptic": "A son insists people like him because he looks like which kind of performer, and 'everyone wants to fuck' him?",
+   "answers": [{"a": "A matador", "alt": ["matador", "a bullfighter", "bullfighter"]}],
+   "grade": "exact",
+   "note": "\"He likes me. People like me.\" Roman takes Lawrence; Kendall is to firm up the others.",
+   "ev": "I look like a matador and everyone wants to fuck me."
+  },
+  {
+   "id": "s01e06-f19",
+   "scene": "Logan and Karl in Washington",
+   "cat": "org",
+   "niche": 4,
+   "plain": "If the president waves the local TV deal through, how is Waystar's position in four more years summed up: 'we're' which company 'of the news'?",
+   "oblique": "If the president waves the TV-station deal through, the patriarch's company will in four more years be which consumer-goods giant 'of the news'?",
+   "cryptic": "A media conglomerate's men in Washington reckon that if a deal for hundreds of local TV stations goes through, in four more years they'll be which household-products giant 'of the news'?",
+   "answers": [{"a": "Procter & Gamble", "alt": ["Proctor & Gamble", "Procter and Gamble", "Proctor and Gamble", "P&G"]}],
+   "grade": "exact",
+   "note": "Captions spell it \"Proctor\". Karl relays that Gerri sees \"multiple indicators\" the president will be sympathetic; he just needs to take \"a little political heat\".",
+   "ev": "we're Proctor & Gamble of the news."
+  },
+  {
+   "id": "s01e06-f20",
+   "scene": "Shiv leaves for Washington",
+   "cat": "line",
+   "niche": 4,
+   "plain": "When Shiv says she's off to Washington to figure out about Joyce, what does Tom tell her to slide Joyce under?",
+   "oblique": "When the political daughter leaves for Washington to rethink her senator, her fiancé tells her to slide the senator under what?",
+   "cryptic": "Leaving town to wonder whether she 'picked the right horse', a political strategist is told by her fiancé to slide her candidate under what?",
+   "answers": [{"a": "The X-ray machine", "alt": ["X-ray machine", "an X-ray machine", "X-ray", "the X-ray"]}],
+   "grade": "exact",
+   "note": "Tom: \"If you need to think about your commitment to Joyce, then go, do it.\" Then he immediately invites Greg out.",
+   "ev": "Slide her under the X-ray machine, baby."
+  },
+  {
+   "id": "s01e06-f21",
+   "scene": "Tom asks Greg out",
+   "cat": "org",
+   "niche": 3,
+   "plain": "Finally paid, where does Greg suggest he and Tom could go for dinner?",
+   "oblique": "With his pay finally through, the cousin suggests which casual-dining chain for his night out with the groom-to-be?",
+   "cryptic": "A newly paid junior proposes celebrating at a casual-dining chain, and his boss replies 'Dear Lord, no.' Which chain?",
+   "answers": [{"a": "California Pizza Kitchen", "alt": ["CPK", "California Pizza"]}],
+   "grade": "exact",
+   "note": "Greg had assumed \"take you out\" meant \"take you out and beat the shit out of you\". Tom: \"you probably have quite an undereducated palate.\"",
+   "ev": "have you ever visited California Pizza Kitchen?"
+  },
+  {
+   "id": "s01e06-f22",
+   "scene": "Tom asks Greg out",
+   "cat": "food",
+   "niche": 4,
+   "plain": "Which dish does Greg say his favourite chain makes just how he likes it?",
+   "oblique": "Defending his choice of restaurant, the cousin cites which dish made 'just how I like it'?",
+   "cryptic": "A young man defends his favourite chain restaurant by naming a pasta dish made just how he likes it; his boss says that's not how you're supposed to like it. What dish?",
+   "answers": [{"a": "Cajun chicken linguini", "alt": ["Cajun chicken linguine", "chicken linguini", "Cajun linguini", "cajun chicken pasta"]}],
+   "grade": "exact",
+   "note": "Tom: \"But that's not how you're supposed to like it... I'll show you how to be rich.\"",
+   "ev": "They make a Cajun chicken linguini just how I like it."
+  },
+  {
+   "id": "s01e06-f23",
+   "scene": "Logan at the White House",
+   "cat": "line",
+   "niche": 3,
+   "plain": "Told the president is dealing with a matter of homeland security, Logan is offered what for the discussion instead?",
+   "oblique": "Kept waiting in a White House hallway, the patriarch is told the president will need to offer him what instead?",
+   "cryptic": "A mogul shown down a hallway to see the head of state is told the president will offer an 'alternative' what, and retorts that he could drop his pants. What?",
+   "answers": [{"a": "An alternative face", "alt": ["alternative face", "a face"]}],
+   "grade": "exact",
+   "note": "Logan: \"If I drop my pants, I can show you an alternative face.\" Then: \"Have I been snubbed? Find out if I've been snubbed.\"",
+   "ev": "going to need to offer an alternative face"
+  },
+  {
+   "id": "s01e06-f24",
+   "scene": "Roman pitches Lawrence",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Pitching Lawrence on kicking out the old man, what rhyming name does Roman give the new guard?",
+   "oblique": "Pitching the tech founder on a coup, the youngest son sums up the new guard with which rhyming phrase?",
+   "cryptic": "Asking a director what he'd say to a vote to 'kick out the old man', a son sums up the new guard as which rhyming double act?",
+   "answers": [{"a": "Romey and the homey", "alt": ["Romey and the Homey", "Romy and the homey"]}],
+   "grade": "exact",
+   "note": "Lawrence: \"You and Kendall are thinking of killing your dad? That's a little Greek tragedy.\" \"Yeah, Oedipus.\"",
+   "ev": "Romey and the homey."
+  },
+  {
+   "id": "s01e06-f25",
+   "scene": "Shiv meets Nate",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Nate says that Shiv going soulful doesn't suit her: it's like she's wearing a turtleneck and what?",
+   "oblique": "Her ex teases the political daughter that going soulful doesn't suit her; it's like a turtleneck and what?",
+   "cryptic": "Meeting an ex in a restaurant that 'has changed', a strategist is told that being soulful suits her as well as a turtleneck and what?",
+   "answers": [{"a": "A stick-on mustache", "alt": ["stick-on mustache", "stick-on moustache", "a stick-on moustache", "fake mustache", "a fake moustache"]}],
+   "grade": "exact",
+   "note": "Nate then congratulates her on \"Senator Miller\", though it's \"Not exactly the fuckin' Southern Strategy\".",
+   "ev": "a turtleneck and a stick-on mustache"
+  },
+  {
+   "id": "s01e06-f26",
+   "scene": "Greg and Ewan at dinner",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Telling Greg about the vote, Ewan calls it in keeping with everything he's come to loathe about this what of a family?",
+   "oblique": "The patriarch's brother tells the cousin that the coup fits everything he loathes about this what of a family?",
+   "cryptic": "A grandfather calls a son's move against his father 'a wanton act of egregious selfishness' and the family a what?",
+   "answers": [{"a": "Rat's nest", "alt": ["rats nest", "rat's nest of a family", "a rat's nest"]}],
+   "grade": "exact",
+   "note": "\"It's a wanton act of egregious selfishness.\" Greg had thought it might be \"just procedure\".",
+   "ev": "this rat's nest of a family"
+  },
+  {
+   "id": "s01e06-f27",
+   "scene": "Greg and Ewan at dinner",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Asked if he'll tell Logan, Ewan says he'll keep his snout out of the trough, and advises Greg to paddle his own what?",
+   "oblique": "The rancher's advice to the cousin, after promising to keep his snout out of the trough: paddle your own what?",
+   "cryptic": "Asked whether he'll warn his brother of a coup, an old man says he'll keep his snout out of the trough and tells his grandson to paddle his own what?",
+   "answers": [{"a": "Canoe", "alt": ["your own canoe"]}],
+   "grade": "exact",
+   "note": "Ewan has come at \"short notice\" and is buying Greg dinner because Greg's mother told him to feed him. Greg's pay has just come through: \"now I'm incredibly rich.\"",
+   "ev": "paddle your own canoe"
+  },
+  {
+   "id": "s01e06-f28",
+   "scene": "Tom and Greg at the pop-up",
+   "cat": "line",
+   "niche": 5,
+   "plain": "Which adjective does Ewan use for the waste in New York, and Tom for the prices left off the pop-up's wine list, on the same night?",
+   "oblique": "On the same evening, the rancher condemns the city's waste and the groom-to-be explains a wine list without prices using the same word. Which?",
+   "cryptic": "On one night in New York, a grandfather condemns the city's waste and a boss explains a wine list with no prices, both with the same adjective. Which?",
+   "answers": [{"a": "Obscene"}],
+   "grade": "exact",
+   "note": "Ewan: \"The waste in this city is obscene. Finish it.\" Greg, at the pop-up: \"How come the wine list doesn't have any prices?\"",
+   "ev": "Because they're obscene."
+  },
+  {
+   "id": "s01e06-f29",
+   "scene": "Tom and Greg at the pop-up",
+   "cat": "org",
+   "niche": 4,
+   "plain": "Tom tells Greg being rich is like being a superhero, except the costume is designed by whom?",
+   "oblique": "The groom-to-be's lecture on wealth: it's like being a superhero, only the costume is by which designer?",
+   "cryptic": "A boss explains that being rich is like being a superhero, except the costume is designed by whom and 'doesn't make you look like a prick'?",
+   "answers": [{"a": "Armani", "alt": ["Giorgio Armani"]}],
+   "grade": "exact",
+   "note": "\"You get to do what you want, the authorities can't really touch you.\" Earlier: their monkfish made him think he'd \"shit, puke and cum all at once\".",
+   "ev": "it's designed by Armani"
+  },
+  {
+   "id": "s01e06-f30",
+   "scene": "Roman pitches Lawrence",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Asked by Lawrence for his own vision, Roman says the future is all about tasty morsels from what?",
+   "oblique": "Pressed by the tech founder for his own vision, the youngest son says it's all about tasty morsels from what?",
+   "cryptic": "Inspired by laughing in a bookshop, a son tells a tech founder that the post-literate future is all about tasty morsels from what?",
+   "answers": [{"a": "Groovy hubs", "alt": ["groovy hub"]}],
+   "grade": "exact",
+   "note": "Lawrence: \"Fuck Kendall. You. What's your vision?\" Roman: \"I'm dumb, but I'm smart.\"",
+   "ev": "Tasty morsels from groovy hubs."
+  },
+  {
+   "id": "s01e06-f31",
+   "scene": "Tom and Greg at the pop-up",
+   "cat": "food",
+   "niche": 3,
+   "plain": "Which deep-fried songbird, eaten whole, does Tom have served to Greg?",
+   "oblique": "At one of the city's most exclusive pop-ups, which 'rare privilege', a songbird that is 'kind of illegal', does the groom-to-be serve the cousin?",
+   "cryptic": "At an exclusive pop-up, a boss feeds his junior a whole deep-fried songbird that is 'kind of illegal'. Name the dish.",
+   "answers": [{"a": "Ortolan", "alt": ["ortolans", "an ortolan"]}],
+   "grade": "exact",
+   "note": "Greg: \"it's a rather unique flavor.\" Tom: \"it's the gamy, brainy hit, my friend.\"",
+   "ev": "Ortolan. - What's ortolan?"
+  },
+  {
+   "id": "s01e06-f32",
+   "scene": "Tom and Greg at the pop-up",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Tom explains the cloth that goes over the head while eating the songbird: some say it's to mask the shame. What do others say?",
+   "oblique": "Explaining the head covering for the illegal songbird, the groom-to-be says some think it masks the shame. What do others think?",
+   "cryptic": "A diner explains why you cover your head to eat a deep-fried songbird: 'some say it's to mask the shame'. What do others say?",
+   "answers": [{"a": "To heighten the pleasure", "alt": ["heighten the pleasure", "the pleasure", "pleasure"]}],
+   "grade": "exact",
+   "note": "\"The exact purpose is debated.\" Greg: \"if I eat any more songbirds, I'm gonna hurl.\"",
+   "ev": "others, to heighten the pleasure"
+  },
+  {
+   "id": "s01e06-f33",
+   "scene": "Tom and Greg at the pop-up",
+   "cat": "place",
+   "niche": 3,
+   "plain": "Telling Greg they have a bond, Tom says he was once a young guy from where, alone in the big city?",
+   "oblique": "Bonding with the cousin over dinner, the groom-to-be says he was once an outsider, a young guy from which city?",
+   "cryptic": "A boss trying to bond with his junior says he too was an outsider once, a young guy from which Midwestern city, alone in the big city?",
+   "answers": [{"a": "St. Paul", "alt": ["Saint Paul", "St Paul", "St. Paul, Minnesota"]}],
+   "grade": "exact",
+   "note": "Greg: \"You trying to seduce me, Tom?\" Tom: \"Yes, I am!\"",
+   "ev": "Young guy from St. Paul"
+  },
+  {
+   "id": "s01e06-f34",
+   "scene": "Tom and Greg at the pop-up",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Tom tells Greg that underneath the protective shell, we're all just little nudie what?",
+   "oblique": "The groom-to-be tells the cousin that beneath our protective shells we are all just little nudie what?",
+   "cryptic": "A former outsider tells his junior that beneath our protective shells we're all just little nudie what?",
+   "answers": [{"a": "Turtles", "alt": ["turtle", "nudie turtles"]}],
+   "grade": "exact",
+   "note": "Then Greg levels with him: his grandpa has already bought him dinner, and has come to vote.",
+   "ev": "we're all just little nudie turtles"
+  },
+  {
+   "id": "s01e06-f35",
+   "scene": "Shiv and Nate",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Nate describes Tom as a corn-fed basic from where?",
+   "oblique": "Shiv's ex, now working for Gil Eavis, describes her fiancé as a corn-fed basic from where?",
+   "cryptic": "A political operative describes his ex's fiancé as a 'corn-fed basic' with a square head, from where?",
+   "answers": [{"a": "Hockey town", "alt": ["hockeytown"]}],
+   "grade": "exact",
+   "note": "\"Great guy with the square head. And you're workin' for the nice black lady.\" Later Nate calls Tom \"Mr. Potato Head\".",
+   "ev": "this corn-fed basic from hockey town"
+  },
+  {
+   "id": "s01e06-f36",
+   "scene": "Tom and Greg after the pop-up",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Thrilled after tipping off Kendall about Ewan, Tom says the troops are taking whose palace?",
+   "oblique": "After passing on the cousin's tip about the uncle's vote, the groom-to-be says the troops are taking which dictator's palace?",
+   "cryptic": "Exulting that a boardroom coup is really happening, a man compares it to troops taking which dictator's palace, then to the storming of the Bastille?",
+   "answers": [{"a": "Saddam's", "alt": ["Saddam", "Saddam Hussein", "Saddam's palace", "Saddam Hussein's"]}],
+   "grade": "exact",
+   "note": "\"It's the storming of the Bastille. Let us eat cake.\" He might become \"the third most important guy in the company\". His source: \"I can't reveal my sources. But it's Greg.\"",
+   "ev": "The troops are taking Saddam's palace, man."
+  },
+  {
+   "id": "s01e06-f37",
+   "scene": "Kendall's dinner with Logan",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Told his father is on a call in the den, whom does Kendall thank on arriving for dinner?",
+   "oblique": "Arriving for a dinner alone with the patriarch, the eldest son thanks which member of staff?",
+   "cryptic": "Invited to dine alone with his father on the eve of a coup, a son is told to wait while his father takes a call in the den. Whom does he thank?",
+   "answers": [{"a": "Richard"}],
+   "grade": "exact",
+   "note": "Marcia had invited him because she \"has something I cannot miss\" and left steamed fish. Over the meal: \"You shouldn't eat this shit.\" \"You're not the boss of me.\" (speakers unlabelled).",
+   "ev": "Thanks, Richard. Hey, Dad."
+  },
+  {
+   "id": "s01e06-f38",
+   "scene": "Tom and Greg at the club",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Drinking vodka with gold leaf at the club, Tom promises Greg a how-many-karat piss later?",
+   "oblique": "In bottle service, the groom-to-be tells the cousin to drink the gold, promising a piss of how many karats later?",
+   "cryptic": "In a nightclub's bottle-service area, a boss tells his junior to 'drink the gold' and promises them both a piss of how many karats?",
+   "answers": [{"a": "24", "alt": ["24-karat", "twenty-four", "24 karat", "twenty four"]}],
+   "grade": "exact",
+   "note": "\"This is 2,000 bucks a pop.\" \"Why?\" \"No reason! We're being totally ripped off!\"",
+   "ev": "you and I can have a 24-karat piss"
+  },
+  {
+   "id": "s01e06-f39",
+   "scene": "Kendall calls Sarita",
+   "cat": "name",
+   "niche": 4,
+   "plain": "Late at night, whom does Kendall phone to 'check in' on Ilona and make sure she can't make the board meeting?",
+   "oblique": "On the eve of the vote, the eldest son phones a sick director's daughter late at night. What is her name?",
+   "cryptic": "The night before a boardroom coup, a son phones a sick director's daughter, ostensibly to check on her mother. Name the daughter.",
+   "answers": [{"a": "Sarita Shenoy", "alt": ["Sarita", "Shenoy"]}],
+   "grade": "exact",
+   "note": "Frank wonders whether this could \"stir things\". She says \"I have to go, Kendall\" and hangs up; next morning Ilona calls instead: \"my daughter told me you don't want me voting\".",
+   "ev": "Sarita, hey. Sorry to call so late."
+  },
+  {
+   "id": "s01e06-f40",
+   "scene": "Shiv and Nate",
+   "cat": "deed",
+   "niche": 4,
+   "plain": "Nate announces he is getting married too. What is his fiancée, according to him?",
+   "oblique": "Shiv's ex announces his own engagement. Is his fiancée a car model or a failed actress? Neither: what is she?",
+   "cryptic": "A political operative's fiancée is guessed by his ex to be a car model or a failed actress. What is she actually?",
+   "answers": [{"a": "A French doctor", "alt": ["French doctor", "doctor", "a doctor"]}],
+   "grade": "exact",
+   "note": "Nate later concedes she's \"status- and money-obsessed. Like you.\" One is marrying in March, one in May, and only one \"in lilac season\".",
+   "ev": "She's actually a French doctor."
+  },
+  {
+   "id": "s01e06-f41",
+   "scene": "Shiv and Nate, next morning",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "As they part in the morning, what does Nate call Shiv, telling her she should do whatever she wants?",
+   "oblique": "Parting from the political daughter after a night when they 'behaved', her ex calls her what?",
+   "cryptic": "Parting from his ex the morning after they 'behaved ourselves', a political operative calls her by which Nietzschean phrase?",
+   "answers": [{"a": "A blonde beast", "alt": ["blonde beast", "blond beast", "a blond beast"]}],
+   "grade": "exact",
+   "note": "\"They're gonna write songs about how good we were.\" Nate's ask: \"Come meet Gil.\"",
+   "ev": "You're a blonde beast."
+  },
+  {
+   "id": "s01e06-f42",
+   "scene": "Kendall and Ilona",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Told by Ilona that she'll be dialling in, where does Kendall set off to see her in person?",
+   "oblique": "When the ailing director says she'll dial in to vote, where does the eldest son race off to see her?",
+   "cryptic": "On the morning of a board vote, a son decides to drive out to see a sick director in person. Where?",
+   "answers": [{"a": "Long Island"}],
+   "grade": "exact",
+   "note": "Kendall to Ilona: \"did you get my gift?\" \"Yes.\" Then: \"Kendall, I will be dialing in.\"",
+   "ev": "go all the way out to her? To Long Island?"
+  },
+  {
+   "id": "s01e06-f43",
+   "scene": "The grounded helicopter",
+   "cat": "object",
+   "niche": 3,
+   "plain": "Refusing Kendall's offers, the pilot warns that if they take off now they could be shot down by what?",
+   "oblique": "With the skies closed over a terror threat, the pilot warns the eldest son they could be shot down by what?",
+   "cryptic": "Grounded by a temporary flight restriction, a pilot turns down a lifetime of compensation because his passenger could be shot down by what?",
+   "answers": [{"a": "An F-16", "alt": ["F-16", "F16", "F 16"]}],
+   "grade": "exact",
+   "note": "Kendall: \"Whatever you lose financially, I'll make up in perpetuity.\" The pilot: \"FAA will pull my license.\"",
+   "ev": "we can be shot down by an F-16"
+  },
+  {
+   "id": "s01e06-f44",
+   "scene": "The board meeting",
+   "cat": "line",
+   "niche": 3,
+   "plain": "Which agenda item does Logan complain sounds 'fucking vague' and is too high on the hit parade?",
+   "oblique": "At the board meeting, the chairman demands to know what a suspiciously vague agenda item is doing so high up. What is it called?",
+   "cryptic": "A chairman spots agenda item 3.1 and complains it sounds vague. What is it called?",
+   "answers": [{"a": "Performance issues", "alt": ["performance issue"]}],
+   "grade": "exact",
+   "note": "It is item 3.1. Frank tries to bump it; Kendall phones in from traffic: \"We are at your item.\"",
+   "ev": "What's \"Performance issues?\" Sounds fucking vague."
+  },
+  {
+   "id": "s01e06-f45",
+   "scene": "The board meeting",
+   "cat": "line",
+   "niche": 3,
+   "plain": "In his speech by phone, Kendall says Logan is gambling the company's last dollars at the track on a horse ready for what?",
+   "oblique": "Making his case on speakerphone, the eldest son says the patriarch is betting the last dollars on a horse that's ready for what?",
+   "cryptic": "Phoning in his case for a no-confidence vote, a son says his father is gambling the last dollars at the track on a horse ready for what?",
+   "answers": [{"a": "The glue factory", "alt": ["glue factory", "glue"]}],
+   "grade": "exact",
+   "note": "Also: \"Our entire ice cap will melt.\" Logan: \"Fuckin' amateur hour at the fuckin' circus.\"",
+   "ev": "a horse that's ready for the glue factory"
+  },
+  {
+   "id": "s01e06-f46",
+   "scene": "The vote",
+   "cat": "insult",
+   "niche": 3,
+   "plain": "Frank raises his hand for the motion 'more in sorrow than in anger'. What does Logan call him?",
+   "oblique": "The patriarch's longest-serving lieutenant votes against him 'more in sorrow than in anger'. What does the patriarch call him?",
+   "cryptic": "A veteran lieutenant votes against his chairman 'more in sorrow than in anger', and is called by which name of a famous betrayer?",
+   "answers": [{"a": "Judas"}],
+   "grade": "exact",
+   "note": "\"Oh, no shit, Judas.\" Then, of the next vote, Asha's: \"And I see you, Logan.\"",
+   "ev": "Oh, no shit, Judas."
+  },
+  {
+   "id": "s01e06-f47",
+   "scene": "The vote",
+   "cat": "line",
+   "niche": 3,
+   "plain": "Explaining his abstention, Lawrence tells Kendall he doesn't have a what in this fight?",
+   "oblique": "The founder Roman swore was 'in' abstains, saying he doesn't have a what in this fight?",
+   "cryptic": "A tech founder who was supposedly 'in' abstains, telling the man who called the vote he doesn't have a what in this fight?",
+   "answers": [{"a": "A dog", "alt": ["dog"]}],
+   "grade": "exact",
+   "note": "The count then stands at four to remain, four for stepping down, two abstentions. Roman had told Kendall Lawrence was \"in\".",
+   "ev": "I don't have a dog in this fight, Kendall."
+  },
+  {
+   "id": "s01e06-f48",
+   "scene": "The vote",
+   "cat": "name",
+   "niche": 3,
+   "plain": "As Roman wavers over his vote, Logan says he'd better be smelling his armpit, addressing him by which name?",
+   "oblique": "As the youngest son hesitates to raise his hand, the patriarch warns him he'd better be smelling his armpit, using which full name?",
+   "cryptic": "As the youngest son hesitates over raising his hand, his father warns he'd better be smelling his armpit, using the son's full given name. What is it?",
+   "answers": [{"a": "Romulus"}],
+   "grade": "exact",
+   "note": "Kendall's line drops out mid-plea (\"Put your hand up, bro\"). Logan claims Roman for himself, calls deadlock, and uses his chairman's casting vote.",
+   "ev": "smelling your fuckin' armpit, Romulus"
+  },
+  {
+   "id": "s01e06-f49",
+   "scene": "The firings",
+   "cat": "object",
+   "niche": 4,
+   "plain": "How does Logan say Ilona should be told she's no longer required?",
+   "oblique": "Purging the board, how does the patriarch say the ailing director who dialled in should be told she's no longer required?",
+   "cryptic": "Purging his board, a chairman orders that a director with cancer be told she is no longer required by which old-fashioned means?",
+   "answers": [{"a": "A telegram", "alt": ["telegram", "by telegram"]}],
+   "grade": "exact",
+   "note": "\"...and my best to her cancer.\" Frank is fired \"without exit package\"; Asha simply gets \"goodbye\".",
+   "ev": "send a telegram to Ilona telling her she's no longer required"
+  },
+  {
+   "id": "s01e06-f50",
+   "scene": "Shiv comes home",
+   "cat": "line",
+   "niche": 5,
+   "plain": "Hungover and 'working from home', Tom tells Shiv that too much of what hurt his tummy?",
+   "oblique": "The morning after his night out with the cousin, the groom-to-be says too much of what, in his baby talk, hurt his tummy?",
+   "cryptic": "A hungover fiancé who thinks 'somebody poisoned' him blames too much of what, in his own baby talk?",
+   "answers": [{"a": "Abolgoll", "alt": ["abolgol", "abolgal"]}],
+   "grade": "exact",
+   "note": "Shiv spent 30 minutes in a cab not moving and has only been away \"like, 14 hours\". Then the call comes, and she learns Tom knew.",
+   "ev": "too much \"abolgoll\" hurt my tummy"
+  }
+ ],
+ "lists": [
+  {
+   "id": "s01e06-l01",
+   "title": "The rest of the roll call",
+   "prompt": "At the board meeting's first-ever roll call, five directors are called who are neither Roys nor Frank, Stewy or Lawrence. Name them.",
+   "oblique": "Name the five directors called at the roll call who are not family, not the patriarch's lieutenant, not the financier and not the tech founder.",
+   "items": [
+    {"a": "Ilona Shinoy", "alt": ["Ilona", "Shinoy", "Shinoya"], "clue": "absent, but dials in"},
+    {"a": "Datu Kassma", "alt": ["Datu", "Kassma"], "clue": "wants to wait until all parties are here"},
+    {"a": "Dewi Swann", "alt": ["Dewi", "Swann", "Swan"], "clue": "answers 'Here'"},
+    {"a": "Paul Chambers", "alt": ["Paul", "Chambers"], "clue": "'Happy to be here'"},
+    {"a": "Asha Kahn", "alt": ["Asha", "Kahn"], "clue": "'I see you'"}
+   ],
+   "ordered": false,
+   "note": "The meeting at twelve noon, while Kendall is stuck in traffic. Logan: \"We've never done roll call.\"",
+   "ev": "Datu Kassma. - Present. - Dewi Swann. - Here. - Paul Chambers."
+  },
+  {
+   "id": "s01e06-l02",
+   "title": "Off the board",
+   "prompt": "After claiming his casting vote, Logan names four people off the board, fired with immediate effect. Name them.",
+   "oblique": "After the failed coup, the patriarch fires four directors with immediate effect. Name them.",
+   "items": [
+    {"a": "Kendall", "alt": ["Kendall Roy"], "clue": "proposed the motion"},
+    {"a": "Frank", "alt": ["Frank Vernon"], "clue": "'more in sorrow than in anger'"},
+    {"a": "Asha", "alt": ["Asha Kahn"], "clue": "'I see you'"},
+    {"a": "Ilona", "alt": ["Ilona Shinoy"], "clue": "voted by phone after consulting her family"}
+   ],
+   "ordered": false,
+   "note": "The end of the board meeting: these were the four votes for the motion.",
+   "ev": "And Kendall, Frank, Asha, Ilona, off the board"
+  },
+  {
+   "id": "s01e06-l03",
+   "title": "Stewy's support",
+   "prompt": "Asked for his vote for Team Future, Stewy says he's four things behind whoever wins. Name the four adverbs.",
+   "oblique": "Asked to back the eldest son's coup, the financier says he is behind whoever wins in four ways. Name them.",
+   "items": [
+    {"a": "Spiritually", "alt": [], "clue": "the first"},
+    {"a": "Emotionally", "alt": [], "clue": "feelings"},
+    {"a": "Ethically", "alt": [], "clue": "principles"},
+    {"a": "Morally", "alt": [], "clue": "the last"}
+   ],
+   "ordered": false,
+   "note": "The cold open, in the label's green room; at the meeting he abstains as \"a family matter\".",
+   "ev": "spiritually and emotionally and ethically and morally behind whoever wins"
+  }
+ ],
+ "people": [
+  {
+   "name": "Ilona Shinoy",
+   "alt": ["Ilona", "Shinoya", "Ms. Shinoya"],
+   "kind": "seen",
+   "role": "Ailing Waystar director whom Kendall tries to keep out of the vote; she dials in and votes for the motion, and is fired.",
+   "clues": [
+    "I asked whether it was true that someone didn't want me voting, then said I'd be dialling in.",
+    "After consulting with my family I voted in favour, and was sent best wishes for my cancer.",
+    "The sick board member Kendall drives towards Long Island to see."
+   ],
+   "ev": "Ilona Shinoy, absent."
+  },
+  {
+   "name": "Sarita Shenoy",
+   "alt": ["Sarita"],
+   "kind": "seen",
+   "role": "Ilona's daughter, whom Kendall phones late at night to check her mother won't make the board meeting.",
+   "clues": [
+    "A late call made me say 'I have to go' and hang up.",
+    "I told my mother that someone didn't want her voting.",
+    "Kendall phoned me to 'check in on your mom' the night before the vote."
+   ],
+   "ev": "Sarita, hey. Sorry to call so late."
+  },
+  {
+   "name": "Asha Kahn",
+   "alt": ["Asha", "Kahn"],
+   "kind": "seen",
+   "role": "Board member counted 'rock solid' for Kendall; votes for the motion and is fired.",
+   "clues": [
+    "The plotters called me 'rock solid, already floated and noted'.",
+    "I raised my hand and told the chairman, 'And I see you.'",
+    "One of the four directors fired with immediate effect after the no-confidence vote."
+   ],
+   "ev": "Asha Kahn. - Here."
+  },
+  {
+   "name": "Datu Kassma",
+   "alt": ["Datu", "Kassma"],
+   "kind": "seen",
+   "role": "Old-guard board member who first suggests waiting until all parties are present, then sticks with Logan.",
+   "clues": [
+    "I wanted to take time to consider this properly when all parties were here.",
+    "Told 'we're voting now', I stuck with the chairman.",
+    "Written off as 'old guard' alongside Paul and Dewi."
+   ],
+   "ev": "Datu Kassma. - Present."
+  },
+  {
+   "name": "Dewi Swann",
+   "alt": ["Dewi", "Swann"],
+   "kind": "seen",
+   "role": "Old-guard Waystar board member expected to vote with Logan.",
+   "clues": [
+    "My roll-call answer was a single word.",
+    "Kendall's camp expected me to back the chairman.",
+    "Named in the 'old guard' trio between Paul and Datu."
+   ],
+   "ev": "Dewi Swann. - Here."
+  },
+  {
+   "name": "Paul Chambers",
+   "alt": ["Paul", "Chambers"],
+   "kind": "seen",
+   "role": "Old-guard Waystar board member expected to vote with Logan.",
+   "clues": [
+    "At the roll call I said I was happy to be there.",
+    "The plotters reckoned I'd 'go Logan'.",
+    "First-named of the 'old guard' trio, alongside Dewi and Datu."
+   ],
+   "ev": "Paul Chambers. - Happy to be here."
+  },
+  {
+   "name": "Richard",
+   "alt": [],
+   "kind": "seen",
+   "role": "Member of Logan's household staff who tells Kendall his father is on a call in the den.",
+   "clues": [
+    "I asked a guest to wait a moment while his father finished a call.",
+    "I work in the apartment where a father and son ate alone the night before a vote.",
+    "Kendall thanks me as he arrives for dinner with Logan."
+   ],
+   "ev": "Thanks, Richard."
+  },
+  {
+   "name": "Noah",
+   "alt": [],
+   "kind": "seen",
+   "role": "Official at the board meeting whom Frank cites on procedure for the roll call; Kendall appeals to him and Gerri to halt proceedings.",
+   "clues": [
+    "I sat in on a board meeting that held a roll call for the first time anyone could remember.",
+    "Kendall asked me and the general counsel whether proceedings could be halted.",
+    "Frank appeals to me by name to justify the roll call."
+   ],
+   "ev": "Right, Noah?"
+  },
+  {
+   "name": "Joyce Miller",
+   "alt": ["Joyce", "Senator Miller", "Miller"],
+   "kind": "mentioned",
+   "role": "Shiv's newly elected senator, whom Shiv is reconsidering and Nate calls 'the nice black lady'.",
+   "clues": [
+    "My win was described as 'not exactly the Southern Strategy'.",
+    "My strategist went to Washington wondering whether she'd picked the right horse.",
+    "Shiv has been grooming me for three years."
+   ],
+   "ev": "congratulations on Senator Miller"
+  },
+  {
+   "name": "Roman Roy",
+   "alt": ["Romulus", "Romulus Roy", "Rome", "Romey"],
+   "kind": "seen",
+   "role": "Logan's youngest son; this episode gives his full given name, Romulus, and the nicknames Rome and Romey.",
+   "clues": [
+    "I sold a tech founder on 'tasty morsels from groovy hubs'.",
+    "I said I look like a matador, then wavered with my hand half up.",
+    "My father reminded me of my full Latin name while I was smelling my armpit."
+   ],
+   "ev": "smelling your fuckin' armpit, Romulus"
+  },
+  {
+   "name": "Gerri Kellman",
+   "alt": ["Gerri Killman", "Kellman", "Killman"],
+   "kind": "seen",
+   "role": "Waystar's general counsel, welcomed by name at the board meeting; declines to speak for senior management.",
+   "clues": [
+    "I said I was an independent observer, non-voting, and it might not be appropriate to speak.",
+    "Kendall asked me and a man called Noah whether proceedings could be halted.",
+    "Frank welcomed me to the meeting as 'our esteemed general counsel'."
+   ],
+   "ev": "our esteemed general counsel Gerri Killman"
+  },
+  {
+   "name": "Lawrence Yee",
+   "alt": ["Yee"],
+   "kind": "seen",
+   "role": "Vaulter founder and board member courted by Roman; abstains.",
+   "clues": [
+    "I asked a would-be usurper what his own vision was, and he talked about a bookshop.",
+    "I said I didn't have a dog in this fight.",
+    "Roman told his brother I was 'in'."
+   ],
+   "ev": "Lawrence Yee. - Here."
+  },
+  {
+   "name": "Stewy Hosseini",
+   "alt": ["Hosseini"],
+   "kind": "seen",
+   "role": "Investor and board member who promises Kendall nothing but support for 'whoever wins', then abstains as 'a family matter'.",
+   "clues": [
+    "I guessed Scientology before I heard the real secret.",
+    "I answered the roll call with 'I am here'.",
+    "Kendall's old friend, who abstains as a major shareholder."
+   ],
+   "ev": "Stewy Hosseini. - I am here."
+  },
+  {
+   "name": "Frank Vernon",
+   "alt": ["Vernon"],
+   "kind": "seen",
+   "role": "Logan's veteran lieutenant, who chairs the roll call, votes for the motion and is fired without exit package.",
+   "clues": [
+    "I said it's hard enough to get five people together for dinner.",
+    "I raised my hand 'more in sorrow than in anger'.",
+    "Called Judas and fired without an exit package."
+   ],
+   "ev": "Frank Vernon, present."
+  }
+ ],
+ "beats": [
+  {"t": "Backstage at a rap show, Kendall tells Stewy he is calling a vote of no confidence in his father.", "w": 2},
+  {"t": "Logan flies to Washington to sell the president on his local TV deal.", "w": 2},
+  {"t": "Kendall, Roman and Frank count the board, and Roman insists on handling Lawrence.", "w": 2},
+  {"t": "Tom gets a coded all-clear that the cruise documents are gone.", "w": 1},
+  {"t": "Logan is kept waiting at the White House and offered someone else to talk to instead.", "w": 2},
+  {"t": "In Washington, Shiv's ex Nate tries to lure her away from Joyce to Gil Eavis's campaign.", "w": 2},
+  {"t": "Ewan tells Greg about the coming vote, and Greg lets it slip to Tom over a songbird dinner.", "w": 2},
+  {"t": "Tom tips Kendall off that Ewan is in town, naming Greg as his source.", "w": 1},
+  {"t": "Kendall dines alone with Logan, who hints that everyone has a game going on.", "w": 1},
+  {"t": "A terror alert grounds Kendall's helicopter and he joins the board meeting by phone from traffic.", "w": 3},
+  {"t": "Roman wavers, the vote deadlocks, and Logan claims a casting vote and fires Kendall, Frank, Asha and Ilona.", "w": 3},
+  {"t": "Shiv learns of the failed coup after the fact and finds that Tom knew before she did.", "w": 2}
+ ],
+ "quotes": [
+  {"q": "I'm informing you, not courting you.", "by": "Kendall", "to": "Stewy", "ctx": "Telling him about the vote of no confidence."},
+  {"q": "Just 'cause I like a joke doesn't mean I'm a fucking clown.", "by": "Roman", "to": "Kendall", "ctx": "Insisting he can handle Lawrence."},
+  {"q": "I have been here before, and I do know how hallways work.", "by": "Logan", "to": "a White House aide", "ctx": "Being shown along a hallway to wait."},
+  {"q": "Look, here's the thing about being rich, OK? It's fucking great.", "by": "Tom", "to": "Greg", "ctx": "At the pop-up with no prices on the wine list."},
+  {"q": "Um, look, man, I'm dumb, but I'm smart.", "by": "Roman", "to": "Lawrence", "ctx": "Pitching himself over dinner."},
+  {"q": "Shiv, you work with what you got, and what you got is bleachh.", "by": "Nate", "to": "Shiv", "ctx": "On Joyce, over dinner in Washington."},
+  {"q": "Fuckin' amateur hour at the fuckin' circus.", "by": "Logan", "to": "the board", "ctx": "Told he must recuse himself from the vote."},
+  {"q": "Let the minutes reflect that Logan Roy shoved his boot up Frank's ass.", "by": "Logan", "to": "the board", "ctx": "After Frank minutes that Logan was asked to recuse himself."},
+  {"q": "More in sorrow than in anger.", "by": "Frank", "to": "the board", "ctx": "Raising his hand for the motion."},
+  {"q": "I've just taken down a terrorist myself.", "by": "Logan", "to": "the President", "ctx": "On the phone after the vote; he adds 'My son.'"}
+ ],
+ "oddities": [
+  {"t": "Tom's all-clear on shredded evidence comes in zombie-film code: the reactor is sealed and the infected have been shot.", "ev": "The infected have been shot."},
+  {"t": "A New York pop-up's wine list has no prices, because the prices are obscene.", "ev": "doesn't have any prices? Because they're obscene."},
+  {"t": "Tom feeds Greg an illegal songbird whole and explains the head covering may be to mask the shame.", "ev": "Some say it's to mask the shame"},
+  {"t": "Tom pays 2,000 dollars a bottle for vodka with gold leaf and promises Greg a gold piss afterwards.", "ev": "you and I can have a 24-karat piss"},
+  {"t": "Asked outright, Tom confirms he is trying to seduce Greg over dinner.", "ev": "You trying to seduce me, Tom? Yes, I am!"},
+  {"t": "Kendall offers his helicopter pilot lifelong compensation to take off into closed airspace.", "ev": "Whatever you lose financially, I'll make up in perpetuity."},
+  {"t": "Tom explains his black eye as the result of things getting freaky in bed with Shiv.", "ev": "A little freaky-deaky."},
+  {"t": "Nate proposes, as a modern compromise with his engaged ex, that they masturbate in separate rooms.", "ev": "we could masturbate in separate rooms"},
+  {"t": "A Waystar board meeting holds its first-ever roll call, purely to stall for time.", "ev": "We've never done roll call."},
+  {"t": "Logan's brother is not let into the building without a passport.", "ev": "They wouldn't let me in downstairs without a passport."},
+  {"t": "Logan orders that a director with cancer be fired by telegram.", "ev": "send a telegram to Ilona"},
+  {"t": "A hungover Tom blames too much 'abolgoll' for his tummy.", "ev": "too much \"abolgoll\" hurt my tummy"}
+ ],
+ "poorly": [
+  {
+   "text": "Young man eats a songbird whole at an exclusive pop-up, then mentions he has already had dinner with his grandfather.",
+   "why": "Young man = Greg; songbird = the ortolan Tom orders ('You eat it whole'); exclusive pop-up = 'one of the most exclusive popups in the city'; already had dinner with his grandfather = 'My grandpa already bought me dinner tonight', which reveals that Ewan has come to vote, and Tom passes it to Kendall.",
+   "target": "episode"
+  },
+  {
+   "text": "Charter pilot declines passenger's offer of lifetime compensation, citing the risk of being shot down by the air force.",
+   "why": "Charter pilot = Kendall's helicopter pilot during the temporary flight restriction; lifetime compensation = 'Whatever you lose financially, I'll make up in perpetuity'; shot down = 'we can be shot down by an F-16'. Kendall ends up phoning in to the vote from traffic.",
+   "target": "episode"
+  },
+  {
+   "text": "Man takes a junior colleague to dinner, confirms he is trying to seduce him, then promises they will both urinate gold.",
+   "why": "Man = Tom; junior colleague = Greg; 'You trying to seduce me, Tom? Yes, I am!' at the pop-up; urinate gold = in the club's bottle service, 'Drink the gold, my friend. And then later you and I can have a 24-karat piss.'",
+   "target": "episode"
+  },
+  {
+   "text": "A man the head of state declined to meet takes his apology call the next day and reports personally taking down a terrorist.",
+   "why": "Man = Logan, snubbed at the White House (offered an 'alternative face' while the president deals with homeland security); next day the White House calls, 'very apologetic'; the terrorist he has taken down = 'My son', Kendall, after the failed no-confidence vote.",
+   "target": "episode"
+  }
+ ]
+}

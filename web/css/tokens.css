@@ -1,0 +1,204 @@
+/* ============================================================
+   Boar on the Floor: design tokens. Copied from Study Hub's design system (web/css/tokens.css, round 2 palette) so the
+   two apps read as one family: Schibsted Grotesk, paper ground, no boxes (sections split by space and 1 px rules),
+   quiet filled controls, segmented switches, one accent.
+
+   Green is the accent and "right"; red is for misses. Nothing else is new.
+     --seq-*      one sequential green ramp: how much (mastery, activity, share right)
+     --cat-*      Study Hub's categorical set. Four of them carry the seasons, everywhere a season appears:
+                    season 1 --cat-7 teal, season 2 --cat-3 plum, season 3 --cat-6 ochre, season 4 --cat-5 mauve.
+                  Greens are left out so a season never reads as "right". Worst pair under deuteranopia dE 11.4,
+                  protanopia 17.6, tritanopia 17.4, normal vision 22.4 (Study Hub's target is 8).
+   ============================================================ */
+
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  src: url('../fonts/SchibstedGrotesk-VF.woff2') format('woff2');
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+
+  /* ---- ground and ink ---- */
+  --paper: #FAFAF7;
+  --paper-shade: #F3F4F0;   /* the sidebar's ground, one tonal step down */
+  --ink: #151A18;
+
+  --grey-ink2: #545C59;     /* secondary text (6.6:1) */
+  --grey-muted: #636B69;    /* captions, meta (5.1:1) */
+  --grey-ink3: #959C99;     /* non-text marks: ticks, chevrons */
+  --grey-line: #CDD2CE;     /* control edges */
+  --grey-hair: #E3E6E2;     /* hairline rules */
+  --grey-wash: #ECEEEA;     /* hover fill, bar tracks */
+  --grey-fill: #F1F3EF;     /* quiet filled controls */
+
+  --ink-primary: var(--ink);
+  --ink-secondary: var(--grey-ink2);
+  --ink-muted: var(--grey-muted);
+  --ink-faint: var(--grey-ink3);
+  --divider: var(--grey-hair);
+  --hairline: var(--grey-line);
+  --fill-quiet: var(--grey-fill);
+  --fill-hover: var(--grey-wash);
+  --grid-hairline: rgba(21, 26, 24, 0.08);
+  --axis-baseline: rgba(21, 26, 24, 0.2);
+  --on-accent: var(--paper);
+
+  /* ---- the green family and the one red ---- */
+  --green-dark: #046641;
+  --green: #228F61;
+  --green-light: #3D9E71;
+  --red: #AC281B;
+
+  /* ---- UI: one accent ---- */
+  --accent: var(--green-dark);
+  --accent-bright: #17754E;
+  --accent-wash: color-mix(in srgb, var(--accent) 8%, var(--paper));
+  --accent-wash-strong: color-mix(in srgb, var(--accent) 14%, var(--paper));
+  --link: var(--accent);
+  --link-active: #004128;
+
+  /* ---- outcomes ---- */
+  --right: var(--green);
+  --right-text: var(--accent);
+  --right-wash: var(--accent-wash);
+  --track: var(--grey-wash);
+  --missed: var(--red);
+  --missed-text: var(--red);
+  --missed-wash: color-mix(in srgb, var(--red) 9%, var(--paper));
+  --near: var(--seq-1);               /* right season, wrong episode: half a green */
+  --goal: var(--green-dark);
+
+  /* ---- one sequential ramp ---- */
+  --seq-0: #E3F6EA;
+  --seq-1: #82C09E;
+  --seq-2: #59A47E;
+  --seq-3: #388963;
+  --seq-4: #1E6E4B;
+  --seq-5: #105236;
+  --on-seq-0: var(--ink);
+  --on-seq-1: var(--ink);
+  --on-seq-2: var(--ink);
+  --on-seq-3: var(--on-accent);
+  --on-seq-4: var(--on-accent);
+  --on-seq-5: var(--on-accent);
+
+  /* ---- categorical (Study Hub's order) ---- */
+  --cat-1: #046641;
+  --cat-2: #3D9E71;
+  --cat-3: #78579A;   /* plum */
+  --cat-4: #7E8834;   /* olive */
+  --cat-5: #9D5680;   /* mauve */
+  --cat-6: #B58A3A;   /* ochre */
+  --cat-7: #0C989F;   /* teal */
+  --cat-8: #7C6705;   /* khaki */
+
+  /* ---- the seasons ---- */
+  --s1: var(--cat-7);
+  --s2: var(--cat-3);
+  --s3: var(--cat-6);
+  --s4: var(--cat-5);
+
+  /* ---- the marker over lines in an open episode ---- */
+  --hl: #fff3b0;
+  --hl-strong: #ffe066;
+
+  /* ---- floating things ---- */
+  --shadow-pop: 0 12px 32px rgba(21, 26, 24, 0.14), 0 1px 2px rgba(21, 26, 24, 0.06);
+  --scrim: rgba(21, 26, 24, 0.28);
+  --select-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23545C59' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+
+  /* One type scale (no text under 12 px) */
+  --type-display: clamp(30px, 3vw, 48px);
+  --type-title: clamp(19px, 1.45vw, 23px);
+  --type-subtitle: 16px;
+  --type-lede: clamp(15.5px, 1.1vw, 18px);
+  --type-body: 15px;
+  --type-small: 13.5px;
+  --type-caption: 12.5px;
+
+  --font-ui: 'Schibsted Grotesk', -apple-system, BlinkMacSystemFont, system-ui, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', SFMono-Regular, Menlo, monospace;
+
+  /* Layers, low to high */
+  --z-sticky: 20;
+  --z-tip: 30;
+  --z-tabbar: 40;
+  --z-scrim: 58;
+  --z-sheet: 59;
+  --z-pop: 60;
+
+  --radius-tile: 6px;
+  --radius-control: 8px;
+  --side-width: 232px;
+  --tabbar-height: 60px;
+  --content-max: 1480px;
+  --gutter: clamp(32px, calc(4vw - 8px), 48px);
+  --measure: 68ch;
+  --section-gap: clamp(44px, 4.4vw, 72px);
+  --card-gap: clamp(28px, 3vw, 48px);
+}
+
+/* Night shift (js/night.js sets data-night on <html>): the same roles on a warm dark ground, with little blue in the
+   ink. The ramp runs the other way, since "more" has to stand further from the ground. Everything that takes --paper
+   as its text colour (the Fours bands, buttons) sits on a light fill here. */
+:root[data-night] {
+  color-scheme: dark;
+
+  --paper: #1C1814;
+  --paper-shade: #15120F;
+  --ink: #F0E6D6;
+
+  --grey-ink2: #C4B8A6;
+  --grey-muted: #A99D8C;
+  --grey-ink3: #7F7567;
+  --grey-line: #4D453B;
+  --grey-hair: #352F28;
+  --grey-wash: #302A23;
+  --grey-fill: #28221C;
+
+  --grid-hairline: rgba(240, 230, 214, 0.10);
+  --axis-baseline: rgba(240, 230, 214, 0.24);
+
+  --green-dark: #86BD8F;
+  --green: #6FAE7D;
+  --green-light: #97CBA0;
+  --red: #E58A74;
+  --accent-bright: #A2D2A8;
+  --accent-wash: color-mix(in srgb, var(--accent) 13%, var(--paper));
+  --accent-wash-strong: color-mix(in srgb, var(--accent) 22%, var(--paper));
+  --link-active: #B5DDB8;
+  --missed-wash: color-mix(in srgb, var(--red) 15%, var(--paper));
+
+  --seq-0: #2A3328;
+  --seq-1: #3C5A41;
+  --seq-2: #456C4D;
+  --seq-3: #6FAE7D;
+  --seq-4: #8FC698;
+  --seq-5: #B5DDB8;
+  --near: #55875F;
+
+  --cat-1: #86BD8F;
+  --cat-2: #6FAE7D;
+  --cat-3: #B99AD0;
+  --cat-4: #B5BC66;
+  --cat-5: #D692B0;
+  --cat-6: #DDB25F;
+  --cat-7: #62B5B0;
+  --cat-8: #C2AA4B;
+
+  --hl: #4A3D17;
+  --hl-strong: #6C571A;
+
+  --shadow-pop: 0 12px 32px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(240, 230, 214, 0.08);
+  --scrim: rgba(0, 0, 0, 0.58);
+  --select-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23C4B8A6' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+
+:root[data-night-switch] *, :root[data-night-switch] *::before, :root[data-night-switch] *::after { transition: none !important; }
+
+@media (max-width: 899px) { :root { --gutter: 24px; } }
+@media (max-width: 559px) { :root { --gutter: 16px; --section-gap: 40px; } }

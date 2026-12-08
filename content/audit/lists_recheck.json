@@ -1,0 +1,471 @@
+{
+ "lists": [
+  {
+   "id": "x-titles-spoken-s1s2",
+   "checked_items": 15,
+   "changes": [
+    {
+     "op": "remove",
+     "a": "Which Side Are You On?",
+     "why": "No character says it. The only hits are the closing song: the captions interleave Logan's call with the President with the union song's lyrics in order ('good workers / Good news to you I'll tell ... Which side are you on? ... My daddy was a miner'). Logan's own lines in between are 'FCC red tape bullshit', 'Good', 'And you, Mr. President'.",
+     "ep": "s01e06",
+     "line": 948
+    },
+    {
+     "op": "fix",
+     "a": "DC",
+     "field": "clue",
+     "to": "S2E9: the Senate hearings; the city is never called by these letters, only 'Washington', where 'Mr. Fuck' is going.",
+     "why": "'DC' / 'D. C.' is not said in the s02e09 body. The 'D. C.' the old note cites is in the next-week preview at the end of s02e08 (line 1021-1022). Inside S2E9 the place is named once, as 'Washington' (line 144, 'Mr. Fuck is going to Washington'), which the list's own rule ('or the place it names') accepts. Consider adding 'Washington' to alt."
+    }
+   ],
+   "note": "A title counts when a character says it, or the place or phrase it names, inside its own episode. Near-misses: 'Which Side Are You On?' is only sung on the soundtrack over Logan's call to the President, and S2E9 never says 'DC', only 'Washington'.",
+   "unsure": [
+    "Whether 'Washington' should satisfy the DC title is a rule call; by the list's own 'or the place it names' wording it does."
+   ]
+  },
+  {
+   "id": "x-titles-spoken-s3s4",
+   "checked_items": 7,
+   "changes": [],
+   "note": "A title counts when a character says it inside its own episode. Near-misses: S4E3 has 'Con's wedding' but never 'Connor's wedding', and 'Munsters' comes without 'The'.",
+   "unsure": []
+  },
+  {
+   "id": "x-greg-figures",
+   "checked_items": 7,
+   "changes": [
+    {
+     "op": "add",
+     "a": "Big Bird",
+     "alt": [],
+     "clue": "S3E4, Kendall, after Greg vows he's 'a sturdy birdy': a tall yellow resident of Sesame Street (S2E10 pairs Tom and Greg as him and Elmo).",
+     "why": "Kendall, prepping Greg to see Logan, calls him this right after Greg's 'I'm sturdy! I'm a sturdy birdy.' A named fictional character applied to Greg. Also S2E10 line 687: 'Elmo and Big Bird, I could start to see that', of Tom with 'Greg sprinkles'.",
+     "ep": "s03e04",
+     "line": 60,
+     "quote": "KENDALL: Okay, knuckle up, / Big Bird."
+    }
+   ],
+   "note": "A named person or character, real or fictional, that someone else applies to Greg. Left out: Tom's 'my Sherpa' in S2E6 (a people, not a figure), 'haunted scarecrow' and 'nine-foot Cro-Magnon man', 'Greg-weiler', the 'Machiavellian' adjective, and Greg's own 'techno Gatsby'.",
+   "unsure": [
+    "S1E10 line 576 'You little Machiavellian fuck' is said to Greg, but it is an adjective; left out."
+   ]
+  },
+  {
+   "id": "x-roman-on-tom",
+   "checked_items": 5,
+   "changes": [
+    {
+     "op": "fix",
+     "a": "Twin Cities Tessie",
+     "field": "clue",
+     "to": "S4E2, Roman, walking in to find Tom with Logan: an alliterative Minnesota girl's name ('I thought I smelled dairy').",
+     "why": "The captions have the door open, Logan's 'Oh!', then 'Hey, Dad', so it is Roman who walks in, not Tom (s04e02 lines 1943-1949)."
+    }
+   ],
+   "note": "Names Roman uses for Tom anywhere except the S4E4 wake. Firecrotch, said alongside Normcore, is for Shiv; 'Corn-feeder', 'Braveheart' and 'trophy husband' are all aimed at Tom, but the captions cannot tell whether Roman or Shiv says them.",
+   "unsure": [
+    "Corn-feeder (s02e02 line 811): in the same dinner as Transformer, but Shiv is also mocking Tom's suits there; Roman is likelier, not settled.",
+    "Braveheart (s03e07 line 94): said to Tom after his 'Guys, guys' pep talk, by Roman or Shiv; not settled.",
+    "Trophy husband (s03e06 line 1422): 'You have a trophy husband and several fur coats' to Shiv about Tom, probably Roman (Connor is also in the room); not settled.",
+    "'Hey, bangin' on the Tom-Tom!' (s02e09 line 49) right after Roman shouts 'Wambsgans!'; could be Roman or Kendall.",
+    "Plain 'Tommy' outside the wake (s04e01 line 1443 'Why don't you go first, Tommy?') is probably Roman but would collide with the wake list; left out."
+   ]
+  },
+  {
+   "id": "x-name-verbs",
+   "checked_items": 9,
+   "changes": [
+    {
+     "op": "add",
+     "a": "Roy'd",
+     "alt": [
+      "Royed"
+     ],
+     "clue": "S4E3, Roman asks Willa for a quiet area at the wedding, so the family don't get '... to fuck' by the guests.",
+     "why": "The family surname turned into a past participle.",
+     "ep": "s04e03",
+     "line": 385,
+     "quote": "is there an area where we can, / - you know, so we don't get Roy'd to fuck."
+    },
+    {
+     "op": "add",
+     "a": "Chicken Littling",
+     "alt": [
+      "Chicken Little"
+     ],
+     "clue": "S3E6, Roman to Shiv, as she warns of fascism at the summit: the sky is falling.",
+     "why": "Chicken Little, a folk-tale character, used as a verb. Speaker labelled ROMAN on the line before.",
+     "ep": "s03e06",
+     "line": 1406,
+     "quote": "-ROMAN: Oh, my God. / Stop Chicken Littling us."
+    },
+    {
+     "op": "fix",
+     "a": "Scooby-Dooing",
+     "field": "alt",
+     "to": [
+      "Scooby-Doo",
+      "Scooby Doo it"
+     ],
+     "why": "The same coinage first appears in S2E1 (s02e01 line 537), Roman pitching Logan: 'Scooby Doo it, Dad. You just dress up as ghosts in the theme park.' Worth naming in the clue too."
+    }
+   ],
+   "note": "A proper name (person, character, place or thing) used as a verb. Left out as everyday usage: Skyped, Facetimed, Googling and 'shanghaied'; 'Mommed' is not a proper name.",
+   "unsure": []
+  },
+  {
+   "id": "x-euro-dictators",
+   "checked_items": 6,
+   "changes": [],
+   "note": "Twentieth-century European dictators named in dialogue. Putin and Orban belong to this century, 'Kim Jong-Pop' is Asian, and the 'H' in Mencken's 'Franco or H' (S3E6) is never finished.",
+   "unsure": []
+  },
+  {
+   "id": "x-logan-beasts",
+   "checked_items": 8,
+   "changes": [
+    {
+     "op": "add",
+     "a": "Great white",
+     "alt": [
+      "Great white shark",
+      "Egocentric great white"
+     ],
+     "clue": "S2E1, on honeymoon, hearing Logan means to sell: an 'egocentric' ocean predator.",
+     "why": "Re-opened exclusion. The text is the Roy kids learning Logan says he is selling; the honeymoon is ruined by his summons, and the outburst is about him: 'He would never sell... What a nutty bastard! What a fucking egocentric great white!'",
+     "ep": "s02e01",
+     "line": 286,
+     "quote": "The wedding and the honeymoon fucked? What a nutty bastard! What a fucking egocentric great white!"
+    },
+    {
+     "op": "add",
+     "a": "Bear",
+     "alt": [
+      "Piss-mad bear"
+     ],
+     "clue": "S3E5, Roman, as Logan's UTI keeps him off stage: a 'piss-mad' one they won't make dance with cattle prods (S3E4: 'He's fine. He's a ...').",
+     "why": "Roman about Logan, labelled ROMAN. Also S3E4 line 1587 on the island walk: 'He's fine. He's a bear.'",
+     "ep": "s03e05",
+     "line": 1566,
+     "quote": "-ROMAN: Fuck. Like we're not / gonna make the piss-mad bear / dance with fucking cattle prods."
+    },
+    {
+     "op": "add",
+     "a": "Hog",
+     "alt": [
+      "Angry hog",
+      "Angry hog at the state fair"
+     ],
+     "clue": "S3E3, Kendall to Shiv: is Dad 'all, like, angry ... at the state fair? Rolling in shit, snapping at kids?'",
+     "why": "Kendall asking Shiv how Logan is; Shiv answers 'He's fine. He's worried you might come in.'",
+     "ep": "s03e03",
+     "line": 521,
+     "quote": "So, how is he? / Is he all, like, / angry hog at the state fair?"
+    },
+    {
+     "op": "fix",
+     "a": "Lion",
+     "field": "clue",
+     "to": "S4E4: 'a great ... of freedom', from Petkus's eulogy, to the siblings' disbelief.",
+     "why": "'Can you believe this shit?' has no speaker in the captions, and the follow-up ('make Pop into a neoconservative... paleo libertarian') sounds more like Connor than Roman."
+    }
+   ],
+   "note": "An animal, real or legendary, used for Logan himself. Left out: Kendall's 'one bastard great white' plan for the company (S1E8), the 'bloated dinosaurs' of the pilot, Mencken as Roman's 'T-rex', and the 'majestic stags' of S4E5 (Kendall and Roman).",
+   "unsure": [
+    "Rhea's 'Don't poke the bear. He can take anything' (s02e07 line 244) is a stock idiom; it supports Bear but is not needed."
+   ]
+  },
+  {
+   "id": "x-wrong-names",
+   "checked_items": 6,
+   "changes": [
+    {
+     "op": "fix",
+     "a": "Gary",
+     "field": "clue",
+     "to": "S4E7: what Matsson calls Greg at the election-eve party.",
+     "why": "The party is Shiv and Tom's tailgate, not a GoJo party; the greeting comes straight after Matsson's 'shit in your husband's mouth' line (s04e07 line 833)."
+    }
+   ],
+   "note": "A wrong or invented first name used for a real character. Near-miss: in the S1E1 helicopter, as his stroke starts, Logan says 'So so Kelly, uh Who's Kelly?' and nobody knows who he means.",
+   "unsure": []
+  },
+  {
+   "id": "x-surname-puns",
+   "checked_items": 6,
+   "changes": [
+    {
+     "op": "fix",
+     "a": "A Wambsgland",
+     "field": "clue",
+     "to": "S4E9, a brother on Shiv's pregnancy news: what she is 'having'.",
+     "why": "The line follows 'KENDALL: Congratulations', but the next labelled line is 'ROMAN: You know I'm not gonna stop with the joke things', which points to Roman; the captions do not settle it (s04e09 lines 345-355)."
+    }
+   ],
+   "note": "Jokes built on a real character's surname. 'Weissel, the weasel' is an epithet rather than a new name, and 'Beavis and Crackhead' (S2E2, Tom and Greg) twists a cartoon, not a surname.",
+   "unsure": []
+  },
+  {
+   "id": "x-medics",
+   "checked_items": 5,
+   "changes": [
+    {
+     "op": "fix",
+     "a": "Sharon Hasford",
+     "field": "alt",
+     "to": [
+      "Dr. Hasford",
+      "Hasford",
+      "Sharon"
+     ],
+     "why": "'Hasford' exists only in the caption speaker label; in the dialogue Shiv just says 'Sharon' (s04e04 lines 7 and 38)."
+    },
+    {
+     "op": "fix",
+     "a": "Dr. Judith",
+     "field": "clue",
+     "to": "S1E2: addressed at the hospital as the family demands more; in S4E3 Kendall wants 'that lazy fucking bastard' on the line.",
+     "why": "Optional: s04e03 line 885, 'Dad's doctor. Doctor fucking Judith.'"
+    }
+   ],
+   "note": "Doctors or therapists named as treating, or proposed for, a Roy. Unnamed: the S3E5 doctor, Kendall's therapist, and Davina, who books Shiv's scan.",
+   "unsure": []
+  },
+  {
+   "id": "x-full-names",
+   "checked_items": 6,
+   "changes": [],
+   "note": "The six full first names. Nice detail: in S2E6 'You wear it, Nancy' is Rhea teasing Logan; the real Nancy is Logan's greeting to Nan Pierce later that episode.",
+   "unsure": []
+  },
+  {
+   "id": "x-childhood-settings",
+   "checked_items": 6,
+   "changes": [],
+   "note": "Named places where a specific Roy childhood incident happened. Near-miss: the English house in S1E9 that Caroline 'wouldn't even let us look at' as kids is never named.",
+   "unsure": []
+  },
+  {
+   "id": "x-candidates-s3s4",
+   "checked_items": 5,
+   "changes": [],
+   "note": "Presidential hopefuls in seasons 3 and 4. Gil Eavis appears in season 4 only on the Jimenez side, never as a candidate himself.",
+   "unsure": []
+  },
+  {
+   "id": "x-shiv-by-siblings",
+   "checked_items": 8,
+   "changes": [
+    {
+     "op": "add",
+     "a": "Pinky",
+     "alt": [],
+     "clue": "S4E5, a brother, weighing whether to bring her in on tanking the deal: their father's pet name for her.",
+     "why": "Re-opened exclusion. Logan is dead by S4E5 and the scene is only Kendall and Roman ('Wanna chew it with Shivy?... ROMAN: What? Can Pinky dance?'), so a sibling uses it.",
+     "ep": "s04e05",
+     "line": 1209,
+     "quote": "Wanna chew it with Shivy? / Yeah. / - I just think / - ROMAN: What? / Can Pinky dance?"
+    },
+    {
+     "op": "add",
+     "a": "Shivy",
+     "alt": [
+      "Shivvy"
+     ],
+     "clue": "S3E1, Kendall, three times over on the phone: a pet form of her name.",
+     "why": "Kendall (labelled ON PHONE) in S3E1; Roman uses 'Shivvy' in S3E7 (line 1903) and a brother says 'Right, Shivy?' in S4E8 (line 2098).",
+     "ep": "s03e01",
+     "line": 629,
+     "quote": "KENDALL: (ON PHONE) Oh, Shiv / Shivy, Shivy, Shivy."
+    }
+   ],
+   "note": "Nicknames and mock titles her brothers use. Logan's 'Pinky' counts because the brothers borrow it after his death.",
+   "unsure": [
+    "S3E3 line 1640 'Sorry, Pinky. Now do you see?' after the Nirvana stunt could be Kendall or Logan."
+   ]
+  },
+  {
+   "id": "x-pre-words",
+   "checked_items": 5,
+   "changes": [
+    {
+     "op": "add",
+     "a": "Pre-poop",
+     "alt": [
+      "Pre-pooped"
+     ],
+     "clue": "S1E3, Greg defends eating food out of a dog-waste bag: it's not as if they ... them.",
+     "why": "Greg's coinage; 'poop' does not take 'pre-'.",
+     "ep": "s01e03",
+     "line": 440,
+     "quote": "It's not like they pre-poop them or something"
+    },
+    {
+     "op": "add",
+     "a": "Pre-rationalize",
+     "alt": [
+      "Prerationalize"
+     ],
+     "clue": "S1E8, at the bachelor party, to Tom weighing whether to ask for 'a handy': don't justify it in advance.",
+     "why": "A coinage; you eat 'the shame for dessert' afterwards instead.",
+     "ep": "s01e08",
+     "line": 764,
+     "quote": "- Think that's OK? - Don't pre-rationalize."
+    }
+   ],
+   "note": "'Pre-' bolted on where English doesn't normally put it. Left out as ordinary formations: pre-election, pre-ball, pre-board, pre-shareholder meet, prenup.",
+   "unsure": []
+  },
+  {
+   "id": "x-has-been-brands",
+   "checked_items": 6,
+   "changes": [
+    {
+     "op": "add",
+     "a": "Xerox",
+     "alt": [
+      "Xerox machines"
+     ],
+     "clue": "S2E2, Roman on how behind the times Logan is: he still has a plant in the Philippines making these machines.",
+     "why": "A faded office-tech brand used as shorthand for being out of date.",
+     "ep": "s02e02",
+     "line": 207,
+     "quote": "He doesn't get it. / He still has a plant out in the Philippines manufacturing Xerox machines."
+    },
+    {
+     "op": "fix",
+     "a": "Betamax",
+     "field": "clue",
+     "to": "S1E8 ('Mr. ...', Roman to Greg) and S3E6 (ATN conceding to Mencken: 'You're fucking 6G, and we're ...').",
+     "why": "The S3E6 line is the Roy side talking down its own network to Mencken, not Mencken's gibe at ATN (s03e06 lines 1970-1974)."
+    }
+   ],
+   "note": "Defunct or faded tech and media brands used as put-downs or warnings. Near-misses: Pan-American in Shiv's 'Waystar-Blockbuster Video dial-up' nightmare is an airline, and Toys 'R' Us only feeds a 'Cover Up R Us' pun.",
+   "unsure": []
+  },
+  {
+   "id": "x-greg-money",
+   "checked_items": 6,
+   "changes": [
+    {
+     "op": "add",
+     "a": "$5 million",
+     "alt": [
+      "5 million",
+      "Five million"
+     ],
+     "clue": "S2E9: what his mother says Ewan will leave him 'anyway' after he turns down the big one; Connor calls it a nightmare amount.",
+     "why": "Another sum tied to Greg's inheritance.",
+     "ep": "s02e09",
+     "line": 111,
+     "quote": "she said, apparently, he'll leave me five million anyway, so I'm golden, baby."
+    }
+   ],
+   "note": "Sums of Greg's own money, held, spent, owed, inherited or earned. Left out: deal figures he only hears, and the 'buck' prize of S4E1.",
+   "unsure": []
+  },
+  {
+   "id": "x-cheeses",
+   "checked_items": 5,
+   "changes": [
+    {
+     "op": "add",
+     "a": "String cheese",
+     "alt": [],
+     "clue": "S4E2: how someone threatens to take apart whoever is hiding a fake focus group.",
+     "why": "A named cheese style, like the list's American cheese.",
+     "ep": "s04e02",
+     "line": 1551,
+     "quote": "If this focus group isn't real, / I'm gonna take you apart / like a human string cheese."
+    }
+   ],
+   "note": "Named cheese varieties. Plain 'cheese', Peter's 'special cheese' and 'heavily refrigerated cheeses' don't count.",
+   "unsure": []
+  },
+  {
+   "id": "x-wines",
+   "checked_items": 9,
+   "changes": [],
+   "note": "Wines named by grape, region or style, champagne aside. Left out: vin ordinaire, plain red and white wine, and 'port out, starboard home'.",
+   "unsure": [
+    "Rosé (S2E10): Greg's 'It's a rosé' is greeted as his 'favorite champagne' (line 393-395), and Roman's 'Your shorts match your rosé' (line 479) doesn't say what it is; left out."
+   ]
+  },
+  {
+   "id": "x-magazines",
+   "checked_items": 7,
+   "changes": [
+    {
+     "op": "add",
+     "a": "National Review",
+     "alt": [
+      "The National Review"
+     ],
+     "clue": "S3E6, at the summit: the 2012 issue Salgado supposedly memorizes and recites back as policy.",
+     "why": "A real magazine named in dialogue.",
+     "ep": "s03e06",
+     "line": 1206,
+     "quote": "What he does is he memorizes / a National Review issue / from 2012"
+    }
+   ],
+   "note": "Real magazines named in dialogue. Left out: 'Fortune 500' (a ranking, not the magazine), Politico, Bloomberg, Vice and the fictional 'Toxic Male Monthly'.",
+   "unsure": []
+  },
+  {
+   "id": "x-tom-on-tom-elsewhere",
+   "checked_items": 5,
+   "changes": [
+    {
+     "op": "add",
+     "a": "A piece of dirt",
+     "alt": [
+      "Piece of dirt"
+     ],
+     "clue": "S2E5, at the Pierces' dinner, told he finds other people's integrity an affront: his sarcastic thank-you.",
+     "why": "Tom accepting the jab about himself ('Don't mind Tom...').",
+     "ep": "s02e05",
+     "line": 385,
+     "quote": "Well, yes, that's Thank you, I'm a piece of dirt."
+    },
+    {
+     "op": "add",
+     "a": "A casket wheelman",
+     "alt": [
+      "Casket wheelman",
+      "Wheelman"
+     ],
+     "clue": "S4E9, to Greg before the funeral: his job, 'front right'.",
+     "why": "Labelled TOM the line before.",
+     "ep": "s04e09",
+     "line": 283,
+     "quote": "TOM: Well, I do I do, too. / I do, too. I'm a wheelman. / I'm a casket wheelman. I'm front right."
+    },
+    {
+     "op": "add",
+     "a": "A grinder",
+     "alt": [
+      "Grinder"
+     ],
+     "clue": "S4E10, asked by Matsson who he is 'on a hang level': he does it because he worries.",
+     "why": "Tom's answer in his job interview with Matsson.",
+     "ep": "s04e10",
+     "line": 734,
+     "quote": "I'm a grinder. I grind 'cause I worry."
+    },
+    {
+     "op": "fix",
+     "a": "The patsy",
+     "field": "clue",
+     "to": "S2E9: after his first day in front of the senators.",
+     "why": "The outburst comes after his testimony ('They hit me from every fucking side!', s02e09 lines 518-521), not before the hearings."
+    }
+   ],
+   "note": "Tom's own descriptions of himself outside S3E4. Not his: Logan's 'Cunt of Monte Cristo' (S2E3) and Matsson's 'pain sponge' (S4E10).",
+   "unsure": [
+    "'The patsy' and 'the meat in the sandwich' come in one breath (s02e09 line 521); they are two images, not general and specific, so both stay, but the player may want one item with the other as alt.",
+    "'I'm a scorpion' (s04e07 line 1864) is Tom throwing Shiv's word back at her; left out."
+   ]
+  }
+ ]
+}

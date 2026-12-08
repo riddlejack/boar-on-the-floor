@@ -1,0 +1,1635 @@
+{
+ "ep": "s04e01",
+ "title": "The Munsters",
+ "body": {
+  "start": 1,
+  "end": 1671
+ },
+ "facts": [
+  {
+   "id": "s04e01-f01",
+   "scene": "LA: the logo review",
+   "cat": "org",
+   "niche": 2,
+   "plain": "What is the name of the media venture Kendall, Shiv and Roman are reviewing logos for at the start of the final season?",
+   "oblique": "What is the name of the subscription media start-up the three younger siblings plan to launch after quitting their father's company?",
+   "cryptic": "At the start of the final season, three siblings in Los Angeles plan a news start-up named after a round number. What is it called?",
+   "answers": [
+    {
+     "a": "The Hundred",
+     "alt": [
+      "Hundred",
+      "The 100",
+      "100"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The pitch promises \"the hundred greatest experts, best writers, top minds in every field\". By the end of the episode it has been dropped for a bid on Pierce.",
+   "ev": "our new venture, The Hundred"
+  },
+  {
+   "id": "s04e01-f02",
+   "scene": "LA: the logo review",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Rejecting a batch of logo designs, one of the siblings tells the designers they are 'leaning ironic'. What word had the siblings actually asked for?",
+   "oblique": "Turning down the branding for their new start-up, one of the three siblings complains the designers are 'leaning ironic'. What had they asked for instead?",
+   "cryptic": "In the final season's opening scene, a logo designer is told that the brief called for one adjective and the work came back one letter off. What was the brief?",
+   "answers": [
+    {
+     "a": "Iconic",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "The designs had been pitched as working \"across every vertical\"; the verdict was \"a hard no\" and \"They're shitty.\"",
+   "ev": "we said iconic and you guys are leaning ironic"
+  },
+  {
+   "id": "s04e01-f03",
+   "scene": "LA: Shiv arrives late",
+   "cat": "name",
+   "niche": 3,
+   "plain": "Shiv arrives late claiming traffic and a call. Whose transition team do her brothers accuse her of talking to?",
+   "oblique": "When Shiv turns up late to the start-up meeting, Roman asks whether she is 'snaking'. Which candidate's transition team has she supposedly been in touch with?",
+   "cryptic": "In the final season's opening episode, a sister late to a branding meeting is accused of 'snaking' with a politician's people. Whose transition team?",
+   "answers": [
+    {
+     "a": "Jimenez",
+     "alt": [
+      "Daniel Jimenez",
+      "Jimenez's",
+      "the Jimenez team"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Shiv says she only \"returned a call\" and that they \"wanna talk about talking\". Kendall says they are two days out from Dad selling.",
+   "ev": "to the Jimenez transition team"
+  },
+  {
+   "id": "s04e01-f04",
+   "scene": "LA: Shiv arrives late",
+   "cat": "line",
+   "niche": 4,
+   "plain": "When Kendall announces 'I've smoked horse' to show how much he needs something absorbing, his sibling undercuts him by saying he's scared of what?",
+   "oblique": "The eldest of the three start-up partners boasts of having smoked heroin. What is he said to be scared of, making him 'not a real junkie'?",
+   "cryptic": "A brother claims to have smoked heroin to prove his commitment to a start-up; a sibling points out he is not a real junkie because he fears what?",
+   "answers": [
+    {
+     "a": "Needles",
+     "alt": [
+      "needle",
+      "injections"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"He's scared of needles... He's not a real junkie.\" Kendall's point: he needs \"something super fucking absorbing\" in his life.",
+   "ev": "He's scared of needles"
+  },
+  {
+   "id": "s04e01-f05",
+   "scene": "LA: the Gulf investors wait",
+   "cat": "line",
+   "niche": 4,
+   "plain": "The siblings keep their Gulf investors waiting after a long flight. One brother tells Jess to find them something they can burn with cigarettes. What?",
+   "oblique": "Keeping petrodollar investors waiting while they confer about their sister's husband, one brother asks Kendall's assistant to find the visitors something to burn with cigarettes. What?",
+   "cryptic": "Told that visiting investors are tired after a long flight, a brother suggests they shove their petrodollars up their human-rights record and be given something to burn with cigarettes. What?",
+   "answers": [
+    {
+     "a": "A journalist",
+     "alt": [
+      "journalist",
+      "a reporter",
+      "reporter"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Just before, the same voice says they can shove \"their petrodollars up their human rights record\". Jess's reply is a weary \"Well, I'll just\".",
+   "ev": "find them a journalist to burn with cigarettes"
+  },
+  {
+   "id": "s04e01-f06",
+   "scene": "LA: the pitch rehearsal",
+   "cat": "line",
+   "niche": 5,
+   "plain": "The pitch for the siblings' venture promises the greatest experts 'from Israel-Palestine to AI to' what?",
+   "oblique": "In the pitch rehearsal for the start-up, which promises a hundred top minds, the range of subjects runs from Israel-Palestine to AI to what?",
+   "cryptic": "A news start-up's pitch promises top minds on everything from Israel-Palestine to AI to which lighter subject?",
+   "answers": [
+    {
+     "a": "Michelin restaurants",
+     "alt": [
+      "Michelin",
+      "restaurants",
+      "Michelin-starred restaurants"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The same pitch calls the product an \"indispensable, bespoke information hub\" that will \"redefine news for the 21st century\".",
+   "ev": "to AI to Michelin restaurants"
+  },
+  {
+   "id": "s04e01-f07",
+   "scene": "LA: the pitch rehearsal",
+   "cat": "line",
+   "niche": 4,
+   "plain": "The pitch line calls the venture a 'one-stop info shop' serving 'high-calorie' what?",
+   "oblique": "Rehearsing their pitch, the siblings sell their product as a 'one-stop info shop' of 'high-calorie' what, before an alternative wording is floated?",
+   "cryptic": "A news start-up's pitch can't decide whether it offers 'info parcels' or a high-calorie alternative. What is the alternative?",
+   "answers": [
+    {
+     "a": "Info snacks",
+     "alt": [
+      "snacks",
+      "info-snacks"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Someone then asks \"Info parcels or info snacks?\" and gets the verdict \"None of those make sense.\" Other lines: \"a private members club, but for everyone\" and \"clickbait... but for, like, smart people\".",
+   "ev": "high-calorie info snacks"
+  },
+  {
+   "id": "s04e01-f08",
+   "scene": "Tom's call to Shiv",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Tom says he only told Shiv about his drink with Naomi because he bumped into a woman who 'got her little beak in'. What is her name?",
+   "oblique": "Ringing his estranged wife to 'perform the ask' about a drink with her brother's ex, Tom explains that he ran into a gossiping woman. What is her name?",
+   "cryptic": "A separated husband rings his wife about a drink with another woman, because an acquaintance 'got her little beak in'. Name the acquaintance.",
+   "answers": [
+    {
+     "a": "Marlinda",
+     "alt": [
+      "Malinda",
+      "Marlinde"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Tom insists \"It's social. It's not a sexual thing.\" Shiv tells him to \"go fucking nail her in the coat check\".",
+   "ev": "Because I bumped into Marlinda"
+  },
+  {
+   "id": "s04e01-f09",
+   "scene": "Tom's call to Shiv",
+   "cat": "place",
+   "niche": 4,
+   "plain": "In Shiv's mock version of Tom 'asking permission', which New York hotel are he and Naomi at?",
+   "oblique": "Shiv parodies her husband asking permission mid-act with her brother's ex. Which Fifth Avenue hotel does she set the scene in?",
+   "cryptic": "A furious wife imagines her husband asking, mid-act, whether he may finish. Which New York hotel does she set it in?",
+   "answers": [
+    {
+     "a": "The Pierre",
+     "alt": [
+      "Pierre",
+      "the Pierre Hotel",
+      "Pierre Hotel"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Her point: \"You don't discuss something, Tom, that's already fucking happening.\"",
+   "ev": "Naomi and I are at the Pierre"
+  },
+  {
+   "id": "s04e01-f10",
+   "scene": "Tom's call to Shiv",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Telling Tom she doesn't care about Naomi, Shiv sneers that 'the kid from' where 'has really made it'?",
+   "oblique": "Learning her husband is seeing her brother's ex, Shiv mocks his Midwestern origins. Which city does she name?",
+   "cryptic": "A wife, told her husband is socialising with an heiress, sneers that the kid from which Minnesota city has really made it?",
+   "answers": [
+    {
+     "a": "St. Paul",
+     "alt": [
+      "Saint Paul",
+      "St Paul"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Immediately after \"Go fucking nail her in the coat check. I don't care.\"",
+   "ev": "The kid from St. Paul has really made it"
+  },
+  {
+   "id": "s04e01-f11",
+   "scene": "LA: the siblings confer",
+   "cat": "name",
+   "niche": 4,
+   "plain": "Which member of the Pierce family turns up tagged on 'some girl's Insta' at Logan's birthday party?",
+   "oblique": "The siblings realise their father is courting the liberal media family when one of its members is tagged on Instagram at his birthday. Which one?",
+   "cryptic": "Three siblings deduce their father is lining up an acquisition when a member of the target family is tagged on Instagram at his birthday. Give that person's first name.",
+   "answers": [
+    {
+     "a": "Bun",
+     "alt": [
+      "Bun Pierce",
+      "Bun Mountford"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman's reading: Logan is lining up \"a Pierce acquisition to add to his little fucking ATN rump\".",
+   "ev": "Apparently, Bun Pierce has been tagged"
+  },
+  {
+   "id": "s04e01-f12",
+   "scene": "LA: Kendall calls Tellis",
+   "cat": "line",
+   "niche": 5,
+   "plain": "Kendall rings Tellis to ask about the Pierce 'vibes'. How does he finish the question, 'Ye ole...'?",
+   "oblique": "Sounding out the family's banker on whether PGN is in play, Kendall asks about the vibes and adds which archaic-sounding phrase?",
+   "cryptic": "An eldest son opens a call to his banker with 'jelly, belly' and asks about the vibes at a rival media company, adding 'Ye ole' what?",
+   "answers": [
+    {
+     "a": "Rhumbatron",
+     "alt": [
+      "ye ole rhumbatron",
+      "rumbatron"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The call begins \"Telly, jelly, belly. One query.\" Tellis says the Pierces are \"always open to offers\" and the sale contingent on the trust is \"itchy\".",
+   "ev": "Ye ole rhumbatron"
+  },
+  {
+   "id": "s04e01-f13",
+   "scene": "LA: should we buy Pierce?",
+   "cat": "number",
+   "niche": 4,
+   "plain": "One sibling sneers at the idea of asking Tellis whether to buy Pierce. How much does the banker supposedly stand to earn in fees from an acquisition, against five million from a funding round?",
+   "oblique": "Mocking the idea of asking the bankers whether to drop the start-up for a takeover, one sibling contrasts five million in fees from a funding round with how much from an acquisition?",
+   "cryptic": "In the episode before 'Rehearsal', a brother jokes that a banker will obviously prefer an acquisition to a funding round. How much in fees does he put on the acquisition?",
+   "answers": [
+    {
+     "a": "$35 million",
+     "alt": [
+      "35 million",
+      "35",
+      "35m",
+      "thirty-five million",
+      "thirty five million"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Unlabelled in the captions, but it follows Roman's \"quite the fucking pivot\" and his crack about \"performing CPR on a fucking corpse\".",
+   "ev": "or 35 million from an acquisition"
+  },
+  {
+   "id": "s04e01-f14",
+   "scene": "Birthday party: Connor's polling",
+   "cat": "number",
+   "niche": 3,
+   "plain": "Connor is holding at one percent ten days out. How much more does he say it will cost to get aggressive in certain media markets?",
+   "oblique": "The fringe presidential candidate at his father's birthday says both parties are trying to squeeze his percent. How much more would it cost to defend it?",
+   "cryptic": "In the final season's opening episode, a candidate polling at one percent says it will cost a fortune merely to stay there. How much?",
+   "answers": [
+    {
+     "a": "$100 million",
+     "alt": [
+      "100 million",
+      "100 mil",
+      "a hundred million",
+      "one hundred million",
+      "100m"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Asked if that could win it: \"Good Lord, no.\" The hope is just to \"maintain my percent\", which buys him \"a place in the conversation\".",
+   "ev": "Like another 100 mil"
+  },
+  {
+   "id": "s04e01-f15",
+   "scene": "Birthday party: Greg arrives",
+   "cat": "line",
+   "niche": 4,
+   "plain": "When Greg starts introducing Kerry to his date as 'Logan's...', how does Kerry finish the description of herself?",
+   "oblique": "Greg begins to introduce his great-uncle's right-hand woman to his date, and she finishes the sentence. Which three nouns does she use for her role?",
+   "cryptic": "At a birthday party, a young man begins introducing the host's gatekeeper to his date, and she completes the job description herself. Give her three words.",
+   "answers": [
+    {
+     "a": "Friend",
+     "alt": []
+    },
+    {
+     "a": "Assistant",
+     "alt": []
+    },
+    {
+     "a": "Advisor",
+     "alt": [
+      "adviser"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The phrase is said twice. Kerry then steers Greg off to \"grab Bridget a drink\" and interrogates him.",
+   "ev": "Friend, assistant, and advisor"
+  },
+  {
+   "id": "s04e01-f16",
+   "scene": "Birthday party: Kerry and Greg",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Kerry demands the full name of Greg's date. What surname does she suggest?",
+   "oblique": "Logan's assistant asks Greg's date's full name and supplies a crude surname herself. What is it?",
+   "cryptic": "A gatekeeper at a birthday party asks for the full name of an unknown plus-one and offers a two-word guess with a hyphen. What surname?",
+   "answers": [
+    {
+     "a": "Random-fuck",
+     "alt": [
+      "Randomfuck",
+      "Random fuck"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Bridget Random-fuck?\" She follows with \"Is she from the apps, Greg?\"",
+   "ev": "Bridget Random-fuck"
+  },
+  {
+   "id": "s04e01-f17",
+   "scene": "Birthday party: Kerry and Greg",
+   "cat": "org",
+   "niche": 4,
+   "plain": "Kerry tells Greg the birthday party is not a 'pre-fuck party' and not which fast-food chain?",
+   "oblique": "Logan's assistant scolds Greg for bringing a date by saying the party is not which burger chain?",
+   "cryptic": "A plus-one at a birthday party is greeted with the warning that the venue is not a particular burger chain. Which one?",
+   "answers": [
+    {
+     "a": "Shake Shack",
+     "alt": [
+      "Shakeshack",
+      "a Shake Shack"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Greg's defence: \"I am a cousin. I get a plus one.\" and \"I'm like an honorary kid.\"",
+   "ev": "We're not a fucking Shake Shack, Greg."
+  },
+  {
+   "id": "s04e01-f18",
+   "scene": "Birthday party: Kerry and Greg",
+   "cat": "place",
+   "niche": 3,
+   "plain": "Greg says Marcia once told him he was always welcome. Where does Kerry say Marcia is?",
+   "oblique": "Greg invokes his great-uncle's wife's welcome; the assistant says that wife is away. In which city?",
+   "cryptic": "In the final season's opening episode, a cousin cites the patriarch's wife's open invitation, and is told she is shopping abroad 'forever'. In which city?",
+   "answers": [
+    {
+     "a": "Milan",
+     "alt": [
+      "Milano"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"She's in Milan, shopping, forever.\" Kerry then frets that the date might leak details before the board meeting.",
+   "ev": "She's in Milan, shopping, forever."
+  },
+  {
+   "id": "s04e01-f19",
+   "scene": "Birthday party: Tom roasts Greg's date",
+   "cat": "object",
+   "niche": 3,
+   "plain": "Tom tells Greg he has made an 'enormous faux pas' because of something his date has brought. What?",
+   "oblique": "Tom says Greg is a laughingstock because of one of his date's accessories, which you could 'slide across the floor after a bank job'. What accessory?",
+   "cryptic": "A party guest is mocked because his date's accessory is big enough to take camping or slide across the floor after a bank job. What is it?",
+   "answers": [
+    {
+     "a": "Her bag",
+     "alt": [
+      "bag",
+      "handbag",
+      "a handbag",
+      "her handbag",
+      "a bag"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"A ludicrously capacious bag\". Tom wonders if it holds \"Flat shoes for the subway? Her lunch pail?\" Greg: \"She brought a normal sort of handbag.\"",
+   "ev": "a ludicrously capacious bag"
+  },
+  {
+   "id": "s04e01-f20",
+   "scene": "Birthday party: Tom roasts Greg's date",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Tom says Greg's date is wolfing all the canapés like what?",
+   "oblique": "Among his complaints about Greg's date, Tom compares the way she eats the canapés to which animal, and be specific?",
+   "cryptic": "A plus-one at a birthday party is accused of using all the display towels and eating the canapés like which hungry animal?",
+   "answers": [
+    {
+     "a": "A famished warthog",
+     "alt": [
+      "warthog",
+      "a warthog",
+      "famished warthog"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Tom's case also includes the display towels, posting on social media and asking personal questions. Verdict: \"You'll never go to the opera again.\"",
+   "ev": "like a famished warthog"
+  },
+  {
+   "id": "s04e01-f21",
+   "scene": "Birthday party: Bridget upset",
+   "cat": "deed",
+   "niche": 3,
+   "plain": "What did Bridget ask Logan for, along with 'Ka-ching. Am I right?'",
+   "oblique": "Greg's date approaches his great-uncle to congratulate him on the big deal. What does she ask him for?",
+   "cryptic": "A young guest congratulates a media mogul on his big deal, says 'Ka-ching', and asks him for something. What?",
+   "answers": [
+    {
+     "a": "A selfie",
+     "alt": [
+      "selfie",
+      "a photo",
+      "a picture"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "She explains she was \"being funny\". It doesn't land.",
+   "ev": "I just asked Logan for a selfie"
+  },
+  {
+   "id": "s04e01-f22",
+   "scene": "Birthday party: Greg confesses",
+   "cat": "place",
+   "niche": 5,
+   "plain": "Greg says he and Bridget were looking for a particular room when she pulled him into a guest bedroom. Which room?",
+   "oblique": "Greg tells Tom that he and his date ended up in a guest bedroom while hunting for a room of his great-uncle's that combines weapons and tobacco. What does he call it?",
+   "cryptic": "A cousin explains that he and his date were looking for a combined weapons-and-tobacco room when they were diverted into a guest bedroom. What does he call the room?",
+   "answers": [
+    {
+     "a": "The armory-slash-cigar-humidor",
+     "alt": [
+      "armory",
+      "armoury",
+      "cigar humidor",
+      "humidor",
+      "armory slash cigar humidor"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Greg's summary: \"bingo-bongo, hit that bango.\" Under questioning it was hands down each other's pants and \"a bit of a rummage\".",
+   "ev": "the armory-slash-cigar-humidor"
+  },
+  {
+   "id": "s04e01-f23",
+   "scene": "Birthday party: Greg confesses",
+   "cat": "food",
+   "niche": 4,
+   "plain": "After the guest-bedroom encounter, Greg calls Bridget a firecracker and which food?",
+   "oblique": "Boasting about his date to Tom, Greg compares her to a sandwich spread, and is specific about the texture. What?",
+   "cryptic": "A cousin boasting about his date calls her a firecracker and then a spread, specifying the texture. What spread?",
+   "answers": [
+    {
+     "a": "Crunchy peanut butter",
+     "alt": [
+      "peanut butter",
+      "crunchy peanut-butter"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Then he says \"The Disgusting Brothers on motherfucking tour!\" Tom shushes him.",
+   "ev": "She's crunchy peanut butter."
+  },
+  {
+   "id": "s04e01-f24",
+   "scene": "Birthday party: Greg confesses",
+   "cat": "object",
+   "niche": 4,
+   "plain": "Tom warns Greg that Logan watches his CCTV back every night with a scotch to see whether anyone has stolen what?",
+   "oblique": "Tom tells Greg his great-uncle's house is 'camera-ed up the wazoo' and that the footage is reviewed nightly with a scotch. What theft is the review supposedly for?",
+   "cryptic": "A cousin is warned that the host reviews CCTV every night with a scotch to check for the theft of a particular piece of cutlery. Which?",
+   "answers": [
+    {
+     "a": "A butter knife",
+     "alt": [
+      "butter knife",
+      "butter knives"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Tom's conclusion: \"You've accidentally made him a sex tape, Greg.\"",
+   "ev": "See if anyone's stolen a butter knife"
+  },
+  {
+   "id": "s04e01-f25",
+   "scene": "Birthday party: Greg confesses",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Tom tells Greg that Logan will gut him like which fish?",
+   "oblique": "Warning Greg about the cameras in every room, Tom says his great-uncle will gut him like what?",
+   "cryptic": "A cousin who fooled around in a guest bedroom is told the host will gut him like which fish, and be specific?",
+   "answers": [
+    {
+     "a": "A rainbow trout",
+     "alt": [
+      "rainbow trout",
+      "trout"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Greg's response: \"Oh, man, fuck.\" He later blames Bridget, calling her \"a drug-addled, cock monster\".",
+   "ev": "gut you like a rainbow trout"
+  },
+  {
+   "id": "s04e01-f26",
+   "scene": "Birthday party: Bridget is removed",
+   "cat": "place",
+   "niche": 4,
+   "plain": "As Colin prepares to go through Bridget's phone, Greg declines to watch, saying he doesn't want to see what happens where?",
+   "oblique": "Greg leaves his great-uncle's bodyguard to search his date's phone, saying he doesn't want to see what happens in which detention camp?",
+   "cryptic": "A young man leaves security to search his date's phone, telling them he doesn't want to see what happens in which notorious place?",
+   "answers": [
+    {
+     "a": "Guantanamo",
+     "alt": [
+      "Guantanamo Bay",
+      "Gitmo"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Colin's reason: \"She posted to social media.\" Greg signs off with \"God be willing.\"",
+   "ev": "I don't wanna see what happens in Guantanamo"
+  },
+  {
+   "id": "s04e01-f27",
+   "scene": "Birthday party: the song",
+   "cat": "culture",
+   "niche": 2,
+   "plain": "After 'Happy Birthday' is sung, what TV family does Logan mutter that his guests are?",
+   "oblique": "Watching the guests at his birthday party, the patriarch mutters the name of a sitcom family of monsters. Which?",
+   "answers": [
+    {
+     "a": "The Munsters",
+     "alt": [
+      "Munsters"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Munsters. Meet the fucking Munsters.\" He uses it again after the roast fails: \"I'm being fun. Fucking Munsters.\"",
+   "ev": "Munsters. Meet the fucking Munsters."
+  },
+  {
+   "id": "s04e01-f28",
+   "scene": "Birthday party: Logan and Kerry",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Logan is disappointed there is no cardinal at his party. Kerry says Mencken might come, then offers the name of a guest who is there. Who?",
+   "oblique": "No churchman has come to the patriarch's birthday and the far-right candidate is only a hope. Which guest does the assistant offer instead?",
+   "cryptic": "A birthday boy who had expected a cardinal is offered, as consolation, a guest whose arrival he greets with 'whoop-de-doop'. Name her.",
+   "answers": [
+    {
+     "a": "Gillian",
+     "alt": [
+      "Jillian"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"But Gillian. Gillian is here.\" Logan: \"Oh, whoop-de-doop.\" Moments later he walks out of his own party with Colin.",
+   "ev": "But Gillian. Gillian is here."
+  },
+  {
+   "id": "s04e01-f29",
+   "scene": "Logan and Colin",
+   "cat": "line",
+   "niche": 3,
+   "plain": "Away from his party, Logan asks Colin 'What are people?' What answer does he give?",
+   "oblique": "The patriarch tells his bodyguard he is his best pal, then asks him what people are. How does he answer?",
+   "cryptic": "In the final season's first episode, a man who has walked out of his own birthday tells his bodyguard what people are. What?",
+   "answers": [
+    {
+     "a": "Economic units",
+     "alt": [
+      "economic unit",
+      "they're economic units"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "He goes on: people have values and aims but operate in a market. The marriage market, job market, money market, the market for ideas.",
+   "ev": "They're economic units"
+  },
+  {
+   "id": "s04e01-f30",
+   "scene": "Logan and Colin",
+   "cat": "number",
+   "niche": 4,
+   "plain": "How tall does Logan tell Colin he is, compared with the 'pygmies' around him?",
+   "oblique": "Out with his bodyguard on his birthday night, the patriarch says other people are pygmies. How tall does he claim to be?",
+   "cryptic": "A birthday man tells his bodyguard that other people are pygmies and he is how tall?",
+   "answers": [
+    {
+     "a": "A hundred feet",
+     "alt": [
+      "100 feet",
+      "one hundred feet",
+      "hundred feet",
+      "100 ft"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"But together they form a market.\" Later: \"Nothing tastes like it used to, does it?\"",
+   "ev": "I'm a hundred feet tall"
+  },
+  {
+   "id": "s04e01-f31",
+   "scene": "Logan and Colin",
+   "cat": "line",
+   "niche": 4,
+   "plain": "When Logan asks if there's anything after all this, what does Colin say about his own father?",
+   "oblique": "The patriarch asks his bodyguard about the afterlife. What detail does the bodyguard volunteer about his own father?",
+   "cryptic": "Asked by his employer whether there is anything after death, a bodyguard mentions one thing about his own father. What?",
+   "answers": [
+    {
+     "a": "He is very religious",
+     "alt": [
+      "religious",
+      "very religious",
+      "he's religious"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Logan's verdict: \"We don't know. We can't know. But I've got my suspicions.\"",
+   "ev": "My dad is is very religious"
+  },
+  {
+   "id": "s04e01-f32",
+   "scene": "In transit: Kerry calls",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "On the phone to Kerry, the brother holding the phone says the siblings know their father pretty well even though they've never licked his what?",
+   "oblique": "Relaying his sister's crude insult to their father's assistant, a brother adds one of his own about never having licked which part of their father?",
+   "cryptic": "Phoned by their father's assistant, a brother insists they know the old man pretty well, despite never having licked which unappetising body part?",
+   "answers": [
+    {
+     "a": "His big omelet nipples",
+     "alt": [
+      "omelet nipples",
+      "omelette nipples",
+      "big omelet nipples",
+      "nipples"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Earlier on the same call he relays his sister's line that they'd hear Kerry better if she took Dad's cock out of her mouth. Almost certainly Roman, though the captions don't label it.",
+   "ev": "his big omelet nipples"
+  },
+  {
+   "id": "s04e01-f33",
+   "scene": "In transit: Kerry calls",
+   "cat": "deed",
+   "niche": 4,
+   "plain": "The siblings want their father to call before they talk. What does Kerry offer instead?",
+   "oblique": "The patriarch's assistant can't get him to phone his children. What lesser gesture does she offer to arrange?",
+   "cryptic": "A father's assistant offers his estranged children a lesser form of contact than the phone call they demand. What?",
+   "answers": [
+    {
+     "a": "A text",
+     "alt": [
+      "text",
+      "a text message",
+      "a text requesting a call"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I could get him to text a request for a call.\" Roman: \"we're gonna need to hear that voice, Kerry.\"",
+   "ev": "I could get him to text a request for a call"
+  },
+  {
+   "id": "s04e01-f34",
+   "scene": "Plane: should we fly to Nan?",
+   "cat": "org",
+   "niche": 4,
+   "plain": "Explaining why she needs a fall-back, Shiv imagines Kendall going on a killing spree where?",
+   "oblique": "Justifying the move on Pierce, the sister says she must look after herself, since one brother might go on a killing spree in which convenience-store chain?",
+   "cryptic": "A sister explains her need for a back-up plan: one brother might go on a killing spree in which chain store, and the other get stuck in an AI machine?",
+   "answers": [
+    {
+     "a": "7-Eleven",
+     "alt": [
+      "7 Eleven",
+      "Seven Eleven",
+      "Seven-Eleven",
+      "7-11"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "And Roman \"might get your dick stuck in an AI jerk machine.\" Her conclusion: \"I have to look after myself because nobody else will.\"",
+   "ev": "killing spree in 7-Eleven"
+  },
+  {
+   "id": "s04e01-f35",
+   "scene": "LA: Naomi's report",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Shiv proposes going 'mano a Nan-o' with Nan Pierce. To which famous decaying household does she compare Nan's estate?",
+   "oblique": "Before flying to the liberal media matriarch, Shiv suggests she 'check in at' which house from a 1975 documentary?",
+   "cryptic": "A daughter proposes visiting a rival media matriarch and nicknames the old woman's home after the setting of a cult documentary about two reclusive Beales. What name?",
+   "answers": [
+    {
+     "a": "Grey Gardens",
+     "alt": [
+      "Gray Gardens"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Naomi reports Nan thinks she is \"honor bound to another buyer\" but is willing to speak to Shiv.",
+   "ev": "check in at Grey Gardens"
+  },
+  {
+   "id": "s04e01-f36",
+   "scene": "LA: should we buy Pierce?",
+   "cat": "object",
+   "niche": 4,
+   "plain": "Making the case for Pierce, one of the siblings compares it to what make of car that's been in the barn for 20 years?",
+   "oblique": "Arguing the old liberal media company is their wheelhouse, one sibling likens it to a classic car left in a barn for two decades. What make?",
+   "cryptic": "One of three siblings argues that a legacy media company is a classic car left in a barn for 20 years; clear the chicken shit off and it might go. What make?",
+   "answers": [
+    {
+     "a": "Daimler",
+     "alt": [
+      "a Daimler"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Clear the chicken shit off that thing, fucking maybe.\" The price talk follows: half now, \"eight, nine bil\".",
+   "ev": "a Daimler that's been in the barn for 20 years"
+  },
+  {
+   "id": "s04e01-f37",
+   "scene": "LA: should we buy Pierce?",
+   "cat": "number",
+   "niche": 3,
+   "plain": "Arguing for a news acquisition before a 'seminal election', one of the siblings says it's which year?",
+   "oblique": "Wanting a say in the coming election, one of the three siblings says the moment is like which pre-war year?",
+   "cryptic": "In the episode before 'Rehearsal', one of three siblings argues for buying a news company because the coming election makes it feel like which year?",
+   "answers": [
+    {
+     "a": "1933",
+     "alt": [
+      "nineteen thirty-three"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"We have a seminal election about to happen, and it's fucking 1933, and I wanna have a say.\" The captions don't label the speaker. Just before, Roman calls the Hundred \"the made-up company of dreams\".",
+   "ev": "and it's fucking 1933"
+  },
+  {
+   "id": "s04e01-f38",
+   "scene": "LA: should we buy Pierce?",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Pitching the 'new gen Roys', Kendall describes Shiv with a rhyming three-word tag. What is it?",
+   "oblique": "Selling his siblings on a joint bid, the eldest describes his sister's public role with a rhyming triple. What is it?",
+   "cryptic": "A brother pitching a sibling consortium calls his sister a rhyming three-word phrase, himself the fearless fighter of the good fight, and his other brother the one pushing the filth buttons. What is her phrase?",
+   "answers": [
+    {
+     "a": "Yummy dummy Demmy",
+     "alt": [
+      "the yummy, dummy Demmy",
+      "yummy, dummy Demmy",
+      "yummy dummy Demmy"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman is \"the dirty, little fucker pushing the filth buttons\". Someone observes, \"He really knows himself.\"",
+   "ev": "Shiv, the yummy, dummy Demmy"
+  },
+  {
+   "id": "s04e01-f39",
+   "scene": "Birthday party: the rival bid",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Explaining why Logan can't stop his children bidding for Pierce, his team says that if Waystar is sold the kids can liquidate what percentage each?",
+   "oblique": "Logan's lieutenants explain that a sale of the company lets the rival bidders cash out their stakes. What size is each stake?",
+   "cryptic": "When a patriarch's own children emerge as rival bidders, his advisers explain that the sale lets them liquidate stakes of what size?",
+   "answers": [
+    {
+     "a": "Five percent",
+     "alt": [
+      "5",
+      "5%",
+      "five",
+      "5 percent",
+      "five percents"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Someone greets the news that the kids are the rival bidders with \"Oh, butter my beanpole.\"",
+   "ev": "the right to liquidate their five percents"
+  },
+  {
+   "id": "s04e01-f40",
+   "scene": "Nan's house",
+   "cat": "object",
+   "niche": 4,
+   "plain": "When Shiv praises Nan's home, what does Nan joke they shred for fertilizer?",
+   "oblique": "Greeting the three siblings at her estate, the Pierce matriarch jokes that her gardeners use something expensive as fertilizer. What?",
+   "cryptic": "A media matriarch with an appalling migraine greets bidders by joking that her gardeners use something costly as fertilizer. What?",
+   "answers": [
+    {
+     "a": "Hundred-dollar notes",
+     "alt": [
+      "hundred dollar bills",
+      "100-dollar notes",
+      "$100 bills",
+      "money",
+      "hundred-dollar bills"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "She opens with \"apologies for the kerfluffle. I have an appalling migraine.\"",
+   "ev": "they shred hundred-dollar notes for fertilizer"
+  },
+  {
+   "id": "s04e01-f41",
+   "scene": "Nan's house",
+   "cat": "number",
+   "niche": 5,
+   "plain": "Nan says she got a taste for 'hypermarché vin ordinaire' at what age?",
+   "oblique": "Offering bottles she says might as well be jars of jam, the Pierce matriarch admits peasant tastes dating from what age?",
+   "cryptic": "A matriarch dismisses her fine wine as jars of jam, explaining she has liked cheap supermarket plonk since what age?",
+   "answers": [
+    {
+     "a": "19",
+     "alt": [
+      "nineteen"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"I like my wine thin and vinegary.\" Naomi adds: \"Like her men.\"",
+   "ev": "when I was 19 years old"
+  },
+  {
+   "id": "s04e01-f42",
+   "scene": "Nan's house",
+   "cat": "place",
+   "niche": 5,
+   "plain": "Nan lists family pressures: Jamie's divorce and Anne's disaster where?",
+   "oblique": "Explaining why her family needs the best price, the Pierce matriarch cites a relative's divorce and another relative's disaster in which state?",
+   "cryptic": "A media matriarch justifies selling up by citing one relative's divorce and another relative's disaster in which New England state?",
+   "answers": [
+    {
+     "a": "Maine",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Well, with Jamie's divorce and Anne's disaster in Maine. And this place.\"",
+   "ev": "Anne's disaster in Maine"
+  },
+  {
+   "id": "s04e01-f43",
+   "scene": "Birthday party: the roast",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Logan demands a roast. When Frank begins 'he's a tough old nut', which comedian does Logan sarcastically compare him to?",
+   "oblique": "Bored while waiting for the Pierces, the patriarch orders his oldest lieutenant to roast him and mocks the feeble result by naming which 1950s TV comic?",
+   "cryptic": "Waiting on a takeover, a man demands to be roasted by his staff. The first effort is 'he's a tough old nut', and he names which comedian in scorn?",
+   "answers": [
+    {
+     "a": "Sid Caesar",
+     "alt": [
+      "Caesar"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Karl, asked first, is \"dry as fucking dust\". Then Greg tries: \"You're a mean, old bastard.\"",
+   "ev": "Sid fucking Caesar"
+  },
+  {
+   "id": "s04e01-f44",
+   "scene": "Birthday party: the roast",
+   "cat": "number",
+   "niche": 5,
+   "plain": "Logan invites the room to smell Greg's finger. What is the prize for guessing the scent?",
+   "oblique": "During the failed roast, the patriarch turns on his grand-nephew and offers a prize for identifying the smell on his finger. What prize?",
+   "cryptic": "After a young man's encounter in a guest bedroom, his great-uncle offers a prize to anyone who can guess the scent on his finger. How much?",
+   "answers": [
+    {
+     "a": "A buck",
+     "alt": [
+      "buck",
+      "a dollar",
+      "$1",
+      "one dollar",
+      "1 dollar"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Greg had asked \"Where's all your kids, Uncle Logan?\" Logan's reply asks after Greg's father: \"Still sucking cock at the county fair?\"",
+   "ev": "Guess the scent, win a buck"
+  },
+  {
+   "id": "s04e01-f45",
+   "scene": "Birthday party: the bidding",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Logan wants to open low on Pierce to show Nan they're not which hapless fellow?",
+   "oblique": "Telling his team to start at six, the patriarch wants the Pierce matriarch to know they're not which naive figure?",
+   "cryptic": "A tycoon opens a takeover bid with a lowball figure so the seller knows he is not a certain alliterative bumpkin. Name him.",
+   "answers": [
+    {
+     "a": "Terry Turnip Truck",
+     "alt": [
+      "Terry fucking Turnip Truck",
+      "Terry Turnip-Truck"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "\"Find something we've lost conviction on\" is the instruction; his team had soft-floated seven.",
+   "ev": "Terry fucking Turnip Truck"
+  },
+  {
+   "id": "s04e01-f46",
+   "scene": "Plane: the bidding",
+   "cat": "number",
+   "niche": 3,
+   "plain": "When Tom tries to back-channel with Shiv, what ceiling does Shiv claim for the siblings' bid?",
+   "oblique": "Trying to avoid an emotional premium, Logan's emissary asks his estranged wife for the siblings' ceiling on Pierce. What figure does she give?",
+   "cryptic": "A separated husband and wife on opposite sides of a takeover each claim the same bluffed ceiling. What is it, in billions?",
+   "answers": [
+    {
+     "a": "12 billion",
+     "alt": [
+      "12",
+      "twelve",
+      "twelve billion",
+      "$12 billion"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Tom: \"Fuck off.\" Then: \"Okay, sure. Ours too.\" Roman's greeting to Tom on the call was \"Fuck you, man mountain!\"",
+   "ev": "Our ceiling is 12."
+  },
+  {
+   "id": "s04e01-f47",
+   "scene": "Plane: the bidding",
+   "cat": "food",
+   "niche": 4,
+   "plain": "Arguing against an extra half billion, Roman says the money could be spent on which two things?",
+   "oblique": "Explaining to his siblings that a million is a thousand thousand, the youngest brother names two things the half-billion could buy instead. What are they?",
+   "cryptic": "A brother objecting to raising a takeover bid by half a billion explains that a million is a thousand thousand, and names two better uses for the money. What are they?",
+   "answers": [
+    {
+     "a": "Snowmobiles",
+     "alt": [
+      "snowmobile"
+     ]
+    },
+    {
+     "a": "Sushi",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "He then mocks Tellis: \"I really wish I went to Harvard Business School like you, T.\"",
+   "ev": "on fucking snowmobiles and sushi"
+  },
+  {
+   "id": "s04e01-f48",
+   "scene": "Tom and Shiv at home",
+   "cat": "name",
+   "niche": 3,
+   "plain": "What is the name of Tom and Shiv's dog?",
+   "oblique": "When Shiv lets herself into the marital apartment late at night, what is the name of the dog Tom says no longer recognises her scent?",
+   "cryptic": "A dog named after a defeated 1984 presidential candidate is said no longer to recognise its owner's scent. What is the dog called?",
+   "answers": [
+    {
+     "a": "Mondale",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Shiv says she needed \"wardrobe access\"; Tom thought she had taken her favourites. Asked how the dog is, Tom says \"Don't worry about Mondale\" and that he no longer recognises her scent.",
+   "ev": "Mondale's fine. Don't worry about Mondale."
+  },
+  {
+   "id": "s04e01-f49",
+   "scene": "Coda: ATN at night",
+   "cat": "place",
+   "niche": 4,
+   "plain": "The episode ends on an ATN report about a brawl at a gun show in which town?",
+   "oblique": "The patriarch phones his network chief while watching a report about two marksmen brawling at a three-day firearms event. Where is the show?",
+   "cryptic": "The final season's first episode ends on a late news report about a brawl at a 'family-friendly' gun show where no shots were fired. Which town's show?",
+   "answers": [
+    {
+     "a": "Fayetteville",
+     "alt": [
+      "Fayetteville Gun Show"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The two men are Brian Allen and Pete Meyers, \"each distinguished marksmen\"; the anchor says the fight \"may have been over money\".",
+   "ev": "The Fayetteville Gun Show continues."
+  },
+  {
+   "id": "s04e01-f50",
+   "scene": "Coda: ATN at night",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Watching ATN late at night, Logan phones Cyd and says the man on screen looks like what?",
+   "oblique": "Ringing his network chief about the top of the hour, the patriarch calls the man on screen a 'lunk' who looks like what?",
+   "cryptic": "In the episode before 'Rehearsal', a media owner rings his network chief late at night to say the man on screen looks like an item of anatomy wearing what?",
+   "answers": [
+    {
+     "a": "A ball sack in a toupee",
+     "alt": [
+      "ball sack in a toupee",
+      "a ballsack in a toupee"
+     ]
+    }
+   ],
+   "grade": "open",
+   "note": "Cyd: \"I'm all over it, Loge.\" Logan: \"Are you fucking losing it?\"",
+   "ev": "like a ball sack in a toupee"
+  }
+ ],
+ "lists": [
+  {
+   "id": "s04e01-l01",
+   "title": "The Hundred, as pitched",
+   "prompt": "The siblings' start-up is described as four brands 'meeting'. Name all four.",
+   "oblique": "The three siblings' subscription news venture is pitched as a mash-up of four existing brands. Name them.",
+   "items": [
+    {
+     "a": "Substack",
+     "alt": [],
+     "clue": "Newsletters"
+    },
+    {
+     "a": "Masterclass",
+     "alt": [
+      "MasterClass"
+     ],
+     "clue": "Celebrity lessons"
+    },
+    {
+     "a": "The Economist",
+     "alt": [
+      "Economist"
+     ],
+     "clue": "British weekly"
+    },
+    {
+     "a": "The New Yorker",
+     "alt": [
+      "New Yorker"
+     ],
+     "clue": "Cartoons and long reads"
+    }
+   ],
+   "ordered": false,
+   "note": "Early in the LA scenes, when the siblings are still committed to their start-up: \"The Hundred is Substack meets Masterclass, meets The Economist, meets The New Yorker.\"",
+   "ev": "The Hundred is Substack meets Masterclass, meets The Economist"
+  },
+  {
+   "id": "s04e01-l02",
+   "title": "Connor's wedding hoopla",
+   "prompt": "Connor brainstorms ways to make his wedding newsworthy. Name as many of his ideas as you can.",
+   "oblique": "A candidate at one percent brainstorms ways to turn his wedding into free media. Name his ideas.",
+   "items": [
+    {
+     "a": "Statue of Liberty",
+     "alt": [
+      "under the Statue of Liberty"
+     ],
+     "clue": "The venue"
+    },
+    {
+     "a": "Brass band",
+     "alt": [
+      "a brass band"
+     ],
+     "clue": "Music"
+    },
+    {
+     "a": "Rapper",
+     "alt": [
+      "a rapper"
+     ],
+     "clue": "Get one"
+    },
+    {
+     "a": "Jet packs",
+     "alt": [
+      "jetpacks"
+     ],
+     "clue": "Flying"
+    },
+    {
+     "a": "Confetti guns",
+     "alt": [
+      "confetti gun",
+      "confetti"
+     ],
+     "clue": "Firing paper"
+    },
+    {
+     "a": "Razor wire",
+     "alt": [],
+     "clue": "Sharp"
+    },
+    {
+     "a": "Bum fights",
+     "alt": [
+      "bumfights"
+     ],
+     "clue": "Willa repeats this one in disbelief"
+    },
+    {
+     "a": "Goody bags",
+     "alt": [
+      "goodie bags"
+     ],
+     "clue": "To take home"
+    }
+   ],
+   "ordered": false,
+   "note": "At Logan's party, mid-episode. Connor's reasoning: insertion into the news cycle is \"a huge savings from paid media\". Willa: \"Con, you sound unhinged.\"",
+   "ev": "and razor wire, and bum fights"
+  },
+  {
+   "id": "s04e01-l03",
+   "title": "Tom's case against Bridget",
+   "prompt": "Tom tells Greg his date has disgraced him. List her offences as Tom describes them.",
+   "oblique": "A party guest's date is condemned for a list of social crimes. Name them.",
+   "items": [
+    {
+     "a": "Capacious bag",
+     "alt": [
+      "bag",
+      "handbag",
+      "big bag"
+     ],
+     "clue": "You could take it camping"
+    },
+    {
+     "a": "Used the display towels",
+     "alt": [
+      "display towels",
+      "towels"
+     ],
+     "clue": "Another sopping wet"
+    },
+    {
+     "a": "Talking about herself",
+     "alt": [
+      "gabbling about herself"
+     ],
+     "clue": "Gabbling"
+    },
+    {
+     "a": "Posting on social media",
+     "alt": [
+      "social media",
+      "posting"
+     ],
+     "clue": "Online"
+    },
+    {
+     "a": "Asking personal questions",
+     "alt": [
+      "personal questions"
+     ],
+     "clue": "Nosy"
+    },
+    {
+     "a": "Wolfing the canapés",
+     "alt": [
+      "canapés",
+      "canapes",
+      "eating the canapés"
+     ],
+     "clue": "Like an animal"
+    }
+   ],
+   "ordered": false,
+   "note": "Tom's two speeches to Greg at the party, before Greg's guest-bedroom confession.",
+   "ev": "she's used all the display towels"
+  },
+  {
+   "id": "s04e01-l04",
+   "title": "Logan's markets",
+   "prompt": "Telling Colin that a person 'operates in a market', Logan lists four markets. Name them.",
+   "oblique": "Out with his bodyguard on his birthday, the patriarch lists the markets a person operates in. Name the four.",
+   "items": [
+    {
+     "a": "Marriage market",
+     "alt": [
+      "marriage"
+     ],
+     "clue": "Vows"
+    },
+    {
+     "a": "Job market",
+     "alt": [
+      "job",
+      "jobs"
+     ],
+     "clue": "Work"
+    },
+    {
+     "a": "Money market",
+     "alt": [
+      "money"
+     ],
+     "clue": "Cash"
+    },
+    {
+     "a": "Market for ideas",
+     "alt": [
+      "ideas",
+      "marketplace of ideas"
+     ],
+     "clue": "Thought"
+    }
+   ],
+   "ordered": false,
+   "note": "After Logan leaves his own party with Colin: \"marriage market, job market, money market, market for ideas et cetera, et cetera.\"",
+   "ev": "job market, money market, market for ideas"
+  }
+ ],
+ "people": [
+  {
+   "name": "Bridget",
+   "alt": [
+    "Bridget Random-fuck"
+   ],
+   "kind": "seen",
+   "role": "Greg's date at Logan's birthday party; removed after a guest-bedroom encounter and a social-media post.",
+   "clues": [
+    "I asked the birthday boy for a selfie and said 'Ka-ching'.",
+    "My bag was called ludicrously capacious and I was said to eat canapés like a warthog.",
+    "Greg brought me as his plus-one and lost me to Colin's phone search."
+   ],
+   "ev": "This is, uh, Bridget."
+  },
+  {
+   "name": "Tellis",
+   "alt": [
+    "Telly",
+    "T"
+   ],
+   "kind": "seen",
+   "role": "The siblings' banker, on the phone throughout the Pierce bidding.",
+   "clues": [
+    "One sibling expects me to prefer 35 million in fees to five.",
+    "I'm accused of jerking it to my yacht catalog and of going to Harvard Business School.",
+    "Kendall greets me with 'jelly, belly'."
+   ],
+   "ev": "Should we ask Tellis, the bankers?"
+  },
+  {
+   "name": "Cyd Peach",
+   "alt": [
+    "Cyd",
+    "Peach"
+   ],
+   "kind": "seen",
+   "role": "Head of ATN, rung by Logan late at night about the gun-show segment.",
+   "clues": [
+    "I'm told someone on my air looks like a ball sack in a toupee.",
+    "I say 'I'm all over it, Loge.'",
+    "I run the network that covers the Fayetteville Gun Show."
+   ],
+   "ev": "Cyd, I just watched the top of the hour."
+  },
+  {
+   "name": "Bun Pierce",
+   "alt": [
+    "Bun",
+    "Bun Mountford"
+   ],
+   "kind": "mentioned",
+   "role": "Member of the Pierce family tagged on Instagram at Logan's birthday, tipping the siblings off to a Pierce deal. Credited for the episode.",
+   "clues": [
+    "Some girl's Insta gave me away.",
+    "I was spotted at the wrong family's birthday party.",
+    "My family owns PGN."
+   ],
+   "ev": "Apparently, Bun Pierce has been tagged"
+  },
+  {
+   "name": "Daniel Jimenez",
+   "alt": [
+    "Jimenez"
+   ],
+   "kind": "mentioned",
+   "role": "Presidential candidate whose transition team Shiv is accused of talking to.",
+   "clues": [
+    "My people want to 'talk about talking'.",
+    "A sister says she only returned my team's call.",
+    "Roman accuses Shiv of snaking with my transition team."
+   ],
+   "ev": "to the Jimenez transition team"
+  },
+  {
+   "name": "Marlinda",
+   "alt": [
+    "Malinda"
+   ],
+   "kind": "mentioned",
+   "role": "Acquaintance Tom bumped into, whose questions prompted him to tell Shiv about his drink with Naomi.",
+   "clues": [
+    "I got my little beak in.",
+    "Tom had to tell me it wasn't business.",
+    "Because of me, Shiv heard about Tom and Naomi."
+   ],
+   "ev": "Because I bumped into Marlinda"
+  },
+  {
+   "name": "Gillian",
+   "alt": [
+    "Jillian"
+   ],
+   "kind": "mentioned",
+   "role": "Guest at Logan's birthday offered by Kerry as consolation for the absent cardinal.",
+   "clues": [
+    "My presence earns a 'whoop-de-doop'.",
+    "I'm no churchman.",
+    "Kerry points me out when Mencken hasn't come."
+   ],
+   "ev": "But Gillian. Gillian is here."
+  },
+  {
+   "name": "Jamie",
+   "alt": [
+    "Jamie Pierce"
+   ],
+   "kind": "mentioned",
+   "role": "Pierce relative whose divorce Nan cites as a reason to get the best price.",
+   "clues": [
+    "My divorce is a line item in a takeover.",
+    "My relative Anne had a disaster in Maine.",
+    "Nan mentions me to justify selling."
+   ],
+   "ev": "with Jamie's divorce"
+  },
+  {
+   "name": "Anne",
+   "alt": [
+    "Anne Pierce"
+   ],
+   "kind": "mentioned",
+   "role": "Pierce relative whose 'disaster in Maine' Nan cites.",
+   "clues": [
+    "My trouble happened in New England.",
+    "My relative Jamie is getting divorced.",
+    "Nan names my disaster in Maine."
+   ],
+   "ev": "Anne's disaster in Maine"
+  },
+  {
+   "name": "Brian Allen",
+   "alt": [
+    "Allen"
+   ],
+   "kind": "mentioned",
+   "role": "One of two firearms experts in the brawl reported by ATN at the end of the episode.",
+   "clues": [
+    "I'm a distinguished marksman.",
+    "My fight may have been over money.",
+    "I brawled with Pete Meyers at the Fayetteville Gun Show."
+   ],
+   "ev": "Instead, Brian Allen and Pete Meyers"
+  },
+  {
+   "name": "Pete Meyers",
+   "alt": [
+    "Meyers",
+    "Pete Myers"
+   ],
+   "kind": "mentioned",
+   "role": "The other firearms expert in the gun-show brawl on ATN.",
+   "clues": [
+    "I was surrounded by an array of firearms.",
+    "No shots were fired in my fight.",
+    "I brawled with Brian Allen at the Fayetteville Gun Show."
+   ],
+   "ev": "Instead, Brian Allen and Pete Meyers"
+  }
+ ],
+ "beats": [
+  {
+   "t": "In Los Angeles, Kendall, Shiv and Roman reject logo designs for their planned subscription news start-up.",
+   "w": 2
+  },
+  {
+   "t": "Roman accuses a late Shiv of talking to a presidential candidate's transition team.",
+   "w": 1
+  },
+  {
+   "t": "Tom rings Shiv to tell her he had a drink with Naomi Pierce, and she tells him to knock himself out.",
+   "w": 2
+  },
+  {
+   "t": "At Logan's birthday party, Kerry interrogates Greg about the date he brought.",
+   "w": 1
+  },
+  {
+   "t": "Learning Logan is pursuing Pierce, the siblings consider buying it themselves instead of launching their start-up.",
+   "w": 3
+  },
+  {
+   "t": "Connor tells Willa he needs another hundred million to hold one percent and asks to turn their wedding into a media stunt.",
+   "w": 2
+  },
+  {
+   "t": "Logan walks out of his own birthday party with Colin and tells him people are economic units.",
+   "w": 2
+  },
+  {
+   "t": "Greg's date is sent away after a guest-bedroom encounter and a social-media post, and Colin goes through her phone.",
+   "w": 1
+  },
+  {
+   "t": "The siblings visit Nan Pierce, and Shiv tells her she is getting a divorce.",
+   "w": 2
+  },
+  {
+   "t": "The siblings outbid Logan for Pierce with a ten-billion-dollar offer, and Logan calls them morons through Tom.",
+   "w": 3
+  },
+  {
+   "t": "Shiv and Tom agree that their marriage is over.",
+   "w": 3
+  },
+  {
+   "t": "Logan phones Cyd late at night to complain about ATN's coverage of a gun-show brawl.",
+   "w": 1
+  }
+ ],
+ "quotes": [
+  {
+   "q": "We're not a fucking Shake Shack, Greg. This isn't a pre-fuck party.",
+   "by": "Kerry",
+   "to": "Greg",
+   "ctx": "On learning he has brought a date to Logan's birthday."
+  },
+  {
+   "q": "I am a cousin. I get a plus one.",
+   "by": "Greg",
+   "to": "Kerry",
+   "ctx": "Defending bringing Bridget to the party."
+  },
+  {
+   "q": "You don't discuss something, Tom, that's already fucking happening.",
+   "by": "Shiv",
+   "to": "Tom",
+   "ctx": "On the phone, after he discloses his drink with Naomi."
+  },
+  {
+   "q": "launch a high-visibility, execution-dependent, disruptor news brand while simultaneously performing CPR on a fucking corpse of a legacy media conglomerate",
+   "by": "Roman",
+   "to": "Shiv and Kendall",
+   "ctx": "Mocking the idea of buying Pierce as well as launching their start-up."
+  },
+  {
+   "q": "I'm a hundred feet tall. These people are pygmies.",
+   "by": "Logan",
+   "to": "Colin",
+   "ctx": "After walking out of his birthday party."
+  },
+  {
+   "q": "He's gonna fucking gut you like a rainbow trout.",
+   "by": "Tom",
+   "to": "Greg",
+   "ctx": "On learning about Greg and Bridget in the guest bedroom."
+  },
+  {
+   "q": "I like my wine thin and vinegary.",
+   "by": "Nan Pierce",
+   "to": "Kendall, Shiv and Roman",
+   "ctx": "Offering them some bottles as they leave."
+  },
+  {
+   "q": "You're mean. You're a mean, old man.",
+   "by": "Greg",
+   "to": "Logan",
+   "ctx": "His attempt at the roast Logan demands."
+  },
+  {
+   "q": "Are you fucking jerking it to your yacht catalog there, T?",
+   "by": "Roman",
+   "to": "Tellis",
+   "ctx": "During the bidding for Pierce."
+  },
+  {
+   "q": "I don't want to be restricted to my favorites, Tom.",
+   "by": "Shiv",
+   "to": "Tom",
+   "ctx": "After he says he thought she had taken her favourite clothes."
+  }
+ ],
+ "oddities": [
+  {
+   "t": "A presidential candidate proposes bum fights and razor wire at his own wedding as a saving on paid media.",
+   "ev": "that's a huge savings from paid media"
+  },
+  {
+   "t": "A man is warned that his great-uncle reviews the house CCTV every night with a scotch, checking for stolen butter knives.",
+   "ev": "every night with a scotch"
+  },
+  {
+   "t": "At a billionaire's birthday party, guests are invited to smell a young man's finger for a one-dollar prize.",
+   "ev": "Guess the scent, win a buck"
+  },
+  {
+   "t": "A bodyguard is assigned to search a party guest's phone because she posted to social media.",
+   "ev": "I'm gonna have to ask to go through her phone"
+  },
+  {
+   "t": "A billionaire had expected a cardinal at his birthday party.",
+   "ev": "A cardinal was mentioned"
+  },
+  {
+   "t": "A Harvard-trained banker is told that a million is a thousand thousand.",
+   "ev": "A million is a thousand thousand"
+  },
+  {
+   "t": "A news start-up promises the ethos of a non-profit with a path to crazy margins.",
+   "ev": "the ethos of a non-profit"
+  },
+  {
+   "t": "A candidate plans to spend a hundred million dollars not to win but to stay at one percent.",
+   "ev": "the hope is that would maintain"
+  },
+  {
+   "t": "The final season opens on a news report about a gun show where no shots were fired.",
+   "ev": "However, no shots were fired"
+  },
+  {
+   "t": "A separated wife is told the couple's dog no longer recognises her scent.",
+   "ev": "he doesn't recognize your scent any longer"
+  },
+  {
+   "t": "Half a billion dollars is added to a bid partly because ten 'rounds it out'.",
+   "ev": "It rounds it out"
+  }
+ ],
+ "poorly": [
+  {
+   "text": "Woman who used all the display towels in a bathroom has her phone searched by security at a birthday party.",
+   "why": "Woman = Bridget, Greg's date; display towels = Tom's list of her offences; phone searched by security = Colin going through her phone after she posts to social media; birthday party = Logan's.",
+   "target": "episode"
+  },
+  {
+   "text": "Candidate polling at one percent asks his fiancée to consider bum fights at their wedding, citing savings on advertising.",
+   "why": "Candidate = Connor, holding at one percent; fiancée = Willa; bum fights = his wedding 'hoopla' brainstorm; savings on advertising = 'a huge savings from paid media'.",
+   "target": "episode"
+  },
+  {
+   "text": "Man ends his birthday by phoning a cable executive to criticise a firearms fair segment.",
+   "why": "Man = Logan, whose birthday it is; cable executive = Cyd; firearms fair segment = ATN's report on the Fayetteville Gun Show brawl, which closes the episode.",
+   "target": "episode"
+  },
+  {
+   "text": "Three adults pay half a billion extra for an elderly woman's newspapers because ten is a rounder number than nine-five.",
+   "why": "Three adults = Kendall, Shiv, Roman; elderly woman's newspapers = Nan Pierce's PGN; half a billion extra = jumping from nine-five to ten billion because 'it rounds it out' and 'ends the conversation'.",
+   "target": "episode"
+  }
+ ]
+}

@@ -1,0 +1,1443 @@
+{
+ "ep": "s01e08",
+ "title": "Prague",
+ "body": {
+  "start": 16,
+  "end": 954
+ },
+ "facts": [
+  {
+   "id": "s01e08-f01",
+   "scene": "Cold open: Bob Galpin's offer",
+   "cat": "number",
+   "niche": 4,
+   "plain": "In the opening haggle over his local TV stations, what figure does Gerri confirm Bob Galpin is at?",
+   "oblique": "When the seller of the first block of local stations sits down with the Roys, what price does the general counsel confirm he's at?",
+   "cryptic": "In the episode after a family therapy weekend in New Mexico, a seller of local TV stations is told 'You're at...' and answers 'Correct.' What figure?",
+   "answers": [
+    {
+     "a": "5.3",
+     "alt": [
+      "5.3 billion",
+      "$5.3 billion",
+      "five point three"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Gerri adds, 'And I think we can live with that.' Bob: 'It's a fair price.' Greg, hovering in the room, has announced: 'I'm actually not even here.'",
+   "ev": "You're at 5. 3? Correct."
+  },
+  {
+   "id": "s01e08-f02",
+   "scene": "Cold open: Bob Galpin's offer",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Roman tells Logan that if he buys in Sandy's stations as well, he'll be which giant ape of local?",
+   "oblique": "The youngest son says that with the rival's stations added, his father would be the giant of local TV. Which film monster does he name?",
+   "cryptic": "A son tells his father that if he also buys in an old rival's stations he'll be the 'of local' version of which film monster?",
+   "answers": [
+    {
+     "a": "King Kong",
+     "alt": [
+      "Kong"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'Buy in Sandy, you're King Kong of local.' It is the first mention of the deal that drives the episode: Sandy's 50 stations.",
+   "ev": "you're King Kong of local"
+  },
+  {
+   "id": "s01e08-f03",
+   "scene": "Cold open: the huddle",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Suspicious that Bob Galpin is selling him things he wants at a fair price, what does Logan ask is next?",
+   "oblique": "Baffled that the seller of the first block of stations is being reasonable, what does the patriarch ask will come next?",
+   "cryptic": "A media owner is so suspicious of a seller offering a fair price that he asks what will come next. What does he suggest?",
+   "answers": [
+    {
+     "a": "Fellatio",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman, who has been asking 'Is it whiskey time?', is told to shut up. Someone reasons, 'I think he just wants out, fast,' and Logan: 'If he does, we fuck him.'",
+   "ev": "So what's next? Fellatio?"
+  },
+  {
+   "id": "s01e08-f04",
+   "scene": "Cold open: the huddle",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Overruling Roman, Logan tells Gerri to walk Bob Galpin to the elevator and give him which figure?",
+   "oblique": "Ignoring his son's protest that it's insulting, the patriarch sends his general counsel to the lift with a lower number. Which?",
+   "cryptic": "A patriarch has a seller walked to the elevator and told a lower price, which his son calls insulting. What is the figure?",
+   "answers": [
+    {
+     "a": "4.9",
+     "alt": [
+      "4.9 billion",
+      "$4.9 billion",
+      "four point nine"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman: 'Oh, Dad, no... It's insulting.' Logan: 'Gerri, you do it. You, fuck off.'",
+   "ev": "Walk him to the elevator and tell him 4. 9."
+  },
+  {
+   "id": "s01e08-f05",
+   "scene": "The car to the bachelor party / the cold open",
+   "cat": "name",
+   "niche": 4,
+   "plain": "What is the full name of the man selling Logan the first block of local TV stations?",
+   "oblique": "Name the seller whom Roman later boasts he 'knocked it out of the park' with.",
+   "cryptic": "A youngest son boasts to his brother in a tunnel that he knocked a local TV deal out of the park. Name the man selling.",
+   "answers": [
+    {
+     "a": "Bob Galpin",
+     "alt": [
+      "Galpin",
+      "Bob"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman, walking to the party: 'Plus I'm heading up the local deal. Bob Galpin is selling and, uh, I knocked it out of the park.'",
+   "ev": "Bob Galpin is selling"
+  },
+  {
+   "id": "s01e08-f06",
+   "scene": "Roman and Stewy spar",
+   "cat": "line",
+   "niche": 4,
+   "plain": "After taking a punch while sparring, Roman insists it was tactics. Sometimes, he says, you have to play what?",
+   "oblique": "Hit while sparring, the youngest son claims he meant it, comparing himself to an animal that feigns death. 'Sometimes you gotta play' what?",
+   "cryptic": "A man who gets hit while sparring explains you let your opponent punch himself out, then go for the kill. Sometimes you gotta play what?",
+   "answers": [
+    {
+     "a": "Possum",
+     "alt": [
+      "opossum",
+      "play possum"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'Let him punch it out till he gets tired, and then you go in for the kill.' The reply: 'Right, nice.'",
+   "ev": "Sometimes you gotta play possum"
+  },
+  {
+   "id": "s01e08-f07",
+   "scene": "Roman and Stewy spar",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Asked how Kendall is doing, Roman says the last time he saw him he was smoking crank with whom?",
+   "oblique": "Asked about his brother, the youngest Roy says he last saw him smoking crank with which subterranean company?",
+   "cryptic": "Asked how his brother is, a man says he last saw him a month ago smoking crank with some what?",
+   "answers": [
+    {
+     "a": "Mole men",
+     "alt": [
+      "some mole men",
+      "mole people"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "A callback to Chang, Tanner and Mac in New Mexico. Stewy's explanation for Kendall: 'He's hustlin'. VCing.'",
+   "ev": "smoking crank with some mole men"
+  },
+  {
+   "id": "s01e08-f08",
+   "scene": "Roman and Stewy spar",
+   "cat": "insult",
+   "niche": 5,
+   "plain": "Asking Stewy for a coke dealer, what does Roman call Tom when he says whose bachelor party it is?",
+   "oblique": "Explaining who the party is for, the youngest son clips the groom's surname. What does he call him?",
+   "cryptic": "Hunting for a coke dealer in central Europe, a best man refers to the groom by a clipped version of his full name. What?",
+   "answers": [
+    {
+     "a": "Tom Wams",
+     "alt": [
+      "Wams"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman's original plan needed a dealer abroad. Stewy's answer: 'Fuck' the city, and come to his girlfriend's party instead.",
+   "ev": "Tom Wams' bachelor party"
+  },
+  {
+   "id": "s01e08-f09",
+   "scene": "Roman and Stewy spar",
+   "cat": "org",
+   "niche": 3,
+   "plain": "What is the name of the party Stewy's girlfriend runs, where the bachelor party ends up?",
+   "oblique": "Name the sex party, run by the financier's girlfriend 'and her freak dogs', where the groom's night ends up.",
+   "cryptic": "A season-one bachelor party meant for central Europe ends up at a Brooklyn sex party named after a geometric shape. Which?",
+   "answers": [
+    {
+     "a": "Rhomboid",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "At the door: 'Roman Roy and guests?' 'That is correct.' 'Welcome to Rhomboid.' Phones are pouched.",
+   "ev": "You ever heard of these parties, Rhomboid?"
+  },
+  {
+   "id": "s01e08-f10",
+   "scene": "Roman and Stewy spar",
+   "cat": "culture",
+   "niche": 5,
+   "plain": "Stewy mocks Roman for telling everyone he's down with which music star, because he sends Roman cereal bars at Christmas?",
+   "oblique": "Mocked for having a nipple ring, the financier hits back that the youngest Roy brags about which rapper sending him cereal bars at Christmas?",
+   "cryptic": "Mocked for his nipple ring, an investor hits back that his friend boasts of being 'down with' a rap mogul who sends him cereal bars at Christmas. Which star?",
+   "answers": [
+    {
+     "a": "Dr. Dre",
+     "alt": [
+      "Dre",
+      "Dr Dre"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman's dig was that Stewy has a nipple ring 'and simply will not stop going on about it'. Stewy: 'It's better than telling everyone you're down with Dre...'",
+   "ev": "you're down with Dre because he sends you cereal bars"
+  },
+  {
+   "id": "s01e08-f11",
+   "scene": "Roman and Stewy spar",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Stewy says Sandy Furness is sitting on the other half of Logan's dream deal. How many more local stations?",
+   "oblique": "The financier tells the youngest son that his father's old rival owns a 'packet' of how many more local stations?",
+   "cryptic": "A financier tells a youngest son that if he gets his father's old rival to sell a packet of local stations he'll become 'the number one son'. How many stations?",
+   "answers": [
+    {
+     "a": "50",
+     "alt": [
+      "fifty"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'Come to the party, get him to sell, and trust me when I say this, you will become the number one son.' Stewy's price: 'bring Kendall'.",
+   "ev": "Packet of 50 more local stations."
+  },
+  {
+   "id": "s01e08-f12",
+   "scene": "The Dust pitch",
+   "cat": "org",
+   "niche": 3,
+   "plain": "What is the name of the art start-up Kendall and Frank pitch to fund?",
+   "oblique": "Name the young art-sales start-up the second son's new fund courts, and which later drops him because of his surname.",
+   "cryptic": "A disgraced heir and his father's old right-hand man pitch to fund an art start-up whose name the older man calls 'very funky'. What is it called?",
+   "answers": [
+    {
+     "a": "Dust",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Ilhan's introduction: 'This is Dust.' Frank: 'Love the name, by the way. Very funky.' Kendall: 'please excuse Captain fuckin' Be-Bop here.'",
+   "ev": "This is Dust."
+  },
+  {
+   "id": "s01e08-f13",
+   "scene": "The Dust pitch",
+   "cat": "org",
+   "niche": 5,
+   "plain": "In Kendall's blunt summary of Dust's model, you buy a painting from an art student, jack up the price and sell it to a sex pest from which bank?",
+   "oblique": "In the second son's version of the art start-up's business, the marked-up painting is sold to a sex pest from which bank?",
+   "cryptic": "An investor sums up an art start-up's model: buy from a student in a basement, jack up the price, sell it to a sex pest from which Wall Street firm?",
+   "answers": [
+    {
+     "a": "Morgan Stanley",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Angela's version is 'increasing the reach of young artists' and 'the democratization of art'. Kendall: 'I'm just telling you how it works from the outside, to the sharks.'",
+   "ev": "sell it to some Morgan Stanley sex pest"
+  },
+  {
+   "id": "s01e08-f14",
+   "scene": "The Dust pitch",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Kendall takes off his 'dopey sneakers' in the Dust pitch. To whom does he hand them?",
+   "oblique": "The second son strips off his new sneakers mid-pitch to the art start-up. Which founder does he give them to?",
+   "cryptic": "An investor pitching an art start-up removes the sneakers he bought on the way and hands them to one of the founders, who offers a trade. Name the founder.",
+   "answers": [
+    {
+     "a": "Ilhan",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Kendall had bought the sneakers on the way, expecting them to be 'dressed like fuckin' Bjork'. Ilhan: 'I'll trade you.' Frank: 'Whoo!'",
+   "ev": "Ilhan, have 'em."
+  },
+  {
+   "id": "s01e08-f15",
+   "scene": "Greg waits for Logan",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Greg tells Logan's assistant he's between the devil and the deep blue sea. How long has he been waiting?",
+   "oblique": "With one boss downstairs and the patriarch upstairs, how long does the cousin say he has been waiting outside the office?",
+   "cryptic": "A young employee, caught between a boss downstairs and a boss upstairs, tells an assistant how long he's been waiting. How long?",
+   "answers": [
+    {
+     "a": "Three and a half hours",
+     "alt": [
+      "3.5 hours",
+      "3 and a half hours",
+      "three and a half"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Then the phone rings: 'Yes, sir. I'll send him in.' Greg: 'At long last.'",
+   "ev": "I've been here three and a half hours"
+  },
+  {
+   "id": "s01e08-f16",
+   "scene": "Greg in Logan's office",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Asking Greg to keep an eye on Kendall at the bachelor party, what euphemism does Logan use for Kendall's drug use?",
+   "oblique": "Asking his great-nephew to watch his son at the party, what bird-like euphemism does the patriarch use for the son's drug use?",
+   "cryptic": "A patriarch asks a junior relative to make sure his son doesn't 'come back in a box', because he hears the son has been doing what?",
+   "answers": [
+    {
+     "a": "Wetting his beak",
+     "alt": [
+      "wetting his beak",
+      "wet his beak"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Logan's instruction: 'Can you make sure that Kendall doesn't come back in a box?' Greg: 'Yes, sir.'",
+   "ev": "I hear he's been, uh, wetting his beak."
+  },
+  {
+   "id": "s01e08-f17",
+   "scene": "Greg in Logan's office",
+   "cat": "deed",
+   "niche": 4,
+   "plain": "Seizing his moment with Logan, Greg asks for a lateral move from Parks into which division?",
+   "oblique": "Having agreed to babysit his cousin, the great-nephew asks for a sideways move out of the theme-park division and into which?",
+   "cryptic": "A junior employee, complaining that his boss's culture borders on the personally abusive, asks the chairman for a sideways move out of Parks into which division?",
+   "answers": [
+    {
+     "a": "Digital",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Greg won't name names, but Logan guesses: 'Tom? Oh, Tom. I didn't know he had it in him.' Greg is 'thirsty for the next chapter'.",
+   "ev": "move on from Parks and into, for example, Digital"
+  },
+  {
+   "id": "s01e08-f18",
+   "scene": "Shiv and Nate at the campaign",
+   "cat": "line",
+   "niche": 5,
+   "plain": "Nate predicts that if Gil goes on ATN, the network will attack him with what rhyming line?",
+   "oblique": "Arguing the populist senator should go 'into the lion's den', the strategist predicts the network will attack with which rhyming scare line?",
+   "cryptic": "A strategist argues his candidate should go on the enemy's own news network: he'll attack them, and they'll attack back with a rhyming warning. What is it?",
+   "answers": [
+    {
+     "a": "There's a Red in the bed",
+     "alt": [
+      "Red in the bed",
+      "a Red in the bed"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Nate's plan: 'they get the viewers and we get the base fired up', then 'once we're through the primaries, we pivot to center.' Shiv: 'Except Gil won't pivot.'",
+   "ev": "There's a Red in the bed"
+  },
+  {
+   "id": "s01e08-f19",
+   "scene": "The tunnel",
+   "cat": "object",
+   "niche": 5,
+   "plain": "Told the party may be in a tunnel, Tom complains that he is wearing flight socks and what?",
+   "oblique": "Led to the drop-off point for his bachelor party, the groom protests that he is wearing flight socks and which footwear?",
+   "cryptic": "A groom led into a tunnel for his bachelor party complains he's wearing flight socks and slippers named after an airport-security agency. Name the slippers.",
+   "answers": [
+    {
+     "a": "TSA slippers",
+     "alt": [
+      "TSA slipper",
+      "his TSA slippers",
+      "my TSA slippers"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "He also asks, 'Am I gonna need my central Europe coat?' Greg's later verdict: 'this is a disaster on the footwear front.'",
+   "ev": "my TSA slippers"
+  },
+  {
+   "id": "s01e08-f20",
+   "scene": "The tunnel",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Being lured into a tunnel, Tom fears waking up with no eyebrows in which country?",
+   "oblique": "The groom is sure he is being pranked. In which country does he expect to wake up, eyebrowless?",
+   "cryptic": "A groom convinced he's being pranked predicts he'll wake up eyebrowless in which European country?",
+   "answers": [
+    {
+     "a": "Belgium",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "It pays off at the end: home with Shiv, Tom announces, 'Still got both my eyebrows!'",
+   "ev": "wake up in Belgium with no frickin' eyebrows"
+  },
+  {
+   "id": "s01e08-f21",
+   "scene": "The tunnel",
+   "cat": "name",
+   "niche": 4,
+   "plain": "Two of Tom's friends are turned away at the tunnel because of the tight guest list. What are their names?",
+   "oblique": "The groom's friends 'flew in' for the bachelor party but don't make the list. Name them.",
+   "cryptic": "Two men who flew in for a season-one bachelor party are turned away at a tunnel and told to get coffee. Name them.",
+   "answers": [
+    {
+     "a": "Matt",
+     "alt": []
+    },
+    {
+     "a": "Jonas",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Tom calls them 'the Fly Guys' and invokes 'the Fly Guy code'. Roman offers to buy them coffee; one replies, 'I can buy coffee.'",
+   "ev": "It's Matt and Jonas."
+  },
+  {
+   "id": "s01e08-f22",
+   "scene": "The tunnel",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Explaining why the trip abroad fell through, Roman says he didn't have time to plan a hot air balloon to where?",
+   "oblique": "The best man admits the overseas trip fell through and he had no time to plan a balloon ride to which principality?",
+   "cryptic": "A best man admits the planned trip abroad fell through and he was too busy to plan a hot air balloon to which destination?",
+   "answers": [
+    {
+     "a": "Monaco",
+     "alt": [
+      "Monte Carlo"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Tom: 'Hot air balloon? That would have been nice.' Moments later Greg finds a dead rat.",
+   "ev": "plan the hot air balloon to Monaco"
+  },
+  {
+   "id": "s01e08-f23",
+   "scene": "The tunnel",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Kendall says his own new venture beats being carried around in Dad's pockets like which fictional character?",
+   "oblique": "The second son tells his brother it beats being carried round in their father's pockets like which small fictional figure?",
+   "cryptic": "One brother tells another that his tech venture beats being carried around in their father's pockets like which mouse?",
+   "answers": [
+    {
+     "a": "Stuart Little",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Kendall is 'rebalancing away from crypto into Eco'. Roman's reply: 'They're nice pockets. Spacious.'",
+   "ev": "carried around in Dad's pockets like fuckin' Stuart Little"
+  },
+  {
+   "id": "s01e08-f24",
+   "scene": "The tunnel",
+   "cat": "place",
+   "niche": 5,
+   "plain": "Roman tells Kendall that Logan has him overseeing the satellite launch out of where?",
+   "oblique": "The youngest son says his father has him running the satellite launch from which Japanese space centre?",
+   "cryptic": "A youngest son tells his brother he's overseeing a satellite launch. From which island in Japan?",
+   "answers": [
+    {
+     "a": "Tanegashima",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Kendall's reply: 'Spaceship?' Later, to Sandy, Kendall mocks that Roman is 'doing satellites like it's 1985'.",
+   "ev": "the satellite launch out of Tanegashima"
+  },
+  {
+   "id": "s01e08-f25",
+   "scene": "Inside the party: Stewy and Kendall",
+   "cat": "number",
+   "niche": 5,
+   "plain": "Greeting Kendall at the party, Stewy asks if they are good and reminds him of his rank among Stewy's friends. What number?",
+   "oblique": "The financier who sided with Logan in the vote greets the second son with 'Are we good?' and gives him what rank among his friends?",
+   "cryptic": "A financier who sided against his friend in a board vote greets him at a party with 'Are we good?' What rank does he say his friend holds among his oldest friends?",
+   "answers": [
+    {
+     "a": "Third",
+     "alt": [
+      "third-oldest",
+      "3rd",
+      "third oldest friend",
+      "3"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The reply is 'You fucked me like a tied goat.' Stewy later explains, 'you know I had to follow the money.'",
+   "ev": "You're my third-oldest friend."
+  },
+  {
+   "id": "s01e08-f26",
+   "scene": "Inside the party: Stewy and Kendall",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Told by Stewy he's his third-oldest friend, how does Kendall say Stewy fucked him in the vote?",
+   "oblique": "Greeted warmly by the financier who betrayed him, the second son says he was fucked like what?",
+   "cryptic": "Greeted with 'Are we good?' by a friend who voted against him, a son says he was fucked like which tethered animal?",
+   "answers": [
+    {
+     "a": "A tied goat",
+     "alt": [
+      "tied goat",
+      "like a tied goat"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The captions don't label the speaker; the line answers Stewy's 'Are we good?' and is followed by 'We're great.'",
+   "ev": "You fucked me like a tied goat."
+  },
+  {
+   "id": "s01e08-f27",
+   "scene": "Inside the party: Greg and Kendall",
+   "cat": "food",
+   "niche": 3,
+   "plain": "Greg offers to be Kendall's 'mule' for the night. What off-menu item does Kendall ask him to find?",
+   "oblique": "Told to watch his cousin, the Parks employee offers to fetch him anything. What does the cousin ask for, which Greg admits he's never heard of?",
+   "cryptic": "A young man offers to be his cousin's 'mule' at a party, fetching water or a soft drink. What does the cousin ask for that the young man says he doesn't know?",
+   "answers": [
+    {
+     "a": "Ketamine",
+     "alt": [
+      "ket",
+      "special K"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Greg: 'I don't know what that is.' Later Tom presses one on him: 'Greg! Got you one.'",
+   "ev": "See if you can find me some ketamine."
+  },
+  {
+   "id": "s01e08-f28",
+   "scene": "Inside the party",
+   "cat": "culture",
+   "niche": 3,
+   "plain": "Spotting a guest in a bird mask at the party, someone compares the scene to which film?",
+   "oblique": "A masked guest at the financier's girlfriend's party prompts a comparison to which Kubrick film?",
+   "cryptic": "At a season-one sex party a guest in a bird mask is likened to which film?",
+   "answers": [
+    {
+     "a": "Eyes Wide Shut",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Greg: 'Wait, is this gonna be an orgy?' Roman: 'Greg, it's not 1997... Don't be so binary, Mr. Betamax.'",
+   "ev": "the bird mask like Eyes Wide Shut"
+  },
+  {
+   "id": "s01e08-f29",
+   "scene": "Inside the party",
+   "cat": "org",
+   "niche": 4,
+   "plain": "Kendall says business is his fucking. What does Roman offer to find him to stick his dick in?",
+   "oblique": "When the second son says business is his only vice tonight, what piece of finance hardware does his brother offer him instead?",
+   "cryptic": "At a sex party, a man says business is his fucking. His brother offers to find him which piece of trading equipment to stick his dick in?",
+   "answers": [
+    {
+     "a": "A Bloomberg terminal",
+     "alt": [
+      "Bloomberg terminal",
+      "Bloomberg"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The prompt was 'Hey, Ken, what do you think of the pussycat?' Connor opts out too: 'In a relationship. Girlfriend!'",
+   "ev": "I'll find you a Bloomberg terminal to stick your dick in."
+  },
+  {
+   "id": "s01e08-f30",
+   "scene": "Kendall finds Dust at the party",
+   "cat": "place",
+   "niche": 5,
+   "plain": "Bumping into the Dust founders at the party, Kendall says they're in a warehouse in which Brooklyn neighbourhood 'or whatever'?",
+   "oblique": "Running into the art start-up's founders at the sex party, the second son calls it synchronicity in a warehouse where?",
+   "cryptic": "An investor bumps into the founders he pitched earlier at a sex party and calls it synchronicity, in a warehouse in which Brooklyn neighbourhood?",
+   "answers": [
+    {
+     "a": "Sunset Park",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Angela is caught mid-sniff. Kendall: 'I feel like this is synchronicity. Like the universe is telling us something.'",
+   "ev": "in Sunset Park or whatever"
+  },
+  {
+   "id": "s01e08-f31",
+   "scene": "Tom and Greg at the party",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Tom gives Greg a tip for talking to girls at the party: ask them where they were on which day, because if they don't know they could be under 21?",
+   "oblique": "The groom's age-verification tip for his cousin-in-law-to-be: ask where they were on which date?",
+   "cryptic": "At a bachelor party, a groom tells a young man to ask women where they were on a certain day; if they don't know, they could be under 21. Which day?",
+   "answers": [
+    {
+     "a": "9/11",
+     "alt": [
+      "September 11",
+      "September 11th",
+      "nine eleven"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Greg tries it near the end: 'Hey, may I ask you, where were you on 9/11? You know what, I... Never mind.' Tom also reveals Shiv gave him 'a hall pass'.",
+   "ev": "Ask 'em where they were on 9/11."
+  },
+  {
+   "id": "s01e08-f32",
+   "scene": "Connor takes molly",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Assuring Roman he knows his way around drugs, Connor says in 1986 he, a bag of weed and an LP by which band touched the face of God?",
+   "oblique": "Taking molly, the eldest son recalls a 1986 experience with a bag of weed and a record by which band?",
+   "cryptic": "Waved off a pill, an eldest son insists he knows his way around: in 1986 he, a bag of weed and which band's LP touched the face of God?",
+   "answers": [
+    {
+     "a": "Fleetwood Mac",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Connor is still on central European time: 'It's two in the morning for me. I need a little pick-me-up.' He promises to be 'one and done'.",
+   "ev": "a Fleetwood Mac LP, and a bag of weed"
+  },
+  {
+   "id": "s01e08-f33",
+   "scene": "Stewy's offer to Kendall",
+   "cat": "number",
+   "niche": 4,
+   "plain": "How much does Stewy offer Kendall for his share of Waystar?",
+   "oblique": "At the sex party, the financier offers to buy out the second son's stake entirely. For how much?",
+   "cryptic": "At a party, a financier offers to take his friend 'all the way out' of the family company with a premium in 'straight liquid'. How much?",
+   "answers": [
+    {
+     "a": "Half a billion",
+     "alt": [
+      "half a bill",
+      "$500 million",
+      "500 million",
+      "500m"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Stewy has 'plumped the pillows and added a little premium' and calls Waystar 'a fucking antique shop'. Kendall: 'it's not uninteresting.'",
+   "ev": "Half a bill for your share of Waystar."
+  },
+  {
+   "id": "s01e08-f34",
+   "scene": "Stewy reveals Sandy",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Revealing that he and Sandy are a single entity, Stewy likens them to a mythological creature with the head of a horse and the dick of what?",
+   "oblique": "Admitting the old rival is secretly behind his stake, the financier compares the pair to a mythical creature: head of a horse, dick of what?",
+   "cryptic": "An investor confesses an old media rival has been secretly riding on his stake: they're a creature from mythology with the head of a horse and the dick of which bird?",
+   "answers": [
+    {
+     "a": "A swan",
+     "alt": [
+      "swan"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'As in Sandy's me, and I'm Sandy.' The mechanism: 'a shell company attached to his private equity fund' and 'a parasite on a parasite'.",
+   "ev": "head of a horse, dick of a swan"
+  },
+  {
+   "id": "s01e08-f35",
+   "scene": "Kendall pitches Sandy",
+   "cat": "place",
+   "niche": 5,
+   "plain": "Making small talk with Sandy about his fund, Kendall describes four graduates of which university working on hydrogen lamps?",
+   "oblique": "The second son tells his father's old enemy about a promising deal with four graduates from which university?",
+   "cryptic": "Talking to his father's oldest enemy at a party, a son describes four graduates and a cluster of hydrogen lamps. Which university?",
+   "answers": [
+    {
+     "a": "Stanford",
+     "alt": [
+      "Stanford University"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman bursts in: 'Dude, are you pitching? You just pitch?' Sandy: 'Don't stop. I want to hear the pitch. I might invest.'",
+   "ev": "I found these four Stanford grads"
+  },
+  {
+   "id": "s01e08-f36",
+   "scene": "Kendall pitches Sandy",
+   "cat": "food",
+   "niche": 4,
+   "plain": "When Sandy asks Roman to get them a drink, what does Sandy say he would love another of?",
+   "oblique": "The old rival asks the youngest Roy to fetch him a drink. What does he want another of?",
+   "cryptic": "An old media rival at a sex party asks a youngest son to fetch him a drink, which the son calls a cliché. What drink?",
+   "answers": [
+    {
+     "a": "Old-fashioned",
+     "alt": [
+      "an old-fashioned",
+      "old fashioned"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman: 'He would love another old-fashioned, cliché that he is. No, that's not gonna happen.' He then claims to be 'fully authorized to negotiate on behalf of Logan.'",
+   "ev": "I would love another old-fashioned."
+  },
+  {
+   "id": "s01e08-f37",
+   "scene": "Kendall pitches Sandy",
+   "cat": "insult",
+   "niche": 5,
+   "plain": "When Roman interrupts his pitch to Sandy, which girl's name does Kendall call him?",
+   "oblique": "Interrupted by his little brother mid-pitch, the second son asks where he sprang from, calling him by which girl's name?",
+   "cryptic": "A man pitching to his father's old rival is interrupted by his brother and asks where he sprang from, calling him by which storybook girl's name?",
+   "answers": [
+    {
+     "a": "Heidi",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "'Where'd you spring from, Heidi?' Kendall goes on: 'The adults are talking. How about you go play in the other room?'",
+   "ev": "Where'd you spring from, Heidi?"
+  },
+  {
+   "id": "s01e08-f38",
+   "scene": "The dog pound",
+   "cat": "place",
+   "niche": 5,
+   "plain": "Connor remembers the 'dog pound' cage. Which room and town does he place it in?",
+   "oblique": "The eldest son confirms the big cage existed, at the youngest son's mother's house. Where exactly?",
+   "cryptic": "An eldest brother confirms a childhood dog cage existed, in his younger brothers' mother's house. In which room, in which English town?",
+   "answers": [
+    {
+     "a": "The laundry room in Cheltenham",
+     "alt": [
+      "Cheltenham",
+      "laundry room",
+      "laundry room in Cheltenham"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman: 'Thank you! He's trying to gaslight me.' Connor: 'No, you liked it! You asked to be put in that cage.'",
+   "ev": "The laundry room in Cheltenham."
+  },
+  {
+   "id": "s01e08-f39",
+   "scene": "The dog pound",
+   "cat": "food",
+   "niche": 4,
+   "plain": "Roman says he ate dog food in the cage. What does Connor remember it actually being?",
+   "oblique": "The youngest son says he was fed dog food in the cage. What does the eldest son say it was, adding 'I think'?",
+   "cryptic": "A man says he was fed dog food in a childhood cage. His older half-brother says it was something else, then adds 'I think'. What?",
+   "answers": [
+    {
+     "a": "Chocolate cake",
+     "alt": [
+      "cake"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Kendall's version was 'a bowl that was filled with chow, and I couldn't leave the cage until I finished it.'",
+   "ev": "It was chocolate cake. I think."
+  },
+  {
+   "id": "s01e08-f40",
+   "scene": "The dog pound",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Roman says the cage made him go weird and wet the bed, which is why Logan sent him away. Where does Roman say he was sent?",
+   "oblique": "The youngest son claims bed-wetting after the cage is why his father packed him off. To which school?",
+   "cryptic": "A youngest son says being caged as a boy led to bed-wetting and being sent away. His elder brother says he was sent to military school because he asked to go. Which school does the younger name?",
+   "answers": [
+    {
+     "a": "St. Andrews",
+     "alt": [
+      "St Andrews",
+      "Saint Andrews",
+      "St. Andrew's"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Connor: 'No, Rome, Dad sent you to military school because you asked to go.' Later Kendall passes on Logan's theory: two fighting dogs, 'you send the weak one away'.",
+   "ev": "Dad sent me away to St. Andrews."
+  },
+  {
+   "id": "s01e08-f41",
+   "scene": "Tom calls Shiv",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Trying to establish the rules of Shiv's hall pass, Tom asks for a rough chart of comparison from which temperature scale to which?",
+   "oblique": "Calling his fiancée at the TV studio, the groom asks whether the pass is quid pro quo, like converting between which two temperature scales?",
+   "cryptic": "A groom on the phone tries to work out the exchange rate on his hall pass, asking for a rough chart of comparison between which two temperature scales?",
+   "answers": [
+    {
+     "a": "Fahrenheit",
+     "alt": []
+    },
+    {
+     "a": "Celsius",
+     "alt": [
+      "Centigrade"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Tom's other formulations: 'if I touch a boob, do you grab a dick?' and 'an eye for an eye? Or an orifice for an orifice?' Shiv: 'Tom, I can't negotiate right now.'",
+   "ev": "from Fahrenheit to Celsius"
+  },
+  {
+   "id": "s01e08-f42",
+   "scene": "Frank breaks the Dust news",
+   "cat": "line",
+   "niche": 3,
+   "plain": "Breaking the news that Dust has gone elsewhere, what does Frank keep telling Kendall the founders said about him?",
+   "oblique": "Logan's former lieutenant softens the art start-up's rejection with one phrase, repeated until the second son snaps. What is it?",
+   "cryptic": "Breaking the news that a start-up has taken other money, an older adviser keeps repeating the same consolation until his partner snaps. What does he keep saying?",
+   "answers": [
+    {
+     "a": "They loved you in the room",
+     "alt": [
+      "loved you in the room",
+      "they loved you in the room"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Kendall: 'Will you stop telling me they loved me in the fucking room?! Frank! I heard you the first time.'",
+   "ev": "They wanted you to know they loved you in the room."
+  },
+  {
+   "id": "s01e08-f43",
+   "scene": "Angela turns Kendall down",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Pleading with Angela, Kendall says he's about to land a chunk of seed capital the size of which state?",
+   "oblique": "Trying to win back the art start-up, the second son boasts of seed capital the size of which US state?",
+   "cryptic": "An investor rejected by an art start-up boasts he's about to land seed capital the size of which state?",
+   "answers": [
+    {
+     "a": "Idaho",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Angela: 'You know, it's just not about that.' Kendall admits he gets 'more forthright on coke'.",
+   "ev": "the size of fuckin' Idaho"
+  },
+  {
+   "id": "s01e08-f44",
+   "scene": "Angela turns Kendall down",
+   "cat": "culture",
+   "niche": 3,
+   "plain": "Angela explains Dust can't take Roy money: it would be like marrying whom, and becoming his 'Mrs.'?",
+   "oblique": "The art start-up's founder says taking the family's money would be like marrying which dictator?",
+   "cryptic": "An art founder explains that taking an heir's money because of his surname would make her the 'Mrs.' of which dictator?",
+   "answers": [
+    {
+     "a": "Hitler",
+     "alt": [
+      "Adolf Hitler"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "She goes on: 'we just don't want to be Hitler Incorp...' Kendall: 'Can you stop saying Hitler?' Her verdict: 'Consensus is you're a coked-up prick who can't shit straight.'",
+   "ev": "It'd be like I was marrying Hitler"
+  },
+  {
+   "id": "s01e08-f45",
+   "scene": "Gil on ATN",
+   "cat": "name",
+   "niche": 4,
+   "plain": "What is the first name of the ATN anchor who interviews Gil Eavis?",
+   "oblique": "Name the ATN presenter who opens her interview with the populist senator by raising his wife's death.",
+   "cryptic": "A season-one TV interview opens with the host raising the guest's wife's suicide 18 months earlier. What is the host's first name?",
+   "answers": [
+    {
+     "a": "Sharon",
+     "alt": [
+      "Sharon Peters"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'Happy to be here, Sharon.' Shiv, watching: 'The warmest of ATN welcomes.' Gil fights back by naming 'His only daughter', and Shiv says, 'I'm not the fucking angle.'",
+   "ev": "Happy to be here, Sharon."
+  },
+  {
+   "id": "s01e08-f46",
+   "scene": "Greg and Kendall's lines",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Seeing Kendall about to do a huge amount of cocaine, Greg says that's a chunk of what?",
+   "oblique": "The cousin sent to watch the second son eyes a pile of cocaine and calls it a chunk of what slang word?",
+   "cryptic": "A cousin sent to stop a relative's overdose sees him with a big pile of cocaine and calls it a chunk of what, a word that was also a meth-house host's name the week before?",
+   "answers": [
+    {
+     "a": "Chang",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Kendall threatens 'these four lines of cocaine, to top up the four I just did', so Greg snorts them himself. Tom: 'Greg, you total coke whore.'",
+   "ev": "That's a chunk of Chang you got there, buddy."
+  },
+  {
+   "id": "s01e08-f47",
+   "scene": "Logan and Shiv at dinner",
+   "cat": "line",
+   "niche": 4,
+   "plain": "At dinner, Logan asks Shiv how the play was. What is her dismissive description?",
+   "oblique": "Meeting her father after the TV interview, the daughter is asked about the play she has seen. How does she describe it?",
+   "cryptic": "A daughter meeting her father for dinner is asked how the play was and sums up theatre in four words. What are they?",
+   "answers": [
+    {
+     "a": "People pretending to be people",
+     "alt": []
+    }
+   ],
+   "grade": "open",
+   "note": "Logan greets her as 'Pinky'. Within minutes he is calling Gil 'a bad fuckin' husband' who 'killed his wife'.",
+   "ev": "people pretending to be people"
+  },
+  {
+   "id": "s01e08-f48",
+   "scene": "Tom and Roman: the handy",
+   "cat": "org",
+   "niche": 4,
+   "plain": "About to go off with a woman at the party, Tom asks Roman if he has which breath mint?",
+   "oblique": "Before his encounter at the party, the groom asks the best man for which brand of mint?",
+   "cryptic": "Before an encounter at his bachelor party, a groom asks the best man for a brand-name mint. Which brand?",
+   "answers": [
+    {
+     "a": "Smint",
+     "alt": [
+      "a Smint",
+      "Smints"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman: 'No! Just grab your baloney-pipe and jizz.' Tom had planned to 'maybe just ask for a handy'.",
+   "ev": "Do you have a Smint?"
+  },
+  {
+   "id": "s01e08-f49",
+   "scene": "Tom after the party",
+   "cat": "line",
+   "niche": 3,
+   "plain": "Tom explains he didn't cheat because all the sperm stayed in his own body. What kind of system does he call it?",
+   "oblique": "The groom defends his encounter on the grounds that nothing left his body. Like what kind of system?",
+   "cryptic": "A groom argues he remained faithful at his bachelor party because nothing left his body, likening it to what kind of system?",
+   "answers": [
+    {
+     "a": "A closed loop system",
+     "alt": [
+      "closed loop",
+      "closed-loop system",
+      "closed loop system"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Greg had already spread the news; Kendall: 'Congratulations, Tom. I hear you swallowed your own load.' Tom: 'It's been a really wonderful night.'",
+   "ev": "Like a closed loop system."
+  },
+  {
+   "id": "s01e08-f50",
+   "scene": "Kendall's pitch to Sandy",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Pitching a hostile takeover to Sandy, Kendall says they'll turn the company from a pod of rotting whales into one bastard what?",
+   "oblique": "Proposing to break up his father's company with its oldest rival, the second son says they'll keep the juiciest morsels and make one bastard what?",
+   "cryptic": "A son pitching a hostile takeover of his father's company says he'll turn it from a pod of rotting whales into a single what?",
+   "answers": [
+    {
+     "a": "Great white",
+     "alt": [
+      "great white shark",
+      "bastard great white"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Kendall's plan: 'Fuck local TV, newspapers, parks. We bulldoze the whole fuckin' shantytown.' His end: CEO, as 'the only one who knows the architecture'.",
+   "ev": "one bastard great white"
+  }
+ ],
+ "lists": [
+  {
+   "id": "s01e08-l01",
+   "title": "How Logan does a deal",
+   "prompt": "When Roman says the Galpin price is good, Logan explains what you do to a seller. Name the four steps.",
+   "oblique": "The patriarch lays out his four-step method for a seller who is smiling. Name the steps.",
+   "items": [
+    {
+     "a": "Screw them out",
+     "alt": [
+      "screw"
+     ],
+     "clue": "a fastener"
+    },
+    {
+     "a": "Chisel them out",
+     "alt": [
+      "chisel"
+     ],
+     "clue": "a tool"
+    },
+    {
+     "a": "Hurt them",
+     "alt": [
+      "hurt",
+      "fuckin' hurt them"
+     ],
+     "clue": "pain"
+    },
+    {
+     "a": "Watch them squeal",
+     "alt": [
+      "squeal",
+      "watch them squeal"
+     ],
+     "clue": "the payoff"
+    }
+   ],
+   "ordered": true,
+   "note": "In the huddle after Bob Galpin names a fair price; Roman replies, 'I like hurting human beings as much as the next guy.'",
+   "ev": "You screw them out. You chisel them out."
+  },
+  {
+   "id": "s01e08-l02",
+   "title": "What they get called",
+   "prompt": "Name the nicknames and epithets thrown around this episode: one for Frank, one for Shiv, one for Greg from Roman, one for Roman from Kendall, one for Roman from Stewy.",
+   "oblique": "Name the five nicknames: for the old lieutenant at the pitch, for the fiancée on the phone, for the cousin at the orgy, and two for the youngest son.",
+   "items": [
+    {
+     "a": "Captain Be-Bop",
+     "alt": [
+      "Captain fuckin' Be-Bop",
+      "Be-Bop",
+      "Bebop"
+     ],
+     "clue": "Frank, at the Dust pitch"
+    },
+    {
+     "a": "Honey badger",
+     "alt": [
+      "honey-badger"
+     ],
+     "clue": "Shiv, from Tom on the phone"
+    },
+    {
+     "a": "Mr. Betamax",
+     "alt": [
+      "Betamax",
+      "Mister Betamax"
+     ],
+     "clue": "Greg, from Roman"
+    },
+    {
+     "a": "Heidi",
+     "alt": [],
+     "clue": "Roman, from Kendall"
+    },
+    {
+     "a": "Ro-Ro",
+     "alt": [
+      "RoRo"
+     ],
+     "clue": "Roman, from Stewy"
+    }
+   ],
+   "ordered": false,
+   "note": "Spread across the episode, from the Dust pitch to Stewy and Roman's late-night spat.",
+   "ev": "Don't be so binary, Mr. Betamax."
+  },
+  {
+   "id": "s01e08-l03",
+   "title": "The Dust pitch",
+   "prompt": "Name the five cultural references dropped in the Dust pitch meeting: a design school, a singer, a band, a film faction and an artist.",
+   "oblique": "Name the five cultural references the second son and his partner drop while courting the art start-up.",
+   "items": [
+    {
+     "a": "Bauhaus",
+     "alt": [],
+     "clue": "the earrings"
+    },
+    {
+     "a": "Bjork",
+     "alt": [
+      "Björk"
+     ],
+     "clue": "how Kendall expected them to dress"
+    },
+    {
+     "a": "Gang of Four",
+     "alt": [],
+     "clue": "what Kendall's fund is not"
+    },
+    {
+     "a": "Rebel Alliance",
+     "alt": [
+      "the Rebel Alliance"
+     ],
+     "clue": "what Kendall's fund is"
+    },
+    {
+     "a": "Warhol",
+     "alt": [
+      "Andy Warhol"
+     ],
+     "clue": "rhymes with what Kendall calls himself"
+    }
+   ],
+   "ordered": false,
+   "note": "Kendall and Frank's meeting with Angela, Ilhan and Kara, early in the episode.",
+   "ev": "I'm the asshole who can be your Warhol."
+  }
+ ],
+ "people": [
+  {
+   "name": "Bob Galpin",
+   "alt": [
+    "Galpin",
+    "Bob"
+   ],
+   "kind": "seen",
+   "role": "Owner selling Logan a block of local TV stations in the opening scene.",
+   "clues": [
+    "Logan has him walked to the elevator with a lower number.",
+    "Calls 5.3 'a fair price'.",
+    "Says of Roman: 'The kid knows. The kid's smart.'"
+   ],
+   "ev": "Bob Galpin is selling"
+  },
+  {
+   "name": "Angela",
+   "alt": [],
+   "kind": "seen",
+   "role": "Co-founder of the art start-up Dust, who turns Kendall down at the party.",
+   "clues": [
+    "Says taking his money would be like marrying Hitler.",
+    "Asked to 'spin us through the pitch deck'.",
+    "Caught sniffing at Rhomboid when Kendall finds her."
+   ],
+   "ev": "Angela, you want to spin us through the pitch deck?"
+  },
+  {
+   "name": "Ilhan",
+   "alt": [],
+   "kind": "seen",
+   "role": "Member of the Dust team who introduces the start-up to Kendall and Frank.",
+   "clues": [
+    "Says 'This is Dust.'",
+    "Suggests talking about funding cycles.",
+    "Offered Kendall's sneakers and says 'I'll trade you.'"
+   ],
+   "ev": "Ilhan, have 'em."
+  },
+  {
+   "name": "Sharon Peters",
+   "alt": [
+    "Sharon"
+   ],
+   "kind": "seen",
+   "role": "ATN anchor who interviews Gil Eavis and raises his wife's suicide.",
+   "clues": [
+    "Shiv calls her opener 'The warmest of ATN welcomes'.",
+    "Gil calls her interview a hack job set up by Logan.",
+    "Gil's reply to her first question: 'Happy to be here.'"
+   ],
+   "ev": "Happy to be here, Sharon."
+  },
+  {
+   "name": "Matt",
+   "alt": [],
+   "kind": "seen",
+   "role": "One of Tom's 'Fly Guys', turned away from Rhomboid.",
+   "clues": [
+    "Told to go get some coffees on Roman.",
+    "Flew in for the bachelor party.",
+    "One of the Fly Guys, alongside Jonas."
+   ],
+   "ev": "It's Matt and Jonas."
+  },
+  {
+   "name": "Jonas",
+   "alt": [],
+   "kind": "seen",
+   "role": "One of Tom's 'Fly Guys', turned away from Rhomboid.",
+   "clues": [
+    "Covered by 'the Fly Guy code'.",
+    "Flew in but was not on the tight guest list.",
+    "One of the Fly Guys, alongside Matt."
+   ],
+   "ev": "It's Matt and Jonas."
+  },
+  {
+   "name": "Dmitri",
+   "alt": [
+    "Dimitri"
+   ],
+   "kind": "seen",
+   "role": "A guest Stewy greets at Rhomboid.",
+   "clues": [
+    "Greeted at the door of the party.",
+    "Stewy's 'how are you?' goes to him.",
+    "A Rhomboid regular known to Stewy."
+   ],
+   "ev": "Dmitri, how are you?"
+  },
+  {
+   "name": "Tom Wambsgans",
+   "alt": [
+    "Tom Wams",
+    "Wams"
+   ],
+   "kind": "seen",
+   "role": "The groom; Roman calls him 'Tom Wams' when organising his bachelor party.",
+   "clues": [
+    "Fears waking up in Belgium without eyebrows.",
+    "Asks Roman for a Smint.",
+    "The groom whose bachelor party ends at Rhomboid."
+   ],
+   "ev": "Tom Wams' bachelor party"
+  }
+ ],
+ "beats": [
+  {
+   "t": "Logan haggles with Bob Galpin over a block of local TV stations and sends Gerri to the elevator with a lower number.",
+   "w": 2
+  },
+  {
+   "t": "Stewy tells Roman that Sandy Furness, who owns the other stations Logan wants, will be at a sex party called Rhomboid.",
+   "w": 2
+  },
+  {
+   "t": "Kendall and Frank pitch to fund an art start-up called Dust, and Kendall takes off his sneakers.",
+   "w": 2
+  },
+  {
+   "t": "Logan asks Greg to keep Kendall alive at the bachelor party, and Greg asks to move from Parks to Digital.",
+   "w": 1
+  },
+  {
+   "t": "Roman leads Tom's bachelor party through a tunnel past a dead rat, leaving two of Tom's friends outside.",
+   "w": 1
+  },
+  {
+   "t": "Stewy offers to buy Kendall out and reveals that Sandy has been secretly behind his stake.",
+   "w": 3
+  },
+  {
+   "t": "Roman tells Sandy that Kendall used to lock him in a dog cage, and Connor remembers it as a game Roman enjoyed.",
+   "w": 2
+  },
+  {
+   "t": "Dust turns down Kendall's money because of his surname.",
+   "w": 2
+  },
+  {
+   "t": "An ATN interview with Gil Eavis turns ugly over his wife's suicide, and Gil says on air that Logan's only daughter has come to work for him.",
+   "w": 3
+  },
+  {
+   "t": "Greg snorts Kendall's cocaine to stop him taking it, and security warns Connor about telling people he loves them.",
+   "w": 1
+  },
+  {
+   "t": "Logan and Shiv fall out over dinner, and Marcia later rings to say Logan won't come to the wedding.",
+   "w": 3
+  },
+  {
+   "t": "Kendall proposes a hostile takeover of Waystar to Sandy, with himself as CEO.",
+   "w": 3
+  }
+ ],
+ "quotes": [
+  {
+   "q": "You screw them out. You chisel them out. You fuckin' hurt them. And then you watch them squeal.",
+   "by": "Logan",
+   "to": "Roman",
+   "ctx": "Huddle after Bob Galpin names his price."
+  },
+  {
+   "q": "I like hurting human beings as much as the next guy, but, Dad, this is really fucking good.",
+   "by": "Roman",
+   "to": "Logan",
+   "ctx": "Arguing for the Galpin deal."
+  },
+  {
+   "q": "I'm the asshole who can be your Warhol.",
+   "by": "Kendall",
+   "to": "The Dust founders",
+   "ctx": "The pitch meeting."
+  },
+  {
+   "q": "It's better than being carried around in Dad's pockets like fuckin' Stuart Little.",
+   "by": "Kendall",
+   "to": "Roman",
+   "ctx": "Walking through the tunnel to the party."
+  },
+  {
+   "q": "Don't be so binary, Mr. Betamax.",
+   "by": "Roman",
+   "to": "Greg",
+   "ctx": "Greg asks whether it's going to be an orgy."
+  },
+  {
+   "q": "I'll find you a Bloomberg terminal to stick your dick in.",
+   "by": "Roman",
+   "to": "Kendall",
+   "ctx": "Kendall says business is his fucking."
+  },
+  {
+   "q": "1986, me, a Fleetwood Mac LP, and a bag of weed touched the face of God.",
+   "by": "Connor",
+   "to": "Roman",
+   "ctx": "Taking molly against advice."
+  },
+  {
+   "q": "You get off, you eat the shame for dessert.",
+   "by": "Roman",
+   "to": "Tom",
+   "ctx": "Tom wonders if asking for a handy is OK."
+  },
+  {
+   "q": "Will you stop telling me they loved me in the fucking room?!",
+   "by": "Kendall",
+   "to": "Frank",
+   "ctx": "Frank breaks the news that Dust has gone elsewhere."
+  },
+  {
+   "q": "We bulldoze the whole fuckin' shantytown.",
+   "by": "Kendall",
+   "to": "Sandy",
+   "ctx": "Pitching a hostile takeover."
+  }
+ ],
+ "oddities": [
+  {
+   "t": "Asked to make sure his cousin doesn't come back from a party in a box, a young employee uses the moment to request a transfer to Digital.",
+   "ev": "make sure that Kendall doesn't come back in a box"
+  },
+  {
+   "t": "A bachelor party is led through a tunnel past a dead rat to a sex party in a Brooklyn warehouse.",
+   "ev": "Oh, my God, that's a dead rat."
+  },
+  {
+   "t": "A man spends 48 hours on central European time to prepare for a party in New York.",
+   "ev": "living on central European time for 48 hours"
+  },
+  {
+   "t": "A sex party includes a monkey dressed as an astronaut.",
+   "ev": "a monkey dressed as an astronaut"
+  },
+  {
+   "t": "Asked by his great-uncle to stop his cousin overdosing, a young man snorts the cocaine himself.",
+   "ev": "I'm about to do these four lines of cocaine"
+  },
+  {
+   "t": "A groom argues he did not cheat because all the sperm stayed in his own body.",
+   "ev": "all the sperm stayed in my own body"
+  },
+  {
+   "t": "Two brothers dispute whether what one ate in a childhood dog cage was dog food or chocolate cake.",
+   "ev": "It was chocolate cake. I think."
+  },
+  {
+   "t": "Security warns a man for telling strangers he loves them; he explains they share strong feelings about gut bacteria.",
+   "ev": "we share such strong feelings about gut bacteria"
+  },
+  {
+   "t": "An investor offers to throw his new sneakers out of the window to win a start-up's business.",
+   "ev": "I'll throw them out the fuckin' window right now"
+  },
+  {
+   "t": "An art start-up refuses an investor because taking his money would be like marrying Hitler.",
+   "ev": "It'd be like I was marrying Hitler"
+  },
+  {
+   "t": "A groom's dating advice is to ask women where they were on 9/11 to make sure they are over 21.",
+   "ev": "If they don't know, they could be under 21."
+  },
+  {
+   "t": "A chairman whispers 'Muchly?' back at an employee who has just thanked him.",
+   "ev": "Are we done? Muchly appreciated."
+  }
+ ],
+ "poorly": [
+  {
+   "text": "Junior theme-park employee, asked by his great-uncle to prevent a cousin's overdose, snorts the cocaine himself.",
+   "why": "Junior theme-park employee = Greg, who works in Parks; great-uncle = Logan, who asks him to make sure Kendall 'doesn't come back in a box'; Kendall threatens four more lines, so Greg snorts them ('Greg, you total coke whore').",
+   "target": "episode"
+  },
+  {
+   "text": "Grown men at a sex party disagree over whether a meal one ate in a dog cage was dog food or chocolate cake.",
+   "why": "Sex party = Rhomboid; Roman tells Sandy he was locked in the 'dog pound' aged four, eating dog food from a cold tin bowl; Kendall calls it chow and a game; Connor says 'It was chocolate cake. I think.'",
+   "target": "episode"
+  },
+  {
+   "text": "Groom-to-be, granted a hall pass, argues he stayed faithful because nothing left his own body.",
+   "why": "Groom = Tom at his bachelor party; Shiv's 'hall pass'; after the encounter he says he didn't cheat 'cause all the sperm stayed in my own body. Like a closed loop system.'",
+   "target": "episode"
+  },
+  {
+   "text": "Art start-up declines funding from a man who gave away his trainers mid-pitch, citing his surname.",
+   "why": "Art start-up = Dust; Kendall hands his sneakers to Ilhan during the pitch; at the party Angela tells him the problem is the name Roy, 'like I was marrying Hitler'.",
+   "target": "episode"
+  }
+ ]
+}

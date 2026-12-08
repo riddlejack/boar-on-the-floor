@@ -1,0 +1,6052 @@
+[
+{
+"id": "s01e01-f05",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Start-up calling old media 'bloated' dinosaurs is the cliché."
+},
+{
+"id": "s01e01-f07",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Made-up big number invites bajillion/gazillion; scoring is arbitrary."
+},
+{
+"id": "s01e01-f09",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Filler number from a background corporate video."
+},
+{
+"id": "s01e01-f10",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Doderick is a famous pilot gag."
+},
+{
+"id": "s01e01-f14",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Iconic pilot line, so widely remembered."
+},
+{
+"id": "s01e01-f22",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Incidental location; a plausible rich-person guess."
+},
+{
+"id": "s01e01-f26",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Roman -> Romulus is guessable cold, and the nickname is well known."
+},
+{
+"id": "s01e01-f27",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Passing bank name from a phone call."
+},
+{
+"id": "s01e01-f30",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Reduces to 'Kendall does coke'."
+},
+{
+"id": "s01e01-f34",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Unattributed passing anecdote at the lunch."
+},
+{
+"id": "s01e01-f40",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [
+"cryptic"
+],
+"why": "Frank's title is basic; cryptic all but states it."
+},
+{
+"id": "s01e01-f42",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Recurring name."
+},
+{
+"id": "s01e01-f45",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Headline pilot moment."
+},
+{
+"id": "s01e01-f50",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Incidental background ad audio, caption-only trivia."
+},
+{
+"id": "s01e02-f05",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Generic mock title anyone would guess; speakers unlabelled."
+},
+{
+"id": "s01e02-f07",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "ATN is the most basic entity in the show."
+},
+{
+"id": "s01e02-f08",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "An 80-year-old Scot's birth 'before the outbreak' is WWII to anyone."
+},
+{
+"id": "s01e02-f11",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Asks the surname of a recurring character."
+},
+{
+"id": "s01e02-f18",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Not declining but not ...' completes itself."
+},
+{
+"id": "s01e02-f19",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Incidental staging."
+},
+{
+"id": "s01e02-f20",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Buzzing in her face' is a fly."
+},
+{
+"id": "s01e02-f21",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Unnamed doctor's aside; tabloids-in-bins is guessable."
+},
+{
+"id": "s01e02-f22",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Filler number."
+},
+{
+"id": "s01e02-f27",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Throwaway hospital logistics."
+},
+{
+"id": "s01e02-f28",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Eliot quote is general knowledge in every phrasing."
+},
+{
+"id": "s01e02-f32",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Hidden CEO illness precedent is Apple (Jobs) to anyone."
+},
+{
+"id": "s01e02-f39",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Propping up a dead man and waving his hand is the film's premise."
+},
+{
+"id": "s01e02-f44",
+"grade": "C",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Garment-that-smells-of-Dad is a near-default guess."
+},
+{
+"id": "s01e02-f45",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [
+"cryptic"
+],
+"why": "Filler number; \"small hours\" points to it."
+},
+{
+"id": "s01e02-f46",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Slippers -> Cinderella -> Prince Charming, answerable cold."
+},
+{
+"id": "s01e03-f02",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [
+"cryptic"
+],
+"why": "The named BAD example: Tom and Shiv's only dog."
+},
+{
+"id": "s01e03-f06",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Banner's alter ego is general knowledge in every phrasing."
+},
+{
+"id": "s01e03-f17",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Failed bank' gives Lehman to anyone; speaker unlabelled."
+},
+{
+"id": "s01e03-f30",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [
+"plain"
+],
+"why": "Nate's full first name is Nathaniel by default."
+},
+{
+"id": "s01e03-f34",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Waystar as the dominant cola is Coke; obvious."
+},
+{
+"id": "s01e03-f35",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Lennon song about semi-retirement is general knowledge."
+},
+{
+"id": "s01e03-f36",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Compromise on shirt-off is obviously the jacket."
+},
+{
+"id": "s01e03-f42",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Appearing the instant doors open defines a cuckoo clock in every phrasing."
+},
+{
+"id": "s01e03-f43",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Shiv working in DC is basic."
+},
+{
+"id": "s01e03-f50",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Running gag of the episode that most fans recall."
+},
+{
+"id": "s01e04-f04",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Filler number."
+},
+{
+"id": "s01e04-f08",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Society-ball photos are Vanity Fair to anyone."
+},
+{
+"id": "s01e04-f09",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Tom's Minnesota roots are well known."
+},
+{
+"id": "s01e04-f12",
+"grade": "B",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Fun newsroom coinage, though speakers are unlabelled."
+},
+{
+"id": "s01e04-f17",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Fix anything' plus troubled region gives Middle East."
+},
+{
+"id": "s01e04-f19",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Cutting Wi-Fi means air-gapped to anyone."
+},
+{
+"id": "s01e04-f25",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Old-money New York dynasty is Astor by default."
+},
+{
+"id": "s01e04-f27",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Expert on sex' gives 'sexpert' to anyone."
+},
+{
+"id": "s01e04-f31",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Fuller form of Stewy is obvious."
+},
+{
+"id": "s01e04-f40",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [
+"oblique",
+"cryptic"
+],
+"why": "Unlabelled speaker; default guess."
+},
+{
+"id": "s01e04-f41",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Accepting 'sin eater' makes it general folklore in every phrasing."
+},
+{
+"id": "s01e04-f42",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Recurring ATN anchor; name is close to basic."
+},
+{
+"id": "s01e04-f43",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "The butter tantrum is a well-known gag."
+},
+{
+"id": "s01e04-f47",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "One-word reply from an extra."
+},
+{
+"id": "s01e04-f49",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Artillery cadet' in every phrasing is Napoleon for anyone with general knowledge."
+},
+{
+"id": "s01e05-f01",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "The audit's own example of filler."
+},
+{
+"id": "s01e05-f02",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [
+"cryptic"
+],
+"why": "Local TV acquisition is a core S1 thread; cryptic's \"nobody watches\" leaks."
+},
+{
+"id": "s01e05-f07",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Throwaway brand."
+},
+{
+"id": "s01e05-f09",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "History question answerable without the show."
+},
+{
+"id": "s01e05-f18",
+"grade": "D",
+"basic": true,
+"unfair": true,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Only tests Tom's surname, with arbitrary spelling."
+},
+{
+"id": "s01e05-f23",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Common idiom; answerable cold."
+},
+{
+"id": "s01e05-f24",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Obscure name, unlabelled speaker, caption spelling differs."
+},
+{
+"id": "s01e05-f25",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Unlabelled throwaway; oblique narrows to famous generals."
+},
+{
+"id": "s01e05-f27",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Filler number."
+},
+{
+"id": "s01e05-f28",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Too fake and what?' = too real by simple antonym."
+},
+{
+"id": "s01e05-f31",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Connor's New Mexico ranch is a basic fact."
+},
+{
+"id": "s01e05-f33",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Documents scandal is Watergate to anyone."
+},
+{
+"id": "s01e05-f35",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [
+"cryptic"
+],
+"why": "Most famous medal is the reflex guess; incidental."
+},
+{
+"id": "s01e05-f37",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Stray figure from an unattributed table interjection."
+},
+{
+"id": "s01e05-f44",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Snakes that wrap and suffocate = constrictors, pure zoology."
+},
+{
+"id": "s01e05-f47",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Unlabelled throwaway line from the round of thanks."
+},
+{
+"id": "s01e05-q05",
+"why": "speaker unclear (Ewan or Logan)"
+},
+{
+"id": "s01e06-f01",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Fictional album from a passing compliment."
+},
+{
+"id": "s01e06-f02",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [
+"cryptic"
+],
+"why": "Cold-open filler; 'with goo' points to shrimp cocktail."
+},
+{
+"id": "s01e06-f06",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "The Raisin is basic, as the audit says."
+},
+{
+"id": "s01e06-f07",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Unlabelled incidental order."
+},
+{
+"id": "s01e06-f08",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Standard business idiom completes itself."
+},
+{
+"id": "s01e06-f11",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Vaulter is a recurring company any fan knows."
+},
+{
+"id": "s01e06-f12",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Unnamed caller's throwaway code phrase."
+},
+{
+"id": "s01e06-f14",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Wedding-menu worrier is groomzilla cold."
+},
+{
+"id": "s01e06-f16",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "The wedding was held in England; this is just where it happened."
+},
+{
+"id": "s01e06-f27",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Completes a common idiom."
+},
+{
+"id": "s01e06-f28",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Clever link, but 'obscene' is the stock adjective for both."
+},
+{
+"id": "s01e06-f31",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Famous scene; songbird describes ortolan."
+},
+{
+"id": "s01e06-f33",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [
+"cryptic"
+],
+"why": "Tom's Minnesota roots are well known; Midwestern hint narrows it."
+},
+{
+"id": "s01e06-f34",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Every phrasing mentions the protective shell, so 'turtles' is free."
+},
+{
+"id": "s01e06-f35",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Fans would answer Minnesota; required wording is arbitrary."
+},
+{
+"id": "s01e06-f36",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Troops taking a dictator's palace is Saddam to anyone."
+},
+{
+"id": "s01e06-f38",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Gold leaf means 24 karat to anyone."
+},
+{
+"id": "s01e06-f42",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Incidental location; Long Island is a plausible cold guess."
+},
+{
+"id": "s01e06-f43",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "\"Shot down by what\" yields F-16 for anyone."
+},
+{
+"id": "s01e06-f45",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Idiom."
+},
+{
+"id": "s01e06-f46",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Any betrayal vote invites the guess Judas; every phrasing leaks."
+},
+{
+"id": "s01e06-f47",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Completes a common idiom."
+},
+{
+"id": "s01e06-f48",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Roman's full name is a basic fact."
+},
+{
+"id": "s01e06-f50",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Meaning is obvious; expected spelling is arbitrary."
+},
+{
+"id": "s01e06-q09",
+"why": "speaker unclear (Frank or Kendall)"
+},
+{
+"id": "s01e07-f01",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Shout from an unnamed passer-by; arbitrary which epithet he used."
+},
+{
+"id": "s01e07-f04",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Idiom completes itself."
+},
+{
+"id": "s01e07-f05",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [
+"oblique"
+],
+"why": "Throwaway drink; 'morning drink' leaks coffee."
+},
+{
+"id": "s01e07-f06",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Populist senator plus inequality answers itself."
+},
+{
+"id": "s01e07-f08",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Joyce is a recurring, basic name."
+},
+{
+"id": "s01e07-f13",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Really just Kendall's daughter's name dressed up."
+},
+{
+"id": "s01e07-f14",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [
+"cryptic"
+],
+"why": "Kendall has one son, so this is just 'name Kendall's son'."
+},
+{
+"id": "s01e07-f16",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Her back and my back' (and 'Othello') give the idiom away."
+},
+{
+"id": "s01e07-f18",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Throwaway number about incidental staging."
+},
+{
+"id": "s01e07-f19",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "One-scene neighbour's trade."
+},
+{
+"id": "s01e07-f20",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Filler statistic in a throwaway exchange."
+},
+{
+"id": "s01e07-f22",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Idiom completes itself."
+},
+{
+"id": "s01e07-f28",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Therapy plus 'festival of' makes grievances the obvious guess; speaker unlabelled."
+},
+{
+"id": "s01e07-f38",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Incidental staging."
+},
+{
+"id": "s01e07-f39",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [
+"cryptic"
+],
+"why": "Pun is guessable and speaker unlabelled."
+},
+{
+"id": "s01e07-f40",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Coining a one-word reassurance about being murdered gives unmurderable."
+},
+{
+"id": "s01e07-f42",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Personality type' is Type A to anyone."
+},
+{
+"id": "s01e07-f45",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Incidental staging."
+},
+{
+"id": "s01e07-f46",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [
+"oblique"
+],
+"why": "Logan's old rival is Sandy; any fan answers it."
+},
+{
+"id": "s01e07-q02",
+"why": "speaker unclear from the captions (Logan, Connor or the therapist)"
+},
+{
+"id": "s01e08-f02",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Giant ape / film monster is King Kong."
+},
+{
+"id": "s01e08-f06",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Sometimes you gotta play...' is the possum idiom, and the oblique defines it."
+},
+{
+"id": "s01e08-f15",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Filler duration."
+},
+{
+"id": "s01e08-f22",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [
+"oblique"
+],
+"why": "Incidental throwaway; 'principality' all but names Monaco."
+},
+{
+"id": "s01e08-f23",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Pockets plus small fictional figure/mouse is Stuart Little."
+},
+{
+"id": "s01e08-f28",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Masks at a sex party is Eyes Wide Shut."
+},
+{
+"id": "s01e08-f30",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Throwaway 'or whatever' location."
+},
+{
+"id": "s01e08-f31",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Where-were-you-on day is 9/11 cold."
+},
+{
+"id": "s01e08-f41",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Which two temperature scales' has one answer."
+},
+{
+"id": "s01e09-f01",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Filler number in incidental staging."
+},
+{
+"id": "s01e09-f04",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Incidental small-talk detail."
+},
+{
+"id": "s01e09-f05",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Economist with a curve = Laffer."
+},
+{
+"id": "s01e09-f06",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Anyone knows Shiv's surname."
+},
+{
+"id": "s01e09-f10",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Passing bank name on a call."
+},
+{
+"id": "s01e09-f14",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Unlabelled adviser; several plausible excuses."
+},
+{
+"id": "s01e09-f24",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Connor's Napoleon obsession makes it a gimme for fans."
+},
+{
+"id": "s01e09-f26",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Monkey abroad means Gibraltar to anyone; unlabelled background line."
+},
+{
+"id": "s01e09-f33",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Filler number in a rant."
+},
+{
+"id": "s01e09-f34",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Greg as fall guy is a known season-one plot point."
+},
+{
+"id": "s01e09-f37",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Small plane for lessons is Cessna to anyone."
+},
+{
+"id": "s01e09-f39",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "The quoted classical economist is Adam Smith to anyone."
+},
+{
+"id": "s01e09-f40",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Obvious put-down answer."
+},
+{
+"id": "s01e09-f42",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Marcia's French is known; any fan guesses it."
+},
+{
+"id": "s01e09-f43",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Basic recurring pet name, duplicate of s02e02-f11."
+},
+{
+"id": "s01e09-f45",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Known relationship dressed up."
+},
+{
+"id": "s01e09-f47",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Senator plus Washington plus film hero (or Jimmy Stewart) is Mr. Smith Goes to Washington for anyone."
+},
+{
+"id": "s01e09-f48",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Wedding plus inverted film title is Four Weddings for anyone."
+},
+{
+"id": "s01e09-f51",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Slavery plus English estate gives cotton and sugar."
+},
+{
+"id": "s01e10-f01",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Prehistoric animal' with 'dinosaur' accepted is a free point."
+},
+{
+"id": "s01e10-f06",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "One of the best-known Logan lines; widely remembered."
+},
+{
+"id": "s01e10-f07",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [
+"cryptic"
+],
+"why": "Incidental location; cryptic makes NYC the only guess."
+},
+{
+"id": "s01e10-f08",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Every phrasing says Weimar plus economic catastrophe, which is hyperinflation by definition."
+},
+{
+"id": "s01e10-f11",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Connor's presidential run is a headline arc dressed up as a scene question."
+},
+{
+"id": "s01e10-f15",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Filler number."
+},
+{
+"id": "s01e10-f17",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Wedding plus rocket launch equals fireworks for anyone."
+},
+{
+"id": "s01e10-f18",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "A wedding toast to family is the default guess every time."
+},
+{
+"id": "s01e10-f22",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "A groom's favourite word is obviously wife."
+},
+{
+"id": "s01e10-f25",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'The next thousand years' plus 'regime' is the Reich for anyone."
+},
+{
+"id": "s01e10-f28",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [
+"cryptic"
+],
+"why": "Filler numbers nobody retains."
+},
+{
+"id": "s01e10-f31",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [
+"cryptic"
+],
+"why": "Greg's copies are a headline plot point; cryptic \"insurance policy\" also leaks."
+},
+{
+"id": "s01e10-f33",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Sheep farming abroad means New Zealand to anyone."
+},
+{
+"id": "s01e10-f37",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Paying men to break legs is the stock threat."
+},
+{
+"id": "s01e10-f39",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Filler detail; 'tip'/'bonus' equally reasonable."
+},
+{
+"id": "s01e10-f41",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Obvious guess for gear grinding."
+},
+{
+"id": "s01e10-f43",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [
+"plain",
+"cryptic"
+],
+"why": "Incidental music cue not in captions; Whitney or \"1987 hit\" plus dancing hands it over."
+},
+{
+"id": "s01e10-f48",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "'Rehab' is an equally reasonable answer to 'where to dry out' and is not accepted."
+},
+{
+"id": "s02e01-f02",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Throwaway firm name in broken English."
+},
+{
+"id": "s02e01-f08",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Singer in an undignified spot is Elvis on the toilet to anyone; cryptic adds 'hound-dog'."
+},
+{
+"id": "s02e01-f13",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Major plot point any fan knows."
+},
+{
+"id": "s02e01-f19",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [
+"plain",
+"cryptic"
+],
+"why": "Unlabelled; 'predatory/predator' gives shark."
+},
+{
+"id": "s02e01-f27",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Filler number from a briefing."
+},
+{
+"id": "s02e01-f29",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Standard British verdict for an accidental drowning; general knowledge."
+},
+{
+"id": "s02e01-f32",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Restaurant in an unseen anecdote."
+},
+{
+"id": "s02e01-f35",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Dressing as ghosts to scare people off names Scooby-Doo for anyone."
+},
+{
+"id": "s02e01-f36",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Audit-flagged basic recurring nickname."
+},
+{
+"id": "s02e01-f38",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Every phrasing describes the judgement of Solomon."
+},
+{
+"id": "s02e01-f44",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Tom heading ATN is a headline fact dressed in scene-setting."
+},
+{
+"id": "s02e02-f02",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Incidental staging in the theme-park scene."
+},
+{
+"id": "s02e02-f04",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Unlabelled throwaway."
+},
+{
+"id": "s02e02-f06",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Boat commute plus singer is Bryan Ferry to anyone."
+},
+{
+"id": "s02e02-f10",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Force of nature' plus Logan is hurricane by default."
+},
+{
+"id": "s02e02-f11",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Logan's recurring pet name for Shiv: basic."
+},
+{
+"id": "s02e02-f16",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Throwaway location in Roman's pitch."
+},
+{
+"id": "s02e02-f30",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Chasing ... again' points every phrasing straight at the white-whale idiom."
+},
+{
+"id": "s02e02-f32",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Alexa -> Bezos is general knowledge."
+},
+{
+"id": "s02e02-f39",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "A 1-in-5 borough guess for a throwaway detail."
+},
+{
+"id": "s02e02-f41",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'What kind of village' for a fake operation is Potemkin by idiom."
+},
+{
+"id": "s02e02-f42",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Default answer for a social-network algorithm change."
+},
+{
+"id": "s02e02-f43",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Small filler number."
+},
+{
+"id": "s02e02-q07",
+"why": "speaker unclear (Shiv or Kendall)"
+},
+{
+"id": "s02e03-f01",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "'Off the record' is an equally natural answer and isn't accepted."
+},
+{
+"id": "s02e03-f04",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Plot reveal a fan knows; plain is dressed up."
+},
+{
+"id": "s02e03-f07",
+"grade": "B",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Fun simile, though speaker unlabelled."
+},
+{
+"id": "s02e03-f08",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Answer is just 'Ewan', the rubric's own basic example."
+},
+{
+"id": "s02e03-f14",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "A known relationship fact dressed in a scene."
+},
+{
+"id": "s02e03-f18",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Kill the brother and take the crown points at Hamlet."
+},
+{
+"id": "s02e03-f22",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Brand name from an unlabelled speaker; arbitrary."
+},
+{
+"id": "s02e03-f27",
+"grade": "C",
+"basic": true,
+"unfair": true,
+"leak": [],
+"why": "The wine-in-blender gag is widely remembered, and 'wine'/'red wine' is not accepted."
+},
+{
+"id": "s02e03-f30",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "1993 Redford film plus 'proposal' is general knowledge in every phrasing."
+},
+{
+"id": "s02e03-f32",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Playwright's dream = Broadway, cold."
+},
+{
+"id": "s02e03-f33",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Caption-only music cue."
+},
+{
+"id": "s02e03-f35",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [
+"plain"
+],
+"why": "Well-known Tom line; 'twist on a Dumas title' does the rest."
+},
+{
+"id": "s02e03-f36",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Unattributed insult; mildly memorable."
+},
+{
+"id": "s02e03-f43",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [
+"oblique"
+],
+"why": "Headline Boar-on-the-Floor moment; oblique's 'grocery question' gives milk."
+},
+{
+"id": "s02e03-f44",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Cut-off half-line; expected wording arbitrary."
+},
+{
+"id": "s02e03-f49",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Asks for a major recurring character's name."
+},
+{
+"id": "s02e04-f02",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Incidental location in Tom's defence; Connecticut is also the default guess for a New York anchor."
+},
+{
+"id": "s02e04-f03",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [
+"cryptic"
+],
+"why": "Throwaway detail; 'basketball team' plus New York makes it the Knicks by default."
+},
+{
+"id": "s02e04-f04",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Which fictional nanny' is Mary Poppins in every phrasing."
+},
+{
+"id": "s02e04-f05",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Filler duration."
+},
+{
+"id": "s02e04-f09",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Incidental place in a throwaway joke."
+},
+{
+"id": "s02e04-f13",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Shower' for protestors / riot equipment is a water cannon cold."
+},
+{
+"id": "s02e04-f14",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Hitler's Bavarian retreat is general knowledge."
+},
+{
+"id": "s02e04-f19",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Hitler's dog is general knowledge."
+},
+{
+"id": "s02e04-f21",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Filler number."
+},
+{
+"id": "s02e04-f22",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Rhyming HR jargon is general knowledge."
+},
+{
+"id": "s02e04-f25",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Landing craft + beach = Normandy cold."
+},
+{
+"id": "s02e04-f28",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Vague answer."
+},
+{
+"id": "s02e04-f29",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Soviet WWII dead (20 million) is general knowledge."
+},
+{
+"id": "s02e04-f33",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "The 'Mo Lester' joke is common fan knowledge."
+},
+{
+"id": "s02e04-f38",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "The bottle attack is a headline Tom/Greg moment any fan recalls."
+},
+{
+"id": "s02e04-f40",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Carpet/queen/smuggled-in all point to Cleopatra cold."
+},
+{
+"id": "s02e04-f43",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Sweet, sweet love from a singer is Barry White to anyone."
+},
+{
+"id": "s02e04-f44",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Completing 'full of vim and full of...' is a stock idiom."
+},
+{
+"id": "s02e04-f46",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Incidental aside in Rhea's exit."
+},
+{
+"id": "s02e04-q04",
+"why": "speaker unclear (Tom or Shiv)"
+},
+{
+"id": "s02e04-q06",
+"why": "speaker unclear (Shiv or Kendall)"
+},
+{
+"id": "s02e05-f04",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Unattributed jibe; fans know Willa's past so it's half guessable."
+},
+{
+"id": "s02e05-f07",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Recurring name."
+},
+{
+"id": "s02e05-f09",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Filler number."
+},
+{
+"id": "s02e05-f22",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Greeks invites Romans for anyone."
+},
+{
+"id": "s02e05-f23",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Laughing too loud + farm = hyena in every phrasing."
+},
+{
+"id": "s02e05-f25",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Every phrasing quotes Shakespeare; answerable from the play, not the show."
+},
+{
+"id": "s02e05-f28",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Deep-state wonk + billionaire/financier teat is Soros cold."
+},
+{
+"id": "s02e05-f31",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "General literary knowledge; unlabelled speaker too."
+},
+{
+"id": "s02e05-f32",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Mondale again; the exact question he called basic, and a duplicate."
+},
+{
+"id": "s02e05-f33",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Idiom."
+},
+{
+"id": "s02e05-f35",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Known backstory."
+},
+{
+"id": "s02e05-f39",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Learn'd astronomer' is a famous Whitman title."
+},
+{
+"id": "s02e05-f46",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "1989 plus wall gives it away."
+},
+{
+"id": "s02e05-f49",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Longer form of Greg' is Gregory in every phrasing."
+},
+{
+"id": "s02e06-f01",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Filler number in a cold open."
+},
+{
+"id": "s02e06-f03",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [
+"oblique",
+"cryptic"
+],
+"why": "Stroke is the obvious guess for Logan."
+},
+{
+"id": "s02e06-f05",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Aircraft maker is a near coin-flip with Boeing."
+},
+{
+"id": "s02e06-f13",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Throwaway org detail."
+},
+{
+"id": "s02e06-f18",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Recurring name."
+},
+{
+"id": "s02e06-f22",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "\"Defunct music/file-sharing service\" is Napster."
+},
+{
+"id": "s02e06-f25",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Azerbaijani billionaire plus comedy character gives Borat."
+},
+{
+"id": "s02e06-f27",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Really asks the name of the S1 cruise exec Bill, a known recurring figure."
+},
+{
+"id": "s02e06-f31",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Fuller form of Nan is Nancy for anyone."
+},
+{
+"id": "s02e06-f37",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Passing firm name mentioned briefly; arbitrary to miss."
+},
+{
+"id": "s02e06-f39",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'People step away as if you'd done what' invites 'farted' cold."
+},
+{
+"id": "s02e06-f43",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [
+"cryptic"
+],
+"why": "Advil is incidental staging named in the rubric; cryptic \"painkiller\" also leaks."
+},
+{
+"id": "s02e06-f50",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Arbitrary calendar date."
+},
+{
+"id": "s02e06-q06",
+"why": "speaker unclear (Rhea or Shiv)"
+},
+{
+"id": "s02e07-f03",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Unlabelled speaker's aside."
+},
+{
+"id": "s02e07-f05",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Real firm mentioned once."
+},
+{
+"id": "s02e07-f07",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Itinerary in a passing scheduling line."
+},
+{
+"id": "s02e07-f08",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Hard nipples means cold; every phrasing answers itself."
+},
+{
+"id": "s02e07-f11",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Minnow in someone's wake accepts 'whale', guessable cold."
+},
+{
+"id": "s02e07-f25",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Throwaway fictional show name."
+},
+{
+"id": "s02e07-f26",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Incidental staging; the audit's own example."
+},
+{
+"id": "s02e07-f33",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Every phrasing uses the Polyphemus image, pointing straight to the cyclops."
+},
+{
+"id": "s02e07-f39",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Incidental staging, explicitly the 'accepts water' pattern."
+},
+{
+"id": "s02e07-f43",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Anyone who knows game birds answers 'shot' from the wording."
+},
+{
+"id": "s02e07-q03",
+"why": "speaker unclear (Tom or Greg)"
+},
+{
+"id": "s02e08-f02",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Recurring name; fans know the play."
+},
+{
+"id": "s02e08-f09",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Superhero father sign-off = Super-Dad."
+},
+{
+"id": "s02e08-f11",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "New York to Scotland distance is geography."
+},
+{
+"id": "s02e08-f12",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Weissel is a season-two plot name most viewers know."
+},
+{
+"id": "s02e08-f17",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Ewan's Canadian life makes this a known backstory."
+},
+{
+"id": "s02e08-f20",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Filler number; arbitrary to recall."
+},
+{
+"id": "s02e08-f23",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Captions disagree ('eye or a soul' vs 'eye or so'); answer is shaky."
+},
+{
+"id": "s02e08-f29",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Open sewer raised by rats from wording alone."
+},
+{
+"id": "s02e08-f30",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [
+"cryptic"
+],
+"why": "Mate/pal/buddy are all reasonable answers."
+},
+{
+"id": "s02e08-f31",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Weissel -> Weasel is obvious from the name given."
+},
+{
+"id": "s02e08-f33",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Incidental tour staging; nobody retains it."
+},
+{
+"id": "s02e08-f35",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Obvious dark joke completes itself."
+},
+{
+"id": "s02e08-f37",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "The answer is just Ewan; 'which relative' with Greg present points straight at his grandfather."
+},
+{
+"id": "s02e08-f39",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [
+"oblique",
+"cryptic"
+],
+"why": "Greenpeace inheritance is a known plot point, and the group descriptions give it away."
+},
+{
+"id": "s02e08-f42",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'How many degrees of total latitude' is 360 to anyone."
+},
+{
+"id": "s02e08-f47",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Reciting a list of dignitaries makes 'secretary' obvious."
+},
+{
+"id": "s02e08-q07",
+"why": "speaker unclear (Roman, Kendall or Shiv)"
+},
+{
+"id": "s02e09-f02",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Brightstar is a headline recurring name, the rubric's own basic example."
+},
+{
+"id": "s02e09-f06",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Filler number in a throwaway rant."
+},
+{
+"id": "s02e09-f07",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [
+"plain"
+],
+"why": "Naming Weissel leaks Weasel; unlabelled speaker."
+},
+{
+"id": "s02e09-f12",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [
+"oblique",
+"cryptic"
+],
+"why": "Who testified is basic plot; oblique describes both."
+},
+{
+"id": "s02e09-f18",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Bride plus corpse plus fairy-tale husband is Bluebeard."
+},
+{
+"id": "s02e09-f19",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Passing location; guessers would say Istanbul."
+},
+{
+"id": "s02e09-f23",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Jack and the Beanstalk; answerable without the show."
+},
+{
+"id": "s02e09-f25",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Arbitrary exact wording, unlabelled speaker."
+},
+{
+"id": "s02e09-f28",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Two arbitrary four-digit box numbers; nobody retains these."
+},
+{
+"id": "s02e09-f29",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Widely quoted line most fans know."
+},
+{
+"id": "s02e09-f30",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Footstooling is basic and implied by the setup."
+},
+{
+"id": "s02e09-f31",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Held in a hotel plus 'begins with H' is hostages for anyone."
+},
+{
+"id": "s02e09-f38",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Low blood sugar plus chocolate bar is Snickers by ad slogan."
+},
+{
+"id": "s02e09-f40",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "The quote and 'American essayist' are pure general knowledge; Emerson in every phrasing."
+},
+{
+"id": "s02e10-f02",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [
+"oblique",
+"cryptic"
+],
+"why": "Hugo's boss is a recurring character; \"his own boss\" gives it to fans."
+},
+{
+"id": "s02e10-f05",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [
+"oblique",
+"cryptic"
+],
+"why": "The old-guard trio is the first three names any fan would list; basic dressed up."
+},
+{
+"id": "s02e10-f08",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'City on the water' is Venice to anyone."
+},
+{
+"id": "s02e10-f11",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Pure general knowledge."
+},
+{
+"id": "s02e10-f14",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [
+"oblique",
+"cryptic"
+],
+"why": "Conheads is a recurring term; oblique and cryptic define it."
+},
+{
+"id": "s02e10-f15",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Sheep, cave and wanderer each give Odysseus."
+},
+{
+"id": "s02e10-f22",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Filler number in a banker's pitch ('like six years')."
+},
+{
+"id": "s02e10-f23",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Scotch is the default guess."
+},
+{
+"id": "s02e10-f24",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Ophelia's line is general knowledge."
+},
+{
+"id": "s02e10-f27",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Generic paper names in passing."
+},
+{
+"id": "s02e10-f37",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'That sort of establishment' joke is always a massage."
+},
+{
+"id": "s02e10-f38",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Mo Lester is a recurring nickname every fan knows."
+},
+{
+"id": "s02e10-f41",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Fairy-tale couple with a beast-ly husband = the first guess anyone makes."
+},
+{
+"id": "s02e10-f43",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Eminence grise and cardinal point at Richelieu."
+},
+{
+"id": "s02e10-f50",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Filler number the audit specifically flagged."
+},
+{
+"id": "s03e01-f04",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Recurring entity any fan knows."
+},
+{
+"id": "s03e01-f06",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Cultural temperature' up an ass is a thermometer to anyone."
+},
+{
+"id": "s03e01-f07",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "The fee-fi-fo-fum rhyme answers it in every phrasing."
+},
+{
+"id": "s03e01-f10",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [
+"cryptic"
+],
+"why": "Named in the audit as basic dressed up; cryptic says 'dried fruit'."
+},
+{
+"id": "s03e01-f13",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Pure giveaway."
+},
+{
+"id": "s03e01-f23",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [
+"oblique"
+],
+"why": "'Real' prefix is the generic Twitter guess and exact wording is arbitrary."
+},
+{
+"id": "s03e01-f25",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "31 flavours names the chain for anyone."
+},
+{
+"id": "s03e01-f27",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Pure general knowledge; every phrasing gives the slogan or its origin."
+},
+{
+"id": "s03e01-f28",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Clean hands plus extra brothel service is manicures cold."
+},
+{
+"id": "s03e01-f30",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Jilted Dickens spinster' / 'buried with a bonnet' names Havisham."
+},
+{
+"id": "s03e01-f34",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Comfrey is a recurring named character; scene dressing around a name."
+},
+{
+"id": "s03e01-f41",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Passing location."
+},
+{
+"id": "s03e01-f42",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Italian/Mafia word for discreet adviser is consigliere."
+},
+{
+"id": "s03e01-f43",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Wagon-hitching idiom completes itself to 'the ditch'."
+},
+{
+"id": "s03e01-q09",
+"why": "speaker unclear (Lisa Arthur or Shiv)"
+},
+{
+"id": "s03e02-f07",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Fart joke on a Hemingway title is The Sun Also Rises cold."
+},
+{
+"id": "s03e02-f10",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Self-aggrandizing show-off is a peacock."
+},
+{
+"id": "s03e02-f12",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [
+"cryptic"
+],
+"why": "Sarajevo is a headline S3 premise."
+},
+{
+"id": "s03e02-f13",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Passing rant item."
+},
+{
+"id": "s03e02-f16",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Nuts' is accepted and is the obvious guess in every phrasing."
+},
+{
+"id": "s03e02-f20",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Filler number from a scheduling line."
+},
+{
+"id": "s03e02-f21",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Two throwaway places in a riff; both required."
+},
+{
+"id": "s03e02-f22",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "The obvious lie; no recall needed."
+},
+{
+"id": "s03e02-f25",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [
+"cryptic"
+],
+"why": "Wording is arbitrary and the cryptic all but names Danish pastries."
+},
+{
+"id": "s03e02-f26",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [
+"cryptic"
+],
+"why": "Asks for Kendall's daughter's name."
+},
+{
+"id": "s03e02-f29",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Mocking someone's arrival as a clown car is the obvious guess; speaker unlabelled."
+},
+{
+"id": "s03e02-f33",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "One of many name variants; exact spelling arbitrary."
+},
+{
+"id": "s03e02-f37",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Passing staging detail nobody would retain."
+},
+{
+"id": "s03e02-f39",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Harpoons in every phrasing."
+},
+{
+"id": "s03e02-f50",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Shiv made president is a headline beat."
+},
+{
+"id": "s03e03-f06",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Spanish title for a new president is El Presidente."
+},
+{
+"id": "s03e03-f09",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Passing firm name nobody would retain."
+},
+{
+"id": "s03e03-f14",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "\"In a wheat field\" points every phrasing at combine harvester."
+},
+{
+"id": "s03e03-f19",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Watch implies wrists."
+},
+{
+"id": "s03e03-f20",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Long arbitrary name, hard to match."
+},
+{
+"id": "s03e03-f21",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Soviet needling points to RT."
+},
+{
+"id": "s03e03-f23",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Fly-fishing points straight to Montana."
+},
+{
+"id": "s03e03-f26",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Bill Lockhart is the recurring cruise exec."
+},
+{
+"id": "s03e03-f28",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique"
+],
+"why": "Justice for a mess on the sofa yields the hashtag."
+},
+{
+"id": "s03e03-f29",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Incidental location in a talk-show bit."
+},
+{
+"id": "s03e03-f31",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [
+"plain"
+],
+"why": "Mondale again, a third copy of a basic fact."
+},
+{
+"id": "s03e03-f35",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [
+"cryptic"
+],
+"why": "The Raisin is a basic fact dressed up."
+},
+{
+"id": "s03e03-f41",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "\"Like a hamburger\" points to dumbwaiter; unlabelled throwaway."
+},
+{
+"id": "s03e03-f42",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Last X in the Forbidden City is famously a eunuch."
+},
+{
+"id": "s03e03-f43",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Shiv's S3 title is well known; dressed up as a town-hall question."
+},
+{
+"id": "s03e03-f44",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Filler number half drowned out by music."
+},
+{
+"id": "s03e03-f45",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [
+"cryptic"
+],
+"why": "Headline moment; cryptic also leaks."
+},
+{
+"id": "s03e03-f46",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Toy-store pun about an investigation resolves to Cover-Up R Us."
+},
+{
+"id": "s03e03-f47",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Insult comic' = Don Rickles in every phrasing."
+},
+{
+"id": "s03e03-f48",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Accurate assassin is Oswald cold."
+},
+{
+"id": "s03e04-f04",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Crowded famous album cover is Sgt. Pepper to anyone."
+},
+{
+"id": "s03e04-f07",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Be patient, what is coming?' = the cavalry by idiom alone."
+},
+{
+"id": "s03e04-f08",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [
+"cryptic"
+],
+"why": "Exact hyphenated term arbitrary; cryptic defines it."
+},
+{
+"id": "s03e04-f21",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Second fact from the same prison scene; incidental."
+},
+{
+"id": "s03e04-f24",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Throwaway wine name in a minor offer scene."
+},
+{
+"id": "s03e04-f26",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Stamping the mail is the definition of playing post office."
+},
+{
+"id": "s03e04-f27",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "GoJo is a headline recurring company."
+},
+{
+"id": "s03e04-f34",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Throwaway snack list."
+},
+{
+"id": "s03e04-f35",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Band that sued each other yet made great records is the Beatles to anyone."
+},
+{
+"id": "s03e04-f38",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Emperor who castrated and married a slave boy is history knowledge in every phrasing."
+},
+{
+"id": "s03e04-f42",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Lucky night where' is the casino by default."
+},
+{
+"id": "s03e04-f46",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Low-recall beat; 'Siri' or 'Google' would be fair answers and aren't accepted."
+},
+{
+"id": "s03e05-f02",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "One-off pet name in a phone pickup."
+},
+{
+"id": "s03e05-f04",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [
+"cryptic"
+],
+"why": "Throwaway rant detail."
+},
+{
+"id": "s03e05-f07",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Background TV-news figure; caption trivia."
+},
+{
+"id": "s03e05-f26",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Filler number in passing."
+},
+{
+"id": "s03e05-f27",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [
+"cryptic"
+],
+"why": "Well-known Greg plotline; cryptic names environmental group."
+},
+{
+"id": "s03e05-f30",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Feeble old man eats his own what' gives diaper."
+},
+{
+"id": "s03e05-f31",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Incidental staging; the audit's own example."
+},
+{
+"id": "s03e05-f35",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Wordy expected phrase."
+},
+{
+"id": "s03e05-f38",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [
+"cryptic"
+],
+"why": "Calling Shiv his wife's name is a basic recall; cryptic says 'wife'."
+},
+{
+"id": "s03e06-f02",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Don't do requests' completes itself; pure idiom."
+},
+{
+"id": "s03e06-f05",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Recurring pet name dressed up."
+},
+{
+"id": "s03e06-f17",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Background gossip whose phrasing points to vegetarian; 'vegan' would be rejected."
+},
+{
+"id": "s03e06-f21",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Book-burning/skull-measuring/German city all point to Nuremberg without the show."
+},
+{
+"id": "s03e06-f27",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Festive nickname with ornaments gives it away."
+},
+{
+"id": "s03e06-f28",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Ewan's inheritance going to Greenpeace is a headline plot point."
+},
+{
+"id": "s03e06-f31",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Idiom completes itself."
+},
+{
+"id": "s03e06-f33",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Mackerel as prison currency is well-known real-world lore."
+},
+{
+"id": "s03e06-f35",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Steinbeck/Dust Bowl hero is general knowledge."
+},
+{
+"id": "s03e06-f36",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "5 p.m. nursing-home food is pudding cold."
+},
+{
+"id": "s03e06-f38",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Italian PM turned into a populist verb can only be Berlusconi."
+},
+{
+"id": "s03e06-f43",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Arsenic tolerance plus historical figure is general knowledge in every phrasing."
+},
+{
+"id": "s03e07-f03",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Rally speech, Mel Gibson character, Scottish freedom fighter: all give Braveheart."
+},
+{
+"id": "s03e07-f04",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Kenfest is the episode's own premise; fans know it."
+},
+{
+"id": "s03e07-f05",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [
+"plain",
+"cryptic"
+],
+"why": "80 minus an assistant's age is arithmetic; fans know Kerry is young anyway."
+},
+{
+"id": "s03e07-f08",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [
+"cryptic"
+],
+"why": "Unlabelled throwaway; cryptic gives country."
+},
+{
+"id": "s03e07-f10",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Filler percentages."
+},
+{
+"id": "s03e07-f12",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [
+"oblique",
+"cryptic"
+],
+"why": "Unlabelled speaker; tech-vs-mogul framing makes 'legacy media' a stock guess."
+},
+{
+"id": "s03e07-f13",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [
+"oblique",
+"cryptic"
+],
+"why": "Asks for a recurring character's name dressed up in a scene."
+},
+{
+"id": "s03e07-f15",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Everyone being present' means phones to anyone."
+},
+{
+"id": "s03e07-f17",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Just asks the name of Roman's recurring girlfriend."
+},
+{
+"id": "s03e07-f21",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "The joke completes itself for anyone."
+},
+{
+"id": "s03e07-f23",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "A plot point most fans recall."
+},
+{
+"id": "s03e07-f26",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Famous/legendary American tree' is the cherry tree to anyone."
+},
+{
+"id": "s03e07-f35",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Incidental staging detail."
+},
+{
+"id": "s03e07-f37",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Which (constitutional) separation' = church and state cold."
+},
+{
+"id": "s03e07-f38",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Replacement for a coat is a sweater; accepted broadly."
+},
+{
+"id": "s03e07-f41",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Recurring entity any fan knows."
+},
+{
+"id": "s03e07-f42",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [
+"oblique"
+],
+"why": "One of the show's best-known gags; oblique also gives it away."
+},
+{
+"id": "s03e07-f46",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [
+"cryptic"
+],
+"why": "Incidental gift; cryptic's inscription hint gives it."
+},
+{
+"id": "s03e07-f47",
+"grade": "C",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Breakdown plus Nutcracker pun lets a solver build the answer."
+},
+{
+"id": "s03e07-f50",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Recurring character names."
+},
+{
+"id": "s03e08-f03",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Unnamed dissident's passing aside."
+},
+{
+"id": "s03e08-f04",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Unlabelled line; New York museum guess is two-way."
+},
+{
+"id": "s03e08-f17",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Kennedy curse model makes the title obvious."
+},
+{
+"id": "s03e08-f18",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Throwaway paper name."
+},
+{
+"id": "s03e08-f27",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Eggplant is memorable, but a three-item list is arbitrary."
+},
+{
+"id": "s03e08-f28",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Defunct video brand' is Blockbuster in every phrasing."
+},
+{
+"id": "s03e08-f33",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [
+"cryptic"
+],
+"why": "Incidental property; cryptic's Belgravia square leaks."
+},
+{
+"id": "s03e08-f39",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Incidental staging."
+},
+{
+"id": "s03e08-f42",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Cyd is a recurring name; slight."
+},
+{
+"id": "s03e08-f43",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Every phrasing gives ten years and the Olympics/a sporting event, so anyone can divide by four."
+},
+{
+"id": "s03e08-f44",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Throwaway chat detail."
+},
+{
+"id": "s03e08-f45",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Three-part recall of a throwaway list; any reasonable synonyms fail."
+},
+{
+"id": "s03e08-f49",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Pinky is Logan's recurring nickname for Shiv, so the scene dresses up a known fact."
+},
+{
+"id": "s03e08-f50",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Report him to whom' is HR for anyone."
+},
+{
+"id": "s03e09-f06",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [
+"cryptic"
+],
+"why": "Well-known line; 'rhyming device' at 'full gush' gives it away."
+},
+{
+"id": "s03e09-f16",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Incidental deal detail."
+},
+{
+"id": "s03e09-f19",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Every phrasing defines the Committee of Public Safety."
+},
+{
+"id": "s03e09-f20",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [
+"cryptic"
+],
+"why": "Incidental staging; AC is the obvious guess for a restless night."
+},
+{
+"id": "s03e09-f24",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Grand duchy origin is general history."
+},
+{
+"id": "s03e09-f25",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Incidental staging."
+},
+{
+"id": "s03e09-f30",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Passing location; cryptic narrows to Italian lakes."
+},
+{
+"id": "s03e09-f31",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'North face' = Eiger as general knowledge."
+},
+{
+"id": "s03e09-f44",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Brightstar is a basic recurring fact dressed up."
+},
+{
+"id": "s04e01-f01",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [
+"cryptic"
+],
+"why": "Headline premiere plot point any fan knows."
+},
+{
+"id": "s04e01-f02",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "The pun on 'ironic' gives 'iconic' away in every phrasing."
+},
+{
+"id": "s04e01-f03",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Jimenez is the recurring S4 candidate Shiv courts; a recurring name dressed in an early scene."
+},
+{
+"id": "s04e01-f04",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Smoked heroin / not a real junkie -> needles, cold."
+},
+{
+"id": "s04e01-f05",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Gulf investors plus burning with cigarettes points everyone to 'journalist' (Khashoggi)."
+},
+{
+"id": "s04e01-f07",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'High-calorie' info, or the alternative to parcels, is snacks by default."
+},
+{
+"id": "s04e01-f09",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [
+"oblique"
+],
+"why": "Incidental staging detail."
+},
+{
+"id": "s04e01-f13",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Unlabelled filler number."
+},
+{
+"id": "s04e01-f18",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Incidental city."
+},
+{
+"id": "s04e01-f19",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [
+"oblique",
+"cryptic"
+],
+"why": "One of the most famous moments in the show; basic dressed up."
+},
+{
+"id": "s04e01-f21",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "A young guest asking a mogul for a selfie is the default guess."
+},
+{
+"id": "s04e01-f26",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [
+"oblique",
+"cryptic"
+],
+"why": "Throwaway aside; 'detention camp'/'notorious place' leak it."
+},
+{
+"id": "s04e01-f27",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [
+"oblique"
+],
+"why": "It is the episode title; oblique describes the family."
+},
+{
+"id": "s04e01-f29",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "One of Logan's most quoted lines; most fans know it."
+},
+{
+"id": "s04e01-f33",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Every phrasing sets up 'lesser than a phone call', so 'a text' is the obvious cold guess."
+},
+{
+"id": "s04e01-f35",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Decaying house, 1975 documentary, Beales: all define Grey Gardens."
+},
+{
+"id": "s04e01-f37",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [
+"oblique"
+],
+"why": "Unlabelled; \"pre-war year\" plus election suggests 1933."
+},
+{
+"id": "s04e01-f40",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Something expensive as fertilizer' answers itself as money."
+},
+{
+"id": "s04e01-f41",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Filler number."
+},
+{
+"id": "s04e01-f42",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Audit-flagged incidental staging."
+},
+{
+"id": "s04e01-f48",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [
+"plain",
+"cryptic"
+],
+"why": "Mondale, the exact question he rejected; also a repeat."
+},
+{
+"id": "s04e01-f49",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Background news report; incidental."
+},
+{
+"id": "s04e01-q09",
+"why": "speaker unclear (Roman or Kendall)"
+},
+{
+"id": "s04e02-f02",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "A politics show with a baseball name is the idiom."
+},
+{
+"id": "s04e02-f03",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [
+"cryptic"
+],
+"why": "Arbitrary list; cryptic hints at helicopter."
+},
+{
+"id": "s04e02-f04",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Exact escalation wording is arbitrary."
+},
+{
+"id": "s04e02-f10",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Festive/seasonal figure' points straight at Santa in every phrasing."
+},
+{
+"id": "s04e02-f13",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Every phrasing defines Stakhanovite."
+},
+{
+"id": "s04e02-f15",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Throwaway detail of a joke tape."
+},
+{
+"id": "s04e02-f20",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [
+"oblique",
+"cryptic"
+],
+"why": "Famous speech climax; 'seafaring outlaws' leaks."
+},
+{
+"id": "s04e02-f21",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Answer is three core recurring names any fan would guess."
+},
+{
+"id": "s04e02-f22",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Vague quantity; expected wording arbitrary."
+},
+{
+"id": "s04e02-f23",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [
+"oblique",
+"cryptic"
+],
+"why": "Unlabelled aside; designer sunglasses brand is a common guess."
+},
+{
+"id": "s04e02-f24",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Swedish buyer plus hat is Viking."
+},
+{
+"id": "s04e02-f25",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Suck off' plus 'make-up' makes lipstick automatic."
+},
+{
+"id": "s04e02-f26",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [
+"cryptic"
+],
+"why": "Minor line with arbitrary wording/spelling; cryptic signposts passive-aggressive."
+},
+{
+"id": "s04e02-f33",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Belgian wheat beer is Hoegaarden."
+},
+{
+"id": "s04e02-f35",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [
+"oblique",
+"cryptic"
+],
+"why": "Insomnia framing gives the gist; expected wording arbitrary."
+},
+{
+"id": "s04e02-f37",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Delicate Middle East diplomacy is Israel-Palestine cold."
+},
+{
+"id": "s04e02-f50",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'1934 Nazi purge' is the answer by definition."
+},
+{
+"id": "s04e03-f04",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [
+"plain"
+],
+"why": "Turning Greg's name into a verb can only be Gregging."
+},
+{
+"id": "s04e03-f06",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Unlabelled logistics announcement; incidental staging."
+},
+{
+"id": "s04e03-f07",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Dickens's miser is Scrooge."
+},
+{
+"id": "s04e03-f09",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Cyd's firing is a headline beat of the episode and a recurring name."
+},
+{
+"id": "s04e03-f10",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Cruises is the show's headline scandal; the obvious answer to 'which old scandal'."
+},
+{
+"id": "s04e03-f13",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Without getting wet' invites storm; thunderstorm vs rainstorm arbitrary."
+},
+{
+"id": "s04e03-f14",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Incidental staging detail."
+},
+{
+"id": "s04e03-f20",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Idiom."
+},
+{
+"id": "s04e03-f21",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Sweden plus picking is lingonberries cold."
+},
+{
+"id": "s04e03-f22",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Headline moment of the death episode most fans recall."
+},
+{
+"id": "s04e03-f25",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Famous line and the obvious answer to why a pilot can't talk."
+},
+{
+"id": "s04e03-f26",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [
+"cryptic"
+],
+"why": "Well-known plot point; Teterboro is the default NYC jet airport."
+},
+{
+"id": "s04e03-f29",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Foul ball implies Yankee Stadium; unlabelled speaker."
+},
+{
+"id": "s04e03-f30",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Unlabelled minor jab."
+},
+{
+"id": "s04e03-f32",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Stick to X like what' completes to the stock idiom 'limpet' (or glue)."
+},
+{
+"id": "s04e03-f33",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Seasonal greeting' in every phrasing makes Merry Christmas the obvious guess."
+},
+{
+"id": "s04e03-f38",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Round filler number from an unlabeled speaker; 40 is a natural guess."
+},
+{
+"id": "s04e03-f39",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "The obvious word for distant from father is the answer."
+},
+{
+"id": "s04e03-f42",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Unlabelled speaker; Reagan is a likely guess."
+},
+{
+"id": "s04e03-f43",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Dance word for next steps is choreography to anyone."
+},
+{
+"id": "s04e03-f47",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Obvious pair."
+},
+{
+"id": "s04e04-f02",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "The 20-week scan is standard; general knowledge."
+},
+{
+"id": "s04e04-f03",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Standard procedure after a worrying prenatal blood test."
+},
+{
+"id": "s04e04-f05",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "French is the default condolence language and Marcia's known register."
+},
+{
+"id": "s04e04-f09",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Grieving in advance spells the coinage."
+},
+{
+"id": "s04e04-f10",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Answer is just 'Ewan', Greg's grandfather: basic fact dressed up."
+},
+{
+"id": "s04e04-f11",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Selling Manhattan for beads is general knowledge."
+},
+{
+"id": "s04e04-f12",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Senior group of very respected' elders is greybeards by default."
+},
+{
+"id": "s04e04-f20",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Incidental paper name in a memorable exchange."
+},
+{
+"id": "s04e04-f22",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Incidental filing detail."
+},
+{
+"id": "s04e04-f28",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Day after a death, 'wrong horse' upgrades obviously to dead horse."
+},
+{
+"id": "s04e04-f29",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Incidental detail."
+},
+{
+"id": "s04e04-f33",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "A phone is the default guess for anything fished from a toilet."
+},
+{
+"id": "s04e04-f37",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Name of an unseen staffer."
+},
+{
+"id": "s04e04-f39",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Tightrope implies Niagara for anyone."
+},
+{
+"id": "s04e04-f40",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Sharing one bed is the Willy Wonka grandparents to anyone."
+},
+{
+"id": "s04e04-f42",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Spanish line about a house completes itself."
+},
+{
+"id": "s04e04-f44",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Every phrasing announces a mobster's idiom for a cut."
+},
+{
+"id": "s04e04-f47",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Two-way guess (sudoku/crossword); incidental."
+},
+{
+"id": "s04e04-f48",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Embalm' + revolutionary/historical leader = Lenin for anyone."
+},
+{
+"id": "s04e04-f49",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [
+"cryptic"
+],
+"why": "Funeral-home name is NYC general knowledge and incidental."
+},
+{
+"id": "s04e05-f01",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [
+"oblique",
+"cryptic"
+],
+"why": "Soundtrack cue; the 'suits the occasion' framings give the title."
+},
+{
+"id": "s04e05-f05",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Swedish/Norway plus food is meatballs."
+},
+{
+"id": "s04e05-f11",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Filler number in a quick plane briefing."
+},
+{
+"id": "s04e05-f13",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Answer wording loose (\"cut Tom's throat\"); minor beat."
+},
+{
+"id": "s04e05-f15",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Filler number in a throwaway gag."
+},
+{
+"id": "s04e05-f17",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Generic answer guessable cold; loose wording."
+},
+{
+"id": "s04e05-f19",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Kilt plus band (plus 1970s) is the Bay City Rollers to anyone."
+},
+{
+"id": "s04e05-f20",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [
+"oblique",
+"cryptic"
+],
+"why": "'French permission' gives it; plain is too open to have one answer."
+},
+{
+"id": "s04e05-f21",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Two words of Swedish small talk; arbitrary recall."
+},
+{
+"id": "s04e05-f25",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Joke offer' means a dollar to anyone."
+},
+{
+"id": "s04e05-f33",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Hanging in the window' = Peking duck."
+},
+{
+"id": "s04e05-f37",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Background track known only from a caption."
+},
+{
+"id": "s04e05-f42",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Scooby-Doo to Hanna-Barbera is general knowledge."
+},
+{
+"id": "s04e05-f45",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Cyd's firing is a known S4 plot point."
+},
+{
+"id": "s04e05-f47",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [
+"oblique",
+"cryptic"
+],
+"why": "'Which assistant' points to the one recurring assistant, Jess."
+},
+{
+"id": "s04e06-f05",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Obscure Norwegian town name nobody retains."
+},
+{
+"id": "s04e06-f13",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Asks the name of a recurring character in a headline moment."
+},
+{
+"id": "s04e06-f15",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "LA on a fault line is general knowledge."
+},
+{
+"id": "s04e06-f17",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [
+"plain"
+],
+"why": "The Living+ stage house is widely remembered; plain's plywood/brickwork describes a house."
+},
+{
+"id": "s04e06-f21",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Audit-flagged basic fact."
+},
+{
+"id": "s04e06-f24",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "The cruise scandal is the obvious basic answer."
+},
+{
+"id": "s04e06-f25",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Established early-series relationship, four children to choose from."
+},
+{
+"id": "s04e06-f27",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Expected wording 'phony man' is arbitrary; core is just 'phony'."
+},
+{
+"id": "s04e06-f28",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Opposite of money is trailer park, every phrasing."
+},
+{
+"id": "s04e06-f31",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Go explosive' on 500 = double; one obvious guess."
+},
+{
+"id": "s04e06-f32",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [
+"oblique",
+"cryptic"
+],
+"why": "Passing list; 'retirement community' points at Florida and Arizona."
+},
+{
+"id": "s04e06-f37",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Filler number, guessable."
+},
+{
+"id": "s04e06-f38",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Filler number from a promo video."
+},
+{
+"id": "s04e06-f40",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Unlabelled heckle with arbitrary wording."
+},
+{
+"id": "s04e06-f42",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Spelling of the invented word comes from captions, so exact-answer matching is arbitrary."
+},
+{
+"id": "s04e06-f47",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Answer is just 'Logan'; the annual party is obviously the patriarch's."
+},
+{
+"id": "s04e06-q09",
+"why": "speaker unclear (Kendall or Roman)"
+},
+{
+"id": "s04e07-f02",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Filler number."
+},
+{
+"id": "s04e07-f05",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Ravenhead is the recurring ATN host."
+},
+{
+"id": "s04e07-f12",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "National-security review of a foreign takeover = CFIUS by definition."
+},
+{
+"id": "s04e07-f14",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Every phrasing defines the coinage, so it answers itself."
+},
+{
+"id": "s04e07-f15",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Two foolish brothers in a comedy title is Dumb and Dumber."
+},
+{
+"id": "s04e07-f18",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Formal form of Nate is obvious."
+},
+{
+"id": "s04e07-f22",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Rests on the recurring Conheads term."
+},
+{
+"id": "s04e07-f24",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Throwaway."
+},
+{
+"id": "s04e07-f25",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Incidental real-estate word; oblique wrongly calls Kendall the eldest son."
+},
+{
+"id": "s04e07-f27",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Unlabelled speaker; odd phrase."
+},
+{
+"id": "s04e07-f31",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "The joke completes itself: rainmakers vs weathermen."
+},
+{
+"id": "s04e07-f32",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Answerable by geography and wealth logic alone from any phrasing."
+},
+{
+"id": "s04e07-f33",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Opening up China is Nixon to anyone."
+},
+{
+"id": "s04e07-f34",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Balkans, soft underbelly, by Christmas: a WWII trope that points at Berlin."
+},
+{
+"id": "s04e07-f39",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "The blood is a known season-four plot point."
+},
+{
+"id": "s04e07-f41",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Muscat is just Oman's capital."
+},
+{
+"id": "s04e07-f49",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Wine-smells-like-wet-dog is a stock phrase."
+},
+{
+"id": "s04e07-f50",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Reagan film / chimp: general knowledge."
+},
+{
+"id": "s04e08-f01",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Spitting poison accepts 'cobra', so every phrasing leaks."
+},
+{
+"id": "s04e08-f07",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Store it, save for a special occasion: wine."
+},
+{
+"id": "s04e08-f10",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Passing detail and Florida is the default guess for election mischief."
+},
+{
+"id": "s04e08-f12",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Incidental city in a greeting."
+},
+{
+"id": "s04e08-f14",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Just asks Kendall's son's name."
+},
+{
+"id": "s04e08-f15",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Answer wording is arbitrary ('delivery guy' would be fair)."
+},
+{
+"id": "s04e08-f22",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Unopened boxes plus thought experiment names it."
+},
+{
+"id": "s04e08-f31",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Unlabelled monologue phrase few would retain verbatim."
+},
+{
+"id": "s04e08-f34",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [
+"cryptic"
+],
+"why": "Famous Tom-Greg tag; basic."
+},
+{
+"id": "s04e08-f35",
+"grade": "C",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "FTC is the default guess for blocking a merger."
+},
+{
+"id": "s04e08-f40",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [
+"cryptic"
+],
+"why": "Unlabelled throwaway; 'Adriatic city' narrows it to a couple of guesses."
+},
+{
+"id": "s04e08-f43",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Steak versus the obvious alternative, chicken, every time."
+},
+{
+"id": "s04e08-f45",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Unlabelled speaker, passing simile."
+},
+{
+"id": "s04e08-f47",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Pressing the button' means nukes to anyone."
+},
+{
+"id": "s04e09-f01",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "A line read off a CV in rehearsal; incidental."
+},
+{
+"id": "s04e09-f08",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Generic legal step any guesser reaches from the wording; 'injunction' would be equally reasonable and is not accepted."
+},
+{
+"id": "s04e09-f09",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Small penis, where not to go: nudist beach from wording alone."
+},
+{
+"id": "s04e09-f15",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [
+"cryptic"
+],
+"why": "Unlabelled speaker; 'emerge victorious' half-gives it."
+},
+{
+"id": "s04e09-f16",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Fans know the India subscriber story, so 'India' is reasonable but not accepted."
+},
+{
+"id": "s04e09-f26",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Kelly is the obvious near-miss for Kerry."
+},
+{
+"id": "s04e09-f28",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Passing excuse detail from a phone call."
+},
+{
+"id": "s04e09-f42",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Connor's Slovenia ambition is a known S4 fact."
+},
+{
+"id": "s04e09-f43",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [
+"oblique",
+"cryptic"
+],
+"why": "Unlabelled throwaway nickname; pregnancy mention points to 'mom'."
+},
+{
+"id": "s04e09-f45",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "German phrase used to needle a woman is that one slogan."
+},
+{
+"id": "s04e09-f49",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [
+"cryptic"
+],
+"why": "'Animal at slaughterhouse' allows pig/cow; speaker vague."
+},
+{
+"id": "s04e09-f50",
+"grade": "D",
+"basic": false,
+"unfair": true,
+"leak": [
+"oblique",
+"cryptic"
+],
+"why": "Passer-by detail; Fifth is the default guess."
+},
+{
+"id": "s04e09-q03",
+"why": "speaker unclear (Caroline or Roman)"
+},
+{
+"id": "s04e09-q08",
+"why": "speaker unclear (Shiv or Tom)"
+},
+{
+"id": "s04e10-f01",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Half-translated Latin motto spells it."
+},
+{
+"id": "s04e10-f04",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'10x' is stock tech jargon for the better hire."
+},
+{
+"id": "s04e10-f07",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Velvet' gives it away; the rubric's own example."
+},
+{
+"id": "s04e10-f10",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "\"The hunt for what\" is completed by the film title in every phrasing."
+},
+{
+"id": "s04e10-f18",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "The Hundred is a well-known S4 thread dressed up as an obscure moment."
+},
+{
+"id": "s04e10-f19",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Which ancient orator' narrows to Cicero in every phrasing."
+},
+{
+"id": "s04e10-f26",
+"grade": "C",
+"basic": true,
+"unfair": false,
+"leak": [
+"oblique",
+"cryptic"
+],
+"why": "Fans know the Tuscan wedding; near basic."
+},
+{
+"id": "s04e10-f27",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Arbitrary exact wording; many fills plausible."
+},
+{
+"id": "s04e10-f32",
+"grade": "C",
+"basic": false,
+"unfair": true,
+"leak": [],
+"why": "Throwaway word; general knowledge of Barbados slang does the work."
+},
+{
+"id": "s04e10-f35",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "'Car executive at Ford' is Iacocca for anyone."
+},
+{
+"id": "s04e10-f39",
+"grade": "D",
+"basic": true,
+"unfair": false,
+"leak": [],
+"why": "Wisconsin is the headline of the election arc; basic fact dressed up."
+},
+{
+"id": "s04e10-f46",
+"grade": "D",
+"basic": false,
+"unfair": false,
+"leak": [
+"plain",
+"oblique",
+"cryptic"
+],
+"why": "Medical maxim is general knowledge."
+}
+]

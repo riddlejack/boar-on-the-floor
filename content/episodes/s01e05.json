@@ -1,0 +1,861 @@
+{
+ "ep": "s01e05",
+ "title": "I Went to Market",
+ "body": {"start": 20, "end": 933},
+ "facts": [
+  {
+   "id": "s01e05-f01",
+   "scene": "Cold open: Greg collects Ewan in Canada",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Greg turns up at his grandfather's door in Canada and is told he's late. How late does Greg reckon he is?",
+   "oblique": "Collecting the patriarch's estranged brother for the long drive to the holiday dinner, the cousin is scolded on the doorstep for lateness. How late does he say he is?",
+   "cryptic": "In the episode after \"Sad Sack Wasp Trap\", a satnav announces arrival and a young man is told at the door that he's late. By how much, in his own estimate?",
+   "answers": [{"a": "10 minutes", "alt": ["10", "ten", "ten minutes"]}],
+   "grade": "exact",
+   "note": "Greg hums his way up to the door; Ewan opens with \"You're late.\" Greg's greeting, \"Happy Thanksgiving!\", is met with \"Not for the Indians.\"",
+   "ev": "Well, like, ten minutes, Grandpa."
+  },
+  {
+   "id": "s01e05-f02",
+   "scene": "Logan's meeting on acquisitions",
+   "cat": "org",
+   "niche": 2,
+   "plain": "At the meeting Frank folds Kendall and Roman into, what does Karl propose buying a packet of?",
+   "oblique": "At the patriarch's first big meeting since his return, what does the company's finance chief propose buying a packet of?",
+   "cryptic": "Back in the chair after his illness, a media patriarch backs an acquisition that his eldest son says nobody watches any more. A packet of what?",
+   "answers": [{"a": "Local TV stations", "alt": ["local TV", "local television", "local television stations", "TV stations", "local stations"]}],
+   "grade": "exact",
+   "note": "Kendall scoffs, \"No one watches TV, Dad\"; Logan insists more people watch local than any other kind. At the end of the night Logan names local TV as his purchase in the market game.",
+   "ev": "Packet of local TV stations."
+  },
+  {
+   "id": "s01e05-f03",
+   "scene": "Logan's meeting on acquisitions",
+   "cat": "line",
+   "niche": 3,
+   "plain": "Logan answers Kendall's worries about the local TV deal with a 'fancy new business theory'. Make more than you spend and you're what?",
+   "oblique": "The patriarch answers his digitally minded son with a 'fancy new business theory': make more than you spend and you're what?",
+   "cryptic": "A father tells a son who frets about 'a good look' that there's a fancy new business theory: make more than you spend, and you're what?",
+   "answers": [{"a": "King Cunt", "alt": ["king cunt"]}],
+   "grade": "exact",
+   "note": "Kendall had conceded short-term cash but asked whether the deal was \"a good look\" for Waystar. His only reply to the theory: \"Dad, come on.\"",
+   "ev": "Make more than you spend and you're King Cunt"
+  },
+  {
+   "id": "s01e05-f04",
+   "scene": "Logan's meeting on acquisitions",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "When Logan asks why they shouldn't 'do all the news', which nickname opens the reply that this isn't how things work in this country?",
+   "oblique": "When the patriarch asks why the company shouldn't 'do all the news' and his youngest echoes him, the reply addresses the old man with which dictator-inspired nickname?",
+   "cryptic": "A media mogul wonders aloud why his company shouldn't do all the news, and is answered with a nickname borrowed from a North Korean dynasty. What is it?",
+   "answers": [{"a": "Kim Jong Pop", "alt": ["kim jong pop", "Kim-Jong-Pop"]}],
+   "grade": "exact",
+   "note": "Roman parrots Logan's question first. The captions do not label who says \"Well, Kim Jong Pop\", but the follow-up, \"You just love telling people what to think\", earns a \"Fuck off\".",
+   "ev": "Well, Kim Jong Pop, because that's not how things work"
+  },
+  {
+   "id": "s01e05-f05",
+   "scene": "The drive south",
+   "cat": "object",
+   "niche": 5,
+   "plain": "To reassure his grandfather about the drive, Greg tells of his mom's friend who was afraid of flying but died in a traffic accident anyway. What two things was the friend on?",
+   "oblique": "Behind the wheel for the patriarch's brother, the cousin offers a story about a family friend who feared flying but died on the road. What two things was the friend on at the time?",
+   "cryptic": "A young driver tries to comfort a nervous passenger with the tale of a man who feared flying but died in a traffic accident. Name both things he was on.",
+   "answers": [
+    {"a": "A bike", "alt": ["bike", "bicycle", "a bicycle"]},
+    {"a": "Heavy meds", "alt": ["meds", "medication", "heavy medication", "drugs"]}
+   ],
+   "grade": "exact",
+   "note": "Greg then offers business talk, 'the future', or the country music. Ewan: \"No music. No chatter. Keep your mind on the driving.\"",
+   "ev": "And he was on a bike and heavy meds."
+  },
+  {
+   "id": "s01e05-f06",
+   "scene": "Tom and Shiv: the pre-nup",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Handed the pre-nup, Tom refuses to read it because he's 'not from money'. What three-word formula does he offer instead?",
+   "oblique": "Handed his prenuptial agreement, the groom-to-be refuses to read it and offers a stiff three-word legal surrender. What is it?",
+   "cryptic": "In season one, a groom who is 'not from money' is handed a pre-nup and declines even to look at it. What three-word formula does he offer instead?",
+   "answers": [{"a": "I hereby comply", "alt": ["hereby comply"]}],
+   "grade": "exact",
+   "note": "Shiv: \"I don't want you to comply. That is not the basis for a healthy relationship.\" Tom agrees to have his lawyer look at it, \"as a gesture of my love\".",
+   "ev": "Just I hereby comply."
+  },
+  {
+   "id": "s01e05-f07",
+   "scene": "Lift chat and Tom and Gerri",
+   "cat": "org",
+   "niche": 5,
+   "plain": "In a lift, Kendall is flattered that 'down in the pig sty' everyone loves his innovation work, right down to the breakfast cereals. Which muesli is singled out?",
+   "oblique": "In a lift, the eldest son is told that 'down in the pig sty' they're all fans of his innovation work, right down to the breakfast cereals. Which muesli brand is praised?",
+   "cryptic": "An executive who has just been demoted in all but name is told in a lift that his breakfast-cereal work was 'off the hook'. Which muesli?",
+   "answers": [{"a": "Bertram", "alt": ["Bertram muesli", "Bertram's"]}],
+   "grade": "exact",
+   "note": "\"Not to sound cheap, but the whole breakfast cereals thing?\" Data storage gets a mention too. Kendall: \"Yes, I was\" involved.",
+   "ev": "the Bertram muesli was off the hook"
+  },
+  {
+   "id": "s01e05-f08",
+   "scene": "Tom and Gerri plan the shredding",
+   "cat": "name",
+   "niche": 4,
+   "plain": "What is the name of the man Tom has hired to 'shred this cruise problem away'?",
+   "oblique": "The contractor hired to make the cruise-line paperwork disappear has a name that prompts the general counsel to ask whether it's fake. What is it?",
+   "cryptic": "A paid contractor will make a cruise problem disappear over the holiday; his name is so unlikely that one plotter asks if he used a fake one. What is it?",
+   "answers": [{"a": "Sylvester", "alt": ["Silvester"]}],
+   "grade": "exact",
+   "note": "\"Who's called Sylvester?\" Tom vouches: \"we pay him, he's normal, he's legit\". He asked about the \"digital deep clean\" of emails and servers.",
+   "ev": "So, I met the guy. Sylvester."
+  },
+  {
+   "id": "s01e05-f09",
+   "scene": "Tom and Gerri plan the shredding",
+   "cat": "culture",
+   "niche": 5,
+   "plain": "The shredding plan prompts a nervous historical warning. After the Iranian revolution, who taped back together the shredded documents from the US embassy?",
+   "oblique": "Planning to destroy the cruise files, one executive frets about a precedent from Tehran. Who taped the embassy's shredded documents back together?",
+   "cryptic": "Two plotters arranging to shred incriminating files are reminded of a 1979 precedent in Tehran. Who reassembled the embassy's shredded papers?",
+   "answers": [{"a": "The students", "alt": ["students", "Iranian students", "the Iranian students"]}],
+   "grade": "exact",
+   "note": "\"Well, I'm worried\" comes just before; the captions do not label which of the two is worried. The answer is to find someone trustworthy \"but who is not expendable\".",
+   "ev": "after the Iranian revolution, the students, they taped back"
+  },
+  {
+   "id": "s01e05-f10",
+   "scene": "Tom phones Greg",
+   "cat": "line",
+   "niche": 5,
+   "plain": "When Greg says he's in Canada, Tom characterises the country by its healthcare and what else?",
+   "oblique": "When the cousin reports he's north of the border, the groom-to-be sums up the country by its healthcare and what?",
+   "cryptic": "Learning that his junior is in Canada, an executive on a car speakerphone sums up the country by its healthcare and what?",
+   "answers": [{"a": "Ennui", "alt": ["the ennui"]}],
+   "grade": "exact",
+   "note": "Greg's ETA is \"about 12 hours\". Tom then calls him \"cock-sock\" and says \"fuck your grandpa\" before learning he is on speakerphone.",
+   "ev": "Canada with the healthcare and the ennui?"
+  },
+  {
+   "id": "s01e05-f11",
+   "scene": "The brothers vent after the meeting",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Venting about Logan after the local TV meeting, the brothers come up with a folklore-inspired insult with an obscenity in the middle. What is it?",
+   "oblique": "Venting about their father's return to the chair, the patriarch's sons name him after a famous folklore sleeper, with an obscenity worked in. What's the insult?",
+   "cryptic": "Two sons sour on a father who has come back from a long illness, coining a name that splices a Washington Irving character with a swear word. What is it?",
+   "answers": [{"a": "Rip Van Fucking Asshole", "alt": ["Rip Van Fuckin' Asshole", "Rip Van Asshole", "Rip Van Fucking Arsehole"]}],
+   "grade": "exact",
+   "note": "Same rant: \"Fuck Indonesia\" (\"Sounds like a medical condition\") and \"how many people live in your ass?\"",
+   "ev": "Rip Van Fucking Asshole."
+  },
+  {
+   "id": "s01e05-f12",
+   "scene": "The brothers vent after the meeting",
+   "cat": "food",
+   "niche": 5,
+   "plain": "One brother likens Waystar to a spooky house run by a compulsive hoarder, caked in moldy newspapers with the local news blaring. What is the old man feeding, and to which animals?",
+   "oblique": "In the sons' image of the company as a hoarder's house with the local news blaring, what is the old man feeding, and to which animals?",
+   "cryptic": "A firm is pictured as a big, ugly, spooky house with a hoarder in the middle covered in moldy newspapers. What is he feeding, and to which creatures?",
+   "answers": [
+    {"a": "Wonder Bread", "alt": ["wonderbread", "wonder bread"]},
+    {"a": "Raccoons", "alt": ["raccoon", "racoons"]}
+   ],
+   "grade": "exact",
+   "note": "The image comes after the coffee incident and before \"the only way he'll respect you is if you try to destroy him\". The captions do not pin down which brother says it.",
+   "ev": "feeding Wonder Bread to raccoons"
+  },
+  {
+   "id": "s01e05-f13",
+   "scene": "The drive south",
+   "cat": "culture",
+   "niche": 3,
+   "plain": "Which philosopher does Ewan quote twice to Greg in the car?",
+   "oblique": "Which British philosopher does the patriarch's estranged brother quote twice on the drive, once on nervous breakdowns and once on crime?",
+   "cryptic": "In the episode after \"Sad Sack Wasp Trap\", a grandfather twice quotes the same philosopher at his grandson in a car. Name the philosopher.",
+   "answers": [{"a": "Bertrand Russell", "alt": ["Russell", "Bertrand Russel"]}],
+   "grade": "exact",
+   "note": "First on the belief that one's work is ever so important, then: \"Life is nothing but a competition to be the criminal rather than the victim.\" Greg admits he hadn't heard of him till now.",
+   "ev": "That's Bertrand Russell."
+  },
+  {
+   "id": "s01e05-f14",
+   "scene": "The drive south",
+   "cat": "deed",
+   "niche": 4,
+   "plain": "Greg tells his grandfather he must be busy with the ranch, his readings and his research, then gingerly suggests he might like to give up what?",
+   "oblique": "On the long drive, the cousin ventures that the old rancher might like to give something up and just chill out. What?",
+   "cryptic": "A grandson on a long drive suggests his grandfather could give something up and relax, and is answered with a quote about criminals and victims. What did he suggest giving up?",
+   "answers": [{"a": "His seat on the board", "alt": ["board seat", "seat on the board", "the board seat", "his board seat", "the seat on the board"]}],
+   "grade": "exact",
+   "note": "Greg's \"Just puttin' it out there\" gets Russell's line about the criminal and the victim. In the recap, Kendall had told Greg to get his grandfather to ask him.",
+   "ev": "giving up the seat on the board"
+  },
+  {
+   "id": "s01e05-f15",
+   "scene": "Kendall sounds out Frank",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "When Frank asks if he's ever heard of loyalty, Kendall wonders if Loyalty was one of the Seven Dwarfs, then decides he's a rapper. From which group?",
+   "oblique": "Asked by his father's rehired lieutenant whether he has heard of loyalty, the eldest son jokes that Loyalty was a dwarf, then a member of which group?",
+   "cryptic": "Asked whether he has ever heard of loyalty, a would-be usurper jokes it was one of the Seven Dwarfs, then a member of which group?",
+   "answers": [{"a": "Wu-Tang Clan", "alt": ["Wu-Tang", "Wu Tang", "Wutang", "Wu Tang Clan"]}],
+   "grade": "exact",
+   "note": "Kendall has just told Frank \"we both know you didn't come back out of love for my father.\" Then the coffee grinder: he has given everyone Thanksgiving off.",
+   "ev": "Oh, he's a rapper. He was in Wu-Tang?"
+  },
+  {
+   "id": "s01e05-f16",
+   "scene": "Kendall sounds out Frank",
+   "cat": "name",
+   "niche": 4,
+   "plain": "Making his case to Frank, Kendall imagines Logan waking up one night and selling the company for a dollar. To whom?",
+   "oblique": "Pitching a move on his father to the old lieutenant, the eldest son imagines the patriarch phoning which tech billionaire in the night to sell out for a dollar?",
+   "cryptic": "In his own kitchen on a holiday, a son warns that his father might wake one night and sell the company for a dollar. To which real-world billionaire?",
+   "answers": [{"a": "Jeff Bezos", "alt": ["Bezos"]}],
+   "grade": "exact",
+   "note": "Kendall's other exhibits: Logan's business decisions are \"not cogent\" and \"he pissed on my fucking floor.\" Frank: \"Talk more.\"",
+   "ev": "fuckin' calls Bezos, and sells us out for a dollar"
+  },
+  {
+   "id": "s01e05-f17",
+   "scene": "Tom and Shiv: the pre-nup",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Tom's 'lawyer' turns out to be his mother. Where does Tom insist she is a highly respected attorney?",
+   "oblique": "The groom-to-be has his prenuptial agreement checked by his own mother. Where, he insists, is she a highly respected attorney?",
+   "cryptic": "In the episode before \"Which Side Are You On?\", a groom's mother reviews his prenuptial agreement over the holiday. Where, according to her son, is she a highly respected attorney?",
+   "answers": [{"a": "The Twin Cities", "alt": ["Twin Cities", "Minneapolis-St. Paul", "Minneapolis-Saint Paul", "Minneapolis", "St. Paul", "Saint Paul"]}],
+   "grade": "exact",
+   "note": "Her verdict: the pre-nup is \"a little, uh, unconscionable.\" Tom: \"That's a legal term.\" Later she gets excited about share options tied to his sperm count.",
+   "ev": "highly respected attorney in the Twin Cities"
+  },
+  {
+   "id": "s01e05-f18",
+   "scene": "Tom and Shiv: the pre-nup",
+   "cat": "line",
+   "niche": 4,
+   "plain": "When Shiv agrees to look over the pre-nup again, Tom turns his own surname into a verb. What does he say just happened to her?",
+   "oblique": "When his fiancée gives ground on the prenuptial agreement, the groom coins a verb from his family name. What does he say she just got?",
+   "cryptic": "A groom whose mother has pushed back on his prenuptial agreement coins a verb out of his own family name. What is the verb?",
+   "answers": [{"a": "Wambsgansed", "alt": ["Wamsgansed", "Wambsgans'd", "Wambsgans-ed"]}],
+   "grade": "exact",
+   "note": "Caption spelling is \"Wamsgansed\". Tom adds of his mother: \"She's a hard-ass.\"",
+   "ev": "Guess I just got Wamsgansed, huh?"
+  },
+  {
+   "id": "s01e05-f19",
+   "scene": "Kendall and Frank count votes",
+   "cat": "name",
+   "niche": 5,
+   "plain": "With the staff given Thanksgiving off, whose name is yelled during a hunt for the coffee beans in Kendall's kitchen?",
+   "oblique": "While the eldest son and the old lieutenant count heads for a no-confidence vote, someone bellows for a member of staff to find the coffee beans. Which name?",
+   "cryptic": "After a quiet holiday count of board votes for a coup, a household on a 'skeleton staff' hears one name bellowed in search of coffee beans. Which name?",
+   "answers": [{"a": "Carla"}],
+   "grade": "exact",
+   "note": "Reply: \"Didn't you give them the day off?\" \"Skeleton staff.\" Kendall had already apologised that he gave everyone Thanksgiving off.",
+   "ev": "Carla! Where do we keep the fucking coffee beans?"
+  },
+  {
+   "id": "s01e05-f20",
+   "scene": "Arrivals at Logan's apartment",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Welcoming Ewan, Marcia tells him that he and Logan are a pair of what, who cannot stop fighting?",
+   "oblique": "Welcoming the reclusive brother to the holiday dinner, the patriarch's wife says the two men are a pair of what, who cannot stop fighting?",
+   "cryptic": "A hostess welcomes her husband's estranged brother by comparing the two of them to a pair of animals that cannot stop fighting. Which animals, and what kind?",
+   "answers": [{"a": "Noble stags", "alt": ["stags", "stag", "noble stag"]}],
+   "grade": "exact",
+   "note": "She tells him Logan \"was asking for you when he was in the hospital\". Ewan: \"Yeah, well, must have been the drugs.\"",
+   "ev": "you are a pair of noble stags who cannot stop fighting"
+  },
+  {
+   "id": "s01e05-f21",
+   "scene": "Roman and Greg get high",
+   "cat": "culture",
+   "niche": 3,
+   "plain": "Which film from Roman's old studio is set to break the Thanksgiving box-office record, to Roman's disgust?",
+   "oblique": "Which family film, one the youngest son tried to kill when he was at the studio, is set to break a holiday box-office record?",
+   "cryptic": "In the episode after \"Sad Sack Wasp Trap\", a family film that the youngest son tried to stop is on course for a holiday box-office record. Name it.",
+   "answers": [{"a": "The Biggest Turkey in the World", "alt": ["Biggest Turkey in the World", "The Biggest Turkey", "Biggest Turkey"]}],
+   "grade": "exact",
+   "note": "He \"got overruled by the jerkies.\" Greg points out it has made money. Later Grace puts it on for the children and calls it \"actually pretty good\".",
+   "ev": "\"The Biggest Turkey in the World\" it's not a good film"
+  },
+  {
+   "id": "s01e05-f22",
+   "scene": "Tom recruits Greg",
+   "cat": "object",
+   "niche": 4,
+   "plain": "Asked how the drive with Grandpa Ewan went, what does Greg say he eventually found that his grandfather liked to shout at?",
+   "oblique": "Asked about the long drive with the patriarch's brother, what does the cousin say he eventually found for the old man to shout at?",
+   "cryptic": "A young man who has driven his grandfather south for the holiday says he eventually found something the old man liked to shout at. What?",
+   "answers": [{"a": "An economics podcast", "alt": ["economics podcast", "a podcast", "podcast"]}],
+   "grade": "exact",
+   "note": "Tom then asks Greg to go to the office that day, sign out some boxes and \"do a little bit of shredding\".",
+   "ev": "I eventually found an economics podcast he liked to shout at."
+  },
+  {
+   "id": "s01e05-f23",
+   "scene": "Tom recruits Greg",
+   "cat": "insult",
+   "niche": 3,
+   "plain": "Talking Greg into the shredding job, Tom says it's so easy which animal could do it?",
+   "oblique": "Persuading the cousin to sign out and shred the cruise files on a holiday, the groom-to-be says which animal could do the job?",
+   "cryptic": "Recruiting a junior to sign out some boxes and 'meet some lovely guys', a man says the job is so simple which animal could do it?",
+   "answers": [{"a": "A chimp", "alt": ["chimp", "chimpanzee", "a chimpanzee", "little chimpanzee"]}],
+   "grade": "exact",
+   "note": "\"Little chimpanzee.\" Tom also insists \"we never even had this conversation\". He hands over the file numbers and the room number after a firm handshake.",
+   "ev": "A chimp could do it."
+  },
+  {
+   "id": "s01e05-f24",
+   "scene": "Arrivals at Logan's apartment",
+   "cat": "culture",
+   "niche": 5,
+   "plain": "As Gerri arrives for Thanksgiving, her gift is greeted with the name of which Paris pâtissier-chocolatier, followed by 'J'adore! Merci beaucoup'?",
+   "oblique": "As the general counsel arrives for the holiday dinner, her gift is greeted with the name of which Paris pâtissier, followed by 'J'adore!'?",
+   "cryptic": "A guest at a season-one holiday dinner hands over a gift and hears 'J'adore! Merci beaucoup.' Which Parisian pastry chef's name comes first?",
+   "answers": [{"a": "Arnaud Larher", "alt": ["Arnaud Lahrer", "Larher", "Lahrer"]}],
+   "grade": "exact",
+   "note": "The captions spell it \"Lahrer\"; the real Paris pâtissier-chocolatier is Arnaud Larher. The speaker is not labelled; Marcia is the hostess greeting guests.",
+   "ev": "Oh! Arnaud Lahrer. J'adore! Merci beaucoup."
+  },
+  {
+   "id": "s01e05-f25",
+   "scene": "Arrivals at Logan's apartment",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Watching guests arrive with gifts, one of Logan's children recalls a doomed Christmas idea: he ended up with about seven copies. A new biography of whom?",
+   "oblique": "One of the patriarch's children says you can't get him anything: last Christmas's bright idea arrived in about seven copies. A biography of which general?",
+   "cryptic": "One of a media mogul's children explains why there's no point buying him presents: last Christmas, he received about seven copies of the same new biography. Of whom?",
+   "answers": [{"a": "Douglas MacArthur", "alt": ["MacArthur", "General MacArthur", "McArthur", "General Douglas MacArthur"]}],
+   "grade": "exact",
+   "note": "\"Oh, yeah, forget it. You can't get him anything.\" The speaker is unlabelled, just after someone asks why a guest also brought cranberry sauce.",
+   "ev": "new General MacArthur bio? He got, like, seven copies."
+  },
+  {
+   "id": "s01e05-f26",
+   "scene": "Arrivals at Logan's apartment",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Frank, noting that Marcia has invited him and Gerri, says she has also lured whom out of hiding?",
+   "oblique": "The patriarch's oldest lieutenant tips his chapeau to the stepmother for luring the reclusive Canadian brother out of hiding, calling him by which nickname?",
+   "cryptic": "A veteran lieutenant tips his chapeau to a stepmother whose holiday invitations have lured a reclusive relative out of hiding. What does he call the relative?",
+   "answers": [{"a": "Uncle Sasquatch", "alt": ["Sasquatch"]}],
+   "grade": "exact",
+   "note": "The line is unlabelled, but the speaker says Marcia \"invites me and Gerri\" and that Ewan's presence \"would fuck your numbers\", which fits Frank talking to Kendall.",
+   "ev": "lures Uncle Sasquatch out of hiding"
+  },
+  {
+   "id": "s01e05-f27",
+   "scene": "Grace and Shiv",
+   "cat": "number",
+   "niche": 5,
+   "plain": "Grace offers Shiv sympathy over Joyce, who in fact won her Senate seat. How many hours does Shiv say she was up for?",
+   "oblique": "The youngest son's girlfriend offers condolences on a campaign that actually won. How many hours does the political daughter say she was up for?",
+   "cryptic": "At a holiday dinner, a guest commiserates with a campaign strategist whose candidate actually won. How long, in hours, does the strategist say she was up?",
+   "answers": [{"a": "72", "alt": ["72 hours", "seventy-two", "seventy two"]}],
+   "grade": "exact",
+   "note": "\"So sorry to hear about your woman, Shiv.\" Shiv has been asked to be senior advisor. Grace: \"You did a great job because she was really quite unlikeable.\"",
+   "ev": "I was up for 72 hours."
+  },
+  {
+   "id": "s01e05-f28",
+   "scene": "Grace and Shiv",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Roman says Joyce came across as kind of phony and kind of scary. Shiv sums up the complaint as too fake and what?",
+   "oblique": "Told the new senator came across as both phony and scary, the political daughter sums it up: too fake and what?",
+   "cryptic": "A senator's adviser summarises two dinner guests' objections to her candidate as 'too fake' and what else?",
+   "answers": [{"a": "Too real", "alt": ["real"]}],
+   "grade": "exact",
+   "note": "Roman also says \"She wanted to take all my lovely money.\" Then: \"I guess she just comes off as a kind of a bitch... you must get that a lot.\"",
+   "ev": "So too fake and too real."
+  },
+  {
+   "id": "s01e05-f29",
+   "scene": "Arrivals at Logan's apartment",
+   "cat": "name",
+   "niche": 3,
+   "plain": "Who arrives late at Thanksgiving, greeting Marcia as 'Maman' and apologising in French?",
+   "oblique": "Which late arrival at the holiday dinner greets the patriarch's wife as 'Maman' and begs her to excuse his lateness?",
+   "cryptic": "Which late guest at a season-one holiday dinner apologises to his mother in French and is identified to the cousin only as her son?",
+   "answers": [{"a": "Amir"}],
+   "grade": "exact",
+   "note": "\"Veillez excuser mon retard.\" Greg: \"Who's that?\" \"I think it's Marcia's son.\" Over pie he announces a new job.",
+   "ev": "Amir. - Maman. - Finalement."
+  },
+  {
+   "id": "s01e05-f30",
+   "scene": "Greg meets Willa",
+   "cat": "object",
+   "niche": 4,
+   "plain": "Greg and Willa's small talk becomes a would-you-rather: trapped in a swimming pool with a shark, or what?",
+   "oblique": "The cousin's small talk with the woman who 'talks about theater' turns into a would-you-rather: a swimming pool with a shark, or what?",
+   "cryptic": "At a holiday party, two people introduced as a set-up agree they would rather face a shark in a swimming pool, since you can punch it on the nose. What was the alternative?",
+   "answers": [{"a": "A cage with a tiger", "alt": ["tiger", "a tiger", "cage with a tiger", "tiger in a cage", "a tiger in a cage"]}],
+   "grade": "exact",
+   "note": "Roman introduces \"my cousin Greg\" as \"very excited to meet you\". Greg on theater: of the stuff he's seen, \"not really\".",
+   "ev": "or in a cage with a tiger"
+  },
+  {
+   "id": "s01e05-f31",
+   "scene": "Connor's proposal to Willa",
+   "cat": "place",
+   "niche": 3,
+   "plain": "Proposing that he and Willa become 'kind of exclusive', where does Connor suggest she could come and live with him?",
+   "oblique": "Offering to fund the career of the woman he pays, the eldest Roy suggests she could come and live with him where?",
+   "cryptic": "A man offers to fund his paid companion's writing career if she'll be exclusive, and suggests she move in with him in which state?",
+   "answers": [{"a": "New Mexico"}],
+   "grade": "exact",
+   "note": "Willa: \"I need to be in the city for my work.\" Connor: \"it's only like a four-hour flight\". She calls the offer \"intriguing\"; he whispers \"Slap my face.\"",
+   "ev": "you could live with me in New Mexico"
+  },
+  {
+   "id": "s01e05-f32",
+   "scene": "Rava and Iverson arrive",
+   "cat": "line",
+   "niche": 5,
+   "plain": "Arriving late at Logan's with the children, what does Rava say they're on?",
+   "oblique": "Arriving late at the patriarch's holiday dinner with the children, the eldest son's estranged wife apologises that they're on the what?",
+   "cryptic": "Arriving late at a holiday dinner with a reluctant son, an estranged daughter-in-law apologises that they're on the what?",
+   "answers": [{"a": "The Turkey Trail", "alt": ["Turkey Trail"]}],
+   "grade": "exact",
+   "note": "Iverson stays in the other room \"having a moment\". Rava: \"transitions are difficult\", which Logan mocks: \"Did you have transition difficulties?\"",
+   "ev": "Sorry, we're on the Turkey Trail."
+  },
+  {
+   "id": "s01e05-f33",
+   "scene": "Greg at the document depository",
+   "cat": "culture",
+   "niche": 3,
+   "plain": "Phoning Tom from the room with the document crates, which scandal does Greg say this feels like?",
+   "oblique": "Calling the groom-to-be mid-Thanksgiving from the room with the cruise files, which political scandal does the cousin say this feels like?",
+   "cryptic": "A junior employee alone with crates of documents on a holiday rings his boss to say it feels like which scandal, where he believes 'they all got fucked'?",
+   "answers": [{"a": "Watergate"}],
+   "grade": "exact",
+   "note": "\"I never studied that specifically.\" Tom: \"It's a job.\" Greg: shooting bolts into cows' heads is a job too, but not how he wants to spend Thanksgiving.",
+   "ev": "this feels like a Watergate sort of scenario"
+  },
+  {
+   "id": "s01e05-f34",
+   "scene": "Greg at the document depository",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Feeding the cruise files into the shredder, Greg raps about himself in the third person. What's the line with his name in it?",
+   "oblique": "Alone with the shredder, the cousin raps about himself in the third person. What's the line?",
+   "cryptic": "Alone in an office on a holiday, a young man feeds incriminating files into a shredder and raps about himself in the third person. What is the line?",
+   "answers": [{"a": "Greg is choppin' it up", "alt": ["Greg is chopping it up", "choppin' it up", "chopping it up"]}],
+   "grade": "exact",
+   "note": "The other refrain: \"This saves the day, the other goes away.\" A truck driver later collects \"a bunch of corporate materials headin' for an extra shreddin'.\"",
+   "ev": "Greg is choppin' it up, Greg is choppin' it up"
+  },
+  {
+   "id": "s01e05-f35",
+   "scene": "Logan's medals",
+   "cat": "object",
+   "niche": 4,
+   "plain": "Asked by Willa if his medals are expensive, which decoration does Logan pick out first?",
+   "oblique": "Showing the patriarch's collection to his eldest son's girlfriend, which medal does he pick out first?",
+   "cryptic": "A collector who never served shows a guest his military decorations after dinner. Which one does he pick out first?",
+   "answers": [{"a": "The Victoria Cross", "alt": ["Victoria Cross", "VC", "a Victoria Cross"]}],
+   "grade": "exact",
+   "note": "\"Varies.\" Next comes a World War I 16th Infantry Canadian medal. Ewan on the cost: \"Not as much as it cost the man who won it.\"",
+   "ev": "This is a Victoria Cross."
+  },
+  {
+   "id": "s01e05-f36",
+   "scene": "Logan's medals",
+   "cat": "line",
+   "niche": 3,
+   "plain": "Logan tells Roman it's nice to have a hobby. Roman says he has one; what does Shiv say isn't a hobby?",
+   "oblique": "Told by their father he ought to have a hobby like medal-collecting, the youngest son insists he has one. What does his sister say isn't a hobby?",
+   "cryptic": "A medal collector tells his youngest son it's nice to have a hobby; the son says he's got one, and his sister names what she thinks it is. What isn't a hobby?",
+   "answers": [{"a": "Killing hobos", "alt": ["killing the homeless", "killing tramps"]}],
+   "grade": "exact",
+   "note": "Logan: \"Rome, you should do something like this.\" Then the Assyrians, who \"wore medals before the Romans\".",
+   "ev": "Killing hobos isn't a hobby."
+  },
+  {
+   "id": "s01e05-f37",
+   "scene": "Logan's medals",
+   "cat": "number",
+   "niche": 5,
+   "plain": "After a joke that Canadians only fight on the ice, how many Canadians is someone at the table quick to say fought communism in Vietnam?",
+   "oblique": "During the brothers' row over the medal collection, a figure is given for the Canadians who fought communism in Vietnam. How many?",
+   "cryptic": "A joke that a certain nation only fights on the ice is met with a figure for how many of its citizens fought communism in South-East Asia. What figure?",
+   "answers": [{"a": "30,000", "alt": ["30000", "thirty thousand", "30 thousand"]}],
+   "grade": "exact",
+   "note": "Logan's line is that Ewan \"volunteered for a war just to impress the town slut\" fifty years ago. Logan's response to the figure: \"What do you want, huh? A medal?\"",
+   "ev": "30,000 Canadians fought communism in Vietnam."
+  },
+  {
+   "id": "s01e05-f38",
+   "scene": "Logan's medals",
+   "cat": "line",
+   "niche": 5,
+   "plain": "Logan asks his brother whether he even fired a gun in Vietnam, or whether he ended up doing what?",
+   "oblique": "The medal collector who never served asks his veteran brother whether he ended up doing which lowly duty?",
+   "cryptic": "A collector of war medals who never served asks his veteran brother whether he even fired a gun, or ended up on which duty?",
+   "answers": [{"a": "KP duty", "alt": ["KP", "kitchen patrol", "kitchen police", "kitchen duty"]}],
+   "grade": "exact",
+   "note": "It follows Ewan's charge that Logan is a \"Carnival barker for all the wars we really didn't need.\" Marcia: \"Oh, please, come on.\"",
+   "ev": "Didn't you end up doing KP duty?"
+  },
+  {
+   "id": "s01e05-f39",
+   "scene": "Logan's medals",
+   "cat": "line",
+   "niche": 5,
+   "plain": "In the brothers' row, the Kennedy line 'Bear any burden' is followed by 'Stir any' what?",
+   "oblique": "During the after-dinner row over war, a famous presidential pledge is mangled: 'Bear any burden. Stir any' what?",
+   "cryptic": "In an after-dinner row between two brothers, John F. Kennedy's 'bear any burden' is followed by 'stir any' what?",
+   "answers": [{"a": "Gumbo"}],
+   "grade": "exact",
+   "note": "It follows \"They should send you the bodies.\" The captions do not label the speaker.",
+   "ev": "Bear any burden. Stir any gumbo."
+  },
+  {
+   "id": "s01e05-f40",
+   "scene": "Logan's medals",
+   "cat": "place",
+   "niche": 5,
+   "plain": "Ewan says he doesn't have any of Logan's channels at his house. Where does he say he sees them?",
+   "oblique": "The rancher brother says he won't have the patriarch's channels at home. Where does he say he sees them, and is embarrassed?",
+   "cryptic": "A man who refuses to have his brother's TV channels at home says he only sees them at which kind of eatery?",
+   "answers": [{"a": "The noodle place", "alt": ["noodle place", "noodle shop", "noodle bar", "noodles", "the place I go for noodles"]}],
+   "grade": "exact",
+   "note": "\"They have 'em on. And I'm embarrassed.\" Logan: \"You don't have 'em because you're bitter.\"",
+   "ev": "Oh, I see them at the place I go for noodles."
+  },
+  {
+   "id": "s01e05-f41",
+   "scene": "Logan's medals",
+   "cat": "food",
+   "niche": 5,
+   "plain": "Logan says his brother wouldn't eat which fruit until it had been weighed and written in the ledger?",
+   "oblique": "The patriarch mocks his elder brother's fastidiousness: he wouldn't eat which fruit until it had been weighed and recorded?",
+   "cryptic": "A man mocks his older brother as so prim he wouldn't eat which fruit until it had been weighed and written in the ledger?",
+   "answers": [{"a": "A blueberry", "alt": ["blueberry", "blueberries"]}],
+   "grade": "exact",
+   "note": "The jibe ends \"little Miss Prim!\" It answers Ewan's \"I got a thousand acres, you got the rest of the world.\"",
+   "ev": "Wouldn't eat a fuckin' blueberry until it had been weighed"
+  },
+  {
+   "id": "s01e05-f42",
+   "scene": "Kendall and Ewan by the lift",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Telling Ewan about the coming vote of no confidence, Kendall says he's putting his prick on what?",
+   "oblique": "Tipping off his uncle about the coming vote at the next board meeting, the eldest son says he's putting his prick on what?",
+   "cryptic": "A nephew who 'never got a chance to know' his uncle risks telling him about a coming boardroom vote, saying he's putting his prick on what?",
+   "answers": [{"a": "The third rail", "alt": ["third rail"]}],
+   "grade": "exact",
+   "note": "\"I never got a chance to know you, but I always liked you.\" Then: \"do you have confidence in him?\"",
+   "ev": "I'm putting my prick on the third rail here"
+  },
+  {
+   "id": "s01e05-f43",
+   "scene": "Kendall and Ewan by the lift",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Asked whether he has confidence in Logan, Ewan calls his brother an ex-Scot, an ex-Canadian and an ex-what?",
+   "oblique": "Asked by his nephew about the coming vote, the rancher calls the patriarch an ex-Scot, an ex-Canadian and an ex-what?",
+   "cryptic": "Told of a coming no-confidence vote, a reclusive uncle calls his brother an ex-Scot, an ex-Canadian and an ex-what, before adding 'he's still my brother'?",
+   "answers": [{"a": "Human being", "alt": ["ex-human being", "human"]}],
+   "grade": "exact",
+   "note": "\"But he's still my brother.\" Kendall later gets \"Oh, yeah, this was in no way our worst Thanksgiving.\"",
+   "ev": "an ex-Canadian, an ex-human being."
+  },
+  {
+   "id": "s01e05-f44",
+   "scene": "Ewan leaves",
+   "cat": "line",
+   "niche": 3,
+   "plain": "Ewan warns Greg that the family is a nest of vipers that will wrap around you and suffocate you. Which snakes does Greg say actually do that?",
+   "oblique": "Leaving early, the old man warns the cousin the family are vipers who'll wrap around and suffocate him. Which snakes does the cousin say he's thinking of?",
+   "cryptic": "A grandfather storming out of a holiday dinner warns his grandson about a nest of suffocating vipers, and is corrected on his zoology. Which snakes?",
+   "answers": [{"a": "Boa constrictors", "alt": ["boa constrictor", "boas", "boa"]}],
+   "grade": "exact",
+   "note": "Greg won't leave: he's \"pretty important here\" and \"starving, too\". Ewan: \"How am I supposed to get home?\" \"Uber.\"",
+   "ev": "I'm pretty sure that's boa constrictors."
+  },
+  {
+   "id": "s01e05-f45",
+   "scene": "Roman and Grace break up",
+   "cat": "number",
+   "niche": 4,
+   "plain": "Dumped by Roman for liking a film from his old studio, Grace counters that they only have sex how often?",
+   "oblique": "Dumped for saying the youngest son's film is 'actually pretty good', his girlfriend counters that they only have sex how often?",
+   "cryptic": "A woman dumped over her taste in a children's film counters that she and her boyfriend only have sex how often?",
+   "answers": [{"a": "Once every six months", "alt": ["every six months", "six months", "6 months", "once every 6 months"]}],
+   "grade": "exact",
+   "note": "Roman's version of 'the talk': \"it's not you, it's blah, I'll always care for blah, please leave those pics of my cock and blahs\".",
+   "ev": "how we only fuck once every six months"
+  },
+  {
+   "id": "s01e05-f46",
+   "scene": "Pie and a bear story",
+   "cat": "deed",
+   "niche": 4,
+   "plain": "Logan's pie-time joke ends: 'if by some chance that bear pushes me off the roof, I'm gonna shoot' what?",
+   "oblique": "The patriarch's after-dinner joke about a bear and a roof ends with a threat to shoot what?",
+   "cryptic": "Over pie, a patriarch's joke involving a bear and a roof ends with him threatening to shoot what?",
+   "answers": [{"a": "The dog", "alt": ["dog", "that dog", "that fuckin' dog"]}],
+   "grade": "exact",
+   "note": "Someone asks \"So you shot it?\" Logan: \"It was a joke. It's not an anecdote.\" \"You missed the beginning.\"",
+   "ev": "I'm gonna shoot that fuckin' dog."
+  },
+  {
+   "id": "s01e05-f47",
+   "scene": "Saying what we're thankful for",
+   "cat": "line",
+   "niche": 4,
+   "plain": "When Tom has the table say what they're thankful for, one diner is thankful not to have been born what?",
+   "oblique": "During the round of holiday thanks the groom-to-be imports from his own family, one diner is thankful not to have been born what?",
+   "cryptic": "At a holiday table where everyone must say what they're thankful for, one diner is grateful not to have been born what?",
+   "answers": [{"a": "A Siamese twin", "alt": ["Siamese twin", "a conjoined twin", "conjoined twin"]}],
+   "grade": "exact",
+   "note": "Unlabelled in the captions. Shiv adds she's thankful for that too, and for the food; when Kendall copies her, \"You can't piggy-back on my thanks.\"",
+   "ev": "I'm thankful that I was not born a Siamese twin."
+  },
+  {
+   "id": "s01e05-f48",
+   "scene": "Saying what we're thankful for",
+   "cat": "org",
+   "niche": 4,
+   "plain": "Giving thanks at dinner, Amir announces he's thankful for the opportunity to head up which division?",
+   "oblique": "Giving thanks at dinner, the patriarch's stepson announces he'll be heading up which division, hoping to turn it around?",
+   "cryptic": "At a season-one holiday table, a stepson uses his turn at giving thanks to announce he will head up which underperforming division?",
+   "answers": [{"a": "Animation in Europe", "alt": ["animation", "European animation", "Animation Europe"]}],
+   "grade": "exact",
+   "note": "\"...and I hope to turn around an underperforming division.\" Logan: \"Well, I'm thankful that you told us about that, then.\"",
+   "ev": "head up Animation in Europe"
+  },
+  {
+   "id": "s01e05-f49",
+   "scene": "The market game",
+   "cat": "object",
+   "niche": 4,
+   "plain": "In the market game, one player's first two purchases are shouted down. What were they?",
+   "oblique": "In the family's memory game, one adult player's first two additions are rejected. What were they?",
+   "cryptic": "In a family memory game around a holiday table, one adult's first two purchases are shouted down as unsuitable. Name both.",
+   "answers": [
+    {"a": "A crack pipe", "alt": ["crack pipe"]},
+    {"a": "A gimp suit", "alt": ["gimp suit"]}
+   ],
+   "grade": "exact",
+   "note": "The captions do not label the player. \"That's terrible.\" \"Come on!\" He settles on a potato.",
+   "ev": "I went to the market and I bought a gimp suit"
+  },
+  {
+   "id": "s01e05-f50",
+   "scene": "The market game",
+   "cat": "object",
+   "niche": 3,
+   "plain": "When Logan blanks on the list after adding local TV, which item is whispered to him as a hint?",
+   "oblique": "When the patriarch blanks in the memory game, which item is whispered to him, to cries of cheating?",
+   "cryptic": "When an old man blanks during a holiday memory game, someone whispers an item to him and is accused of cheating. What item?",
+   "answers": [{"a": "A potato", "alt": ["potato"]}],
+   "grade": "exact",
+   "note": "Iverson: \"You lost, Grandpa. You lose.\" Logan grabs him; Kendall: \"take your hands off him\". At bedtime Logan recites the whole list to Marcia, potato first.",
+   "ev": "A potato. Hey! That is cheating."
+  }
+ ],
+ "lists": [
+  {
+   "id": "s01e05-l01",
+   "title": "Grace's backhanded thanks",
+   "prompt": "When it's Grace's turn to give thanks, she thanks Roman for never being five things. Name them.",
+   "oblique": "The youngest son's girlfriend thanks him at the holiday table for never being five things. Name them.",
+   "items": [
+    {"a": "Selfish", "alt": [], "clue": "the first"},
+    {"a": "Self-centered", "alt": ["self centered", "self-centred", "selfcentered"], "clue": "the hyphenated one"},
+    {"a": "Egocentric", "alt": ["ego-centric"], "clue": "the one ending in -centric"},
+    {"a": "Neurotic", "alt": [], "clue": "the psychological one"},
+    {"a": "Unfaithful", "alt": [], "clue": "the last, and the sharpest"}
+   ],
+   "ordered": false,
+   "note": "Over pie, just after Connor announces he and Willa are going steady. Roman: \"You're welcome.\"",
+   "ev": "never being selfish or self-centered or egocentric or neurotic or unfaithful"
+  },
+  {
+   "id": "s01e05-l02",
+   "title": "Bought at the market",
+   "prompt": "In the memory game, which four items are in the chain before Logan adds local TV (leave out 'this')?",
+   "oblique": "Name the four purchases the family's memory game had built up before the patriarch took his turn.",
+   "items": [
+    {"a": "A potato", "alt": ["potato"], "clue": "the last one added, and the one whispered"},
+    {"a": "A new hat", "alt": ["new hat", "hat"], "clue": "headwear"},
+    {"a": "A pony", "alt": ["pony"], "clue": "an animal you can ride"},
+    {"a": "A big fat hen", "alt": ["big fat hen", "hen", "a hen"], "clue": "a well-fed bird"}
+   ],
+   "ordered": false,
+   "note": "End of the episode: the game breaks down when Logan forgets, and he recites the full list to Marcia at bedtime.",
+   "ev": "a potato, a new hat, a pony, a big fat hen"
+  },
+  {
+   "id": "s01e05-l03",
+   "title": "What Logan's news won't sell you",
+   "prompt": "Logan says people come to his channels because they don't sell them on anything, then lists the kind of 'horseshit' they don't peddle. Name the four things in his string.",
+   "oblique": "Defending a bid for local TV, the patriarch reels off a four-part string of things his news won't sell people. Name them.",
+   "items": [
+    {"a": "Bleeding heart", "alt": ["bleedin' heart", "bleeding-heart"], "clue": "a soft liberal organ"},
+    {"a": "United Nations", "alt": ["UN", "the UN", "the United Nations"], "clue": "an international body"},
+    {"a": "Volvo", "alt": [], "clue": "a Swedish car"},
+    {"a": "Gender-bender", "alt": ["gender bender"], "clue": "the last before 'horseshit'"}
+   ],
+   "ordered": false,
+   "note": "Early in the episode, at the meeting on local TV stations, after Kendall's \"You just love telling people what to think\".",
+   "ev": "fuckin' bleedin' heart United Nations Volvo gender-bender horseshit"
+  }
+ ],
+ "people": [
+  {
+   "name": "Sylvester",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "Contractor Tom has hired to shred the cruise-line documents over Thanksgiving.",
+   "clues": [
+    "My name alone made a general counsel ask whether I had used a fake one.",
+    "I asked a lot about the 'digital deep clean' and suggested we move right away, on the holiday.",
+    "Tom pays me, calls me 'legit', and says I'll shred the cruise problem away."
+   ],
+   "ev": "Sylvester? Did you use a fake name?"
+  },
+  {
+   "name": "Carla",
+   "alt": [],
+   "kind": "mentioned",
+   "role": "Member of household staff shouted for in Kendall's kitchen during a hunt for coffee beans, though the staff have Thanksgiving off.",
+   "clues": [
+    "I was given the holiday off, so I couldn't hear the shouting.",
+    "Somebody needed to know where the coffee beans were kept.",
+    "My name was yelled in Kendall's kitchen while he and Frank counted board votes."
+   ],
+   "ev": "Carla! Where do we keep the fucking coffee beans?"
+  },
+  {
+   "name": "Amir",
+   "alt": [],
+   "kind": "seen",
+   "role": "Marcia's son, who arrives late to Thanksgiving and announces he is heading up Animation in Europe.",
+   "clues": [
+    "I hope to turn around an underperforming division.",
+    "I apologised for my lateness in French, and Greg had to ask who I was.",
+    "Marcia's son, and the new head of Animation in Europe."
+   ],
+   "ev": "Amir. - Maman. - Finalement."
+  },
+  {
+   "name": "Grace",
+   "alt": ["Gracie"],
+   "kind": "seen",
+   "role": "Roman's girlfriend, who commiserates with Shiv over a winning candidate and is dumped for liking a family film.",
+   "clues": [
+    "I put a film on for the children and said it was actually pretty good.",
+    "I offered Shiv condolences on a Senate race her candidate had won.",
+    "Roman's girlfriend, dumped on Thanksgiving over a children's film."
+   ],
+   "ev": "No, she won, Grace."
+  },
+  {
+   "name": "Iverson Roy",
+   "alt": ["Iverson"],
+   "kind": "seen",
+   "role": "Kendall and Rava's son, who arrives late, sulks in another room, and tells Logan he has lost the market game.",
+   "clues": [
+    "Transitions are difficult for me, my mother told the table.",
+    "I told my grandfather he had lost, and he grabbed hold of me.",
+    "Kendall's son, at the centre of the market-game incident."
+   ],
+   "ev": "Where's Iverson?"
+  },
+  {
+   "name": "Joyce Miller",
+   "alt": ["Joyce"],
+   "kind": "mentioned",
+   "role": "Shiv's candidate, now a US senator, whom Grace mistakenly believes lost.",
+   "clues": [
+    "Roman says I wanted to take all his lovely money.",
+    "Grace thought I had lost; in fact I won, and offered Shiv the job of senior advisor.",
+    "The newly elected US senator Shiv worked for."
+   ],
+   "ev": "You mean Joyce?"
+  },
+  {
+   "name": "Asha Kahn",
+   "alt": ["Asha", "Kahn"],
+   "kind": "mentioned",
+   "role": "Waystar board member named in Kendall and Frank's count of possible no-confidence votes.",
+   "clues": [
+    "My name came up in a kitchen over Thanksgiving, alongside Stewy's and Lawrence's.",
+    "I sit on the board, and someone thinks I might be firmed up as a doubter.",
+    "A board member first counted in Kendall's tally for a vote of no confidence."
+   ],
+   "ev": "You know, Asha, Roman, Stewy, Lawrence."
+  }
+ ],
+ "beats": [
+  {"t": "Greg collects his grandfather Ewan in Canada and drives him down for Thanksgiving, quietly angling for Ewan's board seat.", "w": 2},
+  {"t": "Logan backs a purchase of local TV stations over Kendall's objections and offers him a global digital job based abroad.", "w": 2},
+  {"t": "At the meeting Logan keeps pouring coffee until it floods the table without noticing.", "w": 1},
+  {"t": "Tom and Gerri arrange for the cruise documents to be shredded over the holiday, and Tom recruits Greg to sign them out.", "w": 3},
+  {"t": "Shiv hands Tom the pre-nup, and his mother, a Twin Cities attorney, calls it unconscionable.", "w": 2},
+  {"t": "Kendall sounds out Frank about moving against Logan, and they count likely votes in Kendall's kitchen.", "w": 3},
+  {"t": "Connor asks Willa to be exclusive and offers to fund her writing career.", "w": 1},
+  {"t": "Greg slips away from Thanksgiving to sign out the document crates and shred them while rapping to himself.", "w": 2},
+  {"t": "Logan's medal collection sets off a bitter row with Ewan over war, money and his channels.", "w": 2},
+  {"t": "Kendall tells a departing Ewan that a no-confidence vote is coming, and Greg refuses to leave with him.", "w": 2},
+  {"t": "Roman dumps Grace after she says his old studio's turkey film is actually pretty good.", "w": 1},
+  {"t": "Logan forgets the list in a memory game, grabs Iverson, and Gerri afterwards refuses to back Kendall against him.", "w": 3}
+ ],
+ "quotes": [
+  {"q": "I don't have a Bertrand Russell quote, because I just haven't even heard of him till now", "by": "Greg", "to": "Ewan", "ctx": "In the car, after Ewan's second Russell quotation."},
+  {"q": "Honey, if this plane goes down, I don't even want a parachute.", "by": "Tom", "to": "Shiv", "ctx": "Answering her parachute analogy for the pre-nup."},
+  {"q": "Shooting bolts into cows' heads is a job, but it's not how I want to spend my Thanksgiving.", "by": "Greg", "to": "Tom", "ctx": "On the phone from the document room."},
+  {"q": "You're such a great person such a great writer/producer, I want to help you with your career.", "by": "Connor", "to": "Willa", "ctx": "Proposing that they become exclusive."},
+  {"q": "And you are not the arbiter of the truth.", "by": "Ewan", "to": "Logan", "ctx": "The after-dinner row over the medals."},
+  {"q": "This whole family is a nest of vipers.", "by": "Ewan", "to": "Greg", "ctx": "Leaving early; Greg stays behind."},
+  {"q": "A turkey of that magnitude in the backyard, and the parents don't notice?", "by": "Roman", "to": "the children", "ctx": "Finding the kids watching his old studio's film."},
+  {"q": "Is there a ceremony or is it more a financial arrangement?", "by": "Shiv", "to": "Willa", "ctx": "Asking what 'next steps' means."},
+  {"q": "At least I'm only getting fucked by one member of this family, yeah?", "by": "Willa", "to": "Shiv", "ctx": "Her reply to Shiv's needling."},
+  {"q": "I work for Waystar, not Logan Roy.", "by": "Gerri", "to": "Kendall", "ctx": "Leaving at the end of the night."}
+ ],
+ "oddities": [
+  {"t": "A groom's mother, reviewing his pre-nup, gets excited about tying tiered share options to his sperm count.", "ev": "tiered share option tie-ins for my sperm count"},
+  {"t": "The young man shredding evidence of crimes on the company's cruise ships raps a refrain to himself while he does it.", "ev": "This saves the day, the other goes away"},
+  {"t": "Signing out the crates he is about to shred, Greg tells the guard he likes to keep his data tight in terms of third parties.", "ev": "in terms of like sharing it with third parties"},
+  {"t": "Connor's response to Willa calling his offer 'intriguing' is to ask her to slap him.", "ev": "Yeah, slap my face."},
+  {"t": "A man who never served collects war medals 'out of respect' and shows them to his veteran brother.", "ev": "I collect 'em out of respect."},
+  {"t": "Logan says his brother volunteered for a war fifty years ago only to impress a woman.", "ev": "volunteered for a war just to impress the town slut"},
+  {"t": "Grace commiserates with Shiv over a Senate race that Shiv's candidate won.", "ev": "So sorry to hear about your woman"},
+  {"t": "Greg's idea of comfort for a nervous passenger is a story about a man who feared flying and died in a traffic accident.", "ev": "afraid of flying, but he actually died in a traffic accident"},
+  {"t": "Among Kendall's evidence to Frank that his father is unwell: Logan urinated on his floor.", "ev": "he pissed on my fucking floor"},
+  {"t": "A grown man announces at Thanksgiving that he and the woman he pays are going steady.", "ev": "We're goin' steady."},
+  {"t": "Logan has to explain to the table that his story about a bear and a dog was a joke, not an anecdote.", "ev": "It was a joke. - It's not an anecdote."}
+ ],
+ "poorly": [
+  {
+   "text": "Man drives his grandfather across an international border for a holiday dinner, then declines to drive him home, citing work and hunger.",
+   "why": "Man = Greg; grandfather = Ewan, driven down from Canada ('about 12 hours'); holiday dinner = Thanksgiving at Logan's; declines to drive him home = when Ewan says 'We're leaving. Come on, Greg', Greg says he's 'pretty important here' and 'starving, too', and Ewan is told to take an Uber.",
+   "target": "episode"
+  },
+  {
+   "text": "Woman tells her boyfriend a children's film about a large bird is pretty good; he ends the relationship.",
+   "why": "Woman = Grace; children's film about a large bird = 'The Biggest Turkey in the World', which she puts on for the kids; 'It's actually pretty good'; boyfriend = Roman, who tried to stop the film at the studio and replies 'clearly we have irreconcilable differences'.",
+   "target": "episode"
+  },
+  {
+   "text": "A man who never served shows dinner guests his war medals, then asks his brother, a veteran, whether he ever fired a gun.",
+   "why": "Man who never served = Logan ('He never served', says Ewan); war medals = the Victoria Cross and the 16th Infantry Canadian medal shown to Willa; brother, a veteran = Ewan, who volunteered for Vietnam; 'Did you even fire a gun? Didn't you end up doing KP duty?'",
+   "target": "episode"
+  },
+  {
+   "text": "A woman undresses her husband for bed while he recites a shopping list: a potato, a hat, a pony and a hen.",
+   "why": "Woman = Marcia, taking off Logan's shoe at bedtime; shopping list = the 'I went to the market' memory game he failed at the table; he finally recites 'a potato, a new hat, a pony, a big fat hen, and this'.",
+   "target": "episode"
+  }
+ ]
+}

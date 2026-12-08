@@ -1,0 +1,1566 @@
+{
+ "ep": "s02e05",
+ "title": "Tern Haven",
+ "body": {
+  "start": 23,
+  "end": 831
+ },
+ "facts": [
+  {
+   "id": "s02e05-f01",
+   "scene": "Logan's house: the pre-departure briefing",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Back from his management course, Roman hails a member of Logan's household staff as 'my fellow toilerman'. What is the staffer's name?",
+   "oblique": "Back from his stint learning the ropes at the company theme park, the youngest son hails a member of his father's household staff as 'my fellow toilerman'. What is the man's name?",
+   "cryptic": "In the episode after \"Safe Room\", a son back from a theme-park management course greets a member of his father's household staff as a 'fellow toilerman'. What is the staffer's name?",
+   "answers": [
+    {
+     "a": "Richard",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "The captions do not label the greeting, but Shiv's reply ('Roman, you were slinging candy apples') pins it to Roman. The same Richard opens the door to Greg in the final scene.",
+   "ev": "Richard! Hail, my fellow toilerman."
+  },
+  {
+   "id": "s02e05-f02",
+   "scene": "Logan's house: the pre-departure briefing",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Shiv punctures Roman's blue-collar act by telling him he was slinging candy apples, not digging what?",
+   "oblique": "When the youngest son poses as a hardened labourer after his theme-park course, his sister says he was slinging candy apples, not digging what?",
+   "cryptic": "A sister mocks her brother's working-man pose: he was slinging candy apples, not excavating which great engineering project?",
+   "answers": [
+    {
+     "a": "The Panama Canal",
+     "alt": [
+      "Panama Canal",
+      "Panama"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman had claimed to have 'returned from real America, bearing the gift of sight'. His comeback: 'I've seen the world for how it really is, Siobhan, and it has changed me.'",
+   "ev": "slinging candy apples, not digging the Panama Canal"
+  },
+  {
+   "id": "s02e05-f03",
+   "scene": "Logan's house: the pre-departure briefing",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Roman tells his siblings he is now a shoveler of what, 'here to show you frilly clit-flickers the truth'?",
+   "oblique": "Fresh from the company theme park, the youngest son announces he is now a shoveler of what?",
+   "cryptic": "Back from a summer of real work, a son introduces himself to his pampered siblings as a shoveler of what?",
+   "answers": [
+    {
+     "a": "Kettle corn",
+     "alt": [
+      "kettle-corn",
+      "kettlecorn",
+      "kettle corn shoveler"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Part of a run of working-man posturing: he has been 'down in the salt mines' with his 'fellow Johnny Lunchpails' and no longer speaks 'One-Percent'.",
+   "ev": "I'm a kettle corn shoveler"
+  },
+  {
+   "id": "s02e05-f04",
+   "scene": "Logan's house: the pre-departure briefing",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "As the family gathers before leaving for the Pierces', Connor is asked how his girlfriend is doing, using which stock character from fiction?",
+   "oblique": "As the family gathers before the weekend away, the eldest son is asked after the playwright he is dating, using which stock character from fiction?",
+   "cryptic": "In the episode before \"Argestes\", a sibling greets the eldest brother by asking after his partner in the language of a movie cliche. What phrase is used?",
+   "answers": [
+    {
+     "a": "The hooker with the heart of gold",
+     "alt": [
+      "hooker with the heart of gold",
+      "hooker with a heart of gold",
+      "the hooker with a heart of gold",
+      "tart with a heart"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'Hey, Con. How's the hooker with the heart of gold?' The captions do not say which sibling asks.",
+   "ev": "How's the hooker with the heart of gold?"
+  },
+  {
+   "id": "s02e05-f05",
+   "scene": "Logan's house: the pre-departure briefing",
+   "cat": "food",
+   "niche": 4,
+   "plain": "Told the Pierces want the $24 billion but also want to protect the integrity of their outlets, Logan says he'd like an onion to taste like what?",
+   "oblique": "Told the sellers want his money but also guarantees about their newsrooms, Logan grumbles that he'd like one vegetable to taste like something else. Like what?",
+   "cryptic": "A patriarch dismisses a seller's wish to take his money and keep its principles by wishing one vegetable tasted like something sweeter. What?",
+   "answers": [
+    {
+     "a": "A peach",
+     "alt": [
+      "peach"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'And I want an onion to taste like a fucking peach, but there you go.' Frank had just explained that the Pierces 'all wanna look us in the teeth'.",
+   "ev": "an onion to taste like a fucking peach"
+  },
+  {
+   "id": "s02e05-f06",
+   "scene": "Logan's house: the pre-departure briefing",
+   "cat": "number",
+   "niche": 3,
+   "plain": "What drinks limit are the Roys set for their weekend with the Pierces?",
+   "oblique": "What limit on alcohol is laid down in the do's and don'ts for the weekend with the liberal newspaper dynasty?",
+   "cryptic": "Before a weekend wooing a rival media dynasty, the family is handed a list of do's and don'ts that includes a cap on drinks. What is the cap?",
+   "answers": [
+    {
+     "a": "Two",
+     "alt": [
+      "2",
+      "two drinks",
+      "2 drinks"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'Not big drinkers.' Marcia breaks the rule at dinner, accepting another glass because Logan's cellar 'is all New World, and it doesn't suit me'.",
+   "ev": "Oh, two drinks maximum."
+  },
+  {
+   "id": "s02e05-f07",
+   "scene": "Logan's house: the pre-departure briefing",
+   "cat": "name",
+   "niche": 4,
+   "plain": "Told he'll be the strawman for the sins of ATN all weekend, whom does Tom suggest they blame instead?",
+   "oblique": "Told he will be the strawman for the cable channel's sins all weekend, whom does Tom try to pin them on instead?",
+   "cryptic": "Warned that he will be the scapegoat for the family's right-wing cable channel, a son-in-law tries to nominate a colleague instead. Whom?",
+   "answers": [
+    {
+     "a": "Cyd Peach",
+     "alt": [
+      "Cyd",
+      "Syd",
+      "Syd Peach",
+      "Peach"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Refused at once: 'No, no, no, no.' Instead they will 'wear the hair shirt, call you a shitbag, and say that we never watch.' Captions spell her 'Syd'.",
+   "ev": "put the responsibility on Syd?"
+  },
+  {
+   "id": "s02e05-f08",
+   "scene": "Logan's house: the pre-departure briefing",
+   "cat": "place",
+   "niche": 3,
+   "plain": "Logan ends the briefing by telling the family he will see them at which American landmark?",
+   "oblique": "Calling the acquisition 'the key to our proxy defense', Logan signs off the family briefing with a reference to which American landmark?",
+   "cryptic": "Declaring that 'the defense is life itself', a patriarch dismisses his family with a farewell that names which historic landing site?",
+   "answers": [
+    {
+     "a": "Plymouth Rock",
+     "alt": [
+      "Plymouth"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'Bagging Pierce is the key to our proxy defense. And the defense is life itself. See you at Plymouth Rock.'",
+   "ev": "See you at Plymouth Rock."
+  },
+  {
+   "id": "s02e05-f09",
+   "scene": "Logan's house: the pre-departure briefing",
+   "cat": "number",
+   "niche": 4,
+   "plain": "How late does Logan tell Kendall to turn up at the Pierces', making no secret of where he has been?",
+   "oblique": "Before the weekend at the rival family's estate, how late is the second son told to arrive, making no secret of where he has been?",
+   "cryptic": "In the episode before \"Argestes\", a father tells his son to arrive late to a weekend of courtship and to make no secret of where he has been. How late?",
+   "answers": [
+    {
+     "a": "An hour",
+     "alt": [
+      "one hour",
+      "1 hour",
+      "hour",
+      "an hour late"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Followed by 'keep clean this weekend, eh, killer?' At the house Logan explains the lateness: 'He's been volunteering.'",
+   "ev": "An hour late, and make no secret where you've been."
+  },
+  {
+   "id": "s02e05-f10",
+   "scene": "Arrival at the Pierce estate",
+   "cat": "insult",
+   "niche": 3,
+   "plain": "What does Nan Pierce call Logan as she welcomes him, suggesting he's been waiting for this moment for quite a while?",
+   "oblique": "What does the matriarch of the liberal media dynasty call Logan on the doorstep, before insisting she was only teasing?",
+   "cryptic": "Welcoming a would-be buyer to her estate, an old lady accuses him of having waited a long time for this moment. What does she call him?",
+   "answers": [
+    {
+     "a": "Greedy-guts",
+     "alt": [
+      "greedy guts",
+      "greedyguts"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'Teasing. Teasing!' She has just welcomed them to 'our city on the hill'.",
+   "ev": "haven't you, greedy-guts?"
+  },
+  {
+   "id": "s02e05-f11",
+   "scene": "Drinks on arrival",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Naomi Pierce's unexpected arrival complicates the Roys' math. Where has she flown in from?",
+   "oblique": "The cousin who usually sits these things out has turned up unexpectedly, and she 'has major juice' with the matriarch. Where has she flown in from?",
+   "cryptic": "In the episode before \"Argestes\", a cousin who usually sits out family business flies in unexpectedly, complicating the buyer's math. Where from?",
+   "answers": [
+    {
+     "a": "Marin",
+     "alt": [
+      "Marin County"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'Which is a nice surprise.' Later she tells Kendall she volunteers at a drug addiction treatment center in Mill Valley.",
+   "ev": "Naomi has flown in from Marin"
+  },
+  {
+   "id": "s02e05-f12",
+   "scene": "Drinks on arrival",
+   "cat": "line",
+   "niche": 4,
+   "plain": "At the Pierce house, some words are misread as 'This wine is triumphant' and then 'Your vagina trumpets'. What do they actually mean?",
+   "oblique": "At the rival family's house, one of the Roys reads some words as 'This wine is triumphant', then 'Your vagina trumpets'. What is the correct reading?",
+   "answers": [
+    {
+     "a": "I triumph in the truth",
+     "alt": [
+      "I triumph in truth",
+      "triumph in the truth"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The bit opens with 'Penis cat.' Once corrected: 'Oh! Right, of course, truth. Love it.' The captions do not label the speakers.",
+   "ev": "It's, uh, \"I triumph in the truth."
+  },
+  {
+   "id": "s02e05-f13",
+   "scene": "Drinks on arrival",
+   "cat": "food",
+   "niche": 4,
+   "plain": "What is the cocktail Nan serves her guests on arrival?",
+   "oblique": "What is the house cocktail the matriarch of the liberal media dynasty serves her guests, named after one of her forebears?",
+   "cryptic": "In the episode before \"Argestes\", a hostess welcomes the buyers with a cocktail named after one of her ancestors. What is the drink called?",
+   "answers": [
+    {
+     "a": "The Break Bumper",
+     "alt": [
+      "Break Bumper",
+      "Hank Pierce's Break Bumper",
+      "breaker",
+      "breakers"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'Hank Pierce's Break Bumper!' Connor later threatens to piss in Maxim's; Logan asks someone 'How many breakers you had?'",
+   "ev": "Hank Pierce's Break Bumper"
+  },
+  {
+   "id": "s02e05-f14",
+   "scene": "Drinks on arrival",
+   "cat": "culture",
+   "niche": 5,
+   "plain": "According to the welcome toast, the recipe for the Pierces' house cocktail came from the wallet of which president's valet?",
+   "oblique": "According to the matriarch's welcome toast, the recipe for the drink in her guests' hands came from the wallet of which president's valet?",
+   "cryptic": "A hostess claims her family cocktail's recipe was found in the wallet of a president's valet. Which president?",
+   "answers": [
+    {
+     "a": "Teddy Roosevelt",
+     "alt": [
+      "Theodore Roosevelt",
+      "Roosevelt",
+      "TR"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'The recipe is still, and no-one believes, from the wallet of Teddy Roosevelt's valet.' She promises 'not to interrupt your tipple for long'.",
+   "ev": "from the wallet of Teddy Roosevelt's valet"
+  },
+  {
+   "id": "s02e05-f15",
+   "scene": "Drinks on arrival",
+   "cat": "deed",
+   "niche": 4,
+   "plain": "Mark Pierce is studying for his second PhD. In what subject?",
+   "oblique": "The Pierce cousin who is already a doctor is working towards a second PhD. In what subject?",
+   "cryptic": "A member of the rival dynasty, already a doctor of philosophy, is five years into a second one. In what field?",
+   "answers": [
+    {
+     "a": "Africana Studies",
+     "alt": [
+      "Africana",
+      "African studies"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "From Brown: 'five years is an absolute gauntlet.' His first PhD was from Columbia, in '89.",
+   "ev": "Africana Studies from Brown"
+  },
+  {
+   "id": "s02e05-f16",
+   "scene": "Drinks on arrival",
+   "cat": "number",
+   "niche": 5,
+   "plain": "Someone from the Roy party congratulates Mark on his second PhD by noting that once it's done he won't have to waste how many seconds looking things up on Wikipedia?",
+   "oblique": "A member of the Roy party jokes that once the Pierce scholar finishes his second doctorate, he'll save the seconds it takes to look something up online. How many?",
+   "cryptic": "A visitor tells a man working on a second doctorate that it will save him the time it takes to look something up on Wikipedia. How many seconds?",
+   "answers": [
+    {
+     "a": "Twelve",
+     "alt": [
+      "12",
+      "12 seconds",
+      "twelve seconds"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Shiv later demands, 'What the fuck did you say to Mark? Making cracks about his PhD?' At dinner Mark waves off the apology: 'a very palpable hit! I can take a joke.'",
+   "ev": "waste the twelve seconds it takes to look up something on Wikipedia"
+  },
+  {
+   "id": "s02e05-f17",
+   "scene": "Drinks on arrival",
+   "cat": "place",
+   "niche": 4,
+   "plain": "Maxim Pierce greets Connor as 'Don Quixote of' which state, 'tilting at straw polls'?",
+   "oblique": "The Pierce cousin who works at a Washington think tank greets Connor as Don Quixote of which state?",
+   "cryptic": "A long-shot presidential hopeful is greeted by a member of the rival dynasty as Don Quixote of which state, tilting at straw polls?",
+   "answers": [
+    {
+     "a": "Iowa",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "'The man who would be king, hmm?' Connor: 'I've got a big old tent, and everyone's welcome.' Maxim works at Brookings.",
+   "ev": "Don Quixote of Iowa, tilting at straw polls!"
+  },
+  {
+   "id": "s02e05-f18",
+   "scene": "Drinks on arrival",
+   "cat": "org",
+   "niche": 3,
+   "plain": "Naomi reminds Roman of the time he tried to order her family's legacy over the phone, like what?",
+   "oblique": "The Pierce heiress recalls the youngest son trying to order her family's legacy over the phone, likening it to what?",
+   "cryptic": "In the episode before \"Argestes\", a cousin of the sellers recalls the youngest son trying to buy her family's legacy by phone, like ordering from what?",
+   "answers": [
+    {
+     "a": "Uber Eats",
+     "alt": [
+      "an Uber Eats",
+      "UberEats"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Someone chips in: 'Burn.' Roman had called the earlier phone pitch 'the thing'.",
+   "ev": "over the phone, like an Uber Eats"
+  },
+  {
+   "id": "s02e05-f19",
+   "scene": "Drinks on arrival",
+   "cat": "deed",
+   "niche": 4,
+   "plain": "How does Logan explain Kendall's late arrival to the Pierces?",
+   "oblique": "How does Logan explain his second son's late arrival to the hosts, prompting the barbed reply that it's wonderful to have such bandwidth?",
+   "cryptic": "In the episode before \"Argestes\", a father apologises to his hosts for his son's lateness by claiming the boy has been doing something worthy. What?",
+   "answers": [
+    {
+     "a": "Volunteering",
+     "alt": [
+      "he's been volunteering",
+      "volunteer work"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'He has the time, even in the teeth of a takeover battle?' Logan: 'He's very capable. A lot of bandwidth.'",
+   "ev": "He's been volunteering."
+  },
+  {
+   "id": "s02e05-f20",
+   "scene": "Drinks on arrival",
+   "cat": "name",
+   "niche": 5,
+   "plain": "What is the name of the Pierces' cook who is pressed into having a drink while she is trying to finish the dinner?",
+   "oblique": "At the rival family's drinks party, a member of staff who has to finish the dinner is pressed into having one drink. What is her name?",
+   "cryptic": "During pre-dinner drinks at the sellers' estate, the woman cooking dinner is talked into a drink because she 'never treats herself'. Name her.",
+   "answers": [
+    {
+     "a": "Rosa",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "'Oh, I have to finish the dinner, Miss.' 'You can take a break, can't you?' 'You never treat yourself.'",
+   "ev": "Rosa, have a drink with us."
+  },
+  {
+   "id": "s02e05-f21",
+   "scene": "Drinks on arrival",
+   "cat": "object",
+   "niche": 4,
+   "plain": "When Logan asks Kendall to target Peter Pierce, what does he suggest shoving down Peter's throat?",
+   "oblique": "When Logan assigns his newly arrived son to the Pierce cousin worried that they are barbarians, what does he suggest shoving down the man's throat?",
+   "cryptic": "Assigning his late-arriving son to a wavering member of the selling family, the patriarch suggests forcing something down the man's throat. What?",
+   "answers": [
+    {
+     "a": "A bar of gold",
+     "alt": [
+      "bar of gold",
+      "gold bar",
+      "a gold bar",
+      "gold"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Later, in the huddle, Logan adds 'a bit of Lincoln Center chat, okay? He's worried that we're barbarians.'",
+   "ev": "shove a bar of gold down his fucking throat"
+  },
+  {
+   "id": "s02e05-f22",
+   "scene": "Logan's toast",
+   "cat": "culture",
+   "niche": 3,
+   "plain": "In his toast to the Pierces, Logan likens his hosts to Greeks. What does he say his own family are like among them?",
+   "oblique": "Thanking the sellers for their forbearance, Logan casts them as Greeks. What ancient people does he compare his own family to?",
+   "cryptic": "Toasting his hosts' stewardship of their news empire, a self-described old news man casts them as Greeks. What does he call his own big, vulgar, boisterous family?",
+   "answers": [
+    {
+     "a": "Romans",
+     "alt": [
+      "the Romans",
+      "Roman"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'I'm sure you find us all rather, you know, big, vulgar, and boisterous.' A whispered translation follows: 'He would like to kill and shit on you!'",
+   "ev": "Like Romans amongst you Greeks"
+  },
+  {
+   "id": "s02e05-f23",
+   "scene": "The family huddle",
+   "cat": "insult",
+   "niche": 3,
+   "plain": "Logan asks Roman to laugh at the same volume as everyone else, because they didn't get him from what kind of farm?",
+   "oblique": "Calling his youngest by the name of Rome's founder, Logan tells him to laugh at the same volume as everyone else, since they didn't get him from what kind of farm?",
+   "cryptic": "In a mid-party huddle, a father tells his youngest to laugh at a normal volume, pointing out that he wasn't acquired from a farm of which animal?",
+   "answers": [
+    {
+     "a": "Hyena",
+     "alt": [
+      "a hyena farm",
+      "hyena farm",
+      "hyenas"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Opened with 'Romulus.' Roman: 'Thanks, Pop.' In the same huddle Logan tells Shiv, 'I want you on Nan.'",
+   "ev": "We didn't get you from a hyena farm."
+  },
+  {
+   "id": "s02e05-f24",
+   "scene": "Naomi's recitation",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Introducing a Shakespeare recitation, Nan says the family have gone so what out here that they've given up on poor Jesus?",
+   "oblique": "Before her cousin recites, the matriarch says the family have gone so far in one religious direction that they've given up on Jesus and started worshipping Shakespeare. Which direction?",
+   "cryptic": "In the episode before \"Argestes\", the hostess explains that her household now worships Shakespeare instead of Jesus because they have become so much of which denomination?",
+   "answers": [
+    {
+     "a": "Unitarian",
+     "alt": [
+      "Unitarians",
+      "Unitarianism"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "She hands over a prop: 'Your scepter.' The recitation is about honour and reputation.",
+   "ev": "we've gone so Unitarian out here"
+  },
+  {
+   "id": "s02e05-f25",
+   "scene": "Naomi's recitation",
+   "cat": "line",
+   "niche": 4,
+   "plain": "In the Shakespeare speech Naomi recites, what is 'the purest treasure mortal time affords'?",
+   "oblique": "In the speech the Pierce heiress recites with a scepter in her hand, what is 'the purest treasure mortal time affords'?",
+   "cryptic": "A recovering addict recites Shakespeare at a family party. According to her speech, what is 'the purest treasure mortal time affords'?",
+   "answers": [
+    {
+     "a": "Spotless reputation",
+     "alt": [
+      "a spotless reputation",
+      "reputation"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Kendall introduces himself afterwards and jokes, 'My not-so-spotless reputation precedes me.' She replies, 'I know.'",
+   "ev": "is spotless reputation"
+  },
+  {
+   "id": "s02e05-f26",
+   "scene": "Dinner",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Asked to recommend new fiction that Oprah isn't pushing, someone in the Roy party names which novel, which nobody can find on Google?",
+   "oblique": "Asked for a recommendation that the queen of TV book clubs isn't pushing, a self-described big-time reader names a novel that a Pierce can't find online. What is the title?",
+   "cryptic": "In the episode before \"Argestes\", a guest who claims to be a big-time reader recommends a novel that a search engine has never heard of. What is it called?",
+   "answers": [
+    {
+     "a": "The Electric Circus",
+     "alt": [
+      "Electric Circus"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Roman is drafted in to supply a plot: a young man 'in two different time periods', with the circus as a metaphor 'for the anxiety of modern life, Siobhan.' The captions do not label who recommends it.",
+   "ev": "I rather enjoyed The Electric Circus."
+  },
+  {
+   "id": "s02e05-f27",
+   "scene": "Dinner",
+   "cat": "name",
+   "niche": 5,
+   "plain": "Pressed for the author of the novel he has just recommended at dinner, whom does the Roy-side guest eventually name?",
+   "oblique": "Asked who wrote the book nobody at the Pierce table can find on Google, the guest who recommended it eventually names whom?",
+   "cryptic": "A dinner guest recommends a novel that doesn't seem to exist. After some floundering, who does he say wrote it?",
+   "answers": [
+    {
+     "a": "Timothy Lipton",
+     "alt": [
+      "Lipton",
+      "Tim Lipton"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'Oh, gosh. I wanna say ... Shit. Who was it? It was, oh, Timothy Lipton.' Then a Pierce: 'I'm not seeing it on Google.'",
+   "ev": "It was, oh Timothy Lipton."
+  },
+  {
+   "id": "s02e05-f28",
+   "scene": "Dinner",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Connor calls Maxim a deep-state wonk with both lips firmly glued to whose teat?",
+   "oblique": "The eldest son calls the think-tank cousin a deep-state wonk with both lips glued to which billionaire's teat?",
+   "cryptic": "A libertarian presidential hopeful accuses a think-tank man of having both lips glued to which financier's teat?",
+   "answers": [
+    {
+     "a": "George Soros",
+     "alt": [
+      "Soros"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Maxim had replied to a political argument with 'let's just agree to disagree, shall we?'",
+   "ev": "both lips firmly glued to the Soros teat"
+  },
+  {
+   "id": "s02e05-f29",
+   "scene": "Dinner",
+   "cat": "line",
+   "niche": 5,
+   "plain": "Challenged to name one member of the House Commerce Committee, Connor names Representative Ferdinand D. who?",
+   "oblique": "Challenged by the Brookings cousin to name one member of a House committee, the eldest son offers 'Representative Ferdinand D.' who, from which great state?",
+   "cryptic": "A presidential hopeful, asked to name a single member of the House Commerce Committee, offers a congressman with a contemptuous invented surname. What is it?",
+   "answers": [
+    {
+     "a": "Who-Gives-A-Shit",
+     "alt": [
+      "Who Gives A Shit",
+      "WhoGivesAShit"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'...from the great state of No-One-Fucking-Cares.' Maxim: 'clear some space on Mount Rushmore, folks!'",
+   "ev": "Representative Ferdinand D. Who-Gives-A-Shit"
+  },
+  {
+   "id": "s02e05-f30",
+   "scene": "Dinner",
+   "cat": "food",
+   "niche": 4,
+   "plain": "Answering Nan's claim that money is a social construct, Tom says he bought a pound of what this morning, paying for it by telling them he was worried about the environment?",
+   "oblique": "Answering the matriarch's claim that money is a social construct, the head of the cable channel says he bought a pound of what, paying with environmental concern?",
+   "cryptic": "Told by his hostess that money is a social construct, a cable news boss claims he paid for some groceries by telling the shop he was worried about the environment. A pound of what?",
+   "answers": [
+    {
+     "a": "Ham",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Shiv: 'Don't mind Tom, he finds other people's integrity a personal affront.' Tom: 'Thank you, I'm a piece of dirt.'",
+   "ev": "I bought a pound of ham"
+  },
+  {
+   "id": "s02e05-f31",
+   "scene": "Dinner",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "To whom does someone at dinner attribute the line about the telegraph, 'Maine may speak to Texas, but what if they have nothing to say to one another'?",
+   "oblique": "A diner proposes engraving a 19th-century writer's line about the telegraph into the bezel of every iPhone. Which writer?",
+   "cryptic": "At a dinner between two media dynasties, a quote about Maine and Texas is proposed for engraving on every iPhone's bezel. Whose quote?",
+   "answers": [
+    {
+     "a": "Thoreau",
+     "alt": [
+      "Henry David Thoreau",
+      "Henry Thoreau"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'That should be engraved into the bezel of every iPhone in the world.' Someone repeats, delighted: 'The bezel.' The captions do not label who quotes it.",
+   "ev": "I think it was Thoreau who said"
+  },
+  {
+   "id": "s02e05-f32",
+   "scene": "Dinner",
+   "cat": "name",
+   "niche": 3,
+   "plain": "What is the name of the dog Tom and Shiv use as an excuse to leave the dinner table?",
+   "oblique": "What is the name of the dog Shiv and her husband say they are worried about when they step away from the Pierce dinner table?",
+   "cryptic": "In the episode before \"Argestes\", a couple excuses themselves from a tense dinner to discuss their dog's hips. What is the dog called?",
+   "answers": [
+    {
+     "a": "Mondale",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "'We think it's arthritis. His hips.' Once they've gone, someone remarks, 'A dog named Mondale. That's helpful, right?'",
+   "ev": "Our dog, Mondale."
+  },
+  {
+   "id": "s02e05-f33",
+   "scene": "Tom and Shiv outside",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Shiv tells Tom that he was given the keys to the castle and then got paralysed staring into the eyes of what?",
+   "oblique": "Outside, Shiv tells her husband that given the keys to the castle, he froze staring into the eyes of what?",
+   "cryptic": "Stepping out of a dinner, a wife tells her husband he was given the keys to the castle and then froze, staring into the eyes of what?",
+   "answers": [
+    {
+     "a": "The cobra",
+     "alt": [
+      "a cobra",
+      "cobra"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Logan 'smells the vacillation, and then ... He's juiced another lemon.' Tom asks her to stop beating up on him too.",
+   "ev": "staring into the eyes of the cobra"
+  },
+  {
+   "id": "s02e05-f34",
+   "scene": "Dinner",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Asked at dinner whether she and Tom plan to have a baby, how does Shiv describe the two of them?",
+   "oblique": "Asked whether she and her husband plan a family, the would-be successor says they're kind of like what?",
+   "cryptic": "Asked at dinner about children, a wife claims she and her husband don't have sex, describing them with a two-word phrase. What is it?",
+   "answers": [
+    {
+     "a": "Eunuch besties",
+     "alt": [
+      "eunuch besties",
+      "eunuchs",
+      "eunuch best friends"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Tom hurriedly corrects: 'We're actually quite relentless in that regard. Just Fuck City. Bingo, bango, bongo.'",
+   "ev": "We're kind of like eunuch besties."
+  },
+  {
+   "id": "s02e05-f35",
+   "scene": "Dinner",
+   "cat": "place",
+   "niche": 3,
+   "plain": "Where did Marcia grow up, according to the dinner-table question she declines to answer?",
+   "oblique": "Where did Logan's wife grow up, according to the dinner-table question Logan says she doesn't like to talk about?",
+   "cryptic": "At dinner, a patriarch's wife is asked about growing up in which city, and her husband says she doesn't like to talk about it?",
+   "answers": [
+    {
+     "a": "Beirut",
+     "alt": [
+      "Lebanon"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'Or you don't like to ask about it.' Logan says she told him her whole life story on their first or second night; she says, 'If I had a year, I couldn't tell you my whole life.'",
+   "ev": "grew up in Beirut. What was that like?"
+  },
+  {
+   "id": "s02e05-f36",
+   "scene": "Dinner",
+   "cat": "food",
+   "niche": 5,
+   "plain": "Accepting another glass despite the drinks limit, Marcia explains that Logan's cellar is all what?",
+   "oblique": "Breaking the weekend's drinks rule at dinner, Logan's wife complains that his wine cellar is all of one type. Which?",
+   "cryptic": "A patriarch's wife takes another glass at dinner, complaining that her husband's own cellar doesn't suit her because it is all what?",
+   "answers": [
+    {
+     "a": "New World",
+     "alt": [
+      "New World wine",
+      "new world wines"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Logan: 'Well, why didn't you say? It suits you, so it can suit me. See? I'm not a difficult person.'",
+   "ev": "His cellar is all New World"
+  },
+  {
+   "id": "s02e05-f37",
+   "scene": "Dinner",
+   "cat": "deed",
+   "niche": 4,
+   "plain": "Asked at dinner about the hostile bid against the Pierces, what illness does Logan claim Sandy Furness is suffering from?",
+   "oblique": "Asked at dinner whether his old rival's takeover bid is still live, Logan tells the sellers the man is unwell. With what?",
+   "cryptic": "In the episode before \"Argestes\", a patriarch dismisses a rival's takeover bid by telling his hosts the rival has contracted which disease?",
+   "answers": [
+    {
+     "a": "Syphilis",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "'Sandy's not well. Syphilis, if you can believe it.' The rumour has spread by the next episode, where Tom calls syphilis 'the MySpace of STDs'.",
+   "ev": "Syphilis, if you can believe it."
+  },
+  {
+   "id": "s02e05-f38",
+   "scene": "Dinner",
+   "cat": "line",
+   "niche": 5,
+   "plain": "After Logan claims Sandy's takeover bid is over because Sandy is ill, what alliterative phrase does someone at the Pierce table use to dismiss the bid?",
+   "oblique": "After Logan claims his rival's takeover attempt is over, someone at the table says they never believed it was real to begin with, calling it a what?",
+   "cryptic": "Told that a rival's hostile bid is over because the rival is ill, a dinner guest says it was never real: a what?",
+   "answers": [
+    {
+     "a": "A Potemkin pillage",
+     "alt": [
+      "Potemkin pillage"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "It follows Logan's 'Oh, oh, that. Well, that's all over' and his claim about Sandy's health. The captions do not label who coins the phrase.",
+   "ev": "A Potemkin pillage."
+  },
+  {
+   "id": "s02e05-f39",
+   "scene": "The stargaze",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Leading the after-dinner stargaze, Mark warns that he isn't what which poet would call a 'learned astronomer'?",
+   "oblique": "Guiding the guests through the night sky, the double doctor says he isn't what which American poet would call a 'learned astronomer'?",
+   "cryptic": "An amateur stargazer reminds his guests that his doctorate is from 1989 and he is no 'learned astronomer', borrowing the phrase from which poet?",
+   "answers": [
+    {
+     "a": "Walt Whitman",
+     "alt": [
+      "Whitman"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'Keep in mind that I got my PhD at Columbia in '89.' Nan had promised 'Boots for everyone, not to worry.'",
+   "ev": "I'm not what Whitman would call a"
+  },
+  {
+   "id": "s02e05-f40",
+   "scene": "The helicopter",
+   "cat": "line",
+   "niche": 5,
+   "plain": "After cutting the engine on the Pierce estate helicopter, Kendall blames a slight technical issue with what part, which he 'likes to call' by a made-up name?",
+   "oblique": "After he and the Pierce heiress start and abort a helicopter at night, the second son blames 'a slight technical issue' with a part he likes to call what?",
+   "cryptic": "Two people high at night start a helicopter, panic and shut it off. The would-be pilot blames a part he calls by a nonsense word. What word?",
+   "answers": [
+    {
+     "a": "The spriller",
+     "alt": [
+      "spriller"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'The spinner?' 'The spinner.' Earlier: 'Altimeter is go. Wiggle stick, twisty stick is go.'",
+   "ev": "what I like to call the spriller"
+  },
+  {
+   "id": "s02e05-f41",
+   "scene": "Roman and Tabitha's room",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "When Roman's 'politely agree on a wrong thing' theory of sex falls flat, what does Tabitha call him?",
+   "oblique": "When the youngest son explains his 'basic boner arithmetic', what academic title does his girlfriend give him?",
+   "cryptic": "In the episode before \"Argestes\", a woman thanks her boyfriend for his lesson in 'basic boner arithmetic' with what mock title?",
+   "answers": [
+    {
+     "a": "Professor Can't-Fuck",
+     "alt": [
+      "Professor Cant Fuck",
+      "Professor Can't Fuck"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "She has just declared that 'the morgue is closing for the night', and promises that a long-running electric toothbrush means she is masturbating.",
+   "ev": "Professor Can't-Fuck."
+  },
+  {
+   "id": "s02e05-f42",
+   "scene": "Naomi and Kendall",
+   "cat": "object",
+   "niche": 4,
+   "plain": "Naomi tells Kendall that after her mother died, she wrapped what car around a highway divider?",
+   "oblique": "The Pierce heiress tells the second son that during her biggest crackup she wrapped what make of car around a highway divider?",
+   "cryptic": "A woman blames the tabloids for her worst breakdown, which ended with her car wrapped around a highway divider. What make was the car?",
+   "answers": [
+    {
+     "a": "Audi",
+     "alt": [
+      "an Audi"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "She couldn't get back from South Africa when her mother died. Her wrist will 'never fully heal', and there are photos 'with my femur poking out'.",
+   "ev": "wrapped my fucking Audi around a highway divider"
+  },
+  {
+   "id": "s02e05-f43",
+   "scene": "Roman visits Gerri",
+   "cat": "line",
+   "niche": 4,
+   "plain": "Knocking on Gerri's door late at night, Roman asks to touch base about his entire future being what?",
+   "oblique": "Knocking on the general counsel's door at night, the youngest son asks to discuss his entire future having been what?",
+   "cryptic": "In the episode before \"Argestes\", a son whose sister has just been named successor at dinner says his future has been destroyed like a famous airship. What verb does he use?",
+   "answers": [
+    {
+     "a": "Hindenburged",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Her answer, 'Oh, the Romanity', rhymes with the radio reporter's 'Oh, the humanity!' at the 1937 airship disaster.",
+   "ev": "my entire future being Hindenburged"
+  },
+  {
+   "id": "s02e05-f44",
+   "scene": "Roman visits Gerri",
+   "cat": "line",
+   "niche": 4,
+   "plain": "What three-word pun does Gerri greet Roman with when he turns up at her door late at night?",
+   "oblique": "When the youngest son knocks on her door late at night, what three-word pun on a famous radio commentary does the general counsel greet him with?",
+   "cryptic": "A late-night visitor knocks on a lawyer's door. She greets him with a three-word pun built from his name and a famous radio commentary. What does she say?",
+   "answers": [
+    {
+     "a": "Oh, the Romanity",
+     "alt": [
+      "the Romanity",
+      "Romanity"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "Followed by 'Come in or fuck off. This is loitering.' and 'I'm not available 24 hours a day like an ATM.'",
+   "ev": "Oh, the Romanity. Come in or fuck off."
+  },
+  {
+   "id": "s02e05-f45",
+   "scene": "The morning after",
+   "cat": "deed",
+   "niche": 4,
+   "plain": "Connor admits that, tipsy on port, he offered Maxim Pierce what?",
+   "oblique": "After cracking open a bottle with the Brookings cousin, the presidential hopeful admits he got tipsy and offered the man what?",
+   "cryptic": "A presidential hopeful reports that late-night drinks with a think-tank sceptic ended with him offering the man a job in his imaginary administration. Which job?",
+   "answers": [
+    {
+     "a": "The State Department",
+     "alt": [
+      "State Department",
+      "Secretary of State",
+      "State"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'Did it blow up with Maxim?' 'A little. But then we cracked open a bottle of port.' His verdict: 'Good.'",
+   "ev": "I got tipsy and I offered him the State Department"
+  },
+  {
+   "id": "s02e05-f46",
+   "scene": "Nan's morning meeting",
+   "cat": "culture",
+   "niche": 4,
+   "plain": "Nan believes the presence of Pierce news cameras stopped whom from opening fire in 1989?",
+   "oblique": "The matriarch of the liberal dynasty believes her family's news cameras stopped whom from opening fire in 1989?",
+   "cryptic": "Calling herself a romantic, a newspaper matriarch claims her cameras stopped which armed men from opening fire in 1989?",
+   "answers": [
+    {
+     "a": "East German border guards",
+     "alt": [
+      "East German guards",
+      "East German border guards",
+      "East Germans",
+      "the East German border guards"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'We helped take down that wall.' Logan: 'Yes. Commendable.' She also cites 'Eight straight quarters of losses.'",
+   "ev": "stopped certain East German border guards from opening fire"
+  },
+  {
+   "id": "s02e05-f47",
+   "scene": "Nan's morning meeting",
+   "cat": "number",
+   "niche": 3,
+   "plain": "Told Nan doesn't like to be squeezed, Logan raises his offer to how many billion dollars, provided it happens fast?",
+   "oblique": "When the seller says she doesn't like to be squeezed, Logan raises his offer by a billion. To how many billion?",
+   "cryptic": "In the episode before \"Argestes\", a buyer who had offered 24 billion raises his bid, provided it closes fast. To what figure?",
+   "answers": [
+    {
+     "a": "$25 billion",
+     "alt": [
+      "25",
+      "25 billion",
+      "twenty-five billion",
+      "twenty five",
+      "25bn"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "'I could go to 25. But it would have to be fast.' Nan: 'with a certain heaviness of heart ... yes.' Then come the conditions.",
+   "ev": "I could go to 25."
+  },
+  {
+   "id": "s02e05-f48",
+   "scene": "Nan's morning meeting",
+   "cat": "line",
+   "niche": 3,
+   "plain": "With the talks apparently over, someone in the room offers to share a 'favourite passage from Shakespeare'. What is it?",
+   "oblique": "After the matriarch declares there is no deal, someone in the room asks if they'd like to hear a favourite passage from Shakespeare. What is the passage?",
+   "cryptic": "Just after a buyer walks away from the table, someone offers to recite their favourite Shakespeare. What do they actually say?",
+   "answers": [
+    {
+     "a": "Take the fucking money",
+     "alt": [
+      "take the money",
+      "take the f***ing money"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "The captions do not label who says it. Logan's last word had been 'Then we're done.' The next line: 'What a weird family.'",
+   "ev": "my favorite passage from Shakespeare? Take the fucking money."
+  },
+  {
+   "id": "s02e05-f49",
+   "scene": "The celebration",
+   "cat": "name",
+   "niche": 4,
+   "plain": "Arriving at the celebration, Greg tells the man who greets him that he is now going by what name?",
+   "oblique": "Greeted at the door after the deal is done, Tom's lanky protege asks to be called by a longer form of his name. Which?",
+   "cryptic": "Turning up to toast the deal, a lanky cousin announces a more formal version of his first name. What is it?",
+   "answers": [
+    {
+     "a": "Gregory",
+     "alt": []
+    }
+   ],
+   "grade": "exact",
+   "note": "Richard greets him: 'Hello, Greg.' The reply: 'Um, actually going by Gregory, now, but, uh yeah. No matter.'",
+   "ev": "actually going by Gregory, now"
+  },
+  {
+   "id": "s02e05-f50",
+   "scene": "The celebration",
+   "cat": "insult",
+   "niche": 4,
+   "plain": "Handed a drink at the celebration, Greg is hailed as a beautiful what?",
+   "oblique": "Arriving to toast the Pierce deal, the newly formal cousin is told to have a drink, being hailed as which beautiful character from fiction?",
+   "cryptic": "A lanky young man arrives at a victory party and is told to have a drink, hailed as a beautiful version of which gangly schoolmaster from American fiction?",
+   "answers": [
+    {
+     "a": "Ichabod Crane",
+     "alt": [
+      "Ichabod"
+     ]
+    }
+   ],
+   "grade": "exact",
+   "note": "He answers 'Fuck you!' The toast that follows: 'Money wins.' The captions do not label who hails him.",
+   "ev": "you beautiful Ichabod Crane!"
+  }
+ ],
+ "lists": [
+  {
+   "id": "s02e05-l01",
+   "title": "Off the menu",
+   "prompt": "Name the five topics the Roys are told to steer clear of at the Pierces'.",
+   "oblique": "Name the five subjects on the 'don'ts' list for the weekend with the liberal media dynasty.",
+   "items": [
+    {
+     "a": "Ravenhead",
+     "alt": [
+      "Mark Ravenhead"
+     ],
+     "clue": "a disgraced former anchor's name"
+    },
+    {
+     "a": "ATN",
+     "alt": [
+      "the network"
+     ],
+     "clue": "the family's own cable channel"
+    },
+    {
+     "a": "Israel",
+     "alt": [],
+     "clue": "a country"
+    },
+    {
+     "a": "Brightstar",
+     "alt": [
+      "Bright Star"
+     ],
+     "clue": "the cruise subsidiary"
+    },
+    {
+     "a": "The cruise rumor mill",
+     "alt": [
+      "cruises",
+      "cruise",
+      "cruise rumors",
+      "the cruise rumours"
+     ],
+     "clue": "gossip from the high seas"
+    }
+   ],
+   "ordered": false,
+   "note": "Read out at the pre-departure briefing at Logan's house. Recommended instead: gossip, investments, art, movies.",
+   "ev": "Topics to stay clear of: Ravenhead, ATN, Israel, Brightstar"
+  },
+  {
+   "id": "s02e05-l02",
+   "title": "Nan's terms",
+   "prompt": "After Logan goes to 25 billion, Nan lists the conditions for a sale. Name all four.",
+   "oblique": "Once the price is agreed, the matriarch of the selling family sets out four conditions. Name them.",
+   "items": [
+    {
+     "a": "Board seats",
+     "alt": [
+      "retain board seats",
+      "seats on the board"
+     ],
+     "clue": "a say at the top"
+    },
+    {
+     "a": "Editorial protections",
+     "alt": [
+      "ironclad editorial protections",
+      "editorial independence"
+     ],
+     "clue": "ironclad"
+    },
+    {
+     "a": "Tom kept away from the news",
+     "alt": [
+      "no Tom",
+      "remove Tom",
+      "not Tom",
+      "Tom out",
+      "Tom"
+     ],
+     "clue": "'that man'"
+    },
+    {
+     "a": "Announce Shiv as successor",
+     "alt": [
+      "Shiv",
+      "Siobhan",
+      "Shiv as successor",
+      "announce a successor",
+      "name Shiv"
+     ],
+     "clue": "a public announcement"
+    }
+   ],
+   "ordered": false,
+   "note": "The morning meeting after breakfast. Logan refuses the last: 'my daughter will be announced on my time.'",
+   "ev": "We would like to retain some board seats"
+  },
+  {
+   "id": "s02e05-l03",
+   "title": "Summoned after breakfast",
+   "prompt": "Nan asks to meet Logan after breakfast. Name the four others she asks to see.",
+   "oblique": "The matriarch summons the buyer and four members of his circle to a morning meeting. Name the four.",
+   "items": [
+    {
+     "a": "Marcia",
+     "alt": [
+      "Marcia Roy"
+     ],
+     "clue": "skips it to go for a walk"
+    },
+    {
+     "a": "Gerri",
+     "alt": [
+      "Gerri Kellman"
+     ],
+     "clue": "on the paperwork as a stopgap"
+    },
+    {
+     "a": "Shiv",
+     "alt": [
+      "Siobhan"
+     ],
+     "clue": "the one the Pierces want announced"
+    },
+    {
+     "a": "Kendall",
+     "alt": [
+      "Ken"
+     ],
+     "clue": "up all night with a cousin"
+    }
+   ],
+   "ordered": false,
+   "note": "Relayed the morning after the dinner. Roman, Connor and Tom are not invited; Marcia 'has gone for a walk'.",
+   "ev": "Nan would like to meet you, Marcia, Gerri, Shiv, Kendall"
+  },
+  {
+   "id": "s02e05-l04",
+   "title": "The Pierces at home",
+   "prompt": "Name six members of the Pierce family who are named on screen during the weekend.",
+   "oblique": "Name six members of the liberal media dynasty who host the Roys for the weekend.",
+   "items": [
+    {
+     "a": "Nan",
+     "alt": [
+      "Nan Pierce"
+     ],
+     "clue": "the matriarch"
+    },
+    {
+     "a": "Naomi",
+     "alt": [
+      "Naomi Pierce"
+     ],
+     "clue": "flew in from Marin"
+    },
+    {
+     "a": "Maxim",
+     "alt": [
+      "Maxim Pierce"
+     ],
+     "clue": "works at Brookings"
+    },
+    {
+     "a": "Marnie",
+     "alt": [
+      "Marnie Pierce"
+     ],
+     "clue": "leaning 'sell'"
+    },
+    {
+     "a": "Peter",
+     "alt": [
+      "Peter Pierce"
+     ],
+     "clue": "worried the Roys are barbarians"
+    },
+    {
+     "a": "Mark",
+     "alt": [
+      "Mark Pierce"
+     ],
+     "clue": "the astronomer with two doctorates"
+    }
+   ],
+   "ordered": false,
+   "note": "All six are named during the arrival drinks and dinner.",
+   "ev": "Oh, I think Marnie might be leaning"
+  }
+ ],
+ "people": [
+  {
+   "name": "Richard",
+   "alt": [],
+   "kind": "seen",
+   "role": "Member of staff at Logan's home, seen as the family gathers and again in the closing scene.",
+   "clues": [
+    "In the last scene I tell a lanky cousin 'Hello, Greg' and am told he goes by something longer now.",
+    "I'm thanked by name as the family gathers for the pre-departure briefing.",
+    "Roman, back from theme-park training, hails me as his 'fellow toilerman'."
+   ],
+   "ev": "Richard! Hail, my fellow toilerman."
+  },
+  {
+   "name": "Maxim Pierce",
+   "alt": [
+    "Maxim"
+   ],
+   "kind": "seen",
+   "role": "Pierce cousin at the Brookings Institution who spars with Connor and is reported leaning 'no sale'.",
+   "clues": [
+    "A presidential hopeful plied me with port and offered me the State Department.",
+    "I told a candidate I'm 'sort of' in politics, at Brookings.",
+    "I greeted Connor Roy as 'Don Quixote of Iowa, tilting at straw polls'."
+   ],
+   "ev": "Maxim Pierce."
+  },
+  {
+   "name": "Marnie Pierce",
+   "alt": [
+    "Marnie"
+   ],
+   "kind": "seen",
+   "role": "Pierce relative who welcomes the guests and is thought to be leaning 'sell'.",
+   "clues": [
+    "Someone hailed me across the room: 'You, me and a martini, now!'",
+    "In the Roys' huddle I was judged to be 'leaning sell', so 'not a problem'.",
+    "I introduced myself to Connor on arrival at the estate."
+   ],
+   "ev": "Connor, I'm Marnie."
+  },
+  {
+   "name": "Mark Pierce",
+   "alt": [
+    "Mark"
+   ],
+   "kind": "seen",
+   "role": "Pierce relative with a Columbia PhD who is studying for a second; leads the after-dinner stargaze.",
+   "clues": [
+    "I insist I'm not what Whitman would call a 'learned astronomer'.",
+    "A guest joked my studies would save me twelve seconds on Wikipedia; I called it 'a very palpable hit'.",
+    "I'm working on a second PhD, in Africana Studies at Brown."
+   ],
+   "ev": "What the fuck did you say to Mark?"
+  },
+  {
+   "name": "Peter Pierce",
+   "alt": [
+    "Peter"
+   ],
+   "kind": "seen",
+   "role": "Pierce relative Kendall is assigned to win over; worried the Roys are barbarians.",
+   "clues": [
+    "At dinner I suggested the evening might have been 'a little bit premature'.",
+    "Logan recommended 'a bit of Lincoln Center chat' to win me over.",
+    "Kendall was told to shove a bar of gold down my throat."
+   ],
+   "ev": "No, no, Peter, don't worry"
+  },
+  {
+   "name": "Rosa",
+   "alt": [],
+   "kind": "seen",
+   "role": "Member of the Pierce household staff, cooking dinner, who is pressed into having a drink.",
+   "clues": [
+    "I'm told I 'never treat myself'.",
+    "I protest that I have to finish the dinner, Miss.",
+    "I'm the cook at the estate who is talked into one drink before dinner."
+   ],
+   "ev": "Rosa, have a drink with us."
+  },
+  {
+   "name": "Hank Pierce",
+   "alt": [
+    "Hank"
+   ],
+   "kind": "mentioned",
+   "role": "Pierce forebear whose name is on the family's house cocktail.",
+   "clues": [
+    "Connor threatened to piss in the drink that carries my name.",
+    "My recipe supposedly came from the wallet of Teddy Roosevelt's valet.",
+    "My Break Bumper is served to the Roys on arrival."
+   ],
+   "ev": "Hank Pierce's Break Bumper"
+  },
+  {
+   "name": "Timothy Lipton",
+   "alt": [
+    "Lipton"
+   ],
+   "kind": "mentioned",
+   "role": "Supposed author of The Electric Circus, a novel recommended at dinner that nobody can find on Google.",
+   "clues": [
+    "Roman explained my book's circus as a metaphor for the anxiety of modern life.",
+    "My name came out only after 'Oh, gosh. I wanna say ... Shit. Who was it?'",
+    "I am credited with writing 'The Electric Circus'."
+   ],
+   "ev": "It was, oh Timothy Lipton."
+  },
+  {
+   "name": "Cyd Peach",
+   "alt": [
+    "Cyd",
+    "Syd",
+    "Syd Peach"
+   ],
+   "kind": "mentioned",
+   "role": "ATN executive Tom proposes as the scapegoat for the network's sins.",
+   "clues": [
+    "My name came up in a briefing about who should wear the hair shirt.",
+    "The family refused to put the blame on me: 'No, no, no, no.'",
+    "Tom suggested the responsibility for ATN be put on me."
+   ],
+   "ev": "put the responsibility on Syd?"
+  },
+  {
+   "name": "Gabriel",
+   "alt": [],
+   "kind": "seen",
+   "role": "Guest on the Pierce side who introduces himself in the receiving line; the captions give no more.",
+   "clues": [
+    "I am one of the strangers the Roys shake hands with on the doorstep.",
+    "I give my name just after Marnie's welcome and just before Shiv gives hers.",
+    "I introduce myself in a single word as the Roys arrive at the Pierce estate."
+   ],
+   "ev": "Gabriel. Nice to meet you."
+  },
+  {
+   "name": "Eduardo",
+   "alt": [],
+   "kind": "seen",
+   "role": "Person greeted by name in the receiving line at the Pierce estate, who says they have met before.",
+   "clues": [
+    "My name is spoken once, in the receiving line.",
+    "I'm greeted just after Shiv gives her name.",
+    "Greeted on arrival, I reply, 'We've met before.'"
+   ],
+   "ev": "Hello, Eduardo - We've met before."
+  }
+ ],
+ "beats": [
+  {
+   "t": "Back from his management course at the company's theme park, Roman plays the working man as the family gathers at Logan's house.",
+   "w": 1
+  },
+  {
+   "t": "Logan and Frank brief the family on rules for a weekend courting the Pierces: no talk of ATN or the cruises, and two drinks maximum.",
+   "w": 2
+  },
+  {
+   "t": "Nan Pierce welcomes the Roys to her estate with a house cocktail, and Naomi's surprise arrival complicates the vote count.",
+   "w": 2
+  },
+  {
+   "t": "Kendall arrives an hour late, as instructed, and Logan tells the Pierces he has been volunteering.",
+   "w": 1
+  },
+  {
+   "t": "Connor and Maxim Pierce clash over politics from the drinks party through dinner.",
+   "w": 1
+  },
+  {
+   "t": "At dinner the Pierces attack ATN, Tom plays the right-wing villain, and Tom and Shiv step out over an invented dog emergency.",
+   "w": 2
+  },
+  {
+   "t": "Pressed over the succession, Shiv blurts out that Logan should tell the Pierces it will be her, and Logan backs away from it.",
+   "w": 3
+  },
+  {
+   "t": "Kendall and Naomi take drugs together and briefly start a helicopter, and she tells Kendall about her biggest crackup.",
+   "w": 2
+  },
+  {
+   "t": "Roman visits Gerri's room late at night, and she berates him and orders him into her bathroom.",
+   "w": 2
+  },
+  {
+   "t": "Connor reports that, tipsy on port, he offered Maxim the State Department.",
+   "w": 1
+  },
+  {
+   "t": "Logan goes to 25 billion, but Nan demands that Shiv be named successor and Logan refuses, until the sale is agreed after all.",
+   "w": 3
+  },
+  {
+   "t": "Greg announces he is now going by Gregory, and the family celebrates the deal over drinks.",
+   "w": 1
+  }
+ ],
+ "quotes": [
+  {
+   "q": "I've been down in the salt mines so long with my fellow Johnny Lunchpails, I no longer speak One-Percent.",
+   "by": "Roman",
+   "to": "Shiv",
+   "ctx": "Back from management training, as the family gathers at Logan's house."
+  },
+  {
+   "q": "Bagging Pierce is the key to our proxy defense. And the defense is life itself.",
+   "by": "Logan",
+   "to": "the family",
+   "ctx": "Ending the pre-departure briefing."
+  },
+  {
+   "q": "Where you tried to order my family's legacy over the phone, like an Uber Eats.",
+   "by": "Naomi",
+   "to": "Roman",
+   "ctx": "Drinks on arrival at the Pierce estate."
+  },
+  {
+   "q": "Romulus. When you laugh, please do it at the same volume as everyone else.",
+   "by": "Logan",
+   "to": "Roman",
+   "ctx": "The family huddle during the drinks party."
+  },
+  {
+   "q": "Hi, hello, I'm the right-wing ogre at your service.",
+   "by": "Tom",
+   "to": "the Pierces",
+   "ctx": "At dinner, after Logan calls him 'the barbarian'."
+  },
+  {
+   "q": "I'm getting over it like a nasty stomach bug.",
+   "by": "Shiv",
+   "to": "Nan",
+   "ctx": "Asked at dinner whether she's pleased to be out of politics."
+  },
+  {
+   "q": "It's like I got a quart of Roy injected into my eyeballs.",
+   "by": "Tom",
+   "to": "Shiv",
+   "ctx": "In their bedroom after the dinner."
+  },
+  {
+   "q": "Thank you for that lesson, Professor Can't-Fuck.",
+   "by": "Tabitha",
+   "to": "Roman",
+   "ctx": "In their bedroom at the Pierce estate."
+  },
+  {
+   "q": "I was hoping we could touch base about my entire future being Hindenburged.",
+   "by": "Roman",
+   "to": "Gerri",
+   "ctx": "At Gerri's door late at night."
+  },
+  {
+   "q": "Funny. I have put a value on what you do.",
+   "by": "Logan",
+   "to": "Nan",
+   "ctx": "The morning negotiation."
+  }
+ ],
+ "oddities": [
+  {
+   "t": "The Pierces' house cocktail is supposedly made to a recipe found in the wallet of Teddy Roosevelt's valet.",
+   "ev": "from the wallet of Teddy Roosevelt's valet"
+  },
+  {
+   "t": "A family negotiating a $24 billion acquisition is put on a two-drink maximum for the weekend.",
+   "ev": "Oh, two drinks maximum."
+  },
+  {
+   "t": "A Roy recommends a novel at dinner, and a Pierce cannot find it on Google.",
+   "ev": "I'm not seeing it on Google."
+  },
+  {
+   "t": "Tom claims he paid for a pound of ham by telling the shop he was worried about the environment.",
+   "ev": "I bought a pound of ham"
+  },
+  {
+   "t": "Asked at dinner about Sandy's takeover bid, Logan tells his hosts that Sandy has syphilis.",
+   "ev": "Sandy's not well. Syphilis, if you can believe it."
+  },
+  {
+   "t": "Tipsy on port, a man with no office offers another man the State Department.",
+   "ev": "I got tipsy and I offered him the State Department"
+  },
+  {
+   "t": "The after-dinner stargazing comes with boots for every guest.",
+   "ev": "Boots for everyone, not to worry."
+  },
+  {
+   "t": "Kendall calls a helicopter rotor 'the spriller'.",
+   "ev": "what I like to call the spriller"
+  },
+  {
+   "t": "Nan credits her family's news cameras with helping take down the Berlin Wall.",
+   "ev": "We helped take down that wall."
+  },
+  {
+   "t": "Roman, on a theme-park management course, greets a member of his father's staff as a fellow toiler.",
+   "ev": "Hail, my fellow toilerman."
+  },
+  {
+   "t": "Greg turns up to the victory drinks and announces he is now going by Gregory.",
+   "ev": "actually going by Gregory, now"
+  }
+ ],
+ "poorly": [
+  {
+   "text": "Aviation incident: two adults in addiction recovery take drugs at a country house, start a parked helicopter, then abort. No injuries reported.",
+   "why": "Two adults in recovery = Kendall and Naomi Pierce, who both say they are in recovery; take drugs = 'Would you like to do some illegal drugs with me? Yes, I would'; start a parked helicopter = 'Chopper ahoy ... Altimeter is go'; abort = 'Abort! Turn it off'; no injuries = 'We're okay.'",
+   "target": "episode"
+  },
+  {
+   "text": "Couple leaves a dinner party early over their dog's suspected arthritis. Someone at the table decides the dog's name is helpful.",
+   "why": "Couple = Tom and Shiv, escaping the Pierce dinner; dog's suspected arthritis = 'We think it's arthritis. His hips'; dog's name = Mondale, the Democratic presidential candidate; helpful = 'A dog named Mondale. That's helpful, right?' with liberal sellers.",
+   "target": "episode"
+  },
+  {
+   "text": "Man back from a theme-park management course greets a member of his father's staff as a fellow worker.",
+   "why": "Man = Roman, back from training at the company's parks division; greets a member of staff = 'Richard! Hail, my fellow toilerman'; fellow worker = his 'Johnny Lunchpails' and 'kettle corn shoveler' act.",
+   "target": "episode"
+  },
+  {
+   "text": "Unitarian household that has given up on Jesus for Shakespeare agrees to sell for an extra billion dollars.",
+   "why": "Unitarian household = the Pierces ('we've gone so Unitarian out here that we've given up on poor Jesus, and we have started worshipping Shakespeare'); extra billion = Logan raising his offer from 24 to 25 billion; agrees to sell = Nan's 'from the family's point of view yes' and the eventual deal.",
+   "target": "episode"
+  }
+ ]
+}

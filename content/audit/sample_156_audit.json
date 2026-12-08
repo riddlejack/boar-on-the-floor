@@ -1,0 +1,1250 @@
+{
+ "s01e01-f08": {
+  "core": "Kendall's final Vaulter offer (140)",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Real deal detail a superfan can retain; the unit (millions) is implied but the bare number is accepted."
+ },
+ "s01e01-f21": {
+  "core": "make of Tom's birthday watch for Logan",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Memorable gift scene; 'luxury watch' leaves Rolex/Patek as a coin-flip, but the answer is earned."
+ },
+ "s01e01-f33": {
+  "core": "months of strategy Kendall says Logan ripped up (18)",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Specific number from a pivotal pilot row; retainable, not guessable."
+ },
+ "s01e01-f42": {
+  "core": "name of the politician Shiv works for (Joyce)",
+  "basic": true,
+  "leak": false,
+  "unfair": false,
+  "grade": "C",
+  "why": "Strip the quote and it is 'who is Shiv's S1 boss', a recurring character's name."
+ },
+ "s01e02-f07": {
+  "core": "Logan's news network is ATN",
+  "basic": true,
+  "leak": true,
+  "unfair": false,
+  "grade": "D",
+  "why": "'Which of his own networks' has one possible answer for anyone who watched an episode."
+ },
+ "s01e02-f15": {
+  "core": "which minor exec speaks one line on a call (Eva)",
+  "basic": false,
+  "leak": false,
+  "unfair": true,
+  "grade": "D",
+  "why": "Tests a caption speaker label on a conference call, not anything a viewer retains."
+ },
+ "s01e02-f39": {
+  "core": "film Kendall cites for propping up the sick father",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "C",
+  "why": "Hiding an incapacitated man + comedy film = Weekend at Bernie's from general knowledge."
+ },
+ "s01e02-f40": {
+  "core": "what Tom offers to run (North America)",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Funny, specific Tom overreach that needs real recall."
+ },
+ "s01e03-f36": {
+  "core": "garment Roman removes instead of shirt (jacket)",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "C",
+  "why": "Shirt-off compromise has one natural answer: the jacket."
+ },
+ "s01e03-f27": {
+  "core": "Greg's hostel budget ($80/day)",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Specific Greg-poverty detail, not guessable."
+ },
+ "s01e03-f37": {
+  "core": "Gerri's name for the layoff package (structured retreat)",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Good corporate-speak phrase from a real plot beat."
+ },
+ "s01e03-f47": {
+  "core": "name of Kendall's unseen nanny (Malaya)",
+  "basic": false,
+  "leak": false,
+  "unfair": true,
+  "grade": "D",
+  "why": "A one-off name of an off-screen helper; filler even with total recall."
+ },
+ "s01e04-f50": {
+  "core": "who sent Kendall's ball date (Eva)",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Meaningful reveal that the date was arranged; 'Logan' is a fair trap."
+ },
+ "s01e04-f32": {
+  "core": "head of cruises in the files (Lester)",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Deep cut tied to the cruise scandal that pays off later."
+ },
+ "s01e04-f49": {
+  "core": "whom Connor quotes as artillery cadet (Napoleon)",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "C",
+  "why": "'Artillery cadet' plus a command quote is Napoleon to anyone with school history."
+ },
+ "s01e04-f38": {
+  "core": "Connor's ball staffer (Stephanie)",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "C",
+  "why": "Incidental staffer name; the 'my rock' line helps but it is a shrug."
+ },
+ "s01e05-f29": {
+  "core": "name of Marcia's son (Amir)",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Minor character an ordinary fan forgets; the 'Maman' clue is fair."
+ },
+ "s01e05-f16": {
+  "core": "billionaire Logan might sell to (Bezos)",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "C",
+  "why": "'Tech billionaire' buying a media company points straight at Bezos."
+ },
+ "s01e05-f01": {
+  "core": "how late Greg says he is (ten minutes)",
+  "basic": false,
+  "leak": false,
+  "unfair": true,
+  "grade": "D",
+  "why": "A throwaway reply on a doorstep; nobody retains it."
+ },
+ "s01e05-f40": {
+  "core": "where Ewan sees Logan's channels (noodle place)",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Characterful Ewan detail, specific and unguessable."
+ },
+ "s01e06-f06": {
+  "core": "the president's nickname, the Raisin",
+  "basic": true,
+  "leak": false,
+  "unfair": false,
+  "grade": "D",
+  "why": "'The Raisin' recurs across three seasons; the first utterance is still the basic nickname."
+ },
+ "s01e06-f08": {
+  "core": "idiom 'open the kimono'",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "C",
+  "why": "Completing standard business jargon, not show recall."
+ },
+ "s01e06-f19": {
+  "core": "'Procter & Gamble of the news'",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "C",
+  "why": "'Consumer-goods giant' makes P&G the default guess."
+ },
+ "s01e06-f07": {
+  "core": "unattributed coffee order (cortado with almond)",
+  "basic": false,
+  "leak": false,
+  "unfair": true,
+  "grade": "D",
+  "why": "Unlabelled throwaway order; the question itself says 'someone'."
+ },
+ "s01e07-f29": {
+  "core": "poet of 'This Be The Verse' (Larkin)",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "C",
+  "why": "The oblique paraphrases the poem's first line; general knowledge, not the show."
+ },
+ "s01e07-f01": {
+  "core": "protester's 'monopolist scum'",
+  "basic": false,
+  "leak": false,
+  "unfair": true,
+  "grade": "C",
+  "why": "An extra's shout in a chaotic beat; borderline caption trivia."
+ },
+ "s01e07-f44": {
+  "core": "Shiv's 'preposition thing'",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Sharp, in-character Shiv line that rewards recall."
+ },
+ "s01e07-f32": {
+  "core": "what Marcia says her friend's murder was about (a restaurant)",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "A",
+  "why": "Deep, funny, unguessable Marcia moment."
+ },
+ "s01e08-f44": {
+  "core": "dictator Angela invokes (Hitler)",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "C",
+  "why": "'Which dictator' has one default answer."
+ },
+ "s01e08-f21": {
+  "core": "names of the two Fly Guys (Matt, Jonas)",
+  "basic": false,
+  "leak": false,
+  "unfair": true,
+  "grade": "D",
+  "why": "Two one-scene names; 'the Fly Guys' is the memorable bit, the names are not."
+ },
+ "s01e08-f14": {
+  "core": "Dust founder who gets the sneakers (Ilhan)",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "C",
+  "why": "One-episode character name; a 50/50 between two founders for anyone who half-remembers."
+ },
+ "s01e08-f26": {
+  "core": "'fucked like a tied goat'",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Good Kendall/Stewy line; oblique does not leak (cryptic's 'tethered animal' does)."
+ },
+ "s01e09-f17": {
+  "core": "Caroline's nickname for Greg (Greg the Egg)",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Fun deep cut; cryptic's 'rhyming' nearly gives it away, oblique is fine."
+ },
+ "s01e09-f23": {
+  "core": "acres Connor safeguards (30,000)",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Specific Connor-ego number from a good scene."
+ },
+ "s01e09-f25": {
+  "core": "writer Connor compares himself to (Thoreau)",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "C",
+  "why": "Wilderness-ranch man + American writer + happiness = Thoreau by inference."
+ },
+ "s01e09-f48": {
+  "core": "film Kendall inverts (Four Weddings)",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "C",
+  "why": "A wedding weekend plus 'British romantic comedy' solves itself."
+ },
+ "s01e10-f33": {
+  "core": "country for sheep farming (New Zealand)",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "C",
+  "why": "Sheep-farming escape fantasy has a stereotyped default answer."
+ },
+ "s01e10-f41": {
+  "core": "what the waiter guesses Kendall drives (automatic)",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "D",
+  "why": "Grinding a stick shift implies the answer; zero recall needed."
+ },
+ "s01e10-f05": {
+  "core": "bear-hug price per share ($140)",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Key plot number a superfan should know; same figure as the Vaulter offer may confuse."
+ },
+ "s01e10-f47": {
+  "core": "who saw Kendall 'rather damp' (Amir)",
+  "basic": false,
+  "leak": false,
+  "unfair": true,
+  "grade": "C",
+  "why": "Good finale clue, but calling Marcia's son a 'member of staff' misdirects."
+ },
+ "s02e01-f22": {
+  "core": "'park coke'",
+  "basic": true,
+  "leak": false,
+  "unfair": false,
+  "grade": "C",
+  "why": "One of the show's best-known Greg gags; the oblique even flags the 'disgusted two-word name'."
+ },
+ "s02e01-f06": {
+  "core": "'the Municipality of New York' finds another bus",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Iconic interview line; accepting 'New York' is lenient but fair."
+ },
+ "s02e01-f36": {
+  "core": "the president's nickname, the Raisin",
+  "basic": true,
+  "leak": false,
+  "unfair": false,
+  "grade": "D",
+  "why": "Same fact as s01e06-f06 and basic; 'what nickname for the President' is the whole question."
+ },
+ "s02e01-f35": {
+  "core": "cartoon Roman verbs (Scooby-Doo)",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "D",
+  "why": "Ghost costumes in a theme park to scare people off is Scooby-Doo by definition."
+ },
+ "s02e02-f19": {
+  "core": "Gil's 'gluten and melted cheese'",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Deep, odd, Gil-specific line."
+ },
+ "s02e02-f30": {
+  "core": "Pierce as Logan's 'white whale'",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "C",
+  "why": "'Chasing what, again' completes the stock idiom."
+ },
+ "s02e02-f10": {
+  "core": "'Hurricane Logan'",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "C",
+  "why": "'Which force of nature' named after Logan narrows to Hurricane."
+ },
+ "s02e02-f42": {
+  "core": "algorithm Lawrence blames (Facebook)",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "C",
+  "why": "Social-network algorithm change circa 2019 is Facebook by default."
+ },
+ "s02e03-f46": {
+  "core": "what Roman asks the buttons are made of (soap)",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Specific Roman/Gerri moment, unguessable."
+ },
+ "s02e03-f37": {
+  "core": "Italian instruction to the band (pianissimo)",
+  "basic": false,
+  "leak": false,
+  "unfair": true,
+  "grade": "D",
+  "why": "Incidental staging; who said it is unclear and nobody retains it."
+ },
+ "s02e03-f20": {
+  "core": "Shiv's snake-eating-crocodile image",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Specific image; two-part answer is fair."
+ },
+ "s02e03-f02": {
+  "core": "Greg's coinage 'pre-met'",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "A",
+  "why": "Peak Greg wordplay that a superfan will be pleased to produce."
+ },
+ "s02e04-f46": {
+  "core": "Nan's drink (Old Fashioned)",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Deep cut, not guessable; a bit incidental."
+ },
+ "s02e04-f24": {
+  "core": "Brian's nephews (Cooper, Clark)",
+  "basic": false,
+  "leak": false,
+  "unfair": true,
+  "grade": "D",
+  "why": "Two throwaway names from a list; pure caption trivia."
+ },
+ "s02e04-f30": {
+  "core": "anchor's cover story for the gunshot (fire alarm)",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Good detail; a plausible but not certain guess."
+ },
+ "s02e04-f28": {
+  "core": "Ravenhead's 'a couple of times'",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Memorable Ravenhead exchange; vague wording is well covered by alts."
+ },
+ "s02e05-f06": {
+  "core": "Pierce weekend drinks cap (two)",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Real plot setup that pays off; 'two' is guessable but not certain."
+ },
+ "s02e05-f26": {
+  "core": "the fake novel 'The Electric Circus'",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "A",
+  "why": "Beloved Tern Haven bit; unguessable and satisfying."
+ },
+ "s02e05-f38": {
+  "core": "'Potemkin pillage'",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Sharp coinage; plain flags 'alliterative', oblique does not."
+ },
+ "s02e05-f36": {
+  "core": "Marcia's wine complaint (New World)",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "C",
+  "why": "Old World/New World is a coin-flip, and a French snob points to one side."
+ },
+ "s02e06-f32": {
+  "core": "Nan's 'plate of eggs'",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "C",
+  "why": "Incidental; grapefruit juice and ... eggs is a breakfast guess."
+ },
+ "s02e06-f08": {
+  "core": "Tom calls Greg 'my Sherpa'",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "D",
+  "why": "'Mountaineering title' for an assistant has one answer."
+ },
+ "s02e06-f28": {
+  "core": "days Shiv hid the actor (ten)",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Specific marital-row detail."
+ },
+ "s02e06-f33": {
+  "core": "fruit Nan won't negotiate over (watermelon)",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "C",
+  "why": "Throwaway line; fair but forgettable."
+ },
+ "s02e07-f49": {
+  "core": "'the Lord of Malfeasance'",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "A",
+  "why": "Classic Tom/Greg shredding scene; unguessable and fun."
+ },
+ "s02e07-f39": {
+  "core": "drink Kendall accepts at the Dodds house (water)",
+  "basic": false,
+  "leak": true,
+  "unfair": true,
+  "grade": "D",
+  "why": "Incidental staging, and 'water' is the default guess."
+ },
+ "s02e07-f32": {
+  "core": "inner envelope label 'Receipts'",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "A",
+  "why": "Great Greg gag, specific and rewarding."
+ },
+ "s02e07-f26": {
+  "core": "where Naomi's cousin went (British Columbia)",
+  "basic": false,
+  "leak": false,
+  "unfair": true,
+  "grade": "D",
+  "why": "Small-talk filler about an unseen cousin."
+ },
+ "s02e08-f34": {
+  "core": "Rhea's 'rock tumbler'",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Good line; oblique holds up (cryptic leaks)."
+ },
+ "s02e08-f17": {
+  "core": "country Logan and Ewan were sent to (Canada)",
+  "basic": true,
+  "leak": false,
+  "unfair": false,
+  "grade": "C",
+  "why": "Logan's Canadian upbringing is common knowledge for a fan."
+ },
+ "s02e08-f27": {
+  "core": "poet Rhea suggests (Keats)",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "C",
+  "why": "'Romantic poet' is a short list; the joke is Roman's 'Anonymous', which isn't asked."
+ },
+ "s02e08-f37": {
+  "core": "who audited Logan's bird log (Ewan)",
+  "basic": true,
+  "leak": true,
+  "unfair": false,
+  "grade": "D",
+  "why": "Logan's only on-screen relative from childhood; reduces to 'name his brother'."
+ },
+ "s02e09-f31": {
+  "core": "I-spy answer (hostages)",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Funny and memorable; the oblique hides the letter H."
+ },
+ "s02e09-f33": {
+  "core": "relative behind the raid (president's son-in-law)",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "C",
+  "why": "Plot mechanics nobody retains; transcript says 'daughter's husband', covered by alts."
+ },
+ "s02e09-f34": {
+  "core": "Tom calls Gerri 'the bulletproof monk'",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "A",
+  "why": "Classic Tom line; oblique is clean."
+ },
+ "s02e09-f02": {
+  "core": "name of the cruise line (Brightstar)",
+  "basic": true,
+  "leak": false,
+  "unfair": false,
+  "grade": "D",
+  "why": "The scandal's name across two seasons; basic."
+ },
+ "s02e10-f37": {
+  "core": "Karl's 'sports massage' excuse",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Deep, funny Gerri jab."
+ },
+ "s02e10-f15": {
+  "core": "Frank's Odysseus comparison",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "C",
+  "why": "'Wanderer of myth' returning home is Odysseus by default."
+ },
+ "s02e10-f50": {
+  "core": "number of press questions (three)",
+  "basic": false,
+  "leak": false,
+  "unfair": true,
+  "grade": "D",
+  "why": "Incidental 'like three' from a PR briefing."
+ },
+ "s02e10-f09": {
+  "core": "Shiv: Marcia's 'cutting up his ties'",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Good Shiv line; oblique requires recall."
+ },
+ "s03e01-f04": {
+  "core": "name of the cruise line (Brightstar)",
+  "basic": true,
+  "leak": false,
+  "unfair": false,
+  "grade": "D",
+  "why": "Same basic fact as s02e09-f02."
+ },
+ "s03e01-f46": {
+  "core": "men's razors in Rava's bathroom",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Specific and characterful."
+ },
+ "s03e01-f34": {
+  "core": "name of Kendall's PR operative (Comfrey)",
+  "basic": true,
+  "leak": false,
+  "unfair": false,
+  "grade": "C",
+  "why": "Recurring S3-S4 character's name dressed in a scene."
+ },
+ "s03e01-f43": {
+  "core": "Lisa Arthur's 'in the ditch'",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Good line; idiom-adjacent but not obvious."
+ },
+ "s03e02-f07": {
+  "core": "Hemingway title parodied (The Sun Also Rises)",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "C",
+  "why": "'The odor prevails' + Hemingway title is solved by general knowledge."
+ },
+ "s03e02-f46": {
+  "core": "Logan's nickname 'Tumbledown'",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "A",
+  "why": "Deep and unguessable; distinguishes from 'Romulus'."
+ },
+ "s03e02-f40": {
+  "core": "Kendall's '323 BC'",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "A",
+  "why": "Great deep cut; the oblique does not mention Alexander."
+ },
+ "s03e02-f28": {
+  "core": "Greg's 'loincloth'",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Good Greg image; fair."
+ },
+ "s03e03-f31": {
+  "core": "name of Tom and Shiv's dog (Mondale)",
+  "basic": true,
+  "leak": false,
+  "unfair": false,
+  "grade": "D",
+  "why": "The exact question the player already rejected as basic."
+ },
+ "s03e03-f10": {
+  "core": "ad tagline 'We get it'",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Real plot beat that pays off at the town hall."
+ },
+ "s03e03-f15": {
+  "core": "Reece's 'Mona Lisa'",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "D",
+  "why": "'Which painting' as a superlative is always the Mona Lisa."
+ },
+ "s03e03-f08": {
+  "core": "Frank's Pinocchio",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "D",
+  "why": "The oblique defines Pinocchio."
+ },
+ "s03e04-f41": {
+  "core": "toilet wine from ketchup",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "A",
+  "why": "Peak Tom prison monologue, unguessable."
+ },
+ "s03e04-f45": {
+  "core": "Kendall concedes Logan is 'the silverback'",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "D",
+  "why": "'Top rank in the troop, animal term' is the definition of silverback."
+ },
+ "s03e04-f30": {
+  "core": "Josh's 'King Kong'",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "C",
+  "why": "'Film monster' + 'dance' with a big man narrows to Kong."
+ },
+ "s03e04-f44": {
+  "core": "Logan's 'coffee and bagel' jibe",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "D",
+  "why": "The oblique says 'anti-Semitic breakfast order'; bagel is given away."
+ },
+ "s03e05-f31": {
+  "core": "first painkiller Colin offers (Advil)",
+  "basic": false,
+  "leak": false,
+  "unfair": true,
+  "grade": "D",
+  "why": "Incidental brand name; staging trivia."
+ },
+ "s03e05-f46": {
+  "core": "Tom's six ovulation windows",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Funny, specific Tom number."
+ },
+ "s03e05-f35": {
+  "core": "'the outsized compensation payments'",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Good Logan parody line; alts are broad enough."
+ },
+ "s03e05-f17": {
+  "core": "magazine Stewy names (Vanity Fair)",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "C",
+  "why": "'Glossy' + self-promotion is Vanity Fair by default."
+ },
+ "s03e06-f36": {
+  "core": "Mencken's 'pudding cup'",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "C",
+  "why": "Nursing home at 5 p.m. points to pudding."
+ },
+ "s03e06-f26": {
+  "core": "Tom's 'salty gym mat' omelet",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Specific, funny, unguessable."
+ },
+ "s03e06-f43": {
+  "core": "Rasputin's arsenic",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "C",
+  "why": "Daily arsenic tolerance is a stock Rasputin legend."
+ },
+ "s03e06-f20": {
+  "core": "Shiv's 'Peter Onion'",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "A",
+  "why": "Lovely deep cut; the hint 'surname slightly wrong' is fair."
+ },
+ "s03e07-f36": {
+  "core": "Kendall's 'snitch bitch'",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "C",
+  "why": "'Rhyming epithet' for a turncoat solves itself."
+ },
+ "s03e07-f42": {
+  "core": "Roman pisses on the app",
+  "basic": true,
+  "leak": true,
+  "unfair": false,
+  "grade": "D",
+  "why": "Headline scene, and the oblique mentions not peeing near other men."
+ },
+ "s03e07-f33": {
+  "core": "name of Rava's partner (Gary)",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "C",
+  "why": "Minor name; fair, forgettable."
+ },
+ "s03e07-f45": {
+  "core": "complimenter's 'full of grace'",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Specific compliment-tunnel beat; 'faintly religious' helps without giving it away."
+ },
+ "s03e08-f31": {
+  "core": "what Shiv thinks Peter's daughters exported (address book)",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "C",
+  "why": "Deep but incidental."
+ },
+ "s03e08-f26": {
+  "core": "Connor's 'most bulletproof candidate'",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "A",
+  "why": "Iconic Connor proposal wording that needs recall."
+ },
+ "s03e08-f28": {
+  "core": "defunct video brand (Blockbuster)",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "D",
+  "why": "'Defunct video brand' has one answer."
+ },
+ "s03e08-f13": {
+  "core": "Roman's 'typically minxy'",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Good Roman/Gerri word, unguessable."
+ },
+ "s03e09-f19": {
+  "core": "'Committee of Public Safety'",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "C",
+  "why": "History knowledge solves it once 'French Revolution body' is given."
+ },
+ "s03e09-f18": {
+  "core": "Connor's 'digital gulag'",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Good line; 'gulag' is guessable but 'digital' needs recall."
+ },
+ "s03e09-f01": {
+  "core": "the cat in the bedtime story (Mog)",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "A",
+  "why": "Lovely finale cold-open detail; oblique is clean."
+ },
+ "s03e09-f03": {
+  "core": "Roman's mock order (Cuba Libre, club sandwich)",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "C",
+  "why": "Two-part incidental order; tough but not much reward."
+ },
+ "s04e01-f10": {
+  "core": "Tom's hometown (St. Paul)",
+  "basic": true,
+  "leak": false,
+  "unfair": false,
+  "grade": "C",
+  "why": "Tom's Minnesota origin is a known character fact dressed in a scene."
+ },
+ "s04e01-f42": {
+  "core": "state of Anne's disaster (Maine)",
+  "basic": false,
+  "leak": false,
+  "unfair": true,
+  "grade": "D",
+  "why": "Passing reference to an unseen relative."
+ },
+ "s04e01-f39": {
+  "core": "size of each sibling's stake (5%)",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Real plot mechanics a superfan might know."
+ },
+ "s04e01-f30": {
+  "core": "Logan's 'hundred feet tall'",
+  "basic": true,
+  "leak": false,
+  "unfair": false,
+  "grade": "C",
+  "why": "From the series' most-quoted Logan speech."
+ },
+ "s04e02-f34": {
+  "core": "Willa's dot at an aquarium shop",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Fun deep cut, unguessable."
+ },
+ "s04e02-f32": {
+  "core": "Greg's 'sog factor'",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "A",
+  "why": "Peak Greg, unguessable."
+ },
+ "s04e02-f24": {
+  "core": "Logan's 'Viking hat'",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "D",
+  "why": "'Swedish buyer ... which hat' gives it away."
+ },
+ "s04e02-f13": {
+  "core": "Logan's 'Stakhanovites'",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "C",
+  "why": "'Soviet super-workers' is the dictionary definition."
+ },
+ "s04e03-f17": {
+  "core": "Connor's 'loony cake'",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Deep, odd, unguessable."
+ },
+ "s04e03-f45": {
+  "core": "Gerri's 'compassionate grounds'",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "D",
+  "why": "Grieving siblings excused on ... compassionate grounds; no recall needed."
+ },
+ "s04e03-f32": {
+  "core": "Tom's 'like a limpet'",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "C",
+  "why": "'Stick to ... like' completes to limpet or glue."
+ },
+ "s04e03-f30": {
+  "core": "'Chuckles the Clown' for Kerry",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Specific, unguessable mockery."
+ },
+ "s04e04-f33": {
+  "core": "rumour Logan died fishing his iPhone out",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Good funeral-whisper detail."
+ },
+ "s04e04-f50": {
+  "core": "Kendall's strap-on threat",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Needs memory of Hugo's voicemail; rewarding."
+ },
+ "s04e04-f32": {
+  "core": "who gives the wake eulogy (Ron Petkus)",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Named minor figure in a memorable beat."
+ },
+ "s04e04-f28": {
+  "core": "'wrong horse' upgraded to 'dead horse'",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "D",
+  "why": "Upgrade of 'wrong horse' after a death is obviously 'dead horse'."
+ },
+ "s04e05-f36": {
+  "core": "volume of Matsson's blood brick",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Memorable story; specific number."
+ },
+ "s04e05-f43": {
+  "core": "Matsson's revised price ($192)",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Key deal number a superfan should know."
+ },
+ "s04e05-f03": {
+  "core": "Hugo's 'additional manpower'",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Specific euphemism, not guessable."
+ },
+ "s04e05-f19": {
+  "core": "Connor's Bay City Rollers fear",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "C",
+  "why": "Kilt + 1970s band is the Bay City Rollers by default."
+ },
+ "s04e06-f21": {
+  "core": "Tom and Shiv's game 'Bitey'",
+  "basic": true,
+  "leak": false,
+  "unfair": false,
+  "grade": "D",
+  "why": "Headline S4 scene; every fan knows Bitey."
+ },
+ "s04e06-f30": {
+  "core": "doctored clip says 'double the earnings'",
+  "basic": true,
+  "leak": false,
+  "unfair": false,
+  "grade": "C",
+  "why": "Central plot point of the episode."
+ },
+ "s04e06-f07": {
+  "core": "'human Chernobyl'",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "C",
+  "why": "'Disaster in human form' points toward Chernobyl."
+ },
+ "s04e06-f29": {
+  "core": "'Mr. Snippy-snip'",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Fun specific nickname."
+ },
+ "s04e07-f45": {
+  "core": "Gerri's five-year window",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Specific term from a strong scene."
+ },
+ "s04e07-f46": {
+  "core": "Roman: 'eat the carrot'",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "C",
+  "why": "Carrot-and-stick idiom gives it away."
+ },
+ "s04e07-f33": {
+  "core": "Nixon opened China",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "D",
+  "why": "Pure general knowledge."
+ },
+ "s04e07-f17": {
+  "core": "the O'Malleys",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Specific election-arc detail."
+ },
+ "s04e08-f29": {
+  "core": "Shiv's 'on the high pass'",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Good line; 'mountain location' wording risks near-miss answers."
+ },
+ "s04e08-f12": {
+  "core": "Nate's Mission Control city (Denver)",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "C",
+  "why": "Incidental city in a phone greeting."
+ },
+ "s04e08-f28": {
+  "core": "missing Milwaukee ballots (100,000)",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Central election-night number; earned."
+ },
+ "s04e08-f47": {
+  "core": "Jess: the button launches a nuclear attack",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "D",
+  "why": "'Prepare to press the button' has one joke answer."
+ },
+ "s04e09-f31": {
+  "core": "illness that killed Logan's sister (polio)",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Key late backstory reveal; guessable among childhood illnesses but earned."
+ },
+ "s04e09-f05": {
+  "core": "Roman's 'Shivsky's'",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "D",
+  "why": "The oblique spells out 'Russian-sounding version of their sister's name'."
+ },
+ "s04e09-f42": {
+  "core": "Connor wants Slovenia",
+  "basic": true,
+  "leak": false,
+  "unfair": false,
+  "grade": "C",
+  "why": "Connor's Slovenia ambassadorship is a known S4 plot point."
+ },
+ "s04e09-f18": {
+  "core": "Greg's 'crowning committee'",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Good Greg line."
+ },
+ "s04e10-f32": {
+  "core": "local nickname 'Bim' for Barbados",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "B",
+  "why": "Deep, unguessable finale detail."
+ },
+ "s04e10-f24": {
+  "core": "Matsson's 'pain sponge'",
+  "basic": true,
+  "leak": false,
+  "unfair": false,
+  "grade": "C",
+  "why": "One of the finale's best-known lines."
+ },
+ "s04e10-f07": {
+  "core": "Tom's 'Czechoslovakia it'",
+  "basic": false,
+  "leak": true,
+  "unfair": false,
+  "grade": "D",
+  "why": "'Velvet' + 'former country' is the Velvet Divorce."
+ },
+ "s04e10-f13": {
+  "core": "Caroline's 'face eggs'",
+  "basic": false,
+  "leak": false,
+  "unfair": false,
+  "grade": "A",
+  "why": "Great cult line, unguessable."
+ }
+}

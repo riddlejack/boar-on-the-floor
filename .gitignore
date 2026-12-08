@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+data/
+site/preview.html
+content/work/
+node_modules/
+web/tx/
+scripts/hosting.env
+

@@ -1,0 +1,1657 @@
+{
+  "ep": "s03e03",
+  "title": "The Disruption",
+  "body": {
+    "start": 1,
+    "end": 2184
+  },
+  "facts": [
+    {
+      "id": "s03e03-f01",
+      "scene": "Cold open: Kendall's lunch interview",
+      "cat": "name",
+      "niche": 5,
+      "plain": "What is the first name of the journalist interviewing Kendall over lunch in the cold open?",
+      "oblique": "What is the first name of the journalist recording the rebel son's lunch interview before the titles?",
+      "cryptic": "In the episode after \"Mass in Time of War\", a son who has turned on his father gives a recorded lunch interview before the titles. What is the interviewer's first name, according to the captions?",
+      "answers": [
+        {
+          "a": "Tana",
+          "alt": [
+            "Tanna"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Her name is never spoken; the captions label her TANA. She observes, 'You're quite concerned with how you're gonna come across.'",
+      "ev": "You're quite concerned with how you're gonna come across."
+    },
+    {
+      "id": "s03e03-f02",
+      "scene": "Cold open: Kendall's lunch interview",
+      "cat": "food",
+      "niche": 4,
+      "plain": "Kendall imagines how the profile will describe his lunch. What does he picture himself having 'ordered and picked at, inquisitively'?",
+      "oblique": "The rebel son imagines the magazine line about his lunch. What does he picture himself picking at 'inquisitively'?",
+      "cryptic": "Two episodes after \"Secession\", a son who has turned on his father imagines his magazine profile noting that he picked 'inquisitively' at which dish?",
+      "answers": [
+        {
+          "a": "A shaved fennel salad",
+          "alt": [
+            "shaved fennel salad",
+            "fennel salad",
+            "fennel"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "'So, will this be in the piece? \"Kendall Roy ordered a shaved fennel salad and picked at it, uh, inquisitively?\"' He insists he isn't concerned with how he comes across.",
+      "ev": "ordered a shaved fennel salad"
+    },
+    {
+      "id": "s03e03-f03",
+      "scene": "Cold open: Kendall's lunch interview",
+      "cat": "insult",
+      "niche": 4,
+      "plain": "Kendall tells the journalist that he actually loves Gerri, but she is a what, 'way out of her depth'?",
+      "oblique": "Speaking on background, Kendall says he loves the new interim CEO, but calls her a what, 'way out of her depth'?",
+      "cryptic": "Speaking on background over lunch, the rebel son says he loves his father's stand-in but calls her a what, 'way out of her depth'?",
+      "answers": [
+        {
+          "a": "A time server",
+          "alt": [
+            "time server",
+            "timeserver",
+            "time-server"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "He adds that 'the DOJ and I are in contact about the terms of my immunity deal', and then: 'All that's on background.'",
+      "ev": "Gerri is a time server"
+    },
+    {
+      "id": "s03e03-f04",
+      "scene": "Cold open: Kendall's lunch interview",
+      "cat": "line",
+      "niche": 4,
+      "plain": "Asked whether he's okay being recorded, which corporate cliché does Kendall use to say yes?",
+      "oblique": "Asked by the journalist whether he minds being taped, which corporate cliché about full disclosure does Kendall use?",
+      "cryptic": "In the episode before \"Lion in the Meadow\", a son agreeing to be recorded by a journalist reaches for which corporate cliché about undressing?",
+      "answers": [
+        {
+          "a": "Open the kimono",
+          "alt": [
+            "kimono",
+            "open the kimono"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "'I am great. Let's record.' The journalist laughs.",
+      "ev": "Open the kimono."
+    },
+    {
+      "id": "s03e03-f05",
+      "scene": "Cold open: Kendall's lunch interview",
+      "cat": "insult",
+      "niche": 3,
+      "plain": "What nickname did a late-night monologue give Kendall, which he tells the journalist is funny?",
+      "oblique": "What nickname has a late-night comedian given Kendall since his press conference, which he claims doesn't hurt?",
+      "cryptic": "After his public betrayal of his father, the rebel son is mocked on late-night TV with which portmanteau of a Greek tragedy and a Bond film?",
+      "answers": [
+        {
+          "a": "Oedipussy",
+          "alt": [
+            "Oedipussy 2"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "'It's funny, right?' Later the same host does 'Oedipussy 2', and when he cancels: 'Oedipussy has ghosted my ass.'",
+      "ev": "she did a bit. Oedipussy"
+    },
+    {
+      "id": "s03e03-f06",
+      "scene": "Waystar: the strategy meeting",
+      "cat": "line",
+      "niche": 4,
+      "plain": "With which Spanish title does Roman greet Shiv on the morning of the strategy meeting?",
+      "oblique": "With which Spanish title does Roman greet his newly promoted sister before the strategy meeting?",
+      "cryptic": "In the episode after \"Mass in Time of War\", the youngest son greets his newly promoted sister with which Spanish title?",
+      "answers": [
+        {
+          "a": "El Presidente",
+          "alt": [
+            "Presidente",
+            "El Presidenta"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "He follows up with Kendall's own line: 'How's your headspace? You happy in it?'",
+      "ev": "Hey, El Presidente."
+    },
+    {
+      "id": "s03e03-f07",
+      "scene": "Waystar: the strategy meeting",
+      "cat": "insult",
+      "niche": 5,
+      "plain": "Parodying Kendall's interview, Roman imagines him forgetting his children's names. Which two names does Roman supply?",
+      "oblique": "Mocking his brother's 'I love my kids' interview, Roman imagines him naming his children. What two names does he supply?",
+      "cryptic": "Parodying the rebel son's magazine interview, his younger brother imagines him naming his own children. Which two names?",
+      "answers": [
+        {
+          "a": "Blur Face",
+          "alt": [
+            "Blurface"
+          ]
+        },
+        {
+          "a": "Who Cares",
+          "alt": [
+            "Whocares"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "'Oh, I love my kids. What are their names again? Blur Face and Who Cares?'",
+      "ev": "Blur Face and Who Cares?"
+    },
+    {
+      "id": "s03e03-f08",
+      "scene": "Waystar: the strategy meeting",
+      "cat": "culture",
+      "niche": 4,
+      "plain": "After Logan hopes his acting CEO isn't getting 'too fucking acting', Frank suggests which scary story should be rebooted?",
+      "oblique": "After Logan grumbles about his acting CEO, his oldest lieutenant suggests rebooting which scary story about a puppet that comes to life?",
+      "cryptic": "As the patriarch worries his stand-in is getting 'too acting', his oldest lieutenant suggests rebooting which story about a puppet?",
+      "answers": [
+        {
+          "a": "Pinocchio",
+          "alt": []
+        }
+      ],
+      "grade": "exact",
+      "note": "'I'll tell you what's a scary story we should maybe reboot. Pinocchio. A puppet that comes to life.' Gerri: 'Oh, come on. Let's get started.'",
+      "ev": "Pinocchio. A puppet that comes to life."
+    },
+    {
+      "id": "s03e03-f09",
+      "scene": "Waystar: the strategy meeting",
+      "cat": "org",
+      "niche": 5,
+      "plain": "Which outside firm did Hugo have put together some full-page responses to the scandal?",
+      "oblique": "Which agency did the PR man commission to draft full-page newspaper responses to the cruise scandal?",
+      "answers": [
+        {
+          "a": "Frankton's",
+          "alt": [
+            "Franktons",
+            "Frankton"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "The full-page ads come 'with, uh, a number of pledges' and a tagline Hugo says Gerri liked.",
+      "ev": "Hugo had Frankton's put together"
+    },
+    {
+      "id": "s03e03-f10",
+      "scene": "Waystar: the strategy meeting",
+      "cat": "line",
+      "niche": 3,
+      "plain": "What tagline is proposed for the full-page response ads, to Roman's disgust?",
+      "oblique": "What three-word tagline tops the PR firm's proposed full-page ads about the cruise scandal?",
+      "cryptic": "In the episode after \"Mass in Time of War\", proposed newspaper ads about abuse on cruise ships carry a three-word tagline that the youngest son mocks. What is it?",
+      "answers": [
+        {
+          "a": "We get it",
+          "alt": [
+            "we get it"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Roman: 'a bit like those ladies on the cruise ship got it?' Shiv says it anyway at the town hall: 'And I'm here to tell you, we get it.'",
+      "ev": "And the tagline \"We get it.\""
+    },
+    {
+      "id": "s03e03-f11",
+      "scene": "Tom shows Greg his new office",
+      "cat": "object",
+      "niche": 3,
+      "plain": "Tom tells Greg that Logan says the whole team must take cyanide pills. What is Greg actually handed?",
+      "oblique": "Shiv's husband tells the cousin the whole team has to swallow cyanide. What is the cousin actually handed?",
+      "cryptic": "Two episodes after \"Secession\", a network boss shouts 'FBI! Hands up!' and hands his sidekick a 'cyanide pill'. What is it really?",
+      "answers": [
+        {
+          "a": "A mint",
+          "alt": [
+            "mint",
+            "mints",
+            "a breath mint",
+            "breath mint"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "'It's a mint, you doofus. Take one. Your breath really does stink.'",
+      "ev": "It's a mint, you doofus."
+    },
+    {
+      "id": "s03e03-f12",
+      "scene": "Tom shows Greg his new office",
+      "cat": "insult",
+      "niche": 4,
+      "plain": "Showing Greg a new and worse office, Tom calls him his chief of staff and the 'leggy' what of ATN?",
+      "oblique": "Showing the cousin a new and worse office, the network boss calls him his chief of staff and the 'leggy' what of the channel?",
+      "cryptic": "Moving his sidekick into a worse office as part of a 'totally standard office rationalization', a network boss calls him the 'leggy' what?",
+      "answers": [
+        {
+          "a": "Princeling",
+          "alt": [
+            "princeling of ATN",
+            "leggy princeling"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Greg suspects punishment for refusing the company lawyer. Tom: 'No, this is just part of a totally standard office rationalization.'",
+      "ev": "leggy princeling of ATN"
+    },
+    {
+      "id": "s03e03-f13",
+      "scene": "Tom shows Greg his new office",
+      "cat": "insult",
+      "niche": 4,
+      "plain": "Mocking Greg's independent lawyer, Tom asks whether it's true Greg can find him at any time because he wears what?",
+      "oblique": "Mocking the cousin's choice of outside lawyer, Shiv's husband suggests he's easy to find because he wears what?",
+      "cryptic": "Sneering at his sidekick's independent lawyer, a son-in-law suggests the man is easy to find because of which clownish accessory?",
+      "answers": [
+        {
+          "a": "A bowtie that lights up and spins around",
+          "alt": [
+            "light-up bowtie",
+            "spinning bowtie",
+            "bowtie",
+            "bow tie",
+            "light-up bow tie",
+            "a spinning bow tie"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Greg: 'He's actually really good. I'm very, very happy with him.'",
+      "ev": "one of those bowties that lights up and spins around"
+    },
+    {
+      "id": "s03e03-f14",
+      "scene": "Tom shows Greg his new office",
+      "cat": "line",
+      "niche": 4,
+      "plain": "Tom warns Greg that the DOJ is going to be like what in a wheat field of dicks?",
+      "oblique": "Shiv's husband warns the cousin that federal prosecutors will be like what in a wheat field of dicks?",
+      "cryptic": "In the episode before \"Lion in the Meadow\", a network boss warns that federal prosecutors will be like which farm machine in a wheat field of dicks?",
+      "answers": [
+        {
+          "a": "A combine harvester",
+          "alt": [
+            "combine harvester",
+            "combine",
+            "harvester"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "'There are a million knives being sharpened right now.' Tom then invites Greg for a beer with a pal so they 'remember it exactly the same way'.",
+      "ev": "a combine harvester in a wheat field of dicks"
+    },
+    {
+      "id": "s03e03-f15",
+      "scene": "Kendall's crew at the watch shop",
+      "cat": "culture",
+      "niche": 4,
+      "plain": "Reece tells Greg his phone is a widget any janitor in America has, but the watch is what?",
+      "oblique": "One of Kendall's hangers-on tells the cousin his phone is a widget, but his new timepiece is which painting?",
+      "cryptic": "In a luxury watch shop, a hanger-on tells the gangly cousin that his new timepiece is which famous painting?",
+      "answers": [
+        {
+          "a": "The Mona Lisa",
+          "alt": [
+            "Mona Lisa",
+            "a Mona Lisa"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "'Your watch is a Mona fucking Lisa.' Kendall: 'Shut the fuck up, Reece.'",
+      "ev": "is a Mona fucking Lisa."
+    },
+    {
+      "id": "s03e03-f16",
+      "scene": "Kendall's crew at the watch shop",
+      "cat": "line",
+      "niche": 3,
+      "plain": "What game does Kendall lead his crew in at the watch shop?",
+      "oblique": "What game does the rebel son lead his entourage in while the cousin is fitted for a watch?",
+      "cryptic": "Two episodes after \"Secession\", the rebel son's entourage cheers and boos social-media posts about him in a game with what name?",
+      "answers": [
+        {
+          "a": "Good Tweet, Bad Tweet",
+          "alt": [
+            "Good Tweet Bad Tweet",
+            "good tweet, bad tweet"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "The first good tweet calls what he did 'important and brave'; the crowd boos one that blames 'mental health issues and crazy guilt, coupled with addiction'.",
+      "ev": "And the game is Good Tweet, Bad Tweet!"
+    },
+    {
+      "id": "s03e03-f17",
+      "scene": "Kendall's crew at the watch shop",
+      "cat": "insult",
+      "niche": 5,
+      "plain": "During the watch-shop game, one tweet read aloud calls Kendall a 'bootleg' version of whom, 'with a daddy complex'?",
+      "oblique": "In the rebel son's tweet-reading game, one post calls him a 'bootleg' version of whom, 'with a daddy complex'?",
+      "cryptic": "A tweet read aloud to the rebel son's entourage calls him a 'bootleg' version of someone known only by a first name, 'with a daddy complex'. Who?",
+      "answers": [
+        {
+          "a": "Ross",
+          "alt": []
+        }
+      ],
+      "grade": "exact",
+      "note": "Greg reads out the bad tweets: 'Kendall Roy is not a hero, fam.' Then: 'He's bootleg Ross with a daddy complex.' Kendall: 'Love it! Love it!'",
+      "ev": "He's bootleg Ross with a daddy complex."
+    },
+    {
+      "id": "s03e03-f18",
+      "scene": "Kendall's crew at the watch shop",
+      "cat": "number",
+      "niche": 3,
+      "plain": "How much is Greg asked to transfer for the watch he thought was a thank-you gift?",
+      "oblique": "How much does the shop want from the cousin for the watch he believed his rebel cousin was paying for?",
+      "cryptic": "The gangly cousin discovers that his thank-you gift from the rebel son needs paying for. How much?",
+      "answers": [
+        {
+          "a": "$40,000",
+          "alt": [
+            "40k",
+            "40,000",
+            "40000",
+            "forty thousand",
+            "40 thousand",
+            "$40k"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Kendall: 'I'm not your fucking sugar daddy.' Reece: 'Cheapskate.' Reece says it can't go back because 'It has your patina now.'",
+      "ev": "You wanna transfer now? Um-- It's 40k."
+    },
+    {
+      "id": "s03e03-f19",
+      "scene": "Kendall's crew at the watch shop",
+      "cat": "object",
+      "niche": 4,
+      "plain": "Trying the heavy watch on, Greg says it could address his lifelong self-consciousness about what?",
+      "oblique": "Trying on the luxury timepiece, the cousin says it could address his self-consciousness about what?",
+      "cryptic": "Trying on a heavy timepiece, a lanky young man says it could fix his lifelong self-consciousness about which part of his body?",
+      "answers": [
+        {
+          "a": "His wrists",
+          "alt": [
+            "wrists",
+            "wrist",
+            "my wrists"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Comfry: 'You have normal wrists.' 'Thanks, that is very nice of you to say.' 'You have some nice wrists yourself.'",
+      "ev": "I've always been self-conscious about my wrists"
+    },
+    {
+      "id": "s03e03-f20",
+      "scene": "The journalism dinner",
+      "cat": "org",
+      "niche": 5,
+      "plain": "Which organisation is honoured at the dinner where Shiv and Kendall run into each other, as Nate pointedly names it?",
+      "oblique": "Shiv's ex pointedly names the organisation behind the awards dinner where she runs into Kendall. What is it?",
+      "answers": [
+        {
+          "a": "The Committee for the Protection and Welfare of Journalists",
+          "alt": [
+            "Committee for the Protection and Welfare of Journalists",
+            "Protection and Welfare of Journalists"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Nate adds that Waystar likes to keep journalists 'protected in hutches... kind of like hamsters'.",
+      "ev": "The Committee for the Protection and Welfare of Journalists."
+    },
+    {
+      "id": "s03e03-f21",
+      "scene": "The journalism dinner",
+      "cat": "org",
+      "niche": 4,
+      "plain": "Needled by Nate about the Soviet Union, Shiv asks whether Gil is still turning up by mistake on which channel?",
+      "oblique": "Needled by her ex about Soviet journalism, Shiv asks whether his senator boss is still turning up by mistake on which channel?",
+      "cryptic": "Needled by her ex about the Soviet Union employing journalists, the new president asks whether his boss still appears by mistake on which channel?",
+      "answers": [
+        {
+          "a": "Russia Today",
+          "alt": [
+            "RT"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Nate: 'The Soviet Union employed a ton of journalists, too.' Shiv: 'Oh, Nate, we got to Stalin so fast?'",
+      "ev": "on Russia Today by mistake"
+    },
+    {
+      "id": "s03e03-f22",
+      "scene": "The journalism dinner",
+      "cat": "insult",
+      "niche": 4,
+      "plain": "Shiv calls Kendall the newest attraction at the zoo: half man, half what?",
+      "oblique": "At the journalism dinner, Shiv calls her brother the newest attraction at the zoo: half man, half what?",
+      "cryptic": "At a journalism dinner, a sister mocks her brother as a zoo attraction: half man, half what?",
+      "answers": [
+        {
+          "a": "Nobel Prize",
+          "alt": [
+            "Nobel prize",
+            "Nobel",
+            "a Nobel Prize"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Kendall says he's there because he's 'on the advisory'. He later asks whether Logan is 'angry hog at the state fair'.",
+      "ev": "half man, half Nobel prize"
+    },
+    {
+      "id": "s03e03-f23",
+      "scene": "Roman's ATN Business interview",
+      "cat": "place",
+      "niche": 4,
+      "plain": "Pressed for a cherished father-son memory for his ATN Business interview, Roman offers fly-fishing where?",
+      "oblique": "Pressed by a producer for a happy memory of his father, Roman offers fly-fishing in which state?",
+      "cryptic": "In the episode after \"Mass in Time of War\", the youngest son is asked for a cherished memory with his father and offers fly-fishing in which state?",
+      "answers": [
+        {
+          "a": "Montana",
+          "alt": []
+        }
+      ],
+      "grade": "exact",
+      "note": "He calls it a memory 'in the old bankiola'. Davis's rejected questions included 'What was a time that your dad came to your aid?'",
+      "ev": "Some fly-fishing in Montana"
+    },
+    {
+      "id": "s03e03-f24",
+      "scene": "Logan and Roman",
+      "cat": "name",
+      "niche": 4,
+      "plain": "Logan doesn't remember the fishing trip Roman described on TV. Who does Roman admit actually took him?",
+      "oblique": "The patriarch has no memory of the fishing trip his youngest described on air. Which sibling does Roman say actually took him?",
+      "cryptic": "The youngest son's televised fishing memory with his father turns out to belong to a different family member. Who?",
+      "answers": [
+        {
+          "a": "Connor",
+          "alt": [
+            "Con"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "'Single, multi-use, happy childhood memory, so, yeah.' Logan had mocked the interview: 'Ooh! I wuv my daddy.'",
+      "ev": "Connor took me on that."
+    },
+    {
+      "id": "s03e03-f25",
+      "scene": "Shiv presses Logan about the papers",
+      "cat": "line",
+      "niche": 4,
+      "plain": "Logan asks Shiv to trust him on 'all this' what, a word she repeats back in disbelief?",
+      "oblique": "The patriarch asks his daughter to trust him on the cruise scandal, using which word that she repeats back in disbelief?",
+      "cryptic": "In the episode before \"Lion in the Meadow\", the patriarch asks his daughter to trust him on the scandal, using which old-fashioned word that she repeats back?",
+      "answers": [
+        {
+          "a": "Hullabaloo",
+          "alt": []
+        }
+      ],
+      "grade": "exact",
+      "note": "He calls the worst of the papers 'Health and safety, compliance. A few bad apples.'",
+      "ev": "On all this hullabaloo."
+    },
+    {
+      "id": "s03e03-f26",
+      "scene": "Shiv presses Logan about the papers",
+      "cat": "name",
+      "niche": 4,
+      "plain": "Shiv tells Logan she knows what's in the papers because Tom worked in Cruises and who told him everything?",
+      "oblique": "Shiv tells Logan she knows the truth because her husband ran the cruise division and which executive told him everything?",
+      "cryptic": "The only daughter tells her father she knows what the cruise papers hold because her husband heard it all from whom?",
+      "answers": [
+        {
+          "a": "Bill",
+          "alt": [
+            "Bill Lockhart",
+            "Lockhart"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "She cites 'black ops', 'targeted intimidation of victims and whistleblowers' and 'The NRPI, for fuck's sake.' Logan: 'Maybe there were some salty moves.'",
+      "ev": "Bill told him everything."
+    },
+    {
+      "id": "s03e03-f27",
+      "scene": "Sophie Iwobi's segment",
+      "cat": "object",
+      "niche": 4,
+      "plain": "Sophie Iwobi says Kendall may be known to viewers as a jar of mayonnaise in what kind of suit?",
+      "oblique": "A late-night host says the rebel son may be known as a jar of mayonnaise in which designer's suit?",
+      "cryptic": "A late-night host describes the rebel son as a condiment in which designer's suit?",
+      "answers": [
+        {
+          "a": "Prada",
+          "alt": [
+            "a Prada suit",
+            "Prada suit"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "The segment opens with 'My favorite white man' and 'Snitchy Rich'. Kendall watches with his crew: 'She fucking loves me.'",
+      "ev": "in a Prada suit"
+    },
+    {
+      "id": "s03e03-f28",
+      "scene": "Sophie Iwobi's segment",
+      "cat": "line",
+      "niche": 5,
+      "plain": "Iwobi compares Kendall's tweet to a dog demanding punishment for whoever ate coffee grinds out of the trash and shat on the sofa. What hashtag does she add?",
+      "oblique": "A late-night host likens the rebel son's tweet to a guilty dog demanding justice for a mess on the furniture. What hashtag does she add?",
+      "answers": [
+        {
+          "a": "Sofa Justice",
+          "alt": [
+            "#SofaJustice",
+            "Hashtag Sofa Justice",
+            "SofaJustice"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "'That's like your dog saying, \"Hey, guys, guys, guys, we have to punish whoever ate coffee grinds out of the trash and then shit on the sofa.\"'",
+      "ev": "Hashtag Sofa Justice."
+    },
+    {
+      "id": "s03e03-f29",
+      "scene": "Sophie Iwobi's segment",
+      "cat": "place",
+      "niche": 4,
+      "plain": "Iwobi shows a photo of Kendall flashing gang signs outside which restaurant?",
+      "oblique": "A late-night host shows a photo of the 'fail-bro' flashing gang signs outside which Manhattan restaurant?",
+      "cryptic": "Two episodes after \"Secession\", a late-night host shows the rebel son flashing gang signs outside which restaurant?",
+      "answers": [
+        {
+          "a": "Jean-Georges",
+          "alt": [
+            "Jean Georges"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Kendall: 'Okay, that is such a reach. You were being tongue-in-cheek.' She also recalls him telling Congress the investigation was 'a witch hunt'.",
+      "ev": "flashing gang signs outside of Jean-Georges"
+    },
+    {
+      "id": "s03e03-f30",
+      "scene": "Sophie Iwobi's segment",
+      "cat": "line",
+      "niche": 3,
+      "plain": "What condition does Sophie Iwobi diagnose Kendall with?",
+      "oblique": "What neurological condition does the late-night host diagnose the rebel son with?",
+      "cryptic": "A comedian diagnoses the rebel son with a condition in which inherited wealth and whiteness constrict the brain's neural pathways. What is it called?",
+      "answers": [
+        {
+          "a": "Caucasian Rich Brain",
+          "alt": [
+            "Caucasian rich brain"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "It makes 'the patient believe he's woke, when he's just a total fucking jackass.' Kendall's verdict: 'This is being in the conversation.'",
+      "ev": "of what doctors call Caucasian Rich Brain"
+    },
+    {
+      "id": "s03e03-f31",
+      "scene": "Tom and Shiv at home",
+      "cat": "name",
+      "niche": 4,
+      "plain": "What is the name of Tom and Shiv's dog, which has eaten some of Shiv's pantyhose?",
+      "oblique": "What is the name of the couple's dog, from which Tom has to retrieve his wife's pantyhose?",
+      "cryptic": "In the episode before \"Lion in the Meadow\", a son-in-law has to pull his wife's pantyhose out of the family dog. What is the dog called?",
+      "answers": [
+        {
+          "a": "Mondale",
+          "alt": []
+        }
+      ],
+      "grade": "exact",
+      "note": "'...I had to pull 'em out of his ass. You shouldn't leave them lying around the floor, Siobhan. Not once the help have gone.' 'Mondale's unsettled.'",
+      "ev": "Mondale had eaten some of your pantyhose"
+    },
+    {
+      "id": "s03e03-f32",
+      "scene": "Tom and Shiv at home",
+      "cat": "line",
+      "niche": 4,
+      "plain": "Tom's lawyer friend thinks the 'John Doe' would go to jail. Tom's 'one dumb idea' is to offer himself to Logan as what?",
+      "oblique": "Told by a lawyer friend that a hypothetical divisional head would go to jail, Shiv's husband proposes offering himself to Logan as what?",
+      "cryptic": "A drunk husband tells his wife his 'one dumb idea': offering himself up to her father as what?",
+      "answers": [
+        {
+          "a": "The beating post",
+          "alt": [
+            "beating post",
+            "a beating post"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Shiv says no, then calls it 'kind of a win from a no-win' and says 'you bank gold with my dad'. Tom: 'with a fair wind, I could be done in less than a year.'",
+      "ev": "offer myself up as the beating post"
+    },
+    {
+      "id": "s03e03-f33",
+      "scene": "The phone call to a law firm",
+      "cat": "name",
+      "niche": 5,
+      "plain": "Just before Greg rings with a tip, a caller asks a law firm's receptionist for a consultation with which lawyer?",
+      "oblique": "A caller given a number 'by a friend' books a consultation at a law firm, then breaks off for the cousin's call. Which lawyer is requested?",
+      "answers": [
+        {
+          "a": "Rex Hendon",
+          "alt": [
+            "Hendon",
+            "Rex"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "The receptionist answers 'Bergman, Hendon, and Weiss.' The caller isn't labelled, but answers the other line with 'Greg, talk fast', apparently Tom after his lawyer friend's prison verdict.",
+      "ev": "with Rex Hendon"
+    },
+    {
+      "id": "s03e03-f34",
+      "scene": "Logan and Tom at ATN",
+      "cat": "line",
+      "niche": 4,
+      "plain": "Offering to go to prison for Logan, Tom says he won't wriggle: just clonk what on the head and put it in your pouch?",
+      "oblique": "Volunteering to be the face behind bars, Shiv's husband tells Logan he won't wriggle: just clonk what on the head and pouch it?",
+      "cryptic": "Two episodes after \"Secession\", a son-in-law volunteers to take the fall, comparing himself to which fish?",
+      "answers": [
+        {
+          "a": "The trout",
+          "alt": [
+            "trout",
+            "a trout"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "'I'll step up and go down.' Logan: 'It won't come to that. But thank you, Tom.'",
+      "ev": "Just clonk the trout on the head"
+    },
+    {
+      "id": "s03e03-f35",
+      "scene": "Logan and Michelle-Anne at ATN",
+      "cat": "insult",
+      "niche": 4,
+      "plain": "What does Logan call the President when he tells Michelle-Anne he'll return the favour if he's hung out to dry?",
+      "oblique": "What does Logan call the President when warning the White House envoy that he'll return the favour if he's hung out to dry?",
+      "cryptic": "Meeting a White House envoy at the news channel, the patriarch calls the President which dried fruit?",
+      "answers": [
+        {
+          "a": "That raisin",
+          "alt": [
+            "raisin",
+            "a raisin",
+            "the raisin"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "'If that raisin hangs me out to dry, I'm quite willing to do the same to him.' She asks him to 'lower the temperature'.",
+      "ev": "If that raisin hangs me out to dry"
+    },
+    {
+      "id": "s03e03-f36",
+      "scene": "Logan and Michelle-Anne at ATN",
+      "cat": "place",
+      "niche": 4,
+      "plain": "Michelle-Anne says the President is so poll-obsessed that if someone shits in one state, he worries it'll float down the Mississippi and hurt his numbers in another. Name both states.",
+      "oblique": "The White House envoy says the President fears a turd floating down the Mississippi from one state will hurt his numbers in another. Name both.",
+      "cryptic": "A White House envoy says the President fears a turd in one state will float down the Mississippi and cost him in another. Name both states.",
+      "answers": [
+        {
+          "a": "Wisconsin",
+          "alt": []
+        },
+        {
+          "a": "Iowa",
+          "alt": []
+        }
+      ],
+      "grade": "exact",
+      "note": "'...he's got poll numbers dancing in front of his eyes morning, noon, and night. So, someone shits in Wisconsin...'",
+      "ev": "the Mississippi and hurt his numbers in Iowa"
+    },
+    {
+      "id": "s03e03-f37",
+      "scene": "Kendall and Lisa Arthur",
+      "cat": "insult",
+      "niche": 4,
+      "plain": "What rhyming nickname does Kendall greet Lisa Arthur with on the phone?",
+      "oblique": "What rhyming nickname does Kendall give his star lawyer when she calls to ask what he's doing?",
+      "cryptic": "In the episode after \"Mass in Time of War\", the rebel son greets his star lawyer with which three-word rhyming nickname?",
+      "answers": [
+        {
+          "a": "The Regal Legal Eagle",
+          "alt": [
+            "Regal Legal Eagle"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Lisa: 'Kendall, I hear you're going in. What the fuck?' He says he can't let Logan 'dominate the battle space'.",
+      "ev": "Lisa! The Regal Legal Eagle."
+    },
+    {
+      "id": "s03e03-f38",
+      "scene": "Kendall and Lisa Arthur",
+      "cat": "line",
+      "niche": 4,
+      "plain": "Asked about his immunity, Lisa tells Kendall she is figuring out what kind of situation?",
+      "oblique": "Pressed on his immunity, Kendall's star lawyer says she is working on which kind of arrangement?",
+      "cryptic": "Asked about immunity, a star lawyer says she is working on an arrangement named after an old game show. Which?",
+      "answers": [
+        {
+          "a": "Queen for a Day",
+          "alt": [
+            "queen for a day",
+            "a Queen for a Day situation"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "'I have to have control here.' Kendall, worried about momentum, wants a headline: 'Has the government gone soft-cock on Big Corp?'",
+      "ev": "a Queen for a Day situation"
+    },
+    {
+      "id": "s03e03-f39",
+      "scene": "Kendall and Lisa Arthur",
+      "cat": "deed",
+      "niche": 3,
+      "plain": "To regain momentum, what does Kendall ask Lisa whether they can 'get'?",
+      "oblique": "Worried about losing momentum, Kendall asks his lawyer whether they can 'get' what?",
+      "cryptic": "Losing momentum, the rebel son asks his lawyer whether they can 'get' something which, by the end of the episode, arrives anyway. What?",
+      "answers": [
+        {
+          "a": "A raid",
+          "alt": [
+            "raid",
+            "an FBI raid"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Lisa: 'We can't \"get\" anything.' The episode ends with the FBI raiding Waystar headquarters.",
+      "ev": "Can we get a raid?"
+    },
+    {
+      "id": "s03e03-f40",
+      "scene": "Kendall goes in",
+      "cat": "object",
+      "niche": 4,
+      "plain": "Hearing that Kendall is on his way in, Logan threatens to jam what down his throat?",
+      "oblique": "Hearing that his traitor son is on his way to the office, the patriarch threatens to jam what down his throat?",
+      "cryptic": "Hearing his son is on his way into the building, the patriarch threatens to jam which luxury item down his throat?",
+      "answers": [
+        {
+          "a": "A Montblanc",
+          "alt": [
+            "Montblanc",
+            "Mont Blanc",
+            "a Montblanc pen",
+            "Montblanc pen"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "'Fucking rat.' He also wants Colin and building services, 'If he comes for me, I want him fucking cuffed', and shouts 'He's fired!'",
+      "ev": "I'm gonna jam a Montblanc"
+    },
+    {
+      "id": "s03e03-f41",
+      "scene": "Kendall goes in",
+      "cat": "object",
+      "niche": 4,
+      "plain": "When Kendall heads for the freight elevator, someone in Logan's office says to bring him up some other way 'like a fucking hamburger'. How?",
+      "oblique": "As the rebel son heads up by the service elevator, someone upstairs suggests delivering him 'like a fucking hamburger'. In what?",
+      "cryptic": "Two episodes after \"Secession\", a son is heading upstairs by the freight elevator. How does someone in his father's office suggest he come up instead, like a hamburger?",
+      "answers": [
+        {
+          "a": "In the dumbwaiter",
+          "alt": [
+            "dumbwaiter",
+            "the dumbwaiter",
+            "dumb waiter",
+            "a dumbwaiter"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Kerry: 'He's headed for the freight.' Someone else had asked about discouraging him 'with a taser shot directly to his peni or scrummage sacking'. The captions don't label the dumbwaiter line.",
+      "ev": "in the dumbwaiter like a fucking hamburger"
+    },
+    {
+      "id": "s03e03-f42",
+      "scene": "Kendall's old office",
+      "cat": "insult",
+      "niche": 4,
+      "plain": "Kendall tells Tom it's no fun being the last what in the forbidden city?",
+      "oblique": "Back in his old office, Kendall tells his brother-in-law it's no fun being the last what in the forbidden city?",
+      "cryptic": "Newly back in the building, the rebel son tells his brother-in-law it's no fun being the last what in the forbidden city?",
+      "answers": [
+        {
+          "a": "Eunuch",
+          "alt": [
+            "the last eunuch",
+            "a eunuch"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Kendall then whispers 'Another life is possible, brother.' Someone watching remarks, 'He's trying to kiss or nibble Tom.'",
+      "ev": "being the last fucking eunuch"
+    },
+    {
+      "id": "s03e03-f43",
+      "scene": "The town hall",
+      "cat": "line",
+      "niche": 3,
+      "plain": "What exact title does Shiv give herself when she introduces herself at the town hall?",
+      "oblique": "Addressing the staff, the only daughter gives her new title in full. What is it?",
+      "cryptic": "In the episode after \"Mass in Time of War\", the only daughter introduces herself to staff as the company's new president of what?",
+      "answers": [
+        {
+          "a": "President of Domestic Operations",
+          "alt": [
+            "Domestic Operations",
+            "Domestic President",
+            "president of domestic operations"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Karolina introduces her as 'our new Domestic President'. Shiv: 'I'm Siobhan Roy, Waystar's new President of Domestic Operations.'",
+      "ev": "Waystar's new President of Domestic Operations"
+    },
+    {
+      "id": "s03e03-f44",
+      "scene": "The town hall",
+      "cat": "number",
+      "niche": 5,
+      "plain": "Shiv tells the town hall that personal accountability is one of how many core pillars of the Waystar philosophy?",
+      "oblique": "The new president tells staff that personal accountability is one of how many core pillars of the company philosophy?",
+      "cryptic": "Two episodes after \"Secession\", a company town hall hears that personal accountability is one of how many core pillars, just as the music starts?",
+      "answers": [
+        {
+          "a": "Four",
+          "alt": [
+            "4"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "The line is drowned out mid-sentence by the song over the speakers.",
+      "ev": "is one of the four core"
+    },
+    {
+      "id": "s03e03-f45",
+      "scene": "The town hall",
+      "cat": "culture",
+      "niche": 2,
+      "plain": "Which song, by which band, blares over the speakers during Shiv's town hall?",
+      "oblique": "Which song, by which band, sabotages the new president's address to staff about the cruise scandal?",
+      "cryptic": "Two episodes after \"Secession\", a corporate town hall about abuse is sabotaged by which song, and by which band?",
+      "answers": [
+        {
+          "a": "Rape Me",
+          "alt": [
+            "Rape Me by Nirvana"
+          ]
+        },
+        {
+          "a": "Nirvana",
+          "alt": []
+        }
+      ],
+      "grade": "exact",
+      "note": "Shiv: 'Can we get that sorted?' Earlier Kendall had asked Remi to come back 'stat' with 'a little shopping list'. Afterwards Logan: 'Sorry, Pinky. Now do you see?'",
+      "ev": "Can we get that sorted? Ah I'm not the only one"
+    },
+    {
+      "id": "s03e03-f46",
+      "scene": "Backstage at Sophie Iwobi's show",
+      "cat": "line",
+      "niche": 4,
+      "plain": "Kendall's planned joke renames the white-shoe firm Logan wants for the investigation, a play on a toy store. What name?",
+      "oblique": "Backstage at the late-night show, Kendall tries out a pun on a toy store for the firm his father wants to handle the investigation. What name?",
+      "cryptic": "The rebel son's planned late-night joke rebrands the white-shoe firm his father wants hired, via a toy-store pun. What name?",
+      "answers": [
+        {
+          "a": "Cover Up R Us",
+          "alt": [
+            "Cover Up 'R' Us",
+            "Cover-Up R Us",
+            "Cover Up Are Us"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Naomi is lukewarm: 'I don't know... But I think that the Love Boat vids are good.'",
+      "ev": "Cover Up \"R\" Us."
+    },
+    {
+      "id": "s03e03-f47",
+      "scene": "Backstage at Sophie Iwobi's show",
+      "cat": "culture",
+      "niche": 4,
+      "plain": "Visiting Sophie Iwobi's writers, Kendall asks them to do what to him, turning which insult comic's name into a verb?",
+      "oblique": "Visiting the writers' room of the show that mocks him, Kendall asks to be roasted, using which insult comic's surname as a verb?",
+      "cryptic": "Visiting a late-night writers' room, the rebel son asks to be roasted, using which insult comic's surname as a verb?",
+      "answers": [
+        {
+          "a": "Rickles",
+          "alt": [
+            "Don Rickles"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "He got in via 'Pat at the Lampoon', who knows the writer Dylan. 'Hurt me! Fucking hurt me.' Then Comfry shows him the letter.",
+      "ev": "Just Rickles the fuck out of"
+    },
+    {
+      "id": "s03e03-f48",
+      "scene": "The siblings and the letter",
+      "cat": "culture",
+      "niche": 4,
+      "plain": "When Shiv says her open letter about Kendall is accurate, one brother says it's accurate the way whom was accurate?",
+      "oblique": "Defending her letter about their brother as accurate, Shiv is told it is accurate in the way which assassin was?",
+      "cryptic": "Defending her open letter about her brother as accurate, the only daughter is told it's accurate in the way which assassin was?",
+      "answers": [
+        {
+          "a": "Oswald",
+          "alt": [
+            "Lee Harvey Oswald"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "The letter is also called 'quite a rich brew', 'a greeting card from hell' (Connor) and 'a Times New Roman firing squad'.",
+      "ev": "accurate like Oswald was accurate"
+    },
+    {
+      "id": "s03e03-f49",
+      "scene": "The siblings and the letter",
+      "cat": "line",
+      "niche": 4,
+      "plain": "Refusing to sign Shiv's letter for free, Connor says his signature is valuable what?",
+      "oblique": "Refusing to sign the open letter for nothing, the eldest brother says his signature is valuable what?",
+      "cryptic": "In the episode before \"Lion in the Meadow\", the eldest son declines to sign his sister's letter, calling his signature valuable what?",
+      "answers": [
+        {
+          "a": "Real estate",
+          "alt": [
+            "valuable real estate"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "'I would like some consideration.' Roman refuses too, because Kendall 'taught me how to aim my pee-pee in the toilet'. Shiv: 'Fine, I'll do it myself.'",
+      "ev": "my signature is valuable real estate"
+    },
+    {
+      "id": "s03e03-f50",
+      "scene": "The raid",
+      "cat": "object",
+      "niche": 4,
+      "plain": "As the FBI arrive, Logan is told the government isn't a what: you can't push a button and have something pop out the other end?",
+      "oblique": "As federal agents arrive with a search warrant, the patriarch is told the government isn't which sweet-dispensing toy?",
+      "cryptic": "As federal agents gather at the gates, the patriarch is told the government is not which sweet-dispensing toy?",
+      "answers": [
+        {
+          "a": "A Pez dispenser",
+          "alt": [
+            "Pez dispenser",
+            "Pez"
+          ]
+        }
+      ],
+      "grade": "exact",
+      "note": "Logan blames Michelle-Anne ('She's got no fucking acumen!'). There are 'about 20 of them down there', and if the cabinets stay shut 'they will pull out a crowbar.'",
+      "ev": "isn't a fucking Pez dispenser"
+    }
+  ],
+  "lists": [
+    {
+      "id": "s03e03-l01",
+      "title": "Sophie Iwobi on Kendall",
+      "prompt": "Name the nicknames Sophie Iwobi uses for Kendall across her segments and her cancelled-guest bit.",
+      "oblique": "Name the nicknames a late-night host uses for the rebel son across two segments and his no-show.",
+      "items": [
+        {
+          "a": "Oedipussy",
+          "alt": [
+            "Oedipussy 2"
+          ],
+          "clue": "The original monologue"
+        },
+        {
+          "a": "Snitchy Rich",
+          "alt": [],
+          "clue": "A rhyme on a famous song title"
+        },
+        {
+          "a": "Fail-bro",
+          "alt": [
+            "fail bro",
+            "failbro"
+          ],
+          "clue": "The man in the gang-signs photo"
+        },
+        {
+          "a": "Benedickhead Arnold",
+          "alt": [
+            "Benedick head Arnold"
+          ],
+          "clue": "A traitor's name, adapted"
+        },
+        {
+          "a": "Paranoid Kendroid",
+          "alt": [
+            "Kendroid"
+          ],
+          "clue": "A rhyme on Android"
+        },
+        {
+          "a": "My favorite white man",
+          "alt": [
+            "favorite white man",
+            "favourite white man"
+          ],
+          "clue": "Her introduction"
+        }
+      ],
+      "ordered": false,
+      "note": "From the segment the crew watches after the watch shop, and the night Kendall pulls out of her show ('Oedipussy has ghosted my ass').",
+      "ev": "Benedickhead Arnold. Paranoid Kendroid."
+    },
+    {
+      "id": "s03e03-l02",
+      "title": "Logan's welcome for Kendall",
+      "prompt": "Logan hears Kendall may come into the building. Name five things he threatens or orders to deal with it.",
+      "oblique": "Name five things the patriarch threatens or orders when told the rebel son is coming into the office.",
+      "items": [
+        {
+          "a": "Punch him in the nose",
+          "alt": [
+            "punch him",
+            "punch him in the nose"
+          ],
+          "clue": "At the morning strategy meeting"
+        },
+        {
+          "a": "Jam a Montblanc down his throat",
+          "alt": [
+            "Montblanc",
+            "jam a pen down his throat"
+          ],
+          "clue": "Stationery"
+        },
+        {
+          "a": "Have him cuffed",
+          "alt": [
+            "cuffed",
+            "handcuff him",
+            "cuff him"
+          ],
+          "clue": "If he comes for me"
+        },
+        {
+          "a": "Fire him",
+          "alt": [
+            "fired",
+            "he's fired"
+          ],
+          "clue": "Gerri says it would hand the DOJ a gas can"
+        },
+        {
+          "a": "Keep him out",
+          "alt": [
+            "keep him the fuck out",
+            "keep him out of the building"
+          ],
+          "clue": "I don't want people seeing him"
+        }
+      ],
+      "ordered": false,
+      "note": "From the strategy meeting at the start to the moment Kendall arrives in the lobby.",
+      "ev": "If he comes for me, I want him fucking cuffed."
+    },
+    {
+      "id": "s03e03-l03",
+      "title": "What the letter says",
+      "prompt": "Before Shiv's open letter goes out, one brother sums up its charges against Kendall. Name the four.",
+      "oblique": "A brother sums up the four charges in the only daughter's open letter about the rebel son. Name them.",
+      "items": [
+        {
+          "a": "Drug addict",
+          "alt": [
+            "addict",
+            "addiction",
+            "drugs"
+          ],
+          "clue": "Rehab"
+        },
+        {
+          "a": "Serial liar",
+          "alt": [
+            "liar"
+          ],
+          "clue": "Honesty"
+        },
+        {
+          "a": "Absentee father",
+          "alt": [
+            "bad father",
+            "absent father"
+          ],
+          "clue": "His kids"
+        },
+        {
+          "a": "Problematic relationships with women",
+          "alt": [
+            "misogyny",
+            "women",
+            "problematic relationships"
+          ],
+          "clue": "History of his own"
+        }
+      ],
+      "ordered": false,
+      "note": "Shiv: 'Which of those isn't true?' The published version, read out by Sophie Iwobi, adds 'grandiose and disordered thinking'.",
+      "ev": "drug addict, serial liar, absentee father"
+    }
+  ],
+  "people": [
+    {
+      "name": "Tana",
+      "alt": [],
+      "kind": "seen",
+      "role": "Journalist who records Kendall's lunch interview in the cold open; named only in the caption labels.",
+      "clues": [
+        "I was told 'All that's on background' before I switched on my recorder.",
+        "My subject asked whether his fennel salad would make the piece.",
+        "I interviewed Kendall Roy over lunch about planting a flag."
+      ],
+      "ev": "You're quite concerned with how you're gonna come across."
+    },
+    {
+      "name": "Sophie Iwobi",
+      "alt": [
+        "Iwobi",
+        "Sophie"
+      ],
+      "kind": "seen",
+      "role": "Late-night comedian whose show mocks Kendall and whom he is booked to appear with.",
+      "clues": [
+        "I diagnosed a guest with Caucasian Rich Brain.",
+        "I read his sister's open letter aloud: 'and she's the fucking nice one.'",
+        "I called Kendall Roy 'Oedipussy', and he ghosted my show."
+      ],
+      "ev": "the Sophie Iwobi monologue"
+    },
+    {
+      "name": "Reece",
+      "alt": [],
+      "kind": "seen",
+      "role": "Member of Kendall's entourage who talks Greg into the $40,000 watch.",
+      "clues": [
+        "I told a man his phone was a widget any janitor has.",
+        "I called Kendall a cheapskate when he wouldn't pay.",
+        "I said Greg's watch was a Mona Lisa and already had his patina."
+      ],
+      "ev": "Shut the fuck up, Reece."
+    },
+    {
+      "name": "Comfry Pellits",
+      "alt": [
+        "Comfry",
+        "Pellits"
+      ],
+      "kind": "seen",
+      "role": "Kendall's PR adviser, who reassures Greg about his wrists and brings Kendall the bad news about the letter.",
+      "clues": [
+        "I told a nervous young man he has normal wrists.",
+        "I asked why he bought a watch that doesn't work.",
+        "I'm on Kendall's comms team and showed him his sister's letter backstage."
+      ],
+      "ev": "Hey, hey, Comfry!"
+    },
+    {
+      "name": "Davis",
+      "alt": [],
+      "kind": "seen",
+      "role": "ATN Business producer prepping Roman for an interview with 'family stuff' at the end.",
+      "clues": [
+        "I couldn't disclose the questions because of our policies.",
+        "My first suggestion was 'something special that you and your dad enjoy doing together'.",
+        "I got Roman Roy to offer up fly-fishing in Montana."
+      ],
+      "ev": "What is your most cherished father-son memory?"
+    },
+    {
+      "name": "Dylan",
+      "alt": [],
+      "kind": "seen",
+      "role": "Writer on Sophie Iwobi's show whom Kendall seeks out backstage.",
+      "clues": [
+        "A guest found me through a friend from the Lampoon.",
+        "Kendall Roy called my colleagues and me 'the geniuses at work'.",
+        "He asked my room to 'hurt me'."
+      ],
+      "ev": "who knows Dylan"
+    },
+    {
+      "name": "Pat",
+      "alt": [],
+      "kind": "mentioned",
+      "role": "Lampoon acquaintance of Kendall's who knows the writer Dylan.",
+      "clues": [
+        "I'm the connection that got Kendall into a writers' room.",
+        "I apparently say Dylan is 'a super funny dude'.",
+        "Kendall knew me at the Lampoon."
+      ],
+      "ev": "I knew Pat at the Lampoon"
+    },
+    {
+      "name": "Noah",
+      "alt": [],
+      "kind": "mentioned",
+      "role": "Someone Kendall wants called to write him material for the Iwobi show.",
+      "clues": [
+        "I'm wanted for 'funny as fuck shit, but not in a stupid jokey way'.",
+        "Kendall decided to commit to a late-night appearance and sent for me.",
+        "Kendall's instruction: call me and get some jokes."
+      ],
+      "ev": "Call Noah and get me some jokes."
+    },
+    {
+      "name": "Berry Schneider",
+      "alt": [
+        "Berry",
+        "Schneider"
+      ],
+      "kind": "mentioned",
+      "role": "Kendall's PR adviser, suggested as the person to consult about countering Iwobi's backlash.",
+      "clues": [
+        "I'm suggested as the person who knows a couple of ways to counter backlash.",
+        "Kendall's team wanted me after the late-night roast.",
+        "I'm one of the rebel son's comms people."
+      ],
+      "ev": "I think we should talk to Berry"
+    },
+    {
+      "name": "Michelle-Anne Vanderhoven",
+      "alt": [
+        "Michelle-Anne",
+        "Michelle Anne",
+        "Vanderhoven",
+        "Michelle-Ann"
+      ],
+      "kind": "seen",
+      "role": "White House emissary interviewed on ATN, whom Logan presses to keep the President on side.",
+      "clues": [
+        "I said the President worries a turd in Wisconsin will hurt him in Iowa.",
+        "I asked Logan to lower the temperature.",
+        "I'm the White House envoy Logan meets at ATN, later blamed for spooking the Deputy Attorney General."
+      ],
+      "ev": "Shall I call Michelle-Anne?"
+    },
+    {
+      "name": "Mark Ravenhead",
+      "alt": [
+        "Mark",
+        "Ravenhead"
+      ],
+      "kind": "seen",
+      "role": "ATN anchor whose show hosts Michelle-Anne; Logan calls him 'the fucking greatest'.",
+      "clues": [
+        "I interviewed a White House envoy before a big election.",
+        "The patriarch called me 'the fucking greatest'.",
+        "I'm an ATN anchor."
+      ],
+      "ev": "Mark, isn't he just the fucking greatest?"
+    },
+    {
+      "name": "Boyer",
+      "alt": [],
+      "kind": "mentioned",
+      "role": "Administration politician whose appearance on ATN Michelle-Anne cites while thanking the network for reaching Latino voters.",
+      "clues": [
+        "A White House envoy mentioned seeing me on ATN a few nights ago.",
+        "My appearance was credited with helping the President's message reach Latino voters.",
+        "Michelle-Anne saw me on Mark Ravenhead's program."
+      ],
+      "ev": "we saw Boyer on your program"
+    },
+    {
+      "name": "Rex Hendon",
+      "alt": [
+        "Hendon",
+        "Rex"
+      ],
+      "kind": "mentioned",
+      "role": "Lawyer at Bergman, Hendon, and Weiss with whom a caller, apparently Tom, tries to book a consultation.",
+      "clues": [
+        "My number was passed on 'by a friend'.",
+        "My firm's receptionist answers with three surnames, one of them mine.",
+        "Someone booked a consultation with me, then broke off to take Greg's call."
+      ],
+      "ev": "with Rex Hendon"
+    },
+    {
+      "name": "Bill Lockhart",
+      "alt": [
+        "Bill",
+        "Lockhart"
+      ],
+      "kind": "mentioned",
+      "role": "Former cruise-division executive who, Shiv says, told Tom everything.",
+      "clues": [
+        "I'm why Shiv knows about the black ops and the intimidation of whistleblowers.",
+        "Tom worked in Cruises; I told him everything.",
+        "I ran things at Cruises before Tom."
+      ],
+      "ev": "Bill told him everything."
+    },
+    {
+      "name": "Leo",
+      "alt": [],
+      "kind": "mentioned",
+      "role": "Someone called for in the panic as the FBI arrives, alongside a call to the Southern District.",
+      "clues": [
+        "I was shouted for as agents reached the gates.",
+        "My name came straight after 'Can we call southern district?'",
+        "Get me!"
+      ],
+      "ev": "southern district? Get Leo!"
+    },
+    {
+      "name": "Ray Kennedy",
+      "alt": [
+        "Ray",
+        "Kennedy"
+      ],
+      "kind": "mentioned",
+      "role": "Waystar executive Logan wants on hand, with Sam and IT, when Kendall arrives.",
+      "clues": [
+        "I was summoned with Sam and IT as the rebel son came up.",
+        "The job: make sure he doesn't get cute with IT.",
+        "Tom was told to get me."
+      ],
+      "ev": "get Sam and Ray and IT"
+    },
+    {
+      "name": "Sam",
+      "alt": [],
+      "kind": "mentioned",
+      "role": "Waystar staffer summoned with Ray and IT when Kendall arrives.",
+      "clues": [
+        "I was summoned with Ray and IT.",
+        "My job was to stop Kendall getting cute with the computers.",
+        "Tom was told to get me."
+      ],
+      "ev": "get Sam and Ray and IT"
+    },
+    {
+      "name": "Remi",
+      "alt": [
+        "Remy"
+      ],
+      "kind": "seen",
+      "role": "Kendall's hanger-on, sent off with a 'shopping list' and nominated to film Kendall hurdling the security gates.",
+      "clues": [
+        "I agreed the office definitely feels a little cool.",
+        "I was airdropped a little shopping list and told to come back stat.",
+        "Kendall threatened to hurdle the gates and have me film it."
+      ],
+      "ev": "have Remi film it"
+    },
+    {
+      "name": "Lisa Arthur",
+      "alt": [
+        "Lisa",
+        "Arthur"
+      ],
+      "kind": "seen",
+      "role": "Kendall's lawyer, appalled that he is going into Waystar and working on his immunity.",
+      "clues": [
+        "I told my client 'We can't \"get\" anything.'",
+        "I'm working out a 'Queen for a Day' situation.",
+        "Kendall called me the Regal Legal Eagle."
+      ],
+      "ev": "Lisa! The Regal Legal Eagle."
+    }
+  ],
+  "beats": [
+    {
+      "t": "Over a lunch interview Kendall calls Gerri a time server, then says on the record that he wants to plant a flag inside the family business.",
+      "w": 2
+    },
+    {
+      "t": "At the morning strategy meeting Logan kills an Israeli machine-learning acquisition and vows to punch Kendall if he sets foot in the building.",
+      "w": 2
+    },
+    {
+      "t": "Tom moves Greg into a worse office and invites him for a beer to align their memories, but Greg has a watch to collect from Kendall.",
+      "w": 1
+    },
+    {
+      "t": "Kendall's crew plays Good Tweet, Bad Tweet while Greg learns the $40,000 watch is not a gift.",
+      "w": 1
+    },
+    {
+      "t": "At a journalism dinner Shiv urges Kendall to wait a week and cool it on interviews, and he presents an award.",
+      "w": 2
+    },
+    {
+      "t": "Shiv presses Logan about the cruise papers and he insists she will find nothing to be ashamed of.",
+      "w": 2
+    },
+    {
+      "t": "Tom tells Shiv his lawyer friend expects a jail term and floats offering himself to Logan as the one who goes down.",
+      "w": 1
+    },
+    {
+      "t": "Kendall decides to go into Waystar, finds his key card expired, and sets up in his old office with the air conditioning turned down.",
+      "w": 3
+    },
+    {
+      "t": "Shiv's first town hall as president is drowned out by Nirvana's 'Rape Me' over the speakers.",
+      "w": 3
+    },
+    {
+      "t": "Roman and Connor refuse to sign Shiv's open letter about Kendall's addictions, so she releases it alone.",
+      "w": 2
+    },
+    {
+      "t": "Kendall pulls out of Sophie Iwobi's show, and she reads the letter on air instead.",
+      "w": 2
+    },
+    {
+      "t": "The FBI raids Waystar headquarters with a search warrant and Logan orders cooperation.",
+      "w": 3
+    }
+  ],
+  "quotes": [
+    {
+      "q": "Gerri is a time server who's way out of her depth.",
+      "by": "Kendall",
+      "to": "Tana",
+      "ctx": "On background, in the cold-open lunch interview."
+    },
+    {
+      "q": "I just hope our acting CEO isn't getting too fucking acting.",
+      "by": "Logan",
+      "to": "The strategy meeting",
+      "ctx": "On Gerri pursuing the Israeli deal."
+    },
+    {
+      "q": "The DOJ's gonna be like a combine harvester in a wheat field of dicks, okay?",
+      "by": "Tom",
+      "to": "Greg",
+      "ctx": "In Greg's new, worse office."
+    },
+    {
+      "q": "Your watch is a Mona fucking Lisa.",
+      "by": "Reece",
+      "to": "Greg",
+      "ctx": "At the watch shop."
+    },
+    {
+      "q": "I'm not a suicide bomber, Shiv.",
+      "by": "Kendall",
+      "to": "Shiv",
+      "ctx": "At the journalism dinner, when she tells him not to come into the office."
+    },
+    {
+      "q": "The law is people. And people is politics. And I can handle a people.",
+      "by": "Logan",
+      "to": "Shiv",
+      "ctx": "After she warns him about the government's leverage."
+    },
+    {
+      "q": "Just clonk the trout on the head and put it in your pouch.",
+      "by": "Tom",
+      "to": "Logan",
+      "ctx": "Volunteering to go to prison, at ATN."
+    },
+    {
+      "q": "If that raisin hangs me out to dry, I'm quite willing to do the same to him.",
+      "by": "Logan",
+      "to": "Michelle-Anne",
+      "ctx": "On the President, at ATN."
+    },
+    {
+      "q": "it's no fun being the last fucking eunuch in the forbidden city.",
+      "by": "Kendall",
+      "to": "Tom",
+      "ctx": "In Kendall's old office."
+    },
+    {
+      "q": "my signature is valuable real estate and I'm not giving it away for free.",
+      "by": "Connor",
+      "to": "Shiv",
+      "ctx": "Refusing to sign the open letter."
+    }
+  ],
+  "oddities": [
+    {
+      "t": "Tom hands Greg a 'cyanide pill' that is a mint, because Greg's breath stinks.",
+      "ev": "Your breath really does stink."
+    },
+    {
+      "t": "A tweet read aloud as a 'good tweet' says its author wants to sleep with Kendall because he's murking his dad.",
+      "ev": "he's murking his shitty dad"
+    },
+    {
+      "t": "Greg's $40,000 watch does not tell the time, which he excuses as being like the 18th century.",
+      "ev": "it's like the 18th century or something"
+    },
+    {
+      "t": "Tom had to pull Shiv's pantyhose out of the dog's backside.",
+      "ev": "Mondale had eaten some of your pantyhose"
+    },
+    {
+      "t": "A White House envoy explains presidential polling in terms of excrement floating down the Mississippi.",
+      "ev": "someone shits in Wisconsin"
+    },
+    {
+      "t": "A man returning to his own office plans to hurdle the security gates and have it filmed.",
+      "ev": "hurdle the gates and have Remi film it"
+    },
+    {
+      "t": "Kendall believes his father's people have hacked his office air conditioning.",
+      "ev": "they've hacked my AC."
+    },
+    {
+      "t": "An anonymous staff question asks for advice because the employee is embarrassed to tell their mother where they work.",
+      "ev": "I'm embarrassed to say to my mother"
+    },
+    {
+      "t": "Roman won't sign a letter against his brother because the brother taught him to aim when urinating.",
+      "ev": "how to aim my pee-pee in the toilet"
+    },
+    {
+      "t": "Tom tells advertisers ATN viewers watch so long that the logo had to be animated to stop it burning into screens.",
+      "ev": "we had to animate our logo"
+    },
+    {
+      "t": "Someone at Waystar asks whether Kendall can be discouraged from the town hall with a taser to the groin.",
+      "ev": "with a taser shot directly to his peni"
+    },
+    {
+      "t": "Kendall offers to replace himself on a comedy show at 15 minutes' notice and is asked whether he will call Jay-Z.",
+      "ev": "You're gonna what, call Jay-Z?"
+    }
+  ],
+  "poorly": [
+    {
+      "text": "Young man buys a $40,000 watch he had assumed was a gift. It does not tell the time.",
+      "why": "Young man = Greg; $40,000 = 'It's 40k'; assumed was a gift = 'I think this is, uh, like a gift situation', but Kendall says 'I'm not buying him a fucking watch'; does not tell the time = 'like the 18th century... when watches didn't work'.",
+      "target": "episode"
+    },
+    {
+      "text": "Husband volunteers to serve prison time on his father-in-law's behalf, likening himself to a trout.",
+      "why": "Husband = Tom; volunteers for prison = 'I'll step up and go down'; father-in-law = Logan, met at ATN; trout = 'Just clonk the trout on the head and put it in your pouch.'",
+      "target": "episode"
+    },
+    {
+      "text": "Late-night comic diagnoses a booked guest with a brain condition caused by inherited wealth; the guest cancels after his sister's press release.",
+      "why": "Comic = Sophie Iwobi; booked guest = Kendall; brain condition = 'Caucasian Rich Brain'; cancels = 'Oedipussy has ghosted my ass'; sister's press release = Shiv's open letter, which Iwobi reads on air.",
+      "target": "episode"
+    },
+    {
+      "text": "Man returns to his workplace to find his access card expired and his office air conditioning, he estimates, at sixty-two degrees.",
+      "why": "Man = Kendall going into Waystar; access card expired = 'Your key card has expired'; air conditioning = 'they've hacked my AC... this is like sixty-five, sixty-two'.",
+      "target": "episode"
+    }
+  ]
+}
