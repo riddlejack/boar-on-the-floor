@@ -4,7 +4,7 @@ A hard *Succession* trivia trainer for one player. Built after winning a head-to
 
 Zero runtime dependencies: Python 3.9+ standard library on the server, plain ES modules in `web/`, and a single SQLite file for progress and notes.
 
-![Boar on the Floor home screen showing due counts and the 39-episode mastery map](docs/screenshots/desktop-today.png)
+![A Cold Read question answered: "What nickname does the bride's mother greet the gangly cousin with, explaining what he looked like at birth?" The typed answer, Greg the Egg, is marked right, with the other accepted spellings and the line as aired in S1 E9.](docs/screenshots/desktop-cold-read-answer.png)
 
 ## Quickstart
 
@@ -33,9 +33,9 @@ Open `http://127.0.0.1:8410`. Your progress is stored locally in `./data/boar.sq
 - **Boar on the Floor** — three-misses gauntlet across the deck.
 - **Series Bible & Record** — browse every episode's deck, track accuracy/streaks/mastery, and log card notes.
 
-| Cold Read | Fours | Mobile (390 px) |
-|---|---|---|
-| ![Cold Read question screen](docs/screenshots/desktop-cold-read.png) | ![Fours 16-tile puzzle board](docs/screenshots/desktop-fours.png) | ![Mobile Today screen](docs/screenshots/mobile-today.png) |
+| Fours | Cold Read on a phone, Night shift (390 px) |
+|---|---|
+| ![Fours 16-tile puzzle board](docs/screenshots/desktop-fours.png) | <img src="docs/screenshots/mobile-cold-read.png" width="300" alt="A Cold Read question on a phone in Night shift: when the board makes the brothers co-CEOs, the cousin hails the king three times. What does he add? The answer is typed in, ready to submit."> |
 
 ## Quality Gate & Content Pipeline
 
